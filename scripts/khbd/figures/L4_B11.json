@@ -1,0 +1,15 @@
+{
+ "book": "Tin học 4",
+ "out_dir": "KHBD_Tin_học/Lớp_4/_hinh_SGK/Bai_11",
+ "figures": {
+  "43": {"src": "SGK/Lớp_4/_trang_render/p49.jpg", "box": [684, 492, 994, 911], "printed_page": 47, "width_cm": 5.5, "caption": "Hình 43. Minh hoạ phần văn bản được lặp lại"},
+  "44": {"src": "SGK/Lớp_4/_trang_render/p49.jpg", "box": [170, 1232, 910, 1366], "printed_page": 47, "caption": "Hình 44. Sao chép phần văn bản"},
+  "45": {"src": "SGK/Lớp_4/_trang_render/p50.jpg", "box": [170, 212, 915, 472], "printed_page": 48, "caption": "Hình 45. Di chuyển phần văn bản đến vị trí mới"},
+  "46": {"src": "SGK/Lớp_4/_trang_render/p51.jpg", "box": [112, 303, 998, 678], "printed_page": 49, "width_cm": 11, "caption": "Hình 46. Mở tệp văn bản đã có trên máy tính"},
+  "47": {"src": "SGK/Lớp_4/_trang_render/p51.jpg", "box": [116, 838, 996, 1238], "printed_page": 49, "width_cm": 12, "caption": "Hình 47. Sao chép phần văn bản"},
+  "48": {"src": "SGK/Lớp_4/_trang_render/p52.jpg", "box": [108, 328, 642, 800], "printed_page": 50, "caption": "Hình 48. Chèn ảnh vào văn bản"},
+  "49": {"src": "SGK/Lớp_4/_trang_render/p52.jpg", "box": [679, 174, 983, 833], "printed_page": 50, "width_cm": 5, "caption": "Hình 49. Kết quả chèn hình ảnh"},
+  "50": {"src": "SGK/Lớp_4/_trang_render/p52.jpg", "box": [110, 1050, 978, 1428], "printed_page": 50, "width_cm": 11, "caption": "Hình 50. Lưu tệp với tên mới"},
+  "LT1": {"src": "SGK/Lớp_4/_trang_render/p53.jpg", "box": [143, 264, 963, 530], "printed_page": 51, "width_cm": 11, "caption": "Bảng ghép biểu tượng ở câu Luyện tập 1"}
+ }
+}

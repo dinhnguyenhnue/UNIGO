@@ -1,0 +1,316 @@
+{
+ "grade": 3,
+ "classes": [
+  "3A1",
+  "3C1"
+ ],
+ "subject": "Tin học",
+ "duration": 35,
+ "kind": "bai_hoc",
+ "topic": "Chủ đề 5: Ứng dụng tin học",
+ "lesson_no": "11",
+ "lesson_title": "Bài trình chiếu của em",
+ "tiet_in_lesson": 2,
+ "tiet_total": 2,
+ "ppct": 25,
+ "week": 26,
+ "prep_date": "23/01/2027",
+ "teach_dates": {
+  "3A1": "25/01/2027",
+  "3C1": "29/01/2027"
+ },
+ "sgk_pages": "52–54",
+ "output": "KHBD_Tin_học/Lớp_3/Tuần_26/KHBD_Tin_hoc_Lớp_3_Tiet25_Bai_11_Bai_trinh_chieu_cua_em_Tiet_2.docx",
+ "figures_from": "KHBD_Tin_học/Lớp_3/_hinh_SGK/Bai_11/figures.json",
+ "yccd": [
+  "Nhận biết được biểu tượng của phần mềm trình chiếu và khởi động được phần mềm.",
+  "Tạo được tệp trình chiếu, thêm trang chiếu mới, gõ được một vài dòng văn bản đơn giản không dấu, đưa được hình ảnh vào một trang chiếu, lưu và đặt được tên cho tệp trình chiếu."
+ ],
+ "knowledge": [
+  "Chèn hình ảnh vào trang chiếu: dải lệnh Insert → Picture → chọn thư mục, chọn tệp ảnh → Insert.",
+  "Điều chỉnh kích thước hình: chọn hình (xuất hiện 8 nút tròn), kéo nút tròn ở góc khi con trỏ có dạng mũi tên hai chiều.",
+  "Thay đổi vị trí hình: kéo thả hình khi con trỏ có dạng mũi tên bốn chiều.",
+  "Trình chiếu: phím F5 hoặc nút Slide show; phím mũi tên trái, phải để chuyển trang; phím Esc để thoát."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLa",
+   "text": "Chèn ảnh hoa_mai.jpg từ thư mục Anh hoa vào trang 2 bằng Insert → Picture, kéo nút tròn ở góc để chỉnh cỡ ảnh",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "code": "NLd",
+   "text": "Tạo bài trình chiếu 2–3 trang giới thiệu Trường Tiểu học và THCS UNIGO có tên trường, ảnh trường và trình chiếu bằng phím F5",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "3.2",
+   "desc": 0,
+   "text": "HS ghép ảnh trường với dòng chữ tên trường trên cùng một trang chiếu, sắp xếp lại vị trí ảnh cho cân đối",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "code": "3.1",
+   "desc": 1,
+   "text": "HS lên ý tưởng bài trình chiếu về sở thích của bản thân gồm tên sở thích và hình minh hoạ",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Giải quyết vấn đề và sáng tạo",
+   "text": "Tự tìm cách xử lí khi ảnh chèn vào che mất dòng chữ: thu nhỏ ảnh hoặc kéo ảnh sang chỗ trống",
+   "acts": [
+    2,
+    3
+   ]
+  },
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Trình chiếu bài Truong em cho bạn cùng bàn xem và nói một điểm hay, một điểm cần sửa",
+   "acts": [
+    3,
+    4
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Chăm chỉ",
+   "text": "Hoàn thành đủ bốn yêu cầu a), b), c), d) của bài Luyện tập trước khi làm phần nâng cao",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Trách nhiệm",
+   "text": "Chỉ dùng ảnh trường do thầy cô cung cấp và lưu tệp Truong em vào đúng thư mục của mình",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính có PowerPoint, máy chiếu; chép sẵn vào mỗi máy: thư mục D:\\Anh hoa (hoa_mai.jpg, bong_mai.jpg) và D:\\Anh truong (2–3 ảnh Trường Tiểu học và THCS UNIGO).",
+   "Hình SGK đã trích: Hình 65, 66, hình điều chỉnh kích thước, vị trí ảnh và Hình 67 (SGK Tin học 3, trang 52–53).",
+   "Bảng kiểm Luyện tập: có tên trường; có ảnh trường; trình chiếu được; lưu đúng thư mục."
+  ],
+  "hs": [
+   "SGK Tin học 3 (Kết nối tri thức với cuộc sống), trang 52–54.",
+   "Tệp Hoa mai đã lưu ở tiết 1 trong thư mục tên em."
+  ]
+ },
+ "methods": [
+  "Thực hành có hướng dẫn trên chính sản phẩm của HS (tệp Hoa mai).",
+  "Dạy học dự án nhỏ: bài trình chiếu giới thiệu trường em.",
+  "Nhận xét đồng đẳng khi trình chiếu cho bạn xem."
+ ],
+ "activities": [
+  {
+   "minutes": 4,
+   "muc_tieu": "Thấy được lợi ích của hình ảnh trong bài trình chiếu.",
+   "noi_dung": "So sánh trang 2 tệp Hoa mai của HS (chỉ có chữ) với Hình 67 (SGK tr.53) có ảnh hoa mai.",
+   "san_pham": "Câu trả lời của HS: trang nào hấp dẫn hơn, vì sao.",
+   "danh_gia": "Hỏi – đáp; GV ghi nhận lí do HS đưa ra.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV chiếu trang 2 tệp Hoa mai của một HS và Hình 67, hỏi: Hai trang khác nhau ở điểm nào? Người xem thích trang nào hơn?"
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS so sánh, trao đổi cặp đôi."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 HS trả lời."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV nêu nhiệm vụ: chèn ảnh vào trang chiếu, chỉnh cho đẹp và trình chiếu."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Hình 67 có thêm ảnh cây hoa mai nên sinh động, người xem dễ hình dung hơn."
+   ]
+  },
+  {
+   "minutes": 13,
+   "muc_tieu": "Biết chèn hình ảnh, điều chỉnh kích thước, vị trí hình và trình chiếu bài.",
+   "noi_dung": "Nhiệm vụ 2 Bước 3–4 (SGK tr.52–53, Hình 65, 66, hình minh hoạ kích thước, vị trí, Hình 67) và phần Lưu ý trình chiếu (SGK tr.53); HS làm theo trên tệp Hoa mai.",
+   "san_pham": "Trang 2 tệp Hoa mai có ảnh hoa_mai.jpg cân đối với chữ; HS trả lời đúng các câu hỏi về con trỏ chuột và phím trình chiếu.",
+   "danh_gia": "Hỏi nhanh: “Ảnh được chọn có mấy nút tròn?”, “Con trỏ có dạng gì khi phóng to ảnh, khi di chuyển ảnh?”, “Phím nào thoát trình chiếu?”.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV làm mẫu chèn ảnh: Insert → Picture → chọn thư mục Anh hoa → chọn hoa_mai.jpg → Insert.",
+      {
+       "fig": "65"
+      },
+      {
+       "fig": "66"
+      },
+      "- GV làm mẫu chỉnh kích thước và di chuyển ảnh.",
+      {
+       "fig": "KT"
+      },
+      {
+       "fig": "VT"
+      },
+      "- GV trình chiếu bằng F5, dùng phím mũi tên chuyển trang, Esc để thoát.",
+      {
+       "fig": "67"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS mở tệp Hoa mai, làm theo trên trang 2, sau đó lưu lại (Save).",
+      "- *Mức cơ bản:* chèn được ảnh và đặt ảnh không che chữ.",
+      "- *Mức nâng cao:* thu nhỏ ảnh bằng nút tròn ở góc để ảnh không bị méo; trình chiếu và chuyển qua lại giữa các trang."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 1 HS trình chiếu tệp Hoa mai trên máy chiếu; cả lớp trả lời các câu hỏi nhanh."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt kiến thức (cột bên phải)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Ảnh được chọn có 8 nút tròn; kéo nút tròn ở góc khi con trỏ là mũi tên hai chiều để phóng to, thu nhỏ; kéo ảnh khi con trỏ là mũi tên bốn chiều để di chuyển.",
+    "- Trình chiếu: F5 (hoặc nút Slide show); mũi tên phải sang trang sau, mũi tên trái về trang trước; Esc để thoát.",
+    "**Chốt kiến thức** (theo hướng dẫn và Lưu ý SGK tr.52–53): Dùng Insert → Picture để đưa ảnh vào trang chiếu; chọn ảnh rồi kéo nút tròn ở góc để đổi kích thước, kéo ảnh để đổi vị trí; nhấn F5 để trình chiếu toàn màn hình, Esc để thoát."
+   ]
+  },
+  {
+   "minutes": 13,
+   "muc_tieu": "Tạo được bài trình chiếu ngắn có chữ, có ảnh về một chủ đề gần gũi.",
+   "noi_dung": "Luyện tập (SGK tr.54): bài trình chiếu 2–3 trang giới thiệu trường em với 4 yêu cầu a), b), c), d).",
+   "san_pham": "Tệp Truong em gồm trang tên trường và trang có ảnh trường, lưu trong thư mục tên em.",
+   "danh_gia": "Bảng kiểm 4 mục theo a)–d); GV xem trình chiếu trên từng máy.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV giao Luyện tập (SGK tr.54): trang 1 gõ TRUONG TIEU HOC VA THCS UNIGO và tên em; trang 2 chèn một ảnh trường từ thư mục Anh truong; trình chiếu; lưu tên Truong em."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS thực hành cá nhân.",
+      "- *Mức cơ bản:* làm đủ a), b), c), d) với 2 trang.",
+      "- *Mức nâng cao:* thêm trang 3 có ảnh lớp học hoặc sân trường và một dòng chữ giới thiệu."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 HS trình chiếu bài trên máy chiếu; cả lớp nhận xét theo bảng kiểm."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV nhận xét, tuyên dương bài trình bày cân đối; nhắc: ảnh không che chữ, lưu trước khi đóng."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Trang 1: TRUONG TIEU HOC VA THCS UNIGO và tên HS; trang 2: ảnh trường kèm tiêu đề ngắn (ví dụ Truong em).",
+    "- Trình chiếu được bằng F5, thoát bằng Esc.",
+    "- Tệp Truong em nằm trong thư mục tên em, cùng chỗ với tệp Hoa mai."
+   ]
+  },
+  {
+   "minutes": 5,
+   "muc_tieu": "Lên ý tưởng bài trình chiếu thể hiện bản thân.",
+   "noi_dung": "Câu Vận dụng (SGK tr.54): tạo bài trình chiếu về sở thích của mình và chia sẻ với các bạn.",
+   "san_pham": "Phiếu ý tưởng: tên sở thích, nội dung 2 trang, ảnh định dùng.",
+   "danh_gia": "GV nhận xét 2–3 phiếu ý tưởng; bài hoàn chỉnh làm ở nhà (nếu có máy) hoặc trong giờ tự chọn.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV nêu câu Vận dụng (SGK tr.54), phát phiếu ý tưởng."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS điền phiếu: trang 1 tiêu đề sở thích; trang 2 câu giới thiệu và hình minh hoạ."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 HS chia sẻ ý tưởng."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV dặn hoàn thành bài và chia sẻ với bạn ở tiết sau."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Ví dụ: trang 1 SO THICH CUA EM: DA BONG; trang 2 Em choi da bong voi cac ban moi chieu thu Bay kèm ảnh quả bóng."
+   ]
+  }
+ ],
+ "rubric": [
+  {
+   "tieu_chi": "Chèn hình ảnh",
+   "T": "Tự chèn đúng ảnh từ thư mục cho trước.",
+   "H": "Chèn được ảnh khi nhìn hướng dẫn.",
+   "C": "Chưa chèn được ảnh."
+  },
+  {
+   "tieu_chi": "Điều chỉnh kích thước, vị trí",
+   "T": "Ảnh không méo, không che chữ, bố cục cân đối.",
+   "H": "Ảnh không che chữ nhưng chưa cân đối.",
+   "C": "Ảnh che chữ hoặc bị méo."
+  },
+  {
+   "tieu_chi": "Bài trình chiếu Truong em",
+   "T": "Đủ 4 yêu cầu a)–d), làm thêm trang 3.",
+   "H": "Đủ 4 yêu cầu với 2 trang.",
+   "C": "Thiếu từ 1 yêu cầu trở lên."
+  },
+  {
+   "tieu_chi": "Trình chiếu và lưu bài",
+   "T": "Dùng thành thạo F5, phím mũi tên, Esc; lưu đúng thư mục.",
+   "H": "Trình chiếu được, cần nhắc khi lưu.",
+   "C": "Chưa trình chiếu hoặc chưa lưu được."
+  }
+ ]
+}

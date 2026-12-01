@@ -1,0 +1,113 @@
+{
+ "book": "Tin học 3",
+ "out_dir": "KHBD_Tin_học/Lớp_3/_hinh_SGK/Bai_09",
+ "figures": {
+  "51": {
+   "src": "SGK/Lớp_3/_trang_render/p44_1140x1600.jpeg",
+   "box": [
+    110,
+    40,
+    1040,
+    720
+   ],
+   "printed_page": 43,
+   "caption": "Hình 51. Cửa sổ làm việc với tệp và thư mục"
+  },
+  "52": {
+   "src": "SGK/Lớp_3/_trang_render/p44_1140x1600.jpeg",
+   "box": [
+    268,
+    1004,
+    882,
+    1265
+   ],
+   "printed_page": 43,
+   "caption": "Hình 52. Cây thư mục",
+   "width_cm": 7
+  },
+  "53": {
+   "src": "SGK/Lớp_3/_trang_render/p45_1140x1600.jpeg",
+   "box": [
+    320,
+    98,
+    832,
+    254
+   ],
+   "printed_page": 44,
+   "caption": "Hình 53. Chọn lệnh New folder",
+   "width_cm": 7
+  },
+  "54": {
+   "src": "SGK/Lớp_3/_trang_render/p45_1140x1600.jpeg",
+   "box": [
+    776,
+    341,
+    1007,
+    397
+   ],
+   "printed_page": 44,
+   "caption": "Hình 54. Tạo thư mục mới",
+   "width_cm": 4.5
+  },
+  "55": {
+   "src": "SGK/Lớp_3/_trang_render/p45_1140x1600.jpeg",
+   "box": [
+    320,
+    853,
+    832,
+    1007
+   ],
+   "printed_page": 44,
+   "caption": "Hình 55. Chọn lệnh Rename",
+   "width_cm": 7
+  },
+  "56": {
+   "src": "SGK/Lớp_3/_trang_render/p45_1140x1600.jpeg",
+   "box": [
+    770,
+    1076,
+    967,
+    1124
+   ],
+   "printed_page": 44,
+   "caption": "Hình 56. Đổi tên thư mục",
+   "width_cm": 4.5
+  },
+  "57": {
+   "src": "SGK/Lớp_3/_trang_render/p45_1140x1600.jpeg",
+   "box": [
+    513,
+    1338,
+    1027,
+    1494
+   ],
+   "printed_page": 44,
+   "caption": "Hình 57. Chọn lệnh Delete",
+   "width_cm": 7
+  },
+  "58": {
+   "src": "SGK/Lớp_3/_trang_render/p46_1140x1600.jpeg",
+   "box": [
+    698,
+    98,
+    1002,
+    474
+   ],
+   "printed_page": 45,
+   "caption": "Hình 58. Ví dụ cây thư mục",
+   "width_cm": 6
+  },
+  "LT1": {
+   "src": "SGK/Lớp_3/_trang_render/p46_LT1_bo_dong_chu.jpeg",
+   "box": [
+    153,
+    950,
+    997,
+    1164
+   ],
+   "printed_page": 45,
+   "caption": "Luyện tập 1: Sơ đồ hình cây sắp xếp sách trên giá",
+   "width_cm": 8
+  }
+ }
+}

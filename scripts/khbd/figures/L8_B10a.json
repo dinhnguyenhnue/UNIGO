@@ -1,0 +1,11 @@
+{
+ "book": "Tin học 8",
+ "out_dir": "KHBD_Tin_học/Lớp_8/_hinh_SGK/Bai_10a",
+ "figures": {
+  "10a.1-10a.2": {"src": "SGK/Lớp_8/all_extracted_images/p47_img1_1141x1613.jpeg", "box": [180, 783, 1024, 1062], "printed_page": 46, "caption": "Hình 10a.1. Văn bản trong tệp văn bản; Hình 10a.2. Văn bản trên trang chiếu"},
+  "10a.3": {"src": "SGK/Lớp_8/all_extracted_images/p49_img1_1141x1613.jpeg", "box": [166, 403, 1045, 907], "printed_page": 48, "caption": "Hình 10a.3. Nội dung các trang chiếu"},
+  "10a.4": {"src": "SGK/Lớp_8/all_extracted_images/p50_img1_1141x1613.jpeg", "box": [353, 123, 799, 270], "printed_page": 49, "caption": "Hình 10a.4. Nhóm lệnh Text"},
+  "10a.5": {"src": "SGK/Lớp_8/all_extracted_images/p50_img1_1141x1613.jpeg", "box": [135, 318, 1047, 1162], "printed_page": 49, "caption": "Hình 10a.5. Các bước đánh số trang và thêm đầu trang, chân trang"},
+  "10a.6": {"src": "SGK/Lớp_8/all_extracted_images/p51_img1_1141x1613.jpeg", "box": [133, 281, 1039, 852], "printed_page": 50, "caption": "Hình 10a.6. Các trang chiếu kết quả"}
+ }
+}

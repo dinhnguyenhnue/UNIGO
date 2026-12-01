@@ -1,0 +1,311 @@
+{
+ "grade": 4,
+ "kind": "bai_hoc",
+ "classes": [
+  "4C1"
+ ],
+ "teach_dates": {
+  "4C1": "18/01/2027"
+ },
+ "subject": "Tin học",
+ "topic": "Chủ đề 5: Ứng dụng tin học",
+ "lesson_no": "11",
+ "lesson_title": "Chỉnh sửa văn bản",
+ "tiet_in_lesson": 1,
+ "tiet_total": 2,
+ "ppct": 24,
+ "week": 25,
+ "prep_date": "16/01/2027",
+ "duration": 35,
+ "sgk_pages": "47–50",
+ "output": "KHBD_Tin_học/Lớp_4/Tuần_25/KHBD_Tin_hoc_Lớp_4_Tiet24_Bai_11_Chinh_sua_van_ban_Tiet_1.docx",
+ "figures_from": "KHBD_Tin_học/Lớp_4/_hinh_SGK/Bai_11/figures.json",
+ "yccd": [
+  "Mở tệp có sẵn, lưu tệp với tên khác.",
+  "Chỉnh sửa văn bản bằng thao tác sao chép, di chuyển đoạn văn bản; chèn hình ảnh."
+ ],
+ "knowledge": [
+  "Sao chép phần văn bản: tạo thêm ở vị trí khác một phần văn bản giống hệt phần đã chọn (Copy rồi Paste).",
+  "Di chuyển phần văn bản: đưa phần văn bản đã chọn từ vị trí cũ sang vị trí mới (Cut rồi Paste).",
+  "Mở tệp có sẵn bằng lệnh Open trong bảng chọn File.",
+  "Lưu tệp với tên mới bằng lệnh Save As, tệp cũ vẫn được giữ nguyên."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLa",
+   "text": "Mở tệp Bai1 bằng lệnh Open trong bảng chọn File, dùng Copy, Cut, Paste để hoàn thành hai khổ thơ như Hình 43",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "code": "NLc",
+   "text": "Chọn đúng thao tác sao chép cho câu thơ bị lặp lại và thao tác di chuyển cho dòng tên tác giả đặt sai chỗ",
+   "acts": [
+    2,
+    4
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "1.3",
+   "desc": 0,
+   "text": "HS tìm lại tệp Bai1 trong thư mục tên mình và lưu bản đã sửa thành Bai2 bằng Save As để giữ nguyên tệp cũ",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "code": "3.2",
+   "desc": 0,
+   "text": "HS biến khổ thơ gõ ở Bài 10 thành bài thơ hai khổ bằng cách sao chép, gõ thêm và di chuyển",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Tự chủ và tự học",
+   "text": "Tự làm theo bốn thao tác đánh số trong Hình 47 để sao chép câu thơ mở đầu khổ thứ hai",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Giải thích cho bạn cùng bàn điều khác nhau giữa Copy và Cut sau khi đã thử cả hai trên máy",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Chăm chỉ",
+   "text": "Gõ thêm đủ ba câu thơ của khổ thứ hai và đối chiếu từng dòng với Hình 43",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Trách nhiệm",
+   "text": "Đặt tên Bai2 khi lưu để không ghi đè lên tệp Bai1 của chính mình",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính có Word, máy chiếu; tệp Bai1 dự phòng trong thư mục chung cho HS chưa lưu được ở tiết trước.",
+   "Hình SGK đã trích: Hình 43, 44, 45, 46, 47, 50 (SGK Tin học 4, trang 47–50).",
+   "Thẻ ghép A–B cho câu hỏi trang 48."
+  ],
+  "hs": [
+   "SGK Tin học 4, trang 47–51.",
+   "Máy tính phòng thực hành; tệp Bai1 trong thư mục tên em (Luyện tập Bài 10)."
+  ]
+ },
+ "methods": [
+  "Dạy học nêu vấn đề: tìm cách không phải gõ lại câu thơ lặp lại.",
+  "Dạy học trực quan bằng Hình 44, 45; thực hành theo các thao tác đánh số trong SGK.",
+  "Trò chơi ghép thẻ A–B."
+ ],
+ "activities": [
+  {
+   "minutes": 5,
+   "muc_tieu": "Phát hiện phần văn bản lặp lại và nảy sinh nhu cầu không phải gõ lại.",
+   "noi_dung": "Hoạt động “So sánh khổ thơ” trong phần Khởi động (SGK trang 47) với Hình 43.",
+   "san_pham": "Câu thơ được lặp lại và số lần lặp; ý kiến của HS về cách soạn nhanh.",
+   "danh_gia": "Hỏi – đáp; GV ghi lên bảng các cách HS đề xuất.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV chiếu bài thơ và hỏi: Câu thơ nào được lặp lại nhiều lần? Trong phần mềm soạn thảo có cách nào để không phải gõ lại phần giống nhau?",
+      {
+       "fig": "43"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS đọc bài thơ, đếm số lần lặp."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- 2 HS trả lời; HS khác bổ sung."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV: tệp Bai1 em lưu ở Bài 10 mới có khổ thơ đầu; hôm nay sẽ hoàn thành bài thơ mà không phải gõ lại câu lặp."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Câu “Trăng ơi... từ đâu đến?” xuất hiện 3 lần (dòng đầu và đầu mỗi khổ thơ).",
+    "- Có thể gõ một lần rồi dùng thao tác sao chép."
+   ]
+  },
+  {
+   "minutes": 10,
+   "muc_tieu": "Phân biệt thao tác sao chép và di chuyển một phần văn bản.",
+   "noi_dung": "Mục 1 “Sao chép, di chuyển một phần văn bản”: Hình 44, Hình 45, hộp kiến thức (SGK trang 47–48); câu hỏi ghép cột A với cột B (SGK trang 48).",
+   "san_pham": "Lời mô tả của HS về Hình 44, 45; kết quả ghép 1–3 với a–c.",
+   "danh_gia": "Trò chơi ghép thẻ theo nhóm 4; GV kiểm tra kết quả trên bảng.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV chiếu hai hình, yêu cầu HS so sánh bên trái và bên phải mỗi hình: phần văn bản được tô xám còn ở vị trí cũ không?",
+      {
+       "fig": "44"
+      },
+      {
+       "fig": "45"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS đọc SGK trang 47–48, thảo luận nhóm 4 và ghép thẻ.",
+      "- *Mức cơ bản:* nói được Hình 44 là sao chép, Hình 45 là di chuyển.",
+      "- *Mức nâng cao:* giải thích vì sao dòng “(Theo Trần Đăng Khoa)” nên đưa xuống cuối bài thơ."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- Đại diện các nhóm dán kết quả ghép lên bảng; cả lớp nhận xét."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV chốt kiến thức (cột bên phải); giới thiệu: chèn hình ảnh như ánh trăng ở Hình 43 sẽ học ở tiết sau."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Hình 44: câu “Trăng ơi... từ đâu đến?” vẫn ở chỗ cũ và có thêm một câu giống hệt ở cuối – sao chép.",
+    "- Hình 45: dòng “(Theo Trần Đăng Khoa)” không còn ở dòng thứ hai mà chuyển xuống cuối – di chuyển; tên tác giả thường ghi ở cuối bài thơ.",
+    "- Câu hỏi trang 48: 1) – b); 2) – c); 3) – a).",
+    "**Chốt kiến thức** (theo SGK trang 48): Sao chép và di chuyển một phần văn bản giúp soạn thảo nhanh và sắp xếp hợp lí; chèn thêm hình ảnh làm văn bản sinh động hơn."
+   ]
+  },
+  {
+   "minutes": 15,
+   "muc_tieu": "Mở được tệp có sẵn, sao chép và di chuyển được phần văn bản, lưu tệp với tên mới.",
+   "noi_dung": "Nhiệm vụ phần Thực hành, yêu cầu a), b) (SGK trang 48–49) và bước lưu với tên mới Bai2 bằng Save As (SGK trang 50).",
+   "san_pham": "Tệp Bai2 có bài thơ hai khổ, dòng tác giả ở cuối; tệp Bai1 vẫn còn trong thư mục.",
+   "danh_gia": "GV kiểm tra từng máy: nội dung giống Hình 43 (chưa có ảnh), thư mục có cả Bai1 và Bai2.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV làm mẫu mở tệp: khởi động Word, File → Open, chọn thư mục, chọn Bai1, nháy Open:",
+      {
+       "fig": "46"
+      },
+      "- GV làm mẫu sao chép câu “Trăng ơi... từ đâu đến?” theo bốn thao tác:",
+      {
+       "fig": "47"
+      },
+      "- HS tự làm tiếp: gõ ba dòng cuối của khổ hai (Hay biển xanh diệu kì / Trăng tròn như mắt cá / Chẳng bao giờ chớp mi.); di chuyển “(Theo Trần Đăng Khoa)” xuống cuối bằng Cut rồi Paste; lưu với tên mới:",
+      {
+       "fig": "50"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- *Mức cơ bản:* nếu chưa có Bai1, mở tệp Bai1 dự phòng GV để trong thư mục chung, làm theo từng thao tác trong Hình 47.",
+      "- *Mức nâng cao:* tự làm không nhìn hướng dẫn; mở thư mục kiểm tra có đủ Bai1 và Bai2, giải thích vì sao Bai1 vẫn còn."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- 2 HS chiếu sản phẩm, đọc lại bài thơ; cả lớp so với Hình 43."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV nhận xét; nhắc lỗi hay gặp: chưa chọn văn bản đã nháy Copy, đưa con trỏ sai dòng trước khi Paste, dùng Save làm mất bản Bai1."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Tệp Bai2: Trăng ơi... từ đâu đến? / khổ 1: Trăng ơi... từ đâu đến?, Hay từ cánh rừng xa, Trăng hồng như quả chín, Lửng lơ lên trước nhà. / khổ 2: Trăng ơi... từ đâu đến?, Hay biển xanh diệu kì, Trăng tròn như mắt cá, Chẳng bao giờ chớp mi. / (Theo Trần Đăng Khoa).",
+    "- Save As: gõ tên mới Bai2 ở ô File name rồi nháy Save; thư mục có cả Bai1 (bản cũ) và Bai2 (bản mới)."
+   ]
+  },
+  {
+   "minutes": 5,
+   "muc_tieu": "Nêu được sự khác nhau giữa sao chép và di chuyển, chọn thao tác phù hợp tình huống.",
+   "noi_dung": "Luyện tập 3 (SGK trang 51) và hai tình huống: câu lặp lại; câu đặt sai chỗ.",
+   "san_pham": "Câu trả lời của HS cho Luyện tập 3 và lựa chọn thao tác cho từng tình huống.",
+   "danh_gia": "GV gọi 3 HS; cả lớp giơ tay đồng ý/không đồng ý.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV hỏi Luyện tập 3 và hai tình huống: (1) bài hát có điệp khúc lặp lại; (2) tên bài viết bị gõ ở cuối trang."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS trao đổi cặp đôi."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- 3 HS trả lời."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, dặn dò",
+     "lines": [
+      "- GV dặn giữ tệp Bai2 và tệp Vận dụng của Bài 10; tiết sau học chèn hình ảnh."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Sao chép (Copy – Paste): phần văn bản vẫn ở chỗ cũ và có thêm bản giống hệt ở chỗ mới. Di chuyển (Cut – Paste): phần văn bản rời khỏi chỗ cũ, chỉ còn ở chỗ mới.",
+    "- Tình huống (1): sao chép điệp khúc; tình huống (2): di chuyển tên bài lên đầu."
+   ]
+  }
+ ],
+ "rubric": [
+  {
+   "tieu_chi": "Phân biệt sao chép và di chuyển",
+   "T": "Ghép đúng cả ba cặp và nêu đúng sự khác nhau trong Luyện tập 3.",
+   "H": "Ghép đúng hai cặp, nêu được ý chính.",
+   "C": "Còn nhầm hai thao tác."
+  },
+  {
+   "tieu_chi": "Chỉnh sửa bài thơ",
+   "T": "Tự mở Bai1, sao chép, gõ thêm, di chuyển đúng để được bài thơ như Hình 43.",
+   "H": "Hoàn thành khi có GV hoặc bạn hỗ trợ một bước.",
+   "C": "Chưa hoàn thành sao chép hoặc di chuyển."
+  },
+  {
+   "tieu_chi": "Mở và lưu với tên mới",
+   "T": "Mở đúng tệp, lưu bằng Save As tên Bai2, giữ nguyên Bai1.",
+   "H": "Lưu được Bai2 khi GV nhắc dùng Save As.",
+   "C": "Ghi đè lên Bai1 hoặc chưa lưu."
+  }
+ ]
+}

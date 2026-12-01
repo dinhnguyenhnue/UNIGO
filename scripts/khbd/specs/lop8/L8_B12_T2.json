@@ -1,0 +1,297 @@
+{
+ "grade": 8,
+ "classes": [
+  "8A1"
+ ],
+ "subject": "Tin học",
+ "kind": "bai_hoc",
+ "topic": "Chủ đề 5: Giải quyết vấn đề với sự trợ giúp của máy tính",
+ "lesson_no": "12",
+ "lesson_title": "Từ thuật toán đến chương trình",
+ "tiet_in_lesson": 2,
+ "tiet_total": 2,
+ "ppct": 29,
+ "week": 30,
+ "prep_date": "20/02/2027",
+ "teach_date": "26/02/2027",
+ "teach_dates": {
+  "8A1": "26/02/2027"
+ },
+ "duration": 45,
+ "sgk_pages": "75",
+ "output": "KHBD_Tin_học/Lớp_8/Tuần_30/KHBD_Tin_hoc_Lớp_8_Tiet29_Bai_12_Tu_thuat_toan_den_chuong_trinh_Tiet_2.docx",
+ "figures_from": "KHBD_Tin_học/Lớp_8/_hinh_SGK/Bai_12/figures.json",
+ "yccd": [
+  "Mô tả kịch bản dưới dạng thuật toán; tạo chương trình đơn giản.",
+  "Hiểu chương trình là dãy lệnh điều khiển máy tính thực hiện thuật toán."
+ ],
+ "knowledge": [
+  "Nhóm lệnh Bút vẽ trong Scratch: xoá tất cả, đặt bút, chọn bút màu, nhấc bút.",
+  "Lệnh đợi 1 giây trong nhóm Điều khiển và vị trí của nó trong vòng lặp.",
+  "Chương trình vẽ hình tam giác đều (Hình 12.4) và tệp VeHinh.sb3.",
+  "Sơ đồ khối của thuật toán điều khiển nhân vật đi theo hình vuông.",
+  "Cấu trúc lặp có điều kiện trong kịch bản xe ô tô dừng khi cách hòn đá nhỏ hơn 120 bước (Hình 12.5, 12.6)."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLa",
+   "text": "Thêm tiện ích Bút vẽ và đặt đúng vị trí các lệnh xoá tất cả, đặt bút, chọn bút màu, đợi, nhấc bút để chương trình VeHinh.sb3 vẽ được tam giác đều",
+   "acts": [
+    2,
+    3
+   ]
+  },
+  {
+   "code": "NLc",
+   "text": "Hoàn thành sơ đồ khối Hình 12.6 bằng cách ghép “Cách hòn đá < 120 bước?” và “Di chuyển 5 bước” vào ô 1, ô 2 rồi viết chương trình Scratch tương ứng",
+   "acts": [
+    4
+   ]
+  },
+  {
+   "code": "NLd",
+   "text": "Vẽ sơ đồ khối cho đường đi hình vuông và nâng cấp VeHinh.sb3 bằng một nhân vật mới vẽ hình vuông khi được nháy chuột",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "5.1",
+   "desc": 1,
+   "text": "HS tìm và sửa lỗi khi VeHinh.sb3 không để lại nét vẽ, vẽ chồng hình cũ hoặc vẽ thừa đường nối (thiếu đặt bút, thiếu xoá tất cả, nhấc bút sai chỗ)",
+   "acts": [
+    2,
+    3
+   ]
+  },
+  {
+   "code": "3.1",
+   "desc": 0,
+   "text": "HS tạo và chỉnh sửa chương trình VeHinh.sb3, thêm nhân vật thứ hai với kịch bản riêng để tạo sản phẩm vẽ hình theo yêu cầu",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Tự chủ và tự học",
+   "text": "Tự tìm lệnh “lặp lại cho đến khi” và lệnh cảm biến “khoảng cách đến” để viết chương trình xe ô tô theo sơ đồ khối",
+   "acts": [
+    4
+   ]
+  },
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Giải thích cho bạn cùng bàn vì sao lệnh đặt bút phải đứng trước khối lặp, nhấc bút đứng sau khối lặp",
+   "acts": [
+    2
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Chăm chỉ",
+   "text": "Hoàn thành Nhiệm vụ 2 và Luyện tập 1, 2 trên máy, lưu tệp VeHinh.sb3 đúng tên để dùng lại ở Bài 13",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Trách nhiệm",
+   "text": "Thoát Scratch, sắp xếp chuột, bàn phím gọn gàng sau khi lưu bài theo yêu cầu của bước 4",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính có Scratch 3.0 giao diện tiếng Việt, máy chiếu; tệp TamGiac.sb3 dự phòng; tệp XeOto.sb3 có sẵn nhân vật xe buýt và hòn đá như Hình 12.5.",
+   "Hình SGK đã trích: Hình 12.4, 12.5, 12.6 (trang 75) – SGK Tin học 8."
+  ],
+  "hs": [
+   "SGK Tin học 8, trang 75.",
+   "Tệp TamGiac.sb3 đã lưu ở tiết 1 (PPCT 26)."
+  ]
+ },
+ "methods": [
+  "Thực hành lập trình theo các bước hướng dẫn; dạy học phát hiện và sửa lỗi chương trình.",
+  "Học tập cặp đôi; phân hoá nhiệm vụ Luyện tập."
+ ],
+ "activities": [
+  {
+   "minutes": 5,
+   "muc_tieu": "Gợi lại chương trình tam giác đều đã làm ở tiết 1 và nêu vấn đề: nhân vật đi nhưng không để lại nét vẽ.",
+   "noi_dung": "Mở tệp TamGiac.sb3, chạy chương trình, trả lời: làm sao để đường đi của Bọ rùa hiện thành hình trên sân khấu?",
+   "san_pham": "Câu trả lời của HS.",
+   "danh_gia": "Hỏi – đáp nhanh.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV yêu cầu HS mở TamGiac.sb3, chạy chương trình và hỏi: Em thấy tam giác trên sân khấu không? Muốn thấy hình thì cần thêm gì?"
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS chạy chương trình, suy nghĩ cá nhân."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 HS trả lời; GV nhắc lại vòng lặp “lặp lại 3 [di chuyển 60 bước; xoay ↺ 120 độ]”."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV nêu nhiệm vụ của tiết: thêm lệnh để nhân vật vừa di chuyển vừa vẽ (Nhiệm vụ 2, SGK tr.75)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Chương trình chỉ làm nhân vật di chuyển, không để lại vết.",
+    "- Cần các lệnh của nhóm Bút vẽ (đặt bút trước khi di chuyển)."
+   ]
+  },
+  {
+   "minutes": 12,
+   "muc_tieu": "Nắm được tác dụng và vị trí của các lệnh Bút vẽ, lệnh đợi trong chương trình vẽ tam giác đều.",
+   "noi_dung": "Hướng dẫn Nhiệm vụ 2 (SGK tr.75) với Hình 12.4; câu hỏi về vị trí từng lệnh.",
+   "san_pham": "Câu trả lời cho 3 câu hỏi về vị trí lệnh.",
+   "danh_gia": "Hỏi kiểm tra trên máy GV: đặt sai vị trí một lệnh, HS dự đoán kết quả rồi chạy thử.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV chiếu Hình 12.4, giới thiệu cách thêm tiện ích Bút vẽ (nút Thêm tiện ích ở góc dưới bên trái).",
+      {
+       "fig": "12.4",
+       "width_cm": 5
+      },
+      "- GV hỏi: (1) Vì sao “xoá tất cả” đứng đầu chương trình? (2) Nếu đặt “đặt bút” sau khối lặp thì sao? (3) Lệnh “đợi 1 giây” trong vòng lặp có tác dụng gì?"
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS thảo luận cặp đôi.",
+      "- *Mức cơ bản:* trả lời câu (1), (3).",
+      "- *Mức nâng cao:* trả lời câu (2) và cho biết nếu bỏ lệnh “nhấc bút” rồi kéo nhân vật bằng chuột thì sân khấu thay đổi thế nào."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- GV đặt sai vị trí lệnh trên máy chiếu, HS dự đoán rồi chạy thử để kiểm chứng."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt kiến thức (cột bên phải)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- (1) “Xoá tất cả” xoá nét vẽ của lần chạy trước, tránh vẽ chồng.",
+    "- (2) Đặt bút sau khối lặp thì lúc di chuyển bút chưa hạ nên không vẽ được tam giác.",
+    "- (3) “Đợi 1 giây” làm nhân vật dừng lại sau mỗi cạnh, giúp quan sát từng bước vẽ.",
+    "- Nâng cao: bỏ “nhấc bút” thì khi kéo nhân vật bằng chuột vẫn để lại vết vẽ (nếu kéo trong lúc chạy chương trình hoặc lần chạy sau).",
+    "**Chốt kiến thức** (theo hướng dẫn SGK tr.75): Thuật toán không đổi, chương trình được bổ sung lệnh của nhóm Bút vẽ: xoá tất cả, đặt bút, chọn bút màu trước vòng lặp; đợi 1 giây trong vòng lặp; nhấc bút sau vòng lặp. Lưu tệp với tên VeHinh.sb3."
+   ]
+  },
+  {
+   "minutes": 20,
+   "muc_tieu": "Tạo chương trình vẽ tam giác đều, mô tả thuật toán đường đi hình vuông và nâng cấp chương trình với nhân vật mới.",
+   "noi_dung": "Nhiệm vụ 2 Bước 1–4 (SGK tr.75); Luyện tập 1 (sơ đồ khối hình vuông) và Luyện tập 2 (thêm nhân vật, khi nháy vào nhân vật thì vẽ hình vuông).",
+   "san_pham": "Tệp VeHinh.sb3 vẽ được tam giác đều; sơ đồ khối hình vuông trong vở; (mức nâng cao) VeHinh.sb3 có thêm nhân vật vẽ hình vuông.",
+   "danh_gia": "GV kiểm tra trên máy: hình vẽ đúng, khép kín; kiểm tra sơ đồ khối trong vở theo đáp án.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- *Mức cơ bản:* hoàn thành Nhiệm vụ 2, lưu VeHinh.sb3; vẽ sơ đồ khối Luyện tập 1.",
+      "- *Mức nâng cao:* làm thêm Luyện tập 2 – thêm nhân vật Pencil (Bút chì), viết kịch bản “khi nhân vật này được bấm” để vẽ hình vuông bằng màu khác."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS thực hành trên máy và vẽ sơ đồ khối vào vở.",
+      "- GV hỗ trợ: lệnh đợi lấy ở nhóm Điều khiển; kịch bản của nhân vật mới phải viết khi đang chọn nhân vật đó."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 1 HS chiếu sơ đồ khối hình vuông; 1 HS mức nâng cao chạy chương trình có hai nhân vật."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV nhận xét lỗi hay gặp: quên đổi số lần lặp thành 4, góc quay vẫn để 120 độ."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- VeHinh.sb3 (Hình 12.4): Khi bấm vào lá cờ → xoá tất cả → đặt bút → chọn bút màu → lặp lại 3 [di chuyển 60 bước; xoay ↺ 120 độ; đợi 1 giây] → nhấc bút.",
+    "- Luyện tập 1: Bắt đầu → Lần lặp ← 1 → (Lần lặp ≤ 4?) Đúng: Di chuyển 60 bước → Quay trái 90 độ → Tăng Lần lặp lên 1 → quay lại kiểm tra; Sai: Kết thúc.",
+    "- Luyện tập 2: nhân vật mới: khi nhân vật này được bấm → đặt bút → chọn bút màu xanh → lặp lại 4 [di chuyển 60 bước; xoay ↺ 90 độ] → nhấc bút."
+   ]
+  },
+  {
+   "minutes": 8,
+   "muc_tieu": "Vận dụng sơ đồ khối có cấu trúc lặp với điều kiện vào một kịch bản chuyển động thực tế.",
+   "noi_dung": "Luyện tập 3 (SGK tr.75): xe ô tô chạy và dừng lại khi cách hòn đá nhỏ hơn 120 bước (Hình 12.5, 12.6).",
+   "san_pham": "Sơ đồ khối hoàn chỉnh; chương trình Scratch của xe (làm tiếp ở nhà nếu chưa xong).",
+   "danh_gia": "Đối chiếu ô 1, ô 2 với đáp án; GV chạy thử chương trình của 1–2 HS.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV chiếu Hình 12.5, 12.6 và hai thẻ lệnh “Di chuyển 5 bước”, “Cách hòn đá < 120 bước?”; yêu cầu ghép vào ô 1, ô 2 rồi viết chương trình Scratch.",
+      {
+       "fig": "12.5",
+       "width_cm": 5
+      },
+      {
+       "fig": "12.6",
+       "width_cm": 5
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS làm cá nhân; mở tệp XeOto.sb3 để viết chương trình cho nhân vật xe."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 1 HS trình bày; lớp nhận xét."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, giao nhiệm vụ về nhà",
+     "lines": [
+      "- Hoàn thành chương trình xe ô tô ở nhà; giữ tệp VeHinh.sb3 cho Bài 13.",
+      "- Đọc trước Bài 13. Biểu diễn dữ liệu (SGK tr.76–77)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Ô 1 (hình thoi – điều kiện): “Cách hòn đá < 120 bước?”. Ô 2 (hình chữ nhật – hành động): “Di chuyển 5 bước”.",
+    "- Sai (chưa đến gần) → di chuyển 5 bước rồi quay lại kiểm tra; Đúng → kết thúc (xe dừng).",
+    "- Chương trình: Khi bấm vào lá cờ → lặp lại cho đến khi < (khoảng cách đến Hòn đá) < 120 > [di chuyển 5 bước]."
+   ]
+  }
+ ]
+}

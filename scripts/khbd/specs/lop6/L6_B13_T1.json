@@ -1,0 +1,319 @@
+{
+ "grade": 6,
+ "kind": "bai_hoc",
+ "classes": [
+  "6A1"
+ ],
+ "teach_dates": {
+  "6A1": "12/03/2027"
+ },
+ "teach_date": "12/03/2027",
+ "subject": "Tin học",
+ "topic": "Chủ đề 5: Ứng dụng tin học",
+ "lesson_no": "13",
+ "lesson_title": "Thực hành: Tìm kiếm và thay thế",
+ "tiet_in_lesson": 1,
+ "tiet_total": 1,
+ "ppct": 31,
+ "week": 32,
+ "prep_date": "06/03/2027",
+ "duration": 45,
+ "sgk_pages": "64–66",
+ "output": "KHBD_Tin_học/Lớp_6/Tuần_32/KHBD_Tin_hoc_Lớp_6_Tiet31_Bai_13_Thuc_hanh_Tim_kiem_va_thay_the.docx",
+ "figures_from": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_13/figures.json",
+ "yccd": [
+  "Trình bày tác dụng của công cụ tìm kiếm và thay thế.",
+  "Sử dụng thành thạo công cụ tìm kiếm và thay thế của phần mềm."
+ ],
+ "knowledge": [
+  "Nhu cầu và tác dụng của công cụ Tìm kiếm và Thay thế: tìm, thay từ hoặc cụm từ nhanh, chính xác, không bỏ sót, nhất là với văn bản dài.",
+  "Tìm kiếm: Home → nhóm Editing → Find, gõ từ cần tìm vào ngăn Navigation rồi nhấn Enter; các kết quả được đánh dấu và liệt kê để chuyển đến từng vị trí.",
+  "Thay thế: Editing → Replace, hộp thoại Find and Replace với ô Find what, Replace with; nút Replace (thay lần lượt từng chỗ) và Replace All (thay tất cả).",
+  "Lưu tệp sau khi sửa với tên mới (kemsuachua-xoai.docx) để giữ nguyên bản gốc (kemsuachua-duahau.docx)."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLa",
+   "text": "Dùng Find tìm cụm “dưa hấu” và Replace All thay bằng “xoài” trong tệp kemsuachua-duahau.docx, lưu thành kemsuachua-xoai.docx",
+   "acts": [
+    2,
+    3
+   ]
+  },
+  {
+   "code": "NLc",
+   "text": "Ước lượng thời gian sửa thủ công so với dùng công cụ khi văn bản dài hàng trăm trang để giải thích tác dụng của Tìm kiếm và Thay thế",
+   "acts": [
+    1,
+    2
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "1.1",
+   "desc": 2,
+   "text": "HS dùng ngăn Navigation để duyệt lần lượt 4 kết quả tìm thấy của cụm “dưa hấu” và nhảy đến đúng vị trí trong văn bản",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "code": "5.1",
+   "desc": 1,
+   "text": "HS phát hiện lỗi Replace All đổi nhầm chữ “minh” trong “thông minh” khi thay tên “Minh” và chọn giải pháp thay lần lượt bằng Replace",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Cặp đôi thi sửa công thức: một bạn sửa thủ công, một bạn dùng công cụ thay thế, rồi cùng rút ra nhận xét về tốc độ và độ chính xác",
+   "acts": [
+    1
+   ]
+  },
+  {
+   "name": "Tự chủ và tự học",
+   "text": "Tự rà soát tệp CamNghiVeBan.docx, dùng Find tìm các từ viết tắt như “ko”, “dc” và sửa lại",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Trách nhiệm",
+   "text": "Lưu tệp đã sửa với tên mới để giữ nguyên công thức gốc của bạn An",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "name": "Chăm chỉ",
+   "text": "Rà soát hết các tệp nội dung sổ lưu niệm để không còn lỗi chính tả trước khi tổng hợp ở Bài 14",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Phòng máy có Microsoft Word, máy chiếu; tệp kemsuachua-duahau.docx (đã nhập sẵn cho HS chậm), tệp BanVeMinh.docx (đoạn văn nhắc tên Minh và có cụm “thông minh”).",
+   "Hình SGK đã trích: Hình 5.22, 5.23, 5.24 (SGK Tin học 6, tr.64–66)."
+  ],
+  "hs": [
+   "SGK Tin học 6 (Kết nối tri thức với cuộc sống), trang 64–66.",
+   "Các tệp nội dung sổ lưu niệm trong thư mục SoLuuNiem_6A1."
+  ]
+ },
+ "methods": [
+  "Dạy học giải quyết vấn đề từ tình huống đổi công thức làm kem.",
+  "Thực hành có hướng dẫn; thi đua cặp đôi (thủ công – dùng công cụ).",
+  "Phân tích lỗi điển hình khi dùng Replace All."
+ ],
+ "activities": [
+  {
+   "minutes": 5,
+   "muc_tieu": "Nhận ra nhu cầu tìm kiếm và thay thế văn bản qua tình huống đổi công thức kem (Hoạt động 1, SGK tr.64).",
+   "noi_dung": "Đọc tình huống, quan sát Hình 5.22, trả lời câu 1–3 Hoạt động 1 (SGK tr.64).",
+   "san_pham": "Câu trả lời của HS; số chỗ cần sửa trong công thức.",
+   "danh_gia": "Hỏi – đáp; GV kiểm tra HS đếm đủ 4 chỗ có “dưa hấu”.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV chiếu công thức và nêu 3 câu hỏi Hoạt động 1 (SGK tr.64):",
+      {
+       "fig": "5.22"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- Cặp đôi đếm số chỗ cần sửa, nêu thao tác sửa thủ công."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 cặp trả lời; GV hỏi thêm: nếu là cuốn sách 300 trang thì sao?"
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV giới thiệu công cụ Tìm kiếm và Thay thế của phần mềm soạn thảo."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Câu 1: thay “dưa hấu” bằng “xoài” ở 4 chỗ: tên món, nguyên liệu, bước 1, bước 2.",
+    "- Câu 2: thủ công – tìm từng chỗ, chọn cụm từ, xoá, gõ “xoài”.",
+    "- Câu 3: dùng công cụ Tìm kiếm và Thay thế (Find and Replace) để sửa nhanh."
+   ]
+  },
+  {
+   "minutes": 17,
+   "muc_tieu": "Hình thành hiểu biết về tác dụng và cách dùng công cụ Tìm kiếm, Thay thế trong Word.",
+   "noi_dung": "Nhiệm vụ 1: đọc mục 1 và hộp kiến thức (SGK tr.64–65). Nhiệm vụ 2: mục 2 (SGK tr.65–66): nhập công thức, lưu kemsuachua-duahau.docx, tìm kiếm theo 3 bước, thay thế theo 4 bước.",
+   "san_pham": "Hai tệp kemsuachua-duahau.docx và kemsuachua-xoai.docx trên máy mỗi HS.",
+   "danh_gia": "GV quan sát máy: ngăn Navigation báo 4 matches; Word thông báo đã thay 4 chỗ; có đủ hai tệp.",
+   "steps": [
+    {
+     "name": "Nhiệm vụ 1. Tại sao phải tìm kiếm và thay thế (5 phút)",
+     "lines": []
+    },
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV yêu cầu HS đọc mục 1 (SGK tr.64–65): công cụ giúp gì khi văn bản dài?"
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS đọc, gạch chân các lợi ích."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 1–2 HS trả lời."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt tác dụng của công cụ (cột bên phải)."
+     ]
+    },
+    {
+     "name": "Nhiệm vụ 2. Sử dụng công cụ Tìm kiếm và Thay thế (12 phút)",
+     "lines": []
+    },
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV làm mẫu tìm kiếm: Home → Editing → Find → gõ “dưa hấu” → Enter:",
+      {
+       "fig": "5.23"
+      },
+      "- GV làm mẫu thay thế: Editing → Replace → Find what “dưa hấu”, Replace with “xoài” → Replace All:",
+      {
+       "fig": "5.24"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS nhập nhanh công thức (HS chậm mở tệp GV chuẩn bị), lưu kemsuachua-duahau.docx, thực hiện tìm kiếm, nháy từng kết quả trong ngăn Navigation, rồi thay thế và lưu kemsuachua-xoai.docx.",
+      "- *Mức cơ bản:* dùng Replace All.",
+      "- *Mức nâng cao:* thay lần lượt bằng Replace kết hợp Find Next và giải thích khi nào nên dùng cách này."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- HS đọc số lần thay Word thông báo; GV hỏi: tên món giờ là gì, chữ đầu dòng nguyên liệu đã đúng chưa?"
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt các bước tìm kiếm, thay thế."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "**1. Tại sao phải tìm kiếm và thay thế** (SGK tr.64–65)",
+    "- Văn bản dài hàng trăm trang thì tìm, sửa thủ công chậm và dễ sót; công cụ làm nhanh, chính xác, không bỏ sót.",
+    "**Chốt kiến thức** (diễn đạt theo hộp kiến thức SGK tr.65): Công cụ Tìm kiếm và Thay thế giúp tìm và thay từ, cụm từ theo yêu cầu một cách nhanh chóng, chính xác.",
+    "**2. Sử dụng công cụ Tìm kiếm và Thay thế** (SGK tr.65–66)",
+    "- Tìm kiếm: Home → Editing → Find → gõ cụm từ → Enter; ngăn Navigation báo 4 matches, các chỗ tìm thấy được tô màu, nháy vào kết quả để đến vị trí đó.",
+    "- Thay thế: Editing → Replace → Find what: dưa hấu; Replace with: xoài → Replace (thay từng chỗ) hoặc Replace All (thay tất cả, Word báo đã thay 4 chỗ).",
+    "**Chốt kiến thức:** Find để tìm và xem vị trí; Replace để thay lần lượt có kiểm soát; Replace All để thay tất cả một lần – cần chắc chắn cụm từ không nằm trong từ khác."
+   ]
+  },
+  {
+   "minutes": 15,
+   "muc_tieu": "Củng cố thao tác tìm kiếm, thay thế và biết chọn đúng cách thay trong tình huống dễ gây lỗi (Luyện tập, SGK tr.66).",
+   "noi_dung": "Luyện tập 1, 2 (SGK tr.66); thực hành trên tệp BanVeMinh.docx: đổi tên nhân vật “Minh” thành “Khoa”.",
+   "san_pham": "Đáp án Luyện tập 1, 2; tệp BanVeKhoa.docx đã đổi tên đúng.",
+   "danh_gia": "Chữa chung đáp án; GV kiểm tra tệp: không còn “thông Khoa”.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- *Mức cơ bản:* Luyện tập 1 (xem lần lượt kết quả tìm “nhóm bạn thân”), Luyện tập 2 (sắp xếp các bước thay thế).",
+      "- *Mức nâng cao:* mở BanVeMinh.docx (có câu “Minh rất thông minh”), đổi tên Minh thành Khoa; thử Replace All, quan sát lỗi, Undo rồi làm lại cho đúng."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS làm cá nhân trên máy và trên phiếu."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 1 HS chiếu kết quả Replace All có lỗi “thông Khoa”; lớp tìm nguyên nhân và cách khắc phục."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV nhấn mạnh: kiểm tra kết quả sau khi thay; khi nghi ngờ thì dùng Replace từng chỗ."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Luyện tập 1: nhấn Enter (hoặc mũi tên ▲▼) trong ngăn Navigation, hoặc nháy lần lượt từng kết quả trong danh sách để đến từng chỗ.",
+    "- Luyện tập 2: b → c → d → a → e.",
+    "- Mức nâng cao: Replace All mặc định không phân biệt chữ hoa, chữ thường nên đổi cả “minh” trong “thông minh”; cách đúng: dùng Replace/Find Next bỏ qua chỗ không cần thay (hoặc More → Match case)."
+   ]
+  },
+  {
+   "minutes": 8,
+   "muc_tieu": "Vận dụng công cụ Tìm kiếm và Thay thế để rà soát các tệp sổ lưu niệm (Vận dụng, SGK tr.66).",
+   "noi_dung": "Rà soát lỗi chính tả, từ viết tắt trong các tệp nội dung sổ lưu niệm đã làm ở Bài 11, 12.",
+   "san_pham": "Danh sách lỗi đã sửa trong tệp của mỗi HS (ít nhất 3 lỗi hoặc ghi “không có lỗi”).",
+   "danh_gia": "GV kiểm tra ngẫu nhiên 3 tệp; tuyên dương HS phát hiện lỗi viết tắt.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV yêu cầu mở CamNghiVeBan.docx hoặc tệp nhóm, tìm các lỗi hay gặp: “ko”, “dc”, “lớp 6A” chưa đổi thành “lớp 6A1”."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS dùng Find, Replace sửa lỗi, ghi lại danh sách."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 HS báo cáo lỗi đã sửa."
+     ]
+    },
+    {
+     "name": "Bước 4. Giao nhiệm vụ về nhà",
+     "lines": [
+      "- Rà soát nốt các tệp còn lại trong thư mục SoLuuNiem_6A1; chuẩn bị ảnh, bài viết bổ sung cho Bài 14."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Ví dụ thay “ko” → “không”, “dc” → “được”; kiểm tra để không thay nhầm chữ nằm trong từ khác.",
+    "- Các tệp sổ lưu niệm sạch lỗi, sẵn sàng tổng hợp."
+   ]
+  }
+ ]
+}

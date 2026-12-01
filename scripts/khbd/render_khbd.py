@@ -186,7 +186,12 @@ def info_table(doc, s, level):
 
 def title_block(doc, s, level):
     tiet = f" (TIẾT {s['tiet_in_lesson']})" if s.get("tiet_total", 1) > 1 else ""
-    name = f"BÀI {s['lesson_no']}. {s['lesson_title'].upper()}{tiet}"
+    if s.get("kind", "bai_hoc") == "bai_hoc":
+        name = f"BÀI {s['lesson_no']}. {s['lesson_title'].upper()}{tiet}"
+    else:   # tiết ôn tập / tổng kết: không thêm chữ "BÀI" và số bài
+        no = str(s.get("lesson_no", "")).strip()
+        title = s["lesson_title"].upper()
+        name = title if not no or no.upper() in title or no[:1].isdigit() else f"{no.upper()}: {title}"
     if level == "TH":
         para(doc, f"KẾ HOẠCH DẠY HỌC MÔN {s.get('subject', 'Tin học').upper()}", bold=True, size=14, align="center")
         if s.get("topic"):
@@ -384,10 +389,16 @@ def render(spec_path, out=None):
     rubric_and_sign(doc, s, level)
     out = out or os.path.join(ROOT, s["output"])
     os.makedirs(os.path.dirname(out), exist_ok=True)
-    try:
-        doc.save(out)
-    except PermissionError:
-        out = out.replace(".docx", "_new.docx"); doc.save(out)
+    import time
+    for attempt in range(5):   # Windows: file có thể bị khoá tạm thời (quét virus, đồng bộ, Word)
+        try:
+            doc.save(out)
+            return out
+        except OSError:
+            time.sleep(1.5)
+    out = out.replace(".docx", "_new.docx")
+    doc.save(out)
+    print("! file đích đang bị khoá, đã lưu sang", out)
     return out
 
 

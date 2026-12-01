@@ -1,0 +1,270 @@
+{
+ "grade": 6,
+ "kind": "on_tap",
+ "classes": [
+  "6A1"
+ ],
+ "teach_dates": {
+  "6A1": "26/03/2027"
+ },
+ "teach_date": "26/03/2027",
+ "subject": "Tin học",
+ "topic": "Chủ đề 5: Ứng dụng tin học",
+ "lesson_no": "12–14",
+ "lesson_title": "Ôn tập Đánh giá định kỳ 4",
+ "tiet_in_lesson": 1,
+ "tiet_total": 1,
+ "ppct": 33,
+ "week": 34,
+ "prep_date": "20/03/2027",
+ "duration": 45,
+ "sgk_pages": "59–68",
+ "output": "KHBD_Tin_học/Lớp_6/Tuần_34/KHBD_Tin_hoc_Lớp_6_Tiet33_On_tap_Danh_gia_dinh_ky_4.docx",
+ "yccd": [
+  "Hệ thống hóa kiến thức chuẩn bị Đánh giá định kỳ 4."
+ ],
+ "knowledge": [
+  "Bảng trong phần mềm soạn thảo: ưu điểm; tạo bảng (Insert → Table, Insert Table); chỉnh sửa bảng ở thẻ Layout (Delete, Rows & Columns, Merge, Cell Size, Alignment).",
+  "Công cụ Tìm kiếm (Find) và Thay thế (Replace, Replace All) trong nhóm Editing của thẻ Home.",
+  "Tổng hợp sản phẩm: ghép tệp bằng Text from File, tạo trang bìa bằng Cover Page, phối hợp định dạng văn bản để hoàn thiện sản phẩm.",
+  "Dạng câu hỏi trắc nghiệm và bài thực hành trên máy của Đánh giá định kỳ 4."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLc",
+   "text": "Lập bảng ôn tập ba nhóm thao tác (bảng; tìm kiếm – thay thế; tổng hợp tệp) gồm các cột Việc cần làm – Thẻ, nhóm lệnh – Lệnh",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "code": "NLa",
+   "text": "Hoàn thành bài thực hành mẫu: tạo bảng kết quả thu gom giấy vụn của 4 tổ, gộp ô tiêu đề, chèn cột Tổng và thay “HS” bằng “học sinh” trong 12 phút",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "1.3",
+   "desc": 0,
+   "text": "HS mở lại đúng các tệp thực hành đã lưu (DanhSachLop.docx, kemsuachua-xoai.docx, Soluuniem.docx) để ôn lại thao tác",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "code": "5.4",
+   "desc": 1,
+   "text": "HS chỉ ra nguồn ôn tập phù hợp (SGK tr.59–68, tệp thực hành đã lưu, mục Trợ giúp của Word) cho từng kĩ năng còn yếu",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Hỏi – đáp chéo giữa hai nhóm bằng thẻ câu hỏi tự soạn về bảng và tìm kiếm – thay thế",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "name": "Tự chủ và tự học",
+   "text": "Tự chấm bài thực hành của mình theo bảng kiểm 5 tiêu chí và ghi lại lỗi cần khắc phục",
+   "acts": [
+    3,
+    4
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Trung thực",
+   "text": "Làm bài luyện tập độc lập, không xem đáp án trước và ghi đúng kết quả tự kiểm tra",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Trách nhiệm",
+   "text": "Giúp bạn cùng bàn ôn lại thao tác gộp ô và chèn cột mà bạn còn lúng túng",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Phòng máy có Microsoft Word, máy chiếu.",
+   "Phiếu 10 câu trắc nghiệm; tệp OnTap_DGDK4.docx (đoạn văn có từ viết tắt “HS”); bảng kiểm thực hành 5 tiêu chí; phiếu tự đánh giá."
+  ],
+  "hs": [
+   "SGK Tin học 6 (Kết nối tri thức với cuộc sống), trang 59–68.",
+   "Các tệp thực hành Bài 12–14 trong thư mục SoLuuNiem_6A1."
+  ]
+ },
+ "methods": [
+  "Ôn tập bằng bảng hệ thống do HS lập; hỏi – đáp chéo giữa các nhóm.",
+  "Luyện tập theo dạng đề: trắc nghiệm và thực hành trên máy.",
+  "Tự đánh giá theo bảng kiểm."
+ ],
+ "activities": [
+  {
+   "minutes": 4,
+   "muc_tieu": "Gợi lại các thao tác chính của Bài 12–14 qua sản phẩm sổ lưu niệm (SGK tr.59–68).",
+   "noi_dung": "Mở cuốn Soluuniem.docx của lớp, chỉ ra những chỗ đã dùng bảng, tìm kiếm – thay thế, trang bìa.",
+   "san_pham": "Các chỗ HS chỉ ra và tên lệnh tương ứng.",
+   "danh_gia": "Hỏi – đáp; GV ghi tên lệnh lên bảng.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV chiếu sổ lưu niệm của lớp, hỏi: trang nào dùng bảng, ô nào được gộp, trang bìa tạo bằng lệnh gì?"
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS quan sát, trả lời cá nhân."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 3 HS trả lời."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV nêu mục tiêu tiết ôn tập."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Bảng danh sách thành viên (Insert → Table, Merge Cells cho ô thầy cô chủ nhiệm); trang bìa (Insert → Cover Page); nội dung ghép bằng Text from File; tên lớp sửa thống nhất bằng Replace All."
+   ]
+  },
+  {
+   "minutes": 15,
+   "muc_tieu": "Hệ thống hoá kiến thức, thao tác của Bài 12–14 thành bảng ôn tập do HS lập.",
+   "noi_dung": "Nhóm lập bảng ôn tập 3 cột Việc cần làm – Thẻ, nhóm lệnh – Lệnh cho các thao tác Bài 12, 13, 14; hỏi – đáp chéo giữa các nhóm.",
+   "san_pham": "Bảng ôn tập của mỗi nhóm (tạo ngay bằng bảng trong Word).",
+   "danh_gia": "GV đối chiếu bảng với đáp án; tính điểm hỏi – đáp chéo.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV yêu cầu nhóm tạo bảng ôn tập trên Word, ít nhất 10 dòng; soạn 2 thẻ câu hỏi để hỏi nhóm bạn.",
+      "- *Mức cơ bản:* đủ 10 dòng thao tác.",
+      "- *Mức nâng cao:* thêm cột Lưu ý (ví dụ giới hạn 10 cột, 8 hàng; kiểm tra sau khi Replace All)."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- Nhóm tra SGK tr.60–62, 65–68 và mở lại tệp thực hành để kiểm chứng."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- Hai nhóm hỏi – đáp chéo; GV chiếu bảng của 1 nhóm."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt kiến thức trọng tâm (cột bên phải)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Bài 12: tạo bảng – Insert → Tables → Table (≤ 10 cột, 8 hàng) hoặc Insert Table; xoá – Layout → Delete; chèn hàng, cột – Rows & Columns; gộp, tách ô – Merge; kích thước – Cell Size hoặc kéo đường biên; căn lề trong ô – Alignment.",
+    "- Bài 13: tìm – Home → Editing → Find; thay – Editing → Replace (Replace / Replace All).",
+    "- Bài 14: ghép tệp – Insert → Text → Object → Text from File; trang bìa – Insert → Pages → Cover Page.",
+    "**Chốt kiến thức:** Bảng giúp trình bày thông tin cô đọng và sửa được nhờ thẻ Layout; Tìm kiếm – Thay thế giúp sửa văn bản nhanh, không sót; Text from File và Cover Page giúp tổng hợp nhiều phần thành một sản phẩm hoàn chỉnh."
+   ]
+  },
+  {
+   "minutes": 19,
+   "muc_tieu": "Luyện tập theo dạng đề Đánh giá định kỳ 4: trắc nghiệm và thực hành trên máy.",
+   "noi_dung": "Phiếu 10 câu trắc nghiệm (7 phút) và bài thực hành trên tệp OnTap_DGDK4.docx (12 phút).",
+   "san_pham": "Phiếu trắc nghiệm đã chấm; tệp OnTap_DGDK4.docx hoàn chỉnh.",
+   "danh_gia": "Trắc nghiệm chấm theo đáp án; thực hành tự chấm theo bảng kiểm 5 tiêu chí, GV kiểm tra lại ngẫu nhiên.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- Trắc nghiệm: 1. Ưu điểm chính của bảng? 2. Lệnh tạo bảng ở thẻ nào? 3. Kéo chuột trong Table tạo tối đa bao nhiêu cột, hàng? 4. Nhập Number of columns = 5, Number of rows = 12 thì bảng có mấy cột, mấy hàng? 5. Lệnh gộp nhiều ô thành một? 6. Lệnh xoá cột đang chọn? 7. Lệnh tìm một từ trong văn bản? 8. Nút thay tất cả các từ tìm thấy? 9. Lệnh đưa nội dung tệp khác vào tệp đang mở? 10. Lệnh tạo trang bìa?",
+      "- Thực hành: (a) tạo bảng 4 cột × 5 hàng: Tổ | Tháng 1 (kg) | Tháng 2 (kg) | Tổng; số liệu Tổ 1: 12, 15; Tổ 2: 10, 14; Tổ 3: 16, 11; Tổ 4: 9, 13; (b) chèn thêm hàng trên cùng, gộp ô, nhập “KẾT QUẢ THU GOM GIẤY VỤN LỚP 6A1”; (c) điền cột Tổng; (d) căn giữa các ô số; (e) thay “HS” bằng “học sinh” trong đoạn văn bằng Replace All.",
+      "- *Mức cơ bản:* làm (a), (b), (c).",
+      "- *Mức nâng cao:* làm đủ (a)–(e) và thêm hàng Cả lớp ở cuối bảng."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS làm cá nhân, không xem SGK."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- GV công bố đáp án, HS tự chấm; GV chiếu một bài thực hành đúng."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV phân tích lỗi thường gặp: chọn chưa đủ ô trước khi gộp; chèn cột sai phía."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Đáp án: 1-trình bày cô đọng, dễ tìm kiếm, so sánh; 2-Insert (nhóm Tables); 3-10 cột, 8 hàng; 4-5 cột, 12 hàng; 5-Merge Cells; 6-Delete Columns; 7-Find; 8-Replace All; 9-Text from File; 10-Cover Page.",
+    "- Thực hành: Tổng Tổ 1 = 27; Tổ 2 = 24; Tổ 3 = 27; Tổ 4 = 22; hàng Cả lớp: 47 | 53 | 100; tiêu đề nằm trong ô gộp trên cùng; đoạn văn không còn chữ “HS”."
+   ]
+  },
+  {
+   "minutes": 7,
+   "muc_tieu": "Tự đánh giá mức độ nắm kiến thức Bài 12–14 và lập kế hoạch ôn tập trước Đánh giá định kỳ 4.",
+   "noi_dung": "Phiếu tự đánh giá (Đã vững / Cần ôn thêm) cho 6 kĩ năng; kế hoạch ôn tập; trao đổi cặp đôi giúp nhau ôn kĩ năng yếu.",
+   "san_pham": "Phiếu tự đánh giá và kế hoạch ôn tập cá nhân.",
+   "danh_gia": "GV xem nhanh phiếu, ghép cặp HS vững – HS cần hỗ trợ.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV phát phiếu 6 kĩ năng: tạo bảng; chèn, xoá hàng cột; gộp ô; tìm kiếm; thay thế; ghép tệp và tạo trang bìa."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS tự đánh dấu, ghi nguồn ôn cho từng kĩ năng còn yếu."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- Cặp đôi giúp nhau làm lại một thao tác còn yếu."
+     ]
+    },
+    {
+     "name": "Bước 4. Giao nhiệm vụ về nhà",
+     "lines": [
+      "- Ôn theo kế hoạch; làm lại Luyện tập SGK tr.63, tr.66."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Mỗi HS biết rõ kĩ năng cần ôn và nơi ôn (trang SGK, tệp thực hành cụ thể).",
+    "- Các cặp đã cùng làm lại ít nhất một thao tác."
+   ]
+  }
+ ]
+}

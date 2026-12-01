@@ -1,0 +1,324 @@
+{
+ "grade": 5,
+ "classes": [
+  "5C1"
+ ],
+ "subject": "Tin học",
+ "topic": "Chủ đề 6: Giải quyết vấn đề với sự trợ giúp của máy tính",
+ "kind": "bai_hoc",
+ "lesson_no": "14",
+ "lesson_title": "Sử dụng biến trong chương trình",
+ "tiet_in_lesson": 1,
+ "tiet_total": 2,
+ "ppct": 31,
+ "week": 32,
+ "prep_date": "06/03/2027",
+ "teach_dates": {
+  "5C1": "11/03/2027"
+ },
+ "teach_date": "11/03/2027",
+ "duration": 35,
+ "sgk_pages": "67–68, 70–72",
+ "output": "KHBD_Tin_học/Lớp_5/Tuần_32/KHBD_Tin_hoc_Lớp_5_Tiet31_Bai_14_Su_dung_bien_trong_chuong_trinh_Tiet_1.docx",
+ "figures_from": "KHBD_Tin_học/Lớp_5/_hinh_SGK/Bai_14/figures.json",
+ "yccd": [
+  "Hiểu khái niệm biến nhớ, sử dụng biến trả lời và biến tự tạo trong Scratch.",
+  "Sử dụng được biến nhớ trong một số chương trình đơn giản."
+ ],
+ "knowledge": [
+  "Biến trả lời: biến có sẵn trong nhóm lệnh Cảm biến, lưu thông tin người dùng nhập từ bàn phím; hộp kiểm trước tên biến để hiện giá trị trên sân khấu.",
+  "Lệnh hỏi … và đợi để nhập giá trị cho biến trả lời; lệnh nói hoặc nói … trong … giây để hiển thị giá trị biến.",
+  "Lệnh kết hợp (nhóm Các phép toán) ghép câu chào với giá trị biến: kết hợp “Xin chào bạn” và trả lời."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLa",
+   "text": "Tìm biến trả lời trong nhóm Cảm biến, đánh dấu hộp kiểm để hiện giá trị biến trên sân khấu khi chạy chương trình “Xin chào bạn...”",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "code": "NLc",
+   "text": "Ghép lệnh hỏi và đợi, lệnh kết hợp và biến trả lời để mèo chào đúng tên người vừa nhập trong chương trình ChaoHoi",
+   "acts": [
+    3,
+    4
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "3.4",
+   "desc": 0,
+   "text": "HS liệt kê ba bước của chương trình ChaoHoi: hỏi tên, lưu tên vào biến trả lời, nói câu chào kèm tên",
+   "acts": [
+    2,
+    3
+   ]
+  },
+  {
+   "code": "4.2",
+   "desc": 1,
+   "text": "HS chỉ nhập tên gọi hoặc tên lớp khi chương trình hỏi, không nhập địa chỉ nhà, số điện thoại vào chương trình sẽ chia sẻ cho người khác",
+   "acts": [
+    3,
+    4
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Đổi máy với bạn để bạn nhập tên mình vào chương trình ChaoHoi và kiểm tra mèo chào đúng tên",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Giải quyết vấn đề và sáng tạo",
+   "text": "Tự viết chương trình hỏi “Bạn là học sinh lớp nào?” và chào theo lớp vừa nhập mà không cần GV làm mẫu",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Nhân ái",
+   "text": "Viết câu chào thân thiện, lịch sự cho nhân vật khi gọi tên người dùng",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Trung thực",
+   "text": "Trả lời đúng giá trị biến trả lời đang hiện trên sân khấu, không đoán khi chưa chạy chương trình",
+   "acts": [
+    2
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính có Scratch 3, máy chiếu; tệp mẫu chương trình “Xin chào bạn...”.",
+   "Hình SGK đã trích: Hình 84, 85, 86, 87, 88, 95, 96 (SGK Tin học 5, trang 67–71)."
+  ],
+  "hs": [
+   "SGK Tin học 5, trang 67–68, 70–72.",
+   "Máy tính phòng thực hành, thư mục riêng của em."
+  ]
+ },
+ "methods": [
+  "Trải nghiệm: nhập tên và quan sát mèo chào.",
+  "Thực hành theo các bước, làm việc cặp đôi.",
+  "Hỏi – đáp, dự đoán kết quả."
+ ],
+ "activities": [
+  {
+   "minutes": 5,
+   "muc_tieu": "Gợi tò mò về cách chương trình “nhớ” được tên người dùng nhập vào.",
+   "noi_dung": "Hoạt động “Chương trình Xin chào bạn...” (SGK trang 67, Hình 84, 85).",
+   "san_pham": "Dự đoán của HS: vì sao mèo chào đúng tên.",
+   "danh_gia": "GV ghi các dự đoán lên bảng để đối chiếu ở Hoạt động 2.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV chạy chương trình Hình 84, mời 1 HS gõ tên mình và nhấn Enter; hỏi: tại sao mèo chào đúng tên bạn?",
+      {
+       "fig": "84",
+       "width_cm": 5
+      },
+      {
+       "fig": "85"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS quan sát, trao đổi cặp."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- 2–3 HS nêu dự đoán (máy ghi nhớ tên, có chỗ lưu tên...)."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV: tên vừa nhập được lưu vào một “chiếc hộp nhớ” gọi là biến."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Màn hình hỏi “Tên của bạn là gì?”, có ô nhập; sau khi nhập “Minh” và nhấn Enter, mèo nói “Xin chào bạn Minh”."
+   ]
+  },
+  {
+   "minutes": 11,
+   "muc_tieu": "Hiểu biến trả lời: nơi lưu, cách nhập giá trị và cách hiển thị giá trị.",
+   "noi_dung": "Mục 1 “Sử dụng biến trả lời trong Scratch” (SGK trang 67–68): Hình 86, 87, 88, lệnh kết hợp, hộp kiến thức và câu hỏi biến trả lời bằng 7.",
+   "san_pham": "HS chỉ được biến trả lời, lệnh hỏi và đợi; trả lời câu hỏi SGK trang 68.",
+   "danh_gia": "Hỏi – đáp, HS thao tác trên máy chiếu; GV kiểm tra cả lớp bằng bảng con với câu hỏi giá trị biến.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV yêu cầu tìm biến trả lời trong nhóm Cảm biến và nháy hộp kiểm:",
+      {
+       "fig": "86",
+       "width_cm": 4
+      },
+      {
+       "fig": "87",
+       "width_cm": 5
+      },
+      "- GV chiếu Hình 88: lệnh nào nhập giá trị cho biến, lệnh nào hiển thị?",
+      {
+       "fig": "88",
+       "width_cm": 5
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS đọc SGK trang 67–68, tạo thử chương trình Hình 88 trên máy, nhập tên, quan sát ô trả lời trên sân khấu.",
+      "- *Mức cơ bản:* nói được lệnh hỏi và đợi nhập giá trị, lệnh nói hiển thị giá trị.",
+      "- *Mức nâng cao:* chạy lại và nhập tên khác, cho biết giá trị cũ của biến còn không."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- HS trình bày; cả lớp ghi bảng con câu hỏi SGK trang 68 (sân khấu hiện trả lời 7)."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV chốt kiến thức (cột bên phải)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Biến trả lời có sẵn trong nhóm Cảm biến; nháy hộp kiểm thì góc sân khấu hiện ô “trả lời”.",
+    "- Lệnh hỏi … và đợi: hiện câu hỏi và ô nhập; nhấn Enter thì nội dung vừa gõ được lưu vào biến trả lời.",
+    "- Lệnh nói (trả lời): mèo nói đúng nội dung đã nhập. Nhập lại tên mới thì giá trị cũ bị thay bằng giá trị mới.",
+    "- Câu hỏi SGK trang 68: biến trả lời bằng 7; người dùng đã gõ số 7.",
+    "**Chốt kiến thức** (theo SGK trang 68): Lệnh hỏi … và đợi dùng để nhập thông tin từ bàn phím; thông tin nhập vào được lưu trong biến trả lời."
+   ]
+  },
+  {
+   "minutes": 12,
+   "muc_tieu": "Tạo được chương trình dùng biến trả lời để chào đúng tên người dùng.",
+   "noi_dung": "Nhiệm vụ 1: tạo chương trình “Xin chào bạn...” theo Bước 1–5, lưu ChaoHoi (SGK trang 70–71, Hình 95, 96).",
+   "san_pham": "Tệp ChaoHoi chạy đúng như Hình 84, 85.",
+   "danh_gia": "Cặp đôi đổi máy nhập tên của bạn; GV kiểm tra lệnh kết hợp có dấu cách sau “Xin chào bạn”.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV hướng dẫn: Bước 1 tạo lệnh hỏi (Hình 95); Bước 2 lấy lệnh nói, thả lệnh kết hợp vào, đặt biến trả lời vào ô thứ hai, sửa ô thứ nhất thành “Xin chào bạn ” (Hình 96).",
+      {
+       "fig": "95",
+       "width_cm": 5
+      },
+      {
+       "fig": "96"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS ghép lệnh, thêm cờ xanh (Bước 3), chạy thử (Bước 4), lưu ChaoHoi (Bước 5).",
+      "- *Mức cơ bản:* chương trình chào được tên.",
+      "- *Mức nâng cao:* thêm dấu cách và dấu chấm than để câu chào hiện “Xin chào bạn Minh!” bằng một lệnh kết hợp lồng thêm."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- Cặp đôi đổi máy thử; 1 HS trình chiếu."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV nêu lỗi hay gặp: quên dấu cách nên hiện “Xin chào bạnMinh”; đặt biến trả lời vào sai ô."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Chương trình: Khi bấm cờ xanh → hỏi Tên của bạn là gì? và đợi → nói (kết hợp “Xin chào bạn ” và trả lời).",
+    "- Nhập “Lan” → mèo nói “Xin chào bạn Lan”.",
+    "- Nâng cao: nói (kết hợp “Xin chào bạn ” (kết hợp trả lời “!”))."
+   ]
+  },
+  {
+   "minutes": 7,
+   "muc_tieu": "Vận dụng biến trả lời vào một yêu cầu mới tự xây dựng.",
+   "noi_dung": "Phần Vận dụng: chương trình hỏi “Bạn là học sinh lớp nào?” và chào “Xin chào bạn học sinh lớp 5A” theo câu trả lời (SGK trang 72).",
+   "san_pham": "Chương trình chào theo tên lớp, lưu tên ChaoLop.",
+   "danh_gia": "GV nhập thử “5C1” trên máy 3–4 HS; nhận xét câu chào đúng chưa.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV nêu yêu cầu Vận dụng; nhắc chỉ nhập thông tin cần thiết (tên lớp), không nhập địa chỉ, số điện thoại."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS sửa câu hỏi và câu chào trong ChaoHoi, lưu tệp mới ChaoLop.",
+      "- *Mức cơ bản:* đổi câu hỏi và câu chào đúng mẫu.",
+      "- *Mức nâng cao:* hỏi thêm tên, rồi chào cả tên và lớp (nhận xét: biến trả lời chỉ giữ câu trả lời mới nhất)."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- 2 HS chạy chương trình với câu trả lời “5C1”."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, dặn dò",
+     "lines": [
+      "- GV dặn giữ tệp ChaoHoi; tiết sau học cách tự tạo biến (SGK trang 69–72)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Chương trình: Khi bấm cờ xanh → hỏi Bạn là học sinh lớp nào? và đợi → nói (kết hợp “Xin chào bạn học sinh lớp ” và trả lời).",
+    "- Nhập 5C1 → “Xin chào bạn học sinh lớp 5C1”.",
+    "- Nếu hỏi hai lần, biến trả lời chỉ còn câu trả lời thứ hai – cần nói tên ngay sau câu hỏi thứ nhất."
+   ]
+  }
+ ],
+ "rubric": [
+  {
+   "tieu_chi": "Hiểu biến trả lời",
+   "T": "Nêu đúng nơi lưu, lệnh nhập, lệnh hiển thị và trả lời đúng câu hỏi giá trị 7.",
+   "H": "Nêu được lệnh nhập và lệnh hiển thị.",
+   "C": "Chưa biết biến trả lời lưu gì."
+  },
+  {
+   "tieu_chi": "Chương trình ChaoHoi",
+   "T": "Chào đúng tên, có dấu cách, tự sửa lỗi, lưu đúng tên.",
+   "H": "Chào đúng tên khi được nhắc.",
+   "C": "Lệnh kết hợp đặt sai, mèo không nói tên."
+  },
+  {
+   "tieu_chi": "Vận dụng chào theo lớp",
+   "T": "Làm đúng và mở rộng hỏi cả tên, lớp.",
+   "H": "Làm đúng mẫu SGK.",
+   "C": "Chưa sửa được chương trình theo yêu cầu mới."
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "book": "Tin học 6",
+ "out_dir": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_14",
+ "figures": {
+  "5.25": {
+   "src": "SGK/Lớp_6/_trang_render/p68_1140x1630.png",
+   "box": [
+    103,
+    783,
+    1037,
+    995
+   ],
+   "printed_page": 67,
+   "caption": "Hình 5.25. Tập hợp nội dung vào một tệp"
+  },
+  "5.26": {
+   "src": "SGK/Lớp_6/_trang_render/p69_1140x1630.png",
+   "box": [
+    103,
+    206,
+    1037,
+    834
+   ],
+   "printed_page": 68,
+   "caption": "Hình 5.26. Tạo trang bìa"
+  },
+  "5.27": {
+   "src": "SGK/Lớp_6/_trang_render/p69_1140x1630.png",
+   "box": [
+    318,
+    1066,
+    822,
+    1478
+   ],
+   "printed_page": 68,
+   "caption": "Hình 5.27. Cuốn sổ lưu niệm",
+   "width_cm": 6.5
+  }
+ }
+}

@@ -1,0 +1,311 @@
+{
+ "grade": 5,
+ "classes": [
+  "5C1"
+ ],
+ "subject": "Tin học",
+ "topic": "Chủ đề 6: Giải quyết vấn đề với sự trợ giúp của máy tính",
+ "kind": "bai_hoc",
+ "lesson_no": "14",
+ "lesson_title": "Sử dụng biến trong chương trình",
+ "tiet_in_lesson": 2,
+ "tiet_total": 2,
+ "ppct": 34,
+ "week": 35,
+ "prep_date": "27/03/2027",
+ "teach_dates": {
+  "5C1": "01/04/2027"
+ },
+ "teach_date": "01/04/2027",
+ "duration": 35,
+ "sgk_pages": "69–72",
+ "output": "KHBD_Tin_học/Lớp_5/Tuần_35/KHBD_Tin_hoc_Lớp_5_Tiet34_Bai_14_Su_dung_bien_trong_chuong_trinh_Tiet_2.docx",
+ "figures_from": "KHBD_Tin_học/Lớp_5/_hinh_SGK/Bai_14/figures.json",
+ "yccd": [
+  "Hiểu khái niệm biến nhớ, sử dụng biến trả lời và biến tự tạo trong Scratch.",
+  "Sử dụng được biến nhớ trong một số chương trình đơn giản."
+ ],
+ "knowledge": [
+  "Tạo biến mới bằng lệnh Tạo một biến trong nhóm Các biến số (Hình 89, 90).",
+  "Lệnh đặt … thành … (gán giá trị) và lệnh thay đổi … một lượng … (cộng thêm giá trị) cho biến (Hình 91, 92).",
+  "Chương trình thông báo tuổi: nhập tuổi qua biến trả lời, đặt biến Tuổi thành trả lời, nói kết hợp “Tuổi của bạn An là” và Tuổi (Hình 93)."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLa",
+   "text": "Dùng nút Tạo một biến trong nhóm Các biến số để tạo biến Tuổi và hiện giá trị biến trên sân khấu",
+   "acts": [
+    2,
+    3
+   ]
+  },
+  {
+   "code": "NLc",
+   "text": "Tính trước giá trị biến sau khối lệnh đặt a thành 4, thay đổi a một lượng 2 và sau khi tăng Tuổi thêm 2 rồi chạy thử để kiểm chứng",
+   "acts": [
+    2,
+    4
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "1.3",
+   "desc": 0,
+   "text": "HS dùng biến Tuổi làm chỗ lưu dữ liệu nhập từ bàn phím và lấy lại giá trị đó để hiển thị trong câu thông báo",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "code": "3.2",
+   "desc": 0,
+   "text": "HS bổ sung vào tệp HoiTuoi lệnh tăng Tuổi thêm 2 và câu thông báo tuổi sau hai năm",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Tự chủ và tự học",
+   "text": "Tự đọc các Bước 1–6 của Nhiệm vụ 2 trong SGK trang 71–72 và làm đến khi chương trình HoiTuoi chạy đúng",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Giải thích cho bạn sự khác nhau giữa lệnh đặt và lệnh thay đổi bằng ví dụ biến Tuổi",
+   "acts": [
+    2
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Chăm chỉ",
+   "text": "Chạy chương trình HoiTuoi với ít nhất ba giá trị tuổi khác nhau để kiểm tra kết quả",
+   "acts": [
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Trách nhiệm",
+   "text": "Đặt tên biến có nghĩa (Tuổi) thay cho tên chung chung để người khác đọc chương trình dễ hiểu",
+   "acts": [
+    2,
+    3
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính có Scratch 3, máy chiếu; tệp mẫu HoiTuoi.",
+   "Hình SGK đã trích: Hình 89–90, 91–92, 93, 94 (SGK Tin học 5, trang 69–70)."
+  ],
+  "hs": [
+   "SGK Tin học 5, trang 69–72.",
+   "Tệp ChaoHoi đã lưu ở tiết 1 (tuần 32)."
+  ]
+ },
+ "methods": [
+  "Trực quan: “chiếc hộp” biến có tên và giá trị.",
+  "Thực hành theo nhiệm vụ, dự đoán – chạy thử.",
+  "Cặp đôi giải thích cho nhau."
+ ],
+ "activities": [
+  {
+   "minutes": 4,
+   "muc_tieu": "Nhớ lại biến trả lời và nêu nhu cầu tự tạo biến mới.",
+   "noi_dung": "Chạy lại ChaoHoi; câu hỏi: muốn chương trình nhớ tuổi của bạn An và tính tuổi sau 2 năm thì có thể dùng biến nào? (ôn SGK trang 67–68).",
+   "san_pham": "Câu trả lời của HS.",
+   "danh_gia": "Hỏi – đáp nhanh.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV yêu cầu chạy ChaoHoi và hỏi: tên vừa nhập lưu ở đâu? Nếu muốn lưu thêm tuổi mà không mất tên thì sao?"
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS chạy chương trình, suy nghĩ."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- 2 HS trả lời."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV: biến trả lời chỉ giữ câu trả lời mới nhất; ta có thể tự tạo biến riêng để lưu."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Tên lưu trong biến trả lời; hỏi tiếp tuổi thì tên bị thay bằng tuổi, nên cần một biến riêng tên Tuổi."
+   ]
+  },
+  {
+   "minutes": 12,
+   "muc_tieu": "Biết tạo biến, đặt giá trị, thay đổi giá trị và hiển thị giá trị của biến.",
+   "noi_dung": "Mục 2 “Tạo và sử dụng biến” (SGK trang 69–70): Hình 89–93, hộp kiến thức, câu hỏi khối lệnh Hình 94.",
+   "san_pham": "Biến Tuổi tạo trên máy; đáp án câu hỏi Hình 94: D. 6.",
+   "danh_gia": "Giơ thẻ A/B/C/D cho câu hỏi Hình 94; GV quan sát máy HS đã có biến Tuổi với hộp kiểm được chọn.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV làm mẫu tạo biến Tuổi:",
+      {
+       "fig": "89-90"
+      },
+      "- GV giới thiệu lệnh đặt và lệnh thay đổi:",
+      {
+       "fig": "91-92"
+      },
+      "- GV chiếu chương trình thông báo tuổi:",
+      {
+       "fig": "93"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS tạo biến Tuổi, kéo lệnh đặt Tuổi thành 10 rồi nháy vào lệnh, sau đó nháy lệnh thay đổi Tuổi một lượng 1 vài lần, quan sát ô Tuổi trên sân khấu.",
+      "- *Mức cơ bản:* nói được lệnh đặt gán giá trị mới, lệnh thay đổi cộng thêm.",
+      "- *Mức nâng cao:* nhập số âm (-1) vào lệnh thay đổi và nhận xét."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- HS trình bày; cả lớp giơ thẻ câu hỏi Hình 94.",
+      {
+       "fig": "94",
+       "width_cm": 5
+      }
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV chốt kiến thức (cột bên phải)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Tạo biến: nhóm Các biến số → Tạo một biến → gõ tên Tuổi → OK; biến mới hiện trong nhóm, có hộp kiểm.",
+    "- Đặt Tuổi thành 10 → ô Tuổi hiện 10; mỗi lần nháy thay đổi Tuổi một lượng 1 → 11, 12...; lượng -1 thì giảm 1.",
+    "- Câu hỏi Hình 94: a = 4 + 2 = 6 → D.",
+    "**Chốt kiến thức** (theo SGK trang 70): Em có thể tự tạo biến để dùng trong chương trình; các lệnh về biến nằm trong nhóm lệnh Các biến số."
+   ]
+  },
+  {
+   "minutes": 12,
+   "muc_tieu": "Tạo được chương trình dùng biến tự tạo lưu dữ liệu nhập từ bàn phím.",
+   "noi_dung": "Nhiệm vụ 2: chương trình dùng biến Tuổi, nhập từ bàn phím và hiển thị, lưu HoiTuoi (SGK trang 71–72).",
+   "san_pham": "Tệp HoiTuoi chạy đúng như Hình 93.",
+   "danh_gia": "GV nhập thử 3 giá trị tuổi khác nhau trên máy HS; kiểm tra có lệnh đặt Tuổi thành trả lời.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV nêu các bước SGK: tạo biến Tuổi → hỏi Bạn An bao nhiêu tuổi? và đợi → đặt Tuổi thành trả lời → nói kết hợp “Tuổi của bạn An là ” và Tuổi → chạy thử → lưu HoiTuoi."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS làm trên máy theo SGK trang 71–72.",
+      "- *Mức cơ bản:* chương trình chạy đúng Hình 93.",
+      "- *Mức nâng cao:* thêm lệnh nói Tạm biệt! trong 2 giây ở cuối và giải thích vì sao lời thông báo tuổi biến mất."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- 2 HS trình chiếu; cả lớp nhập các tuổi khác nhau."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV nhắc: phải có lệnh đặt Tuổi thành trả lời thì biến Tuổi mới nhận giá trị vừa nhập; nếu thiếu, ô Tuổi vẫn là 0."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Chương trình: Khi bấm cờ xanh → hỏi Bạn An bao nhiêu tuổi? và đợi → đặt Tuổi thành (trả lời) → nói (kết hợp “Tuổi của bạn An là ” và Tuổi).",
+    "- Nhập 10 → ô Tuổi hiện 10, mèo nói “Tuổi của bạn An là 10”.",
+    "- Lệnh nói … trong 2 giây ở cuối thay thế bóng nói cũ nên câu thông báo tuổi biến mất."
+   ]
+  },
+  {
+   "minutes": 7,
+   "muc_tieu": "Luyện tập thay đổi giá trị biến và thông báo kết quả mới.",
+   "noi_dung": "Phần Luyện tập: mở HoiTuoi, thêm lệnh thay đổi Tuổi một lượng 2 và thông báo giá trị mới (SGK trang 72).",
+   "san_pham": "Tệp HoiTuoi có thêm thông báo tuổi sau khi tăng 2.",
+   "danh_gia": "GV nhập 10 trên máy HS: lần nói thứ hai phải là 12.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV nêu yêu cầu a), b) của Luyện tập; gợi ý đổi lệnh nói đầu thành nói … trong 2 giây để kịp đọc."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS bổ sung lệnh, chạy với tuổi 10 và 11.",
+      "- *Mức cơ bản:* thêm lệnh thay đổi Tuổi một lượng 2 và lệnh nói Tuổi.",
+      "- *Mức nâng cao:* nói câu đầy đủ “Hai năm nữa bạn An … tuổi” bằng hai lệnh kết hợp lồng nhau."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- 2 HS trình chiếu, cả lớp tính nhẩm kết quả trước khi chạy."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, dặn dò",
+     "lines": [
+      "- GV tổng kết chủ đề lập trình HK2: tuần tự – lặp – rẽ nhánh – biến; dặn ôn tập chuẩn bị tiết tổng kết năm học."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Bổ sung sau lệnh nói ở Nhiệm vụ 2 (đổi thành nói … trong 2 giây): thay đổi Tuổi một lượng 2 → nói (kết hợp “Hai năm nữa bạn An ” (kết hợp Tuổi “ tuổi”)).",
+    "- Nhập 10 → nói “Tuổi của bạn An là 10” (2 giây) → ô Tuổi thành 12 → nói “Hai năm nữa bạn An 12 tuổi”; nhập 11 → 13."
+   ]
+  }
+ ],
+ "rubric": [
+  {
+   "tieu_chi": "Tạo và thay đổi giá trị biến",
+   "T": "Tạo biến đúng tên, phân biệt lệnh đặt/thay đổi, trả lời đúng câu Hình 94.",
+   "H": "Tạo được biến, trả lời đúng câu Hình 94.",
+   "C": "Chưa tạo được biến."
+  },
+  {
+   "tieu_chi": "Chương trình HoiTuoi",
+   "T": "Chạy đúng với nhiều giá trị, giải thích vai trò lệnh đặt Tuổi thành trả lời.",
+   "H": "Chạy đúng như Hình 93.",
+   "C": "Biến Tuổi không nhận giá trị nhập."
+  },
+  {
+   "tieu_chi": "Luyện tập tăng giá trị biến",
+   "T": "Thông báo đúng tuổi sau 2 năm bằng câu đầy đủ.",
+   "H": "Hiển thị đúng giá trị mới của Tuổi.",
+   "C": "Chưa thêm được lệnh thay đổi."
+  }
+ ]
+}

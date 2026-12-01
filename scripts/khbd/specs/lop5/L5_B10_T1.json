@@ -1,0 +1,304 @@
+{
+ "grade": 5,
+ "classes": [
+  "5C1"
+ ],
+ "subject": "Tin học",
+ "topic": "Chủ đề 6: Giải quyết vấn đề với sự trợ giúp của máy tính",
+ "kind": "bai_hoc",
+ "lesson_no": "10",
+ "lesson_title": "Cấu trúc tuần tự",
+ "tiet_in_lesson": 1,
+ "tiet_total": 2,
+ "ppct": 21,
+ "week": 22,
+ "prep_date": "26/12/2026",
+ "teach_dates": {
+  "5C1": "31/12/2026"
+ },
+ "teach_date": "31/12/2026",
+ "duration": 35,
+ "sgk_pages": "52–54",
+ "output": "KHBD_Tin_học/Lớp_5/Tuần_22/KHBD_Tin_hoc_Lớp_5_Tiet21_Bai_10_Cau_truc_tuan_tu_Tiet_1.docx",
+ "figures_from": "KHBD_Tin_học/Lớp_5/_hinh_SGK/Bai_10/figures.json",
+ "yccd": [
+  "Nêu được ví dụ cụ thể mô tả cấu trúc tuần tự.",
+  "Sử dụng được cấu trúc tuần tự trong một số chương trình Scratch đơn giản."
+ ],
+ "knowledge": [
+  "Cấu trúc tuần tự: các việc được thực hiện lần lượt theo thứ tự (ví dụ các bước định dạng phông chữ, cỡ chữ).",
+  "Chương trình có cấu trúc tuần tự: các lệnh, khối lệnh ghép nối tiếp nhau và được thực hiện lần lượt từ trên xuống dưới (chương trình “Xin chào!”).",
+  "Các lệnh dùng trong chương trình “Xin chào!”: khi bấm vào lá cờ xanh, di chuyển 100 bước, nói Xin chào! trong 3 giây, phát âm thanh Meow đến hết, nói Rất vui được gặp các bạn."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLc",
+   "text": "Sắp xếp năm thẻ lệnh a) đến e) thành chương trình “Xin chào!” đúng thứ tự d – c – e – b – a theo ý tưởng cho trước",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "code": "NLa",
+   "text": "Kéo thả lệnh từ các nhóm Sự kiện, Chuyển động, Âm thanh, Hiển thị của Scratch để tạo, chạy và lưu chương trình XinChao",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "3.4",
+   "desc": 0,
+   "text": "HS liệt kê theo thứ tự bốn hành động của mèo trong ý tưởng “Xin chào!” và chuyển mỗi hành động thành một lệnh Scratch tương ứng",
+   "acts": [
+    2,
+    3
+   ]
+  },
+  {
+   "code": "1.3",
+   "desc": 1,
+   "text": "HS lưu chương trình với tên XinChao vào đúng thư mục của mình để tiết sau mở lại sửa thành chương trình chào tạm biệt",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Cùng bạn kể ba hoạt động hằng ngày làm theo thứ tự và thống nhất việc nào làm trước, việc nào làm sau",
+   "acts": [
+    1
+   ]
+  },
+  {
+   "name": "Tự chủ và tự học",
+   "text": "Tự đối chiếu bảng hành động – lệnh trong SGK trang 54 để chọn đúng lệnh mà không hỏi GV",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Trung thực",
+   "text": "Báo đúng kết quả chạy thử chương trình của mình, kể cả khi mèo nói sai thứ tự",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Trách nhiệm",
+   "text": "Đeo tai nghe hoặc để âm lượng nhỏ khi chạy lệnh phát âm thanh Meow để không làm ồn lớp",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính có Scratch 3 (tiếng Việt), máy chiếu, loa.",
+   "Bộ 5 thẻ lệnh in màu a) – e) như SGK trang 52 cho mỗi nhóm.",
+   "Hình SGK đã trích: Hình 72, 73, các thẻ lệnh Hoạt động và bảng lệnh Nhiệm vụ 1 (SGK Tin học 5, trang 52–54)."
+  ],
+  "hs": [
+   "SGK Tin học 5, trang 52–54.",
+   "Máy tính phòng thực hành, tai nghe (nếu có), thư mục riêng của em."
+  ]
+ },
+ "methods": [
+  "Học qua trải nghiệm: sắp xếp thẻ lệnh trên bàn trước khi lập trình.",
+  "Thực hành trên máy theo bảng hành động – lệnh.",
+  "Kĩ thuật khăn trải bàn (kể hoạt động tuần tự), hỏi – đáp nhanh."
+ ],
+ "activities": [
+  {
+   "minutes": 5,
+   "muc_tieu": "Nhận ra việc làm lần lượt từng bước theo thứ tự trong học tập và sinh hoạt hằng ngày.",
+   "noi_dung": "Quan sát Hình 72 – các bước định dạng phông chữ, cỡ chữ (SGK trang 52); kể ba hoạt động em làm tuần tự.",
+   "san_pham": "Danh sách ba hoạt động tuần tự của mỗi nhóm.",
+   "danh_gia": "GV nhận xét thứ tự các bước HS kể có hợp lí không (đổi chỗ có làm được không).",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV chiếu Hình 72, hỏi: Nếu làm Bước 2 trước Bước 1 thì có định dạng được không? Kể ba việc hằng ngày em làm lần lượt như vậy.",
+      {
+       "fig": "72"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- Nhóm 4 HS ghi ba hoạt động lên giấy theo kĩ thuật khăn trải bàn."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- 2 nhóm đọc kết quả, ví dụ: đánh răng (lấy bàn chải → bóp kem → chải → súc miệng)."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV: làm lần lượt từng bước theo thứ tự gọi là thực hiện tuần tự; máy tính cũng thực hiện chương trình như vậy."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Phải chọn văn bản (Bước 1) trước thì lệnh phông chữ, cỡ chữ mới có tác dụng.",
+    "- Ví dụ hoạt động tuần tự: rửa tay, pha nước chanh, chuẩn bị đi học, nấu cơm bằng nồi cơm điện."
+   ]
+  },
+  {
+   "minutes": 12,
+   "muc_tieu": "Hiểu cấu trúc tuần tự và chương trình có cấu trúc tuần tự trong Scratch.",
+   "noi_dung": "Hoạt động “Chương trình Xin chào!” (SGK trang 52), đọc kiến thức và Hình 73, câu hỏi chọn phát biểu sai (SGK trang 53).",
+   "san_pham": "Thứ tự thẻ lệnh d – c – e – b – a; đáp án câu hỏi: A.",
+   "danh_gia": "Nhóm dán thẻ lên bảng; GV kiểm tra thứ tự, hỏi lại vì sao lệnh “khi bấm vào lá cờ xanh” phải đứng đầu.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV phát bộ thẻ lệnh, nêu ý tưởng: mèo di chuyển 100 bước, nói “Xin chào!” 3 giây, kêu meo, nói tiếp “Rất vui được gặp các bạn.”. Yêu cầu sắp xếp các thẻ:",
+      {
+       "fig": "HD_XinChao"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- Nhóm sắp xếp thẻ, đối chiếu Hình 73.",
+      "- *Mức cơ bản:* đặt đúng lệnh bắt đầu và lệnh di chuyển.",
+      "- *Mức nâng cao:* giải thích nếu đổi chỗ lệnh nói “Xin chào!” và lệnh di chuyển thì mèo sẽ làm gì khác.",
+      {
+       "fig": "73"
+      }
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- 2 nhóm dán kết quả lên bảng; cả lớp trả lời câu hỏi chọn phát biểu sai (SGK trang 53) bằng bảng con."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV chốt kiến thức (cột bên phải)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Thứ tự: d) Khi bấm vào lá cờ xanh → c) di chuyển 100 bước → e) nói Xin chào! trong 3 giây → b) phát âm thanh Meow đến hết → a) nói Rất vui được gặp các bạn.",
+    "- Nếu đổi chỗ, mèo sẽ chào trước rồi mới đi – không đúng ý tưởng.",
+    "- Câu hỏi SGK trang 53: phát biểu sai là A (các lệnh không thực hiện theo thứ tự ngẫu nhiên); B, C đúng.",
+    "**Chốt kiến thức** (theo SGK trang 53): Trong cấu trúc tuần tự, các việc làm lần lượt theo thứ tự; trong chương trình có cấu trúc tuần tự, các lệnh hoặc khối lệnh được máy thực hiện lần lượt theo thứ tự đã ghép."
+   ]
+  },
+  {
+   "minutes": 13,
+   "muc_tieu": "Tạo và chạy thử được chương trình có cấu trúc tuần tự trên Scratch.",
+   "noi_dung": "Nhiệm vụ 1: tạo chương trình “Xin chào!” theo bảng hành động – lệnh (SGK trang 53–54).",
+   "san_pham": "Tệp XinChao chạy đúng: mèo đi, chào, kêu meo, nói lời chào thứ hai.",
+   "danh_gia": "GV bấm cờ xanh trên máy HS, đánh dấu bảng kiểm: đủ 5 lệnh, đúng thứ tự, đúng số (100, 3), đã lưu.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV chiếu bảng hành động – lệnh, chỉ vị trí từng lệnh: di chuyển (Chuyển động), phát âm thanh (Âm thanh), nói ... trong ... giây và nói (Hiển thị), khi bấm vào lá cờ xanh (Sự kiện).",
+      {
+       "fig": "bang_NV1"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS kéo thả lệnh, sửa số bước thành 100, số giây thành 3, gõ lời nói; bấm cờ xanh chạy thử; lưu XinChao.",
+      "- *Mức cơ bản:* chương trình chạy đúng thứ tự như Hình 73.",
+      "- *Mức nâng cao:* bấm cờ xanh nhiều lần, nhận xét vị trí mèo thay đổi thế nào và kéo mèo về chỗ cũ trước khi chạy lại."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- 2 HS chạy chương trình trên máy chiếu; cả lớp kể lần lượt các hành động của mèo."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV nhắc lỗi hay gặp: lệnh rời ra không dính vào khối nên không chạy; quên đổi 10 thành 100."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Bấm cờ xanh: mèo tiến 100 bước sang phải → hiện bóng nói “Xin chào!” 3 giây → kêu “meo” → hiện “Rất vui được gặp các bạn.” (giữ nguyên trên màn hình).",
+    "- Mỗi lần bấm cờ mèo lại đi thêm 100 bước nên có thể chạm mép sân khấu.",
+    "- Tệp XinChao đã lưu trong thư mục của em."
+   ]
+  },
+  {
+   "minutes": 5,
+   "muc_tieu": "Nêu được ví dụ cấu trúc tuần tự trong đời sống và mô tả lại bằng các bước.",
+   "noi_dung": "Mỗi HS viết 3–4 bước của một công việc ở nhà (ví dụ tưới cây, cất cặp sách) và đổi vị trí một bước để xem có hợp lí không.",
+   "san_pham": "Các bước của một công việc tuần tự HS tự chọn.",
+   "danh_gia": "GV nhận xét bước HS viết có thứ tự chặt chẽ chưa.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV: Viết các bước một việc em làm ở nhà; thử đổi chỗ hai bước – công việc còn đúng không?"
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS viết vào vở 1 phút."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- 2–3 HS đọc."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, dặn dò",
+     "lines": [
+      "- GV nhận xét; dặn giữ tệp XinChao để tiết sau làm Nhiệm vụ 2 và phần Vận dụng (SGK trang 54–55)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Ví dụ tưới cây: lấy bình → hứng nước → tưới từng chậu → cất bình; nếu “tưới” trước “hứng nước” thì không làm được."
+   ]
+  }
+ ],
+ "rubric": [
+  {
+   "tieu_chi": "Hiểu cấu trúc tuần tự",
+   "T": "Nêu đúng khái niệm, nêu 2 ví dụ, chọn đúng phát biểu sai A.",
+   "H": "Nêu được 1 ví dụ và chọn đúng đáp án.",
+   "C": "Chưa phân biệt được việc làm tuần tự."
+  },
+  {
+   "tieu_chi": "Sắp xếp lệnh “Xin chào!”",
+   "T": "Sắp đúng d–c–e–b–a và giải thích được vì sao.",
+   "H": "Sắp đúng sau 1 lần sửa.",
+   "C": "Sắp sai thứ tự lệnh."
+  },
+  {
+   "tieu_chi": "Tạo, chạy, lưu XinChao",
+   "T": "Chương trình chạy đúng, tự sửa lỗi, lưu đúng tên.",
+   "H": "Chạy đúng khi được GV nhắc chỉnh số hoặc ghép lệnh.",
+   "C": "Chương trình chưa chạy hoặc chưa lưu."
+  }
+ ]
+}

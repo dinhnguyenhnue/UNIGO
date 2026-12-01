@@ -1,0 +1,75 @@
+{
+ "book": "Tin học 8",
+ "out_dir": "KHBD_Tin_học/Lớp_8/_hinh_SGK/Bai_12",
+ "figures": {
+  "12.1": {
+   "src": "SGK/Lớp_8/all_extracted_images/p74_img1_1141x1613.jpeg",
+   "box": [
+    748,
+    628,
+    1014,
+    830
+   ],
+   "printed_page": 73,
+   "caption": "Hình 12.1. Nhân vật di chuyển"
+  },
+  "12.2": {
+   "src": "SGK/Lớp_8/all_extracted_images/p74_img1_1141x1613.jpeg",
+   "box": [
+    753,
+    1138,
+    1047,
+    1362
+   ],
+   "printed_page": 73,
+   "caption": "Hình 12.2. Đường đi của nhân vật"
+  },
+  "12.3": {
+   "src": "SGK/Lớp_8/all_extracted_images/p75_img1_1141x1613.jpeg",
+   "box": [
+    213,
+    346,
+    942,
+    918
+   ],
+   "printed_page": 74,
+   "caption": "Hình 12.3. Sơ đồ khối (a) và chương trình (b) thực hiện thuật toán"
+  },
+  "12.4": {
+   "src": "SGK/Lớp_8/all_extracted_images/p76_img1_1141x1613.jpeg",
+   "box": [
+    846,
+    123,
+    1064,
+    617
+   ],
+   "printed_page": 75,
+   "caption": "Hình 12.4. Chương trình vẽ hình tam giác đều",
+   "width_cm": 5
+  },
+  "12.5": {
+   "src": "SGK/Lớp_8/all_extracted_images/p76_img1_1141x1613.jpeg",
+   "box": [
+    597,
+    1012,
+    804,
+    1093
+   ],
+   "printed_page": 75,
+   "caption": "Hình 12.5. Xe dừng lại khi cách hòn đá nhỏ hơn 120 bước",
+   "width_cm": 5
+  },
+  "12.6": {
+   "src": "SGK/Lớp_8/all_extracted_images/p76_img1_1141x1613.jpeg",
+   "box": [
+    812,
+    860,
+    1047,
+    1197
+   ],
+   "printed_page": 75,
+   "caption": "Hình 12.6. Sơ đồ khối mô tả kịch bản",
+   "width_cm": 5
+  }
+ }
+}

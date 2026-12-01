@@ -1,0 +1,312 @@
+{
+ "grade": 7,
+ "kind": "bai_hoc",
+ "classes": [
+  "7A1"
+ ],
+ "teach_dates": {
+  "7A1": "09/03/2027"
+ },
+ "subject": "Tin học",
+ "topic": "Chủ đề 5: Giải quyết vấn đề với sự trợ giúp của máy tính",
+ "lesson_no": "14",
+ "lesson_title": "Thuật toán tìm kiếm tuần tự",
+ "tiet_in_lesson": 1,
+ "tiet_total": 1,
+ "ppct": 32,
+ "week": 32,
+ "prep_date": "06/03/2027",
+ "duration": 45,
+ "sgk_pages": "71–73",
+ "output": "KHBD_Tin_học/Lớp_7/Tuần_32/KHBD_Tin_hoc_Lớp_7_Tiet32_Bai_14_Thuat_toan_tim_kiem_tuan_tu.docx",
+ "figures_from": "KHBD_Tin_học/Lớp_7/_hinh_SGK/Bai_14/figures.json",
+ "yccd": [
+  "Giải thích được thuật toán tìm kiếm tuần tự.",
+  "Biểu diễn và mô phỏng được hoạt động của thuật toán tìm kiếm tuần tự trên một bộ dữ liệu vào có kích thước nhỏ."
+ ],
+ "knowledge": [
+  "Bài toán tìm kiếm: đầu vào (danh sách, giá trị cần tìm), đầu ra (vị trí hoặc thông tin của phần tử tìm được, hoặc thông báo không tìm thấy).",
+  "Thuật toán tìm kiếm tuần tự: xét lần lượt từ đầu đến cuối danh sách, chừng nào chưa tìm thấy và chưa hết danh sách thì còn tìm tiếp (cấu trúc lặp).",
+  "Hai điều kiện dừng vòng lặp: phần tử đang xét bằng giá trị cần tìm; đã hết danh sách.",
+  "Biểu diễn thuật toán bằng sơ đồ khối (Hình 14.1) và bằng ngôn ngữ tự nhiên (5 bước); mô phỏng bằng bảng các lần lặp."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLc",
+   "text": "Mô phỏng thuật toán tìm kiếm tuần tự bằng bảng các lần lặp để tìm địa chỉ khách hàng Thanh Trúc (Bảng 14.1) và tìm tên nước Iceland trong danh sách 9 nước",
+   "acts": [
+    2,
+    3
+   ]
+  },
+  {
+   "code": "NLd",
+   "text": "Áp dụng tìm kiếm tuần tự vào danh sách sách của bản thân, ghi rõ số lần lặp khi tìm thấy và khi không tìm thấy",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "5.3",
+   "desc": 1,
+   "text": "HS tham gia chuỗi suy luận theo sơ đồ khối Hình 14.1, trả lời từng câu hỏi Đúng/Sai ở mỗi lần lặp để giải quyết bài toán tìm địa chỉ khách hàng",
+   "acts": [
+    2,
+    3
+   ]
+  },
+  {
+   "code": "1.1",
+   "desc": 3,
+   "text": "HS giải thích được chiến lược tìm kiếm tuần tự (xét từ đầu đến cuối, dừng khi tìm thấy hoặc hết danh sách) và so sánh số lần xét khi phần tử ở đầu, ở cuối hoặc không có trong danh sách",
+   "acts": [
+    1,
+    3
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Đóng vai “người tìm” và “người kiểm tra” với bộ phiếu úp, đọc to từng lần so sánh để bạn ghi vào bảng",
+   "acts": [
+    1
+   ]
+  },
+  {
+   "name": "Tự chủ và tự học",
+   "text": "Tự kẻ Bảng 14.3 vào vở và điền đến lần lặp tìm thấy Iceland trước khi đối chiếu với bạn",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Giải quyết vấn đề và sáng tạo",
+   "text": "Phát hiện trường hợp tìm một tên không có trong danh sách và xác định thuật toán dừng ở lần lặp nào",
+   "acts": [
+    3,
+    4
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Trung thực",
+   "text": "Ghi đúng số lần lật phiếu đã thực hiện trong trò chơi, không lật trước để “ăn gian”",
+   "acts": [
+    1
+   ]
+  },
+  {
+   "name": "Chăm chỉ",
+   "text": "Điền đủ từng dòng của bảng mô phỏng, không bỏ qua cột kiểm tra hết danh sách",
+   "acts": [
+    2,
+    3
+   ]
+  },
+  {
+   "name": "Trách nhiệm",
+   "text": "Lập danh sách sách của gia đình cẩn thận, giúp bố mẹ tìm sách nhanh hơn",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy chiếu; 6 phiếu số úp (ghi 12, 5, 9, 20, 7, 15) cho trò chơi khởi động.",
+   "Hình SGK đã trích: Hình 14.1, Bảng 14.1, Bảng 14.2, Bảng 14.3 (SGK Tin học 7, trang 72–73).",
+   "Phiếu học tập Bảng 14.2 để HS điền."
+  ],
+  "hs": [
+   "SGK Tin học 7, trang 71–73.",
+   "Vở kẻ sẵn Bảng 14.2 và Bảng 14.3."
+  ]
+ },
+ "methods": [
+  "Trò chơi mô phỏng thuật toán bằng phiếu úp.",
+  "Dạy học giải quyết vấn đề qua tình huống tìm địa chỉ khách hàng.",
+  "Mô phỏng thuật toán bằng bảng các lần lặp; làm việc cặp đôi."
+ ],
+ "activities": [
+  {
+   "minutes": 6,
+   "muc_tieu": "Trải nghiệm cách tìm lần lượt từng phần tử và nhận ra cần một cách tìm có quy tắc (tình huống mở đầu, SGK tr.71).",
+   "noi_dung": "Trò chơi “Lật phiếu”: tìm số 7 trong 6 phiếu úp đặt thành hàng; đọc tình huống tìm địa chỉ khách hàng của gia đình bạn An.",
+   "san_pham": "Số lần lật phiếu của mỗi lượt chơi; câu trả lời “em sẽ tìm địa chỉ trong sổ như thế nào?”.",
+   "danh_gia": "GV nhận xét cách tìm của HS có theo thứ tự hay tìm ngẫu nhiên, có biết khi nào dừng không.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV đặt 6 phiếu úp trên bàn đầu, yêu cầu 1 HS tìm phiếu số 7, mỗi lần chỉ lật một phiếu; 1 HS khác đếm số lần lật.",
+      "- Lượt 2: tìm phiếu số 8 (không có trong hàng).",
+      "- GV đọc tình huống mở đầu (SGK tr.71), hỏi: Nếu là An, em tìm địa chỉ khách hàng trong cuốn sổ thế nào?"
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS chơi, cả lớp quan sát và ghi số lần lật."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- HS so sánh hai lượt: khi nào dừng? Lượt 2 phải lật mấy phiếu mới biết không có?"
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV giới thiệu: cách tìm lần lượt từ đầu đến cuối như vậy là tìm kiếm tuần tự – nội dung bài học."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Tìm số 7 theo thứ tự từ trái sang: lật 5 phiếu (12, 5, 9, 20, 7) thì dừng vì tìm thấy.",
+    "- Tìm số 8: phải lật cả 6 phiếu, hết hàng mới kết luận không có.",
+    "- An đọc lần lượt họ tên từ đầu sổ, gặp đúng tên thì ghi địa chỉ, hết sổ mà không thấy thì báo không tìm thấy."
+   ]
+  },
+  {
+   "minutes": 18,
+   "muc_tieu": "Hình thành bài toán tìm kiếm, thuật toán tìm kiếm tuần tự, hai điều kiện dừng và cách biểu diễn bằng sơ đồ khối, ngôn ngữ tự nhiên.",
+   "noi_dung": "Đọc phần kiến thức (SGK tr.71–73), phân tích sơ đồ khối Hình 14.1; Hoạt động 1: điền Bảng 14.2 tìm địa chỉ khách hàng Thanh Trúc; trả lời 2 câu hỏi củng cố (SGK tr.73).",
+   "san_pham": "Đầu vào, đầu ra của bài toán; Bảng 14.2 đã điền; đáp án 2 câu hỏi củng cố.",
+   "danh_gia": "Kiểm tra Bảng 14.2 theo đáp án; câu hỏi: “Ở lần lặp 4, có cần kiểm tra điều kiện hết danh sách không? Vì sao?”.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV yêu cầu HS đọc phần kiến thức (SGK tr.71), xác định đầu vào, đầu ra của bài toán tìm địa chỉ và hai điều kiện dừng.",
+      "- GV chiếu sơ đồ khối và giải thích từng khối, vòng lặp quay lại:",
+      {
+       "fig": "14.1"
+      },
+      "- GV giao Hoạt động 1 (SGK tr.72): theo danh sách khách hàng, điền Bảng 14.2 để tìm địa chỉ của Thanh Trúc.",
+      {
+       "fig": "B14.1"
+      },
+      {
+       "fig": "B14.2"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS làm theo cặp: một bạn đọc theo sơ đồ khối, một bạn điền bảng.",
+      "- *Mức cơ bản:* điền Bảng 14.2 đến khi tìm thấy.",
+      "- *Mức nâng cao:* đối chiếu với mô tả bằng ngôn ngữ tự nhiên (SGK tr.73), chỉ ra mỗi bước tương ứng với khối nào trong Hình 14.1."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 1 cặp điền bảng trên bảng lớp; lớp đối chiếu; GV hỏi câu kiểm tra. HS trả lời 2 câu hỏi củng cố (SGK tr.73)."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt kiến thức (cột bên phải)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "**Thuật toán tìm kiếm tuần tự** (SGK tr.71–73)",
+    "- Đầu vào: danh sách khách hàng, họ tên khách hàng cần tìm. Đầu ra: địa chỉ của khách hàng đó (hoặc thông báo không tìm thấy).",
+    "- Hai điều kiện dừng: họ tên đang xét đúng là họ tên cần tìm; đã hết danh sách.",
+    "- Bảng 14.2: Lần 1 Nguyễn An – Sai – Sai; Lần 2 Trần Bình – Sai – Sai; Lần 3 Hoàng Mai – Sai – Sai; Lần 4 Thanh Trúc – Đúng – (không cần kiểm tra, dừng). Đầu ra: Xóm 2, Lục Xuân, Hoà Hưng.",
+    "- Ngôn ngữ tự nhiên: B1 xét vị trí đầu; B2 nếu bằng giá trị cần tìm → B4, không thì sang vị trí tiếp; B3 hết danh sách → B5, chưa hết → lặp B2; B4 “Tìm thấy”, chỉ ra vị trí, kết thúc; B5 “Không tìm thấy”, kết thúc.",
+    "- Câu hỏi củng cố: 1 – D; 2 – B.",
+    "**Chốt kiến thức** (theo hộp kiến thức SGK tr.73): Tìm kiếm tuần tự xét lần lượt các phần tử từ đầu đến cuối danh sách; còn chưa tìm thấy và chưa hết danh sách thì còn tìm tiếp."
+   ]
+  },
+  {
+   "minutes": 14,
+   "muc_tieu": "Mô phỏng thuật toán tìm kiếm tuần tự trên danh sách tên nước (Luyện tập, SGK tr.73) cho cả trường hợp tìm thấy và không tìm thấy.",
+   "noi_dung": "Kẻ Bảng 14.3 và điền các bước tìm Iceland trong danh sách: Bolivia, Albania, Scotland, Canada, Vietnam, Iceland, Portugal, Greenland, Germany; mở rộng: tìm Japan.",
+   "san_pham": "Bảng 14.3 hoàn chỉnh trong vở; bảng mô phỏng tìm Japan (mức nâng cao).",
+   "danh_gia": "Chấm chéo theo đáp án; GV kiểm tra cột Đầu ra và số lần lặp.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV chiếu mẫu Bảng 14.3 (SGK tr.73), dòng 1 là ví dụ:",
+      {
+       "fig": "B14.3"
+      },
+      "- Yêu cầu điền tiếp đến khi thuật toán dừng."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS làm cá nhân, sau đó đổi vở với bạn.",
+      "- *Mức cơ bản:* tìm Iceland.",
+      "- *Mức nâng cao:* lập thêm bảng tìm Japan; so sánh số lần lặp khi tìm Bolivia, Iceland, Germany và Japan."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 1 HS trình bày bảng tìm Iceland, 1 HS trình bày bảng tìm Japan."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV nhận xét: số lần lặp phụ thuộc vị trí của phần tử; trường hợp không có trong danh sách phải xét hết."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Lần 1 Bolivia: Sai | Sai; Lần 2 Albania: Sai | Sai; Lần 3 Scotland: Sai | Sai; Lần 4 Canada: Sai | Sai; Lần 5 Vietnam: Sai | Sai; Lần 6 Iceland: Đúng | – | Đầu ra: Tìm thấy Iceland ở vị trí 6.",
+    "- Tìm Japan: lần 1 – 8 đều Sai | Sai; lần 9 Germany: Sai | Đúng (hết danh sách) | Đầu ra: Không tìm thấy.",
+    "- Số lần lặp: Bolivia 1; Iceland 6; Germany 9; Japan 9 (không tìm thấy)."
+   ]
+  },
+  {
+   "minutes": 7,
+   "muc_tieu": "Vận dụng tìm kiếm tuần tự để tìm một cuốn sách trong danh sách sách của em (Vận dụng, SGK tr.73).",
+   "noi_dung": "Lập danh sách 8 cuốn sách em có, chọn một cuốn cần tìm và mô phỏng thuật toán bằng bảng các lần lặp.",
+   "san_pham": "Danh sách 8 cuốn sách và bảng mô phỏng tìm một cuốn.",
+   "danh_gia": "GV xem nhanh bảng của 3–4 HS tại lớp, bài hoàn chỉnh nộp tiết sau.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV đưa ví dụ danh sách: Toán 7, Ngữ văn 7, Tin học 7, Dế Mèn phiêu lưu kí, Kính vạn hoa, Tiếng Anh 7, Hoàng tử bé, Từ điển Anh – Việt; yêu cầu tìm Hoàng tử bé."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS làm ví dụ của GV rồi lập danh sách sách của mình."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 HS đọc kết quả ví dụ."
+     ]
+    },
+    {
+     "name": "Bước 4. Giao nhiệm vụ về nhà",
+     "lines": [
+      "- Hoàn thành bảng mô phỏng với danh sách sách của em; ôn tập Bài 12, 13, 14 chuẩn bị Ôn tập Đánh giá định kỳ 4."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Ví dụ: tìm Hoàng tử bé – lần 1 đến lần 6 đều Sai | Sai; lần 7 Hoàng tử bé: Đúng → Tìm thấy ở vị trí 7, dừng (không xét Từ điển Anh – Việt).",
+    "- Nếu sách cần tìm không có trong danh sách: xét đủ 8 lần, lần 8 kiểm tra hết danh sách: Đúng → Không tìm thấy."
+   ]
+  }
+ ]
+}

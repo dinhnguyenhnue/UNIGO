@@ -1,0 +1,9 @@
+{
+ "book": "Tin học 8",
+ "out_dir": "KHBD_Tin_học/Lớp_8/_hinh_SGK/Bai_16",
+ "figures": {
+  "16.1": {"src": "SGK/Lớp_8/all_extracted_images/p93_img1_1141x1613.jpeg", "box": [103, 848, 1047, 1362], "printed_page": 92, "caption": "Hình 16.1. Ví dụ về ứng dụng tin học trong một số nghề nghiệp"},
+  "16.2": {"src": "SGK/Lớp_8/all_extracted_images/p94_img1_1141x1613.jpeg", "box": [650, 1136, 997, 1417], "printed_page": 93, "caption": "Hình 16.2. Chủ đề Ngày Quốc tế trẻ em gái với công nghệ thông tin năm 2021", "width_cm": 6},
+  "CH16": {"src": "SGK/Lớp_8/all_extracted_images/p94_img1_1141x1613.jpeg", "box": [188, 205, 1030, 545], "printed_page": 93, "caption": "Bảng ghép nghề (cột A) với ứng dụng tin học (cột B)"}
+ }
+}

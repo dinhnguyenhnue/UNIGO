@@ -1,0 +1,304 @@
+{
+ "grade": 8,
+ "classes": [
+  "8A1"
+ ],
+ "subject": "Tin học",
+ "kind": "bai_hoc",
+ "topic": "Chủ đề 5: Giải quyết vấn đề với sự trợ giúp của máy tính",
+ "lesson_no": "13",
+ "lesson_title": "Biểu diễn dữ liệu",
+ "tiet_in_lesson": 1,
+ "tiet_total": 2,
+ "ppct": 30,
+ "week": 30,
+ "prep_date": "20/02/2027",
+ "teach_date": "26/02/2027",
+ "teach_dates": {
+  "8A1": "26/02/2027"
+ },
+ "duration": 45,
+ "sgk_pages": "76–77",
+ "output": "KHBD_Tin_học/Lớp_8/Tuần_30/KHBD_Tin_hoc_Lớp_8_Tiet30_Bai_13_Bieu_dien_du_lieu_Tiet_1.docx",
+ "figures_from": "KHBD_Tin_học/Lớp_8/_hinh_SGK/Bai_13/figures.json",
+ "yccd": [
+  "Nêu được khái niệm hằng, biến, kiểu dữ liệu, biểu thức và sử dụng được các khái niệm này ở các chương trình đơn giản trong môi trường lập trình trực quan (theo mục tiêu Bài 13, SGK tr.76; bài không có trong dữ liệu YCCĐ của KHDH)."
+ ],
+ "knowledge": [
+  "Kiểu dữ liệu: tập hợp các giá trị và các phép toán trên những giá trị đó.",
+  "Ba kiểu dữ liệu phổ biến trong Scratch: kiểu số (số nguyên, số thập phân), kiểu xâu kí tự, kiểu lôgic (true, false) – Bảng 13.1.",
+  "Phép toán trên kiểu số: cộng, trừ, nhân, chia, chia lấy dư, làm tròn số.",
+  "Phép toán trên xâu kí tự: kết hợp (join) nối các xâu thành xâu mới.",
+  "Phép so sánh (=, <, >) và phép toán lôgic và, hoặc, không phải cho kết quả kiểu lôgic – Bảng 13.2."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLc",
+   "text": "Giải thích vì sao cùng hai giá trị 3 và 5 nhưng ô C1, C2, C3 trong Hình 13.2 cho ba kết quả 8, 35, TRUE thuộc ba kiểu dữ liệu khác nhau",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "code": "NLa",
+   "text": "Kéo thả và nháy chuột vào các khối phép toán trong nhóm Các phép toán của Scratch để kiểm tra kết quả các ví dụ ở Bảng 13.2",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "code": "NLd",
+   "text": "Viết biểu thức Scratch kiểm tra điểm từ 5 trở lên khi Scratch không có phép so sánh “lớn hơn hoặc bằng”",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "1.2",
+   "desc": 1,
+   "text": "HS diễn giải kết quả 8, 35, TRUE ở bảng tính và kết quả trả về của các khối phép toán Scratch để xác định kiểu dữ liệu tương ứng",
+   "acts": [
+    2,
+    3
+   ]
+  },
+  {
+   "code": "3.4",
+   "desc": 0,
+   "text": "HS ghép các khối chia lấy dư, so sánh, và, hoặc, không phải thành biểu thức điều kiện cho một yêu cầu cụ thể trên Scratch",
+   "acts": [
+    3,
+    4
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Tự chủ và tự học",
+   "text": "Tự kiểm tra kết quả dự đoán của mình bằng cách nháy chuột vào khối phép toán trên Scratch thay vì hỏi bạn",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Thảo luận theo cặp để ghép đúng ba phép toán trong câu hỏi SGK tr.77 với kiểu dữ liệu kết quả và giải thích cho nhau",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Chăm chỉ",
+   "text": "Thử đủ các ví dụ ở Bảng 13.2 trên máy, ghi kết quả vào vở trước khi so với đáp án",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Trung thực",
+   "text": "Ghi đúng kết quả quan sát được trên máy kể cả khi khác với dự đoán ban đầu",
+   "acts": [
+    2,
+    3
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính có Excel và Scratch 3.0 tiếng Việt, máy chiếu.",
+   "Hình SGK đã trích: Hình 13.1–13.2, 13.3 (trang 76), Bảng 13.1, Bảng 13.2, bảng câu hỏi ghép phép toán (trang 77) – SGK Tin học 8.",
+   "Phiếu học tập “Dự đoán – Kiểm tra” gồm 6 khối phép toán của Bảng 13.2."
+  ],
+  "hs": [
+   "SGK Tin học 8, trang 76–77.",
+   "Máy tính phòng thực hành có Excel, Scratch 3.0."
+  ]
+ },
+ "methods": [
+  "Dạy học khám phá: dự đoán rồi kiểm tra kết quả trên phần mềm.",
+  "Học tập cặp đôi; kĩ thuật “dự đoán – quan sát – giải thích”."
+ ],
+ "activities": [
+  {
+   "minutes": 5,
+   "muc_tieu": "Gợi nhớ các kiểu dữ liệu đã gặp trong phần mềm bảng tính để dẫn vào kiểu dữ liệu trong lập trình.",
+   "noi_dung": "Câu hỏi mở đầu SGK tr.76: các kiểu dữ liệu đã học trong phần mềm bảng tính ở lớp 7.",
+   "san_pham": "Danh sách kiểu dữ liệu HS nêu kèm ví dụ.",
+   "danh_gia": "Hỏi – đáp.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV hỏi: Ở lớp 7, trong phần mềm bảng tính em đã nhập những loại dữ liệu nào? Cho ví dụ một ô chứa mỗi loại."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS nhớ lại, ghi ra nháp."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 3 HS nêu, GV ghi bảng."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV dẫn dắt: ngôn ngữ lập trình cũng phân loại dữ liệu để lưu trữ và tính toán đúng."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Kiểu số (điểm, số tiền: 8.5, 120000), kiểu văn bản (họ tên, tên lớp), kiểu ngày tháng (15/3/2021)."
+   ]
+  },
+  {
+   "minutes": 20,
+   "muc_tieu": "Nêu được khái niệm kiểu dữ liệu, ba kiểu dữ liệu trong Scratch và các phép toán cơ bản trên mỗi kiểu.",
+   "noi_dung": "Hoạt động 1 (SGK tr.76): ghép dữ liệu – kiểu dữ liệu ở Hình 13.1; nhập dữ liệu, công thức Hình 13.2 vào bảng tính; đọc mục 1 (tr.76–77), Bảng 13.1, 13.2.",
+   "san_pham": "Lời giải Hoạt động 1; kết quả ô C1, C2, C3 trên máy; ví dụ tự lấy cho mỗi kiểu dữ liệu.",
+   "danh_gia": "Kiểm tra kết quả trên máy của 4–5 HS; câu hỏi kiểm tra: “Kết quả của phép so sánh thuộc kiểu dữ liệu nào?”.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV chiếu Hình 13.1, 13.2, giao 2 câu hỏi của Hoạt động 1: (1) ghép mỗi dữ liệu với kiểu dữ liệu đúng; (2) nhập vào bảng tính, cho biết kết quả hiển thị ở C1, C2, C3.",
+      {
+       "fig": "13.1-13.2",
+       "width_cm": 12
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS làm câu (1) theo cặp, câu (2) trên Excel.",
+      "- *Mức cơ bản:* nêu đúng kết quả và kiểu dữ liệu của từng ô.",
+      "- *Mức nâng cao:* giải thích vì sao =A1&B1 cho 35 chứ không phải 8."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 cặp báo cáo; GV chiếu Hình 13.3 để đối chiếu.",
+      {
+       "fig": "13.3",
+       "width_cm": 5
+      },
+      "- GV chiếu Bảng 13.1, Bảng 13.2; HS lấy thêm 1 ví dụ cho mỗi kiểu dữ liệu.",
+      {
+       "fig": "B13.1"
+      },
+      {
+       "fig": "B13.2"
+      }
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt kiến thức (cột bên phải)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Hoạt động 1 (1): “Tin học” – kiểu văn bản; 3.141592 – kiểu số (Hình 13.1 ghép sai).",
+    "- Hoạt động 1 (2): C1 = 8 (cộng hai số, kiểu số); C2 = 35 (ghép kí tự 3 và 5, kiểu xâu kí tự); C3 = TRUE (3 nhỏ hơn 5 đúng, kiểu lôgic).",
+    "- Bảng 13.1: Số – số nguyên, số thập phân (15; 3.141592); Xâu kí tự – kí tự hoặc xâu kí tự (@; Computer); Lôgic – true, false.",
+    "- Bảng 13.2: kiểu số có cộng, trừ, nhân, chia, chia lấy dư, làm tròn; xâu kí tự có kết hợp; kiểu lôgic có so sánh (=, <, >) và và, hoặc, không phải.",
+    "**Chốt kiến thức** (hộp kiến thức SGK tr.77): Mỗi kiểu dữ liệu là một tập hợp giá trị mà biến thuộc kiểu đó có thể nhận và được trang bị một số phép toán. Ba kiểu dữ liệu phổ biến trong lập trình trực quan là kiểu số, kiểu xâu kí tự và kiểu lôgic."
+   ]
+  },
+  {
+   "minutes": 13,
+   "muc_tieu": "Kiểm chứng trên Scratch kết quả các phép toán của ba kiểu dữ liệu và xác định kiểu của kết quả.",
+   "noi_dung": "Phiếu “Dự đoán – Kiểm tra” với các khối của Bảng 13.2; câu hỏi ghép phép toán với kiểu dữ liệu kết quả (SGK tr.77).",
+   "san_pham": "Phiếu đã điền cột dự đoán và cột kết quả trên máy; đáp án câu hỏi tr.77.",
+   "danh_gia": "GV chấm nhanh phiếu theo đáp án; quan sát thao tác nháy chuột vào khối để xem giá trị.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV hướng dẫn: kéo khối từ nhóm Các phép toán vào vùng lập trình, điền số, nháy chuột vào khối để Scratch hiện kết quả.",
+      "- Phiếu gồm: 13 chia lấy dư 4; kết hợp “táo” “chuối”; 70 > 50; (70 > 50) và (80 < 50); (50 = 50) hoặc (30 > 50); không phải (50 = 50).",
+      "- *Mức cơ bản:* hoàn thành phiếu và câu hỏi ghép tr.77.",
+      "- *Mức nâng cao:* tự lắp biểu thức kiểm tra “n là số chẵn và lớn hơn 10”, thử với n = 12 và n = 7."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS ghi dự đoán trước, sau đó kiểm tra trên Scratch."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- GV chiếu bảng câu hỏi tr.77, các cặp ghép phép toán với kiểu dữ liệu kết quả.",
+      {
+       "fig": "CH13",
+       "width_cm": 7
+      }
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV nhận xét, lưu ý: kết hợp “táo” và “chuối” cho “táochuối” (không tự có dấu cách)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- 13 chia lấy dư 4 → 1 (số); kết hợp “táo” “chuối” → “táochuối” (xâu kí tự); 70 > 50 → true; (70 > 50) và (80 < 50) → false; (50 = 50) hoặc (30 > 50) → true; không phải (50 = 50) → false (lôgic).",
+    "- Câu hỏi tr.77: kết hợp “Diện tích hình tròn là:” với s → Xâu kí tự; (n chia lấy dư 2) = 0 → Lôgic; làm tròn (3.141592 × r × r) → Số.",
+    "- Mức nâng cao: ((n chia lấy dư 2) = 0) và (n > 10): n = 12 → true; n = 7 → false."
+   ]
+  },
+  {
+   "minutes": 7,
+   "muc_tieu": "Vận dụng phép toán lôgic để biểu diễn một điều kiện thường gặp mà Scratch không có sẵn phép so sánh.",
+   "noi_dung": "Bài toán: Scratch chỉ có =, <, >. Viết biểu thức kiểm tra “điểm từ 5 trở lên” để thông báo “Đạt”.",
+   "san_pham": "Biểu thức do HS lắp và kết quả thử với điểm = 4, 5, 8.",
+   "danh_gia": "GV kiểm tra kết quả thử của 3 HS.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV nêu bài toán, gợi ý: “từ 5 trở lên” nghĩa là “lớn hơn 5 hoặc bằng 5”."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS lắp biểu thức trên Scratch, thử với ba giá trị."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 HS trình bày hai cách lắp khác nhau."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, giao nhiệm vụ về nhà",
+     "lines": [
+      "- Mở lại tệp VeHinh.sb3 (Bài 12), đọc trước mục 2 “Hằng, biến, biểu thức” và phần thực hành (SGK tr.78–79).",
+      "- Tìm 2 ví dụ dữ liệu kiểu lôgic trong đời sống (ví dụ: đã nộp bài hay chưa)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Cách 1: (điểm > 5) hoặc (điểm = 5).",
+    "- Cách 2: không phải (điểm < 5).",
+    "- Thử: điểm 4 → false; điểm 5 → true; điểm 8 → true."
+   ]
+  }
+ ]
+}

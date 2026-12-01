@@ -1,0 +1,101 @@
+{
+ "book": "Tin học 3",
+ "out_dir": "KHBD_Tin_học/Lớp_3/_hinh_SGK/Bai_12",
+ "figures": {
+  "69": {
+   "src": "SGK/Lớp_3/_trang_render/p56_1140x1600.jpeg",
+   "box": [
+    170,
+    1120,
+    1037,
+    1495
+   ],
+   "printed_page": 55,
+   "caption": "Hình 69. Màn hình phần mềm Kids Games Learning Science"
+  },
+  "70": {
+   "src": "SGK/Lớp_3/_trang_render/p57_1140x1600.jpeg",
+   "box": [
+    103,
+    260,
+    555,
+    537
+   ],
+   "printed_page": 56,
+   "caption": "Hình 70. Chọn nhân vật",
+   "width_cm": 6
+  },
+  "71": {
+   "src": "SGK/Lớp_3/_trang_render/p57_1140x1600.jpeg",
+   "box": [
+    568,
+    260,
+    1022,
+    537
+   ],
+   "printed_page": 56,
+   "caption": "Hình 71. Lắp ráp tên lửa",
+   "width_cm": 6
+  },
+  "72": {
+   "src": "SGK/Lớp_3/_trang_render/p57_1140x1600.jpeg",
+   "box": [
+    180,
+    666,
+    972,
+    1270
+   ],
+   "printed_page": 56,
+   "caption": "Hình 72. Chọn hành tinh trong Hệ Mặt Trời",
+   "width_cm": 8
+  },
+  "73": {
+   "src": "SGK/Lớp_3/_trang_render/p58_1140x1600.jpeg",
+   "box": [
+    116,
+    53,
+    572,
+    435
+   ],
+   "printed_page": 57,
+   "caption": "Hình 73. Điều khiển tên lửa",
+   "width_cm": 6
+  },
+  "74": {
+   "src": "SGK/Lớp_3/_trang_render/p58_1140x1600.jpeg",
+   "box": [
+    583,
+    153,
+    1037,
+    435
+   ],
+   "printed_page": 57,
+   "caption": "Hình 74. Quan sát hành tinh đã chọn",
+   "width_cm": 6
+  },
+  "75": {
+   "src": "SGK/Lớp_3/_trang_render/p58_H75_bo_chu_thich.jpeg",
+   "box": [
+    208,
+    913,
+    1037,
+    1432
+   ],
+   "printed_page": 57,
+   "caption": "Hình 75. Đưa hình vào vị trí đúng",
+   "width_cm": 8
+  },
+  "76": {
+   "src": "SGK/Lớp_3/_trang_render/p59_1140x1600.jpeg",
+   "box": [
+    103,
+    1288,
+    1022,
+    1460
+   ],
+   "printed_page": 58,
+   "caption": "Hình 76. Các nội dung khám phá",
+   "width_cm": 8.5
+  }
+ }
+}

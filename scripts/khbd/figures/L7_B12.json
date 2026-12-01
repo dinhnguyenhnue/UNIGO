@@ -1,0 +1,15 @@
+{
+ "book": "Tin học 7",
+ "out_dir": "KHBD_Tin_học/Lớp_7/_hinh_SGK/Bai_12",
+ "figures": {
+  "12.1": {"src": "SGK/Lớp_7/all_extracted_images/p64_img1_1140x1600.jpeg", "box": [460, 1030, 680, 1189], "printed_page": 63, "caption": "Hình 12.1. Lệnh Copy và Paste trong thẻ Home", "width_cm": 5},
+  "12.2": {"src": "SGK/Lớp_7/all_extracted_images/p64_img1_1140x1600.jpeg", "box": [230, 1243, 910, 1451], "printed_page": 63, "caption": "Hình 12.2. Chọn phần dữ liệu cần sao chép trong tệp văn bản"},
+  "12.3": {"src": "SGK/Lớp_7/all_extracted_images/p65_img1_1140x1600.jpeg", "box": [210, 110, 930, 521], "printed_page": 64, "caption": "Hình 12.3. Dữ liệu được sao chép vào trang chiếu"},
+  "12.4": {"src": "SGK/Lớp_7/all_extracted_images/p65_img1_1140x1600.jpeg", "box": [102, 641, 1036, 880], "printed_page": 64, "caption": "Hình 12.4. Các lệnh định dạng văn bản trên thẻ Home"},
+  "12.5": {"src": "SGK/Lớp_7/all_extracted_images/p65_img1_1140x1600.jpeg", "box": [212, 1041, 928, 1451], "printed_page": 64, "caption": "Hình 12.5. Trang chiếu sau khi định dạng, biên tập"},
+  "12.6": {"src": "SGK/Lớp_7/all_extracted_images/p66_img1_1140x1600.jpeg", "box": [102, 368, 1038, 933], "printed_page": 65, "caption": "Hình 12.6. Cách áp dụng mẫu định dạng"},
+  "12.7-12.8": {"src": "SGK/Lớp_7/all_extracted_images/p67_img1_1140x1600.jpeg", "box": [104, 346, 1036, 601], "printed_page": 66, "caption": "Hình 12.7. Hình ảnh che nội dung văn bản; Hình 12.8. Kết quả sau khi thay đổi lớp của hình ảnh"},
+  "12.9": {"src": "SGK/Lớp_7/all_extracted_images/p67_img1_1140x1600.jpeg", "box": [104, 866, 1036, 1443], "printed_page": 66, "caption": "Hình 12.9. Cách thay đổi kích thước hình ảnh"},
+  "12.10": {"src": "SGK/Lớp_7/all_extracted_images/p68_img1_1140x1600.jpeg", "box": [141, 378, 999, 860], "printed_page": 67, "caption": "Hình 12.10. Trang chiếu kết quả"}
+ }
+}

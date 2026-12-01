@@ -1,0 +1,310 @@
+{
+ "grade": 7,
+ "kind": "bai_hoc",
+ "classes": [
+  "7A1"
+ ],
+ "teach_dates": {
+  "7A1": "12/01/2027"
+ },
+ "subject": "Tin học",
+ "topic": "Chủ đề 4: Ứng dụng tin học",
+ "lesson_no": "10",
+ "lesson_title": "Hoàn thiện bảng tính",
+ "tiet_in_lesson": 2,
+ "tiet_total": 2,
+ "ppct": 24,
+ "week": 24,
+ "prep_date": "09/01/2027",
+ "duration": 45,
+ "sgk_pages": "53–54",
+ "output": "KHBD_Tin_học/Lớp_7/Tuần_24/KHBD_Tin_hoc_Lớp_7_Tiet24_Bai_10_Hoan_thien_bang_tinh_Tiet_2.docx",
+ "figures_from": "KHBD_Tin_học/Lớp_7/_hinh_SGK/Bai_10/figures.json",
+ "yccd": [
+  "Thao tác hoàn thiện và in bảng tính; thực hành hoàn thiện dự án.",
+  "Sử dụng bảng tính điện tử giải quyết công việc cụ thể."
+ ],
+ "knowledge": [
+  "Quy trình hoàn thiện trang tính dự án Trường học xanh: tạo trang tính 6. Hoàn thiện, sao chép dữ liệu từ trang tính 5. Tổng kết, sửa tiêu đề.",
+  "Định dạng cột Trung bình (2 chữ số thập phân) và cột Chi phí (0 chữ số thập phân, phân tách hàng nghìn, hàng triệu).",
+  "Gộp ô theo nhóm loại cây, căn giữa theo cả chiều dọc và chiều ngang, tô màu nền theo nhóm.",
+  "Kẻ đường viền, khung cho vùng A3:N25 và in bảng dữ liệu rút gọn bằng cách ẩn các cột lớp."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLa",
+   "text": "Gộp các ô cột Loại cây theo ba nhóm cây hoa, cây ăn quả, cây bóng mát, căn giữa hai chiều và tô màu nền cho từng nhóm trên trang tính 6. Hoàn thiện",
+   "acts": [
+    2,
+    3
+   ]
+  },
+  {
+   "code": "NLd",
+   "text": "Tạo trang tính Điểm thi khảo sát, dùng hàm AVERAGE, MAX để tính toán và trình bày trang tính cho cô giáo",
+   "acts": [
+    4
+   ]
+  },
+  {
+   "code": "NLc",
+   "text": "Lập được thứ tự các thao tác cần làm để biến bảng 5. Tổng kết thành bảng như Hình 10.6 và chỉ ra lệnh dùng cho từng thao tác",
+   "acts": [
+    1,
+    2
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "3.1",
+   "desc": 1,
+   "text": "HS tạo trang tính 6. Hoàn thiện như một sản phẩm số của nhóm, đủ định dạng và khung kẻ, sẵn sàng in hoặc đưa vào bài trình chiếu báo cáo",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "code": "5.2",
+   "desc": 1,
+   "text": "HS chọn được bảng tính và các hàm phù hợp cho nhu cầu tính điểm trung bình khảo sát của lớp thay vì tính tay",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Tự chủ và tự học",
+   "text": "Tự đối chiếu các ô M5, M13, N25 trên trang tính của mình với Hình 10.6 để phát hiện chỗ định dạng còn sai",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Trong nhóm 4 người, thống nhất danh sách thao tác hoàn thiện và phân công mỗi bạn trình bày một bước trước lớp",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "name": "Giải quyết vấn đề và sáng tạo",
+   "text": "Tìm cách in chỉ các cột tổng hợp của bảng dự án mà không xoá dữ liệu các lớp 7A đến 7H",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Trách nhiệm",
+   "text": "Hoàn thiện trang tính dự án đúng thời gian để nhóm có số liệu chính xác cho bài trình chiếu báo cáo ở Bài 11",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Chăm chỉ",
+   "text": "Làm thêm phần tô màu nền, căn chỉnh độ rộng cột cho đến khi trang tính cân đối như mẫu",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Trung thực",
+   "text": "Nhập đúng điểm khảo sát được giao, không làm tròn điểm trước khi tính trung bình",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính có Microsoft Excel, máy chiếu; tệp THXanh.xlsx có trang tính 5. Tổng kết đã hoàn thành ở Bài 9 (như Hình 9.13) và tệp mẫu đã hoàn thiện như Hình 10.6.",
+   "Hình SGK đã trích: Hình 10.6 (SGK Tin học 7, trang 54).",
+   "Bảng kiểm 6 mục cho sản phẩm trang tính 6. Hoàn thiện; tệp DiemKhaoSat.xlsx có sẵn điểm của 5 HS."
+  ],
+  "hs": [
+   "SGK Tin học 7, trang 53–54.",
+   "Tệp THXanh.xlsx của nhóm trong thư mục lớp 7A1; bảng phân công trực nhật đã làm ở nhà."
+  ]
+ },
+ "methods": [
+  "Dạy học dự án: hoàn thiện sản phẩm bảng tính của dự án Trường học xanh.",
+  "Phân tích sản phẩm mẫu (Hình 10.6) để tự lập quy trình làm việc.",
+  "Làm việc nhóm 4 người, kĩ thuật phòng tranh khi so sánh sản phẩm các nhóm."
+ ],
+ "activities": [
+  {
+   "minutes": 5,
+   "muc_tieu": "Nhận ra trang tính 5. Tổng kết chưa đủ điều kiện để in hay trình bày trước lớp và xác định nhiệm vụ của tiết thực hành (SGK tr.53).",
+   "noi_dung": "Quan sát trang tính 5. Tổng kết đã làm ở Bài 9, liệt kê những điểm chưa hợp lí khi đem in hoặc trình chiếu.",
+   "san_pham": "Danh sách ít nhất 3 điểm cần sửa của mỗi cặp HS.",
+   "danh_gia": "GV ghi các ý HS nêu lên bảng, đánh dấu những ý trùng với nhiệm vụ trong SGK tr.53.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV mở trang tính 5. Tổng kết của một nhóm, chọn File/Print để cả lớp xem bản xem trước, hỏi: Nếu đem bản này in ra hoặc đưa lên bài báo cáo thì người xem gặp khó khăn gì?"
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS quan sát, trao đổi cặp đôi, ghi ra nháp các điểm cần sửa."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 3 cặp nêu ý kiến, các cặp khác bổ sung."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV đọc nhiệm vụ mục 3 (SGK tr.53): tạo trang tính mới, định dạng dữ liệu và trình bày trang tính, kẻ đường viền, kẻ khung."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Bản in không có đường kẻ; tên loại cây lặp lại ở nhiều dòng, khó phân nhóm.",
+    "- Cột Trung bình nhiều chữ số thập phân khác nhau; cột Chi phí khó đọc vì không có dấu phân tách.",
+    "- Tiêu đề bảng chưa nói rõ đây là bảng phân bổ và chi phí của dự án."
+   ]
+  },
+  {
+   "minutes": 12,
+   "muc_tieu": "Hình thành quy trình hoàn thiện trang tính dự án từ việc phân tích sản phẩm mẫu Hình 10.6 và các lệnh gộp ô, căn giữa hai chiều, tô màu nền.",
+   "noi_dung": "Đọc hướng dẫn mục 3a–3c (SGK tr.53–54), đối chiếu Hình 10.6 với trang tính 5. Tổng kết, lập bảng “Thao tác – Lệnh sử dụng”.",
+   "san_pham": "Bảng nhóm ghi 7 thao tác hoàn thiện theo đúng thứ tự và lệnh tương ứng.",
+   "danh_gia": "So sánh bảng nhóm với đáp án; GV hỏi kiểm tra: “Gộp ô B4:B8 thì dữ liệu nào được giữ lại?”.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV chiếu sản phẩm mẫu cần đạt:",
+      {
+       "fig": "10.6"
+      },
+      "- Nhóm 4 HS lập bảng 2 cột: cột 1 ghi thao tác cần làm theo thứ tự (dựa vào mục a, b, c, SGK tr.53–54), cột 2 ghi lệnh/nút lệnh đã học ở Bài 9 hoặc tiết trước."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- Nhóm đọc SGK, đối chiếu từng chi tiết của Hình 10.6 (tên trang tính, dòng 1–2, cột B, cột M, cột N, khung kẻ).",
+      "- *Mức cơ bản:* ghi đủ thao tác theo hướng dẫn SGK.",
+      "- *Mức nâng cao:* chỉ ra thêm lệnh căn giữa theo chiều dọc (Middle Align) và lệnh tô màu nền (Fill Color) trên thẻ Home."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- Treo bảng nhóm (phòng tranh), mỗi nhóm cử 1 bạn đi xem và ghi nhận chỗ khác với nhóm mình; GV thao tác mẫu gộp ô B4:B8, căn giữa hai chiều và tô màu."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt quy trình (cột bên phải); lưu ý chỉ gộp B4:B8 khi B5:B8 không còn dữ liệu cần giữ."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "**3. Thực hành: Trình bày hoàn chỉnh dữ liệu dự án** (SGK tr.53–54)",
+    "1) Tạo trang tính mới, đổi tên thành 6. Hoàn thiện (dấu +, nháy đúp vào tên).",
+    "2) Sao chép nội dung trang tính 5. Tổng kết sang (Ctrl+C, Ctrl+V); sửa dòng 1: DỰ ÁN TRƯỜNG HỌC XANH, dòng 2: Bảng 6. Dự kiến phân bổ và chi phí dự án Trường học xanh.",
+    "3) Cột Trung bình: Format Cells → Number, Decimal places = 2. Cột Chi phí: Decimal places = 0, tích Use 1000 Separator (,).",
+    "4) Gộp ô B4:B8 (Cây hoa), B11:B16 (Cây ăn quả), B19:B23 (Cây bóng mát) bằng Merge & Center; căn giữa chiều dọc bằng Middle Align.",
+    "5) Tô màu nền cho từng nhóm (Fill Color).",
+    "6) Chọn A3:N25 → Format Cells → Border → Inside, Outline; điều chỉnh độ rộng cột, chiều cao hàng.",
+    "7) Lưu tệp.",
+    "- Gộp B4:B8 chỉ giữ dữ liệu ô B4.",
+    "**Chốt kiến thức:** Hoàn thiện một bảng tính trước khi in hay trình bày gồm: tổ chức trang tính, định dạng dữ liệu đúng ý nghĩa từng cột, gộp và căn chỉnh ô, tô màu phân nhóm, kẻ khung rồi lưu tệp (theo SGK tr.53–54)."
+   ]
+  },
+  {
+   "minutes": 20,
+   "muc_tieu": "Hoàn thiện trang tính 6. Hoàn thiện của dự án theo mẫu Hình 10.6 và in bảng rút gọn (Luyện tập 2, SGK tr.54).",
+   "noi_dung": "Thực hành mục 3a–3c (SGK tr.53–54) trên THXanh.xlsx; Luyện tập 2: ẩn các cột 7A đến 7H rồi xem trước bản in bảng rút gọn.",
+   "san_pham": "Trang tính 6. Hoàn thiện đạt bảng kiểm 6 mục; bản xem trước của bảng rút gọn.",
+   "danh_gia": "Bảng kiểm: (1) tên trang tính; (2) tiêu đề dòng 1–2; (3) M5 = 11.67; (4) N25 = 30,692,200; (5) cột B gộp, căn giữa, tô màu; (6) khung A3:N25.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV giao: thực hiện quy trình đã lập trên tệp của nhóm; xong thì làm Luyện tập 2 (SGK tr.54): in bảng dữ liệu rút gọn bằng cách ẩn các cột ứng với các lớp từ 7A đến 7H."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS làm cá nhân, ngồi theo nhóm để hỗ trợ nhau.",
+      "- *Mức cơ bản:* làm các bước 1) – 3) và 6) của quy trình.",
+      "- *Mức nâng cao:* làm đủ 7 bước và Luyện tập 2; thử chọn Landscape để bảng đầy đủ vừa một trang.",
+      "- GV đi các máy, chú ý HS gộp nhầm cả hàng tổng (hàng 9, 17, 24) vào nhóm cây."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 HS đọc giá trị các ô M5, M13, N17, N25 để cả lớp đối chiếu; 1 HS trình diễn ẩn cột E:K và xem trước bản in rút gọn."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV nhận xét theo bảng kiểm; nhắc hiện lại cột (Unhide) sau khi in để không “mất” dữ liệu các lớp."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- M5 hiển thị 11.67, M13 hiển thị 7.33, M25 hiển thị 89.00; N17 hiển thị 10,359,000; N25 hiển thị 30,692,200.",
+    "- Cột B có 3 ô gộp Cây hoa, Cây ăn quả, Cây bóng mát, chữ nằm giữa ô theo cả hai chiều, mỗi nhóm một màu nền.",
+    "- Luyện tập 2: chọn các cột E đến K (7A, 7B, 7C, 7D, 7E, 7G, 7H) → nháy nút phải chuột → Hide; bản in rút gọn chỉ còn STT, Loại cây, Tên cây, Đơn giá, Tổng số cây, Trung bình, Chi phí; dữ liệu các cột ẩn vẫn còn và các công thức tổng vẫn đúng."
+   ]
+  },
+  {
+   "minutes": 8,
+   "muc_tieu": "Dùng bảng tính giải quyết một công việc cụ thể của lớp: tính và trình bày điểm thi khảo sát (Vận dụng, SGK tr.54).",
+   "noi_dung": "Tạo trang tính Điểm thi khảo sát gồm các cột Họ và tên, Toán, Ngữ văn, Tiếng Anh, Điểm trung bình cho 5 HS; tính bằng hàm và trình bày trang tính.",
+   "san_pham": "Trang tính Điểm thi khảo sát có công thức ở cột E, điểm trung bình 1 chữ số thập phân, tiêu đề gộp ô và khung kẻ.",
+   "danh_gia": "GV kiểm tra công thức ở E3 và E8 (không chấp nhận gõ tay kết quả); phần trình bày hoàn thiện ở nhà, nộp tiết sau.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV phát tệp DiemKhaoSat.xlsx: hàng 2 là tên cột, hàng 3–7 là điểm của An (8; 7; 9), Bình (6.5; 8; 7), Chi (9; 8.5; 10), Dũng (7; 6; 8), Hà (10; 9; 8.5). Yêu cầu tính Điểm trung bình từng bạn và điểm Toán cao nhất ở ô B8."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS nhập công thức ở E3, sao chép xuống E7; nhập công thức ở B8.",
+      "- *Mức nâng cao:* gộp và căn giữa tiêu đề ĐIỂM THI KHẢO SÁT trên A1:E1, kẻ khung A2:E8, định dạng cột E 1 chữ số thập phân."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 1–2 HS đọc công thức và kết quả; cả lớp đối chiếu."
+     ]
+    },
+    {
+     "name": "Bước 4. Giao nhiệm vụ về nhà",
+     "lines": [
+      "- Hoàn thiện phần trình bày trang tính Điểm thi khảo sát; nộp tệp cùng bảng phân công trực nhật.",
+      "- Đọc trước Bài 11 “Tạo bài trình chiếu” (SGK tr.55–57)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- E3 = AVERAGE(B3:D3) = 8.0; sao chép được: Bình 7.2; Chi 9.2; Dũng 7.0; Hà 9.2 (hiển thị 1 chữ số thập phân).",
+    "- B8 = MAX(B3:B7) = 10.",
+    "- Trang tính trình bày đạt yêu cầu khi có tiêu đề gộp ô, khung kẻ đủ và giá trị gốc trên thanh công thức không bị sửa."
+   ]
+  }
+ ]
+}

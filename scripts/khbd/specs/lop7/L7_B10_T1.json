@@ -1,0 +1,388 @@
+{
+ "grade": 7,
+ "kind": "bai_hoc",
+ "classes": [
+  "7A1"
+ ],
+ "teach_dates": {
+  "7A1": "12/01/2027"
+ },
+ "subject": "Tin học",
+ "topic": "Chủ đề 4: Ứng dụng tin học",
+ "lesson_no": "10",
+ "lesson_title": "Hoàn thiện bảng tính",
+ "tiet_in_lesson": 1,
+ "tiet_total": 2,
+ "ppct": 23,
+ "week": 24,
+ "prep_date": "09/01/2027",
+ "duration": 45,
+ "sgk_pages": "51–53",
+ "output": "KHBD_Tin_học/Lớp_7/Tuần_24/KHBD_Tin_hoc_Lớp_7_Tiet23_Bai_10_Hoan_thien_bang_tinh_Tiet_1.docx",
+ "figures_from": "KHBD_Tin_học/Lớp_7/_hinh_SGK/Bai_10/figures.json",
+ "yccd": [
+  "Thao tác hoàn thiện và in bảng tính; thực hành hoàn thiện dự án."
+ ],
+ "knowledge": [
+  "Các thao tác với trang tính: tạo mới, xoá, chèn, đổi tên, thay đổi thứ tự và sao chép trang tính (lệnh Move or Copy, tuỳ chọn Create a copy).",
+  "Đường lưới trên màn hình và lí do bảng in ra không có đường kẻ.",
+  "Kẻ đường viền ô và khung bao vùng dữ liệu bằng trang Border của cửa sổ Format Cells (Style, Color, Presets None – Outline – Inside).",
+  "Các bước in dữ liệu bảng tính bằng lệnh File/Print và các thông số in: số bản, máy in, vùng in, số trang, hướng giấy, khổ giấy."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLa",
+   "text": "Tạo bản sao của trang tính chứa Bảng 2 bằng lệnh Move or Copy, đổi tên bản sao thành Bang2_In và kẻ khung, đường viền cho vùng dữ liệu của bảng",
+   "acts": [
+    2,
+    3
+   ]
+  },
+  {
+   "code": "NLc",
+   "text": "Giải thích vì sao Bảng 2 in ra mất đường kẻ (Hình 10.1a, 10.1b) và chọn đúng Presets Outline, Inside để bản in có đủ đường kẻ",
+   "acts": [
+    1,
+    2
+   ]
+  },
+  {
+   "code": "NLd",
+   "text": "Thiết lập các thông số trong hộp thoại Print (vùng in, hướng giấy, số bản) phù hợp với yêu cầu in một bảng phân công cụ thể",
+   "acts": [
+    3,
+    4
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "1.3",
+   "desc": 0,
+   "text": "HS tổ chức các trang tính trong tệp THXanh.xlsx: thêm, đổi tên, sắp xếp lại thứ tự và sao chép trang tính để dễ tìm lại bảng cần in",
+   "acts": [
+    2,
+    3
+   ]
+  },
+  {
+   "code": "5.1",
+   "desc": 1,
+   "text": "HS chọn được cách khắc phục khi bản in xem trước không có đường kẻ hoặc bị tràn sang trang thứ hai (kẻ viền, đổi hướng giấy Landscape, chỉ in vùng chọn)",
+   "acts": [
+    3,
+    4
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Tự chủ và tự học",
+   "text": "Tự đọc mục 1a (SGK tr.51–52), thử từng thao tác với trang tính rồi đánh dấu vào phiếu những thao tác đã làm được",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Cùng bạn bên cạnh so sánh lệnh in trang tính với lệnh in văn bản đã học ở lớp 6 và thống nhất câu trả lời Luyện tập 1",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Giải quyết vấn đề và sáng tạo",
+   "text": "Đề xuất cách thiết lập in để bảng phân công trực nhật vừa một trang giấy A4 nằm ngang, có đủ khung kẻ",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Chăm chỉ",
+   "text": "Thực hiện đủ các thao tác với trang tính và kẻ khung, xem lại bản in thử trước khi báo cáo hoàn thành",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Trách nhiệm",
+   "text": "Chỉ in thử bằng chế độ xem trước, không in ra giấy khi chưa cần để tiết kiệm giấy, mực của phòng máy",
+   "acts": [
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Trung thực",
+   "text": "Báo đúng những thao tác mình chưa làm được trên phiếu tự kiểm tra để được GV hỗ trợ",
+   "acts": [
+    2
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính có Microsoft Excel, máy chiếu; tệp THXanh.xlsx có trang tính Dữ liệu 1 chứa Bảng 2. Dự kiến số lượng cây cần trồng ở vùng A1:D5 (như Hình 10.1a) và các trang tính đã làm ở Bài 9.",
+   "Hình SGK đã trích: Hình 10.1, 10.2, 10.3, 10.4, 10.5 (SGK Tin học 7, trang 51–53).",
+   "Phiếu tự kiểm tra 6 thao tác với trang tính; bản in mẫu Bảng 2 không có đường kẻ và bản in có kẻ khung."
+  ],
+  "hs": [
+   "SGK Tin học 7 (Kết nối tri thức với cuộc sống), trang 51–53.",
+   "Máy tính phòng thực hành, tệp THXanh.xlsx đã hoàn thành ở Bài 9 trong thư mục lớp 7A1."
+  ]
+ },
+ "methods": [
+  "Dạy học nêu vấn đề từ tình huống bản in mất đường kẻ của bạn An.",
+  "Thực hành có hướng dẫn: GV làm mẫu từng thao tác, HS làm theo và tự đánh dấu vào phiếu tự kiểm tra.",
+  "Kĩ thuật suy nghĩ – cặp đôi – chia sẻ khi so sánh lệnh in trang tính và lệnh in văn bản."
+ ],
+ "activities": [
+  {
+   "minutes": 5,
+   "muc_tieu": "Phát hiện sự khác nhau giữa bảng nhìn trên màn hình và bảng in ra giấy, từ đó nảy sinh nhu cầu hoàn thiện bảng tính trước khi in (SGK tr.51).",
+   "noi_dung": "Quan sát Hình 10.1a, 10.1b và hai bản in mẫu của Bảng 2; trả lời câu hỏi Hoạt động 1 (SGK tr.51).",
+   "san_pham": "Câu trả lời của cặp đôi giải thích lí do bản in Bảng 2 không có đường kẻ.",
+   "danh_gia": "Hỏi – đáp; GV ghi nhận các cặp nêu được ý “đường lưới chỉ hiện trên màn hình”.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV chiếu Hình 10.1a, 10.1b và phát cho mỗi bàn bản in thật của Bảng 2 (không có đường kẻ):",
+      {
+       "fig": "10.1"
+      },
+      "- GV hỏi (Hoạt động 1, SGK tr.51): Bạn An thấy bảng có đường kẻ trên màn hình nhưng bản in lại không có. Em có biết vì sao không?"
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS so sánh hình trên màn chiếu với bản in trong tay, trao đổi cặp đôi 1 phút."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 cặp trả lời; GV hỏi thêm: Trong Word, bảng có đường kẻ khi in không? Vì sao trong Excel lại khác?"
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV nêu vấn đề: muốn bảng tính in ra đẹp và trình bày được trước lớp, cần biết thao tác với trang tính, kẻ khung và in – nội dung của tiết học."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Các đường lưới ô trên trang tính chỉ giúp nhìn và nhập dữ liệu trên màn hình, mặc định không được in ra.",
+    "- Muốn bản in có đường kẻ thì phải tự kẻ đường viền ô và khung cho vùng dữ liệu.",
+    "- Khác với bảng trong Word: bảng Word được tạo kèm đường viền nên in ra vẫn có đường kẻ."
+   ]
+  },
+  {
+   "minutes": 20,
+   "muc_tieu": "Hình thành các thao tác với trang tính, cách kẻ đường viền và khung, các bước in dữ liệu của bảng tính.",
+   "noi_dung": "Nhiệm vụ 1: thao tác với trang tính (mục 1a, SGK tr.51–52, Hình 10.2, 10.3). Nhiệm vụ 2: kẻ đường viền và khung (mục 1b, SGK tr.52, Hình 10.4). Nhiệm vụ 3: in dữ liệu (mục 2, Hoạt động 2, SGK tr.53, Hình 10.5).",
+   "san_pham": "Phiếu tự kiểm tra 6 thao tác với trang tính đã đánh dấu; câu trả lời Hoạt động 2 nêu đúng 3 bước in; đáp án câu hỏi củng cố.",
+   "danh_gia": "Quan sát thao tác của HS lên máy GV; đối chiếu phiếu tự kiểm tra; câu hỏi kiểm tra nhanh: “Để kẻ khung ngoài, chọn mục nào trong Presets?”.",
+   "steps": [
+    {
+     "name": "Nhiệm vụ 1. Thao tác với trang tính (7 phút)",
+     "lines": []
+    },
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV giao HS đọc mục 1a (SGK tr.51–52), quan sát vị trí danh sách trang tính và hộp thoại Move or Copy:",
+      {
+       "fig": "10.2"
+      },
+      {
+       "fig": "10.3"
+      },
+      "- Phiếu tự kiểm tra gồm 6 thao tác: tạo mới, xoá, chèn trước một trang tính, đổi tên, đổi thứ tự, sao chép trang tính."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS làm trên tệp THXanh.xlsx theo thứ tự phiếu, đánh dấu ✓ khi làm được.",
+      "- *Mức cơ bản:* làm 4 thao tác tạo mới, đổi tên, xoá, đổi thứ tự.",
+      "- *Mức nâng cao:* làm thêm chèn trang tính mới trước trang tính Dữ liệu 1 (Insert/Worksheet) và sao chép trang tính bằng Move or Copy."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 1 HS thao tác sao chép trang tính Dữ liệu 1 trên máy GV; cả lớp quan sát tên bản sao xuất hiện là “Dữ liệu 1 (2)”."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV nhấn mạnh: nếu quên tích Create a copy thì trang tính bị di chuyển chứ không được sao chép."
+     ]
+    },
+    {
+     "name": "Nhiệm vụ 2. Kẻ đường viền ô và khung (6 phút)",
+     "lines": []
+    },
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV làm mẫu trên Bảng 2: chọn vùng A1:D5 → nháy nút phải chuột → Format Cells → trang Border.",
+      {
+       "fig": "10.4"
+      },
+      "- GV hỏi: Ba nút None, Outline, Inside có tác dụng gì? Muốn khung ngoài nét đậm, đường trong nét mảnh thì làm theo thứ tự nào?"
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS quan sát Hình 10.4, thảo luận cặp đôi rồi trả lời vào nháp."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 1 HS thực hiện trên máy GV theo câu trả lời của cặp mình; lớp nhận xét."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt kiến thức mục 1 (cột bên phải)."
+     ]
+    },
+    {
+     "name": "Nhiệm vụ 3. In dữ liệu trong bảng tính (7 phút)",
+     "lines": []
+    },
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV nêu Hoạt động 2 (SGK tr.53): quan sát Hình 10.5 và nêu các bước in một trang tính; chỉ ra trên hình chỗ chọn số bản in, vùng in, hướng giấy.",
+      {
+       "fig": "10.5"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS đọc mục 2 (SGK tr.53), đối chiếu từng nhãn chú thích trên Hình 10.5."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 1 HS nêu 3 bước in; 1 HS khác chỉ trên hình ba lựa chọn vùng in. GV mở File/Print trên máy chiếu để cả lớp xem bản xem trước bên phải."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt kiến thức mục 2, lưu ý: phần xem trước cho biết bảng có bị tràn sang trang khác hay không trước khi in thật."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "**1. Các thao tác hoàn thiện bảng tính** (SGK tr.51–52)",
+    "- Tạo mới: nháy dấu (+) cạnh tên trang tính. Xoá: nháy nút phải chuột vào tên trang tính → Delete.",
+    "- Chèn trang tính mới trước trang tính A: nháy nút phải chuột vào tên A → Insert/Worksheet → OK.",
+    "- Đổi tên: nháy đúp vào tên, gõ tên mới, Enter. Đổi thứ tự: kéo thả tên trang tính sang trái/phải.",
+    "- Sao chép: nháy nút phải chuột → Move or Copy... → chọn vị trí (hoặc move to end) → tích Create a copy → OK.",
+    "- Kẻ khung: chọn vùng → Format Cells → Border: Outline = khung bên ngoài, Inside = đường viền các ô bên trong, None = bỏ kẻ; chọn Style, Color trước rồi mới nháy Outline/Inside. Muốn khung ngoài đậm: chọn nét mảnh → Inside, chọn nét đậm → Outline → OK.",
+    "**Chốt kiến thức** (theo hộp kiến thức SGK tr.52): Có thể tạo mới, chèn, đổi tên, sao chép, di chuyển, xoá trang tính; đường lưới không được in nên cần kẻ đường viền, khung cho vùng dữ liệu trước khi in hoặc trình bày.",
+    "**2. In dữ liệu trong bảng tính** (SGK tr.53)",
+    "- Bước 1: chọn vùng dữ liệu cần in; Bước 2: File/Print, nhập thông số; Bước 3: nháy nút Print.",
+    "- Thông số: Copies (số bản), Printer (máy in), vùng in Print Selection / Print Active Sheets / Print Entire Workbook, Pages (từ trang … đến trang …), Portrait/Landscape (hướng giấy), A4 (khổ giấy).",
+    "**Chốt kiến thức:** Có thể in vùng đang chọn, trang tính hiện thời hoặc cả bảng tính; nên xem bản xem trước bên phải hộp thoại Print để kiểm tra trước khi in."
+   ]
+  },
+  {
+   "minutes": 13,
+   "muc_tieu": "Thực hiện liên tiếp các thao tác sao chép, đổi tên trang tính, kẻ khung và thiết lập in cho Bảng 2; trả lời Luyện tập 1 (SGK tr.54).",
+   "noi_dung": "Trên tệp THXanh.xlsx: sao chép trang tính Dữ liệu 1, đổi tên bản sao thành Bang2_In, kẻ khung vùng A1:D5, xem trước khi in; so sánh lệnh in trang tính với lệnh in văn bản.",
+   "san_pham": "Trang tính Bang2_In có Bảng 2 kẻ đủ đường viền và khung; bản xem trước trong File/Print thấy rõ đường kẻ; câu trả lời Luyện tập 1.",
+   "danh_gia": "GV kiểm tra nhanh 3 điểm trên máy từng HS: tên trang tính Bang2_In, khung ngoài đậm, bản xem trước có đường kẻ.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV chiếu yêu cầu: (a) sao chép trang tính Dữ liệu 1 đặt cuối cùng, đổi tên bản sao thành Bang2_In; (b) kẻ đường viền nét mảnh cho các ô và khung nét đậm cho vùng A1:D5; (c) mở File/Print, chọn Print Selection để xem trước (không in ra giấy).",
+      "- Câu hỏi Luyện tập 1 (SGK tr.54): lệnh in trang tính khác lệnh in văn bản ở lớp 6 ở điểm nào?"
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS làm cá nhân trên máy; xong phần thực hành thì thảo luận cặp đôi câu Luyện tập 1.",
+      "- *Mức cơ bản:* làm (a), (b) và xem trước ở chế độ mặc định.",
+      "- *Mức nâng cao:* làm thêm (c), đổi màu khung sang xanh lá và thử Landscape Orientation để so sánh bản xem trước."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- GV chiếu bản xem trước của 2 HS (một bài có khung, một bài quên kẻ Inside) để lớp chỉ ra chỗ khác nhau.",
+      "- 2 cặp trả lời Luyện tập 1; các cặp khác bổ sung."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV nhận xét; nhắc lỗi thường gặp: chọn kiểu nét sau khi đã nháy Outline nên khung không đổi; chọn sai vùng (thiếu hàng tiêu đề)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Thanh danh sách trang tính có thêm Bang2_In ở cuối; dữ liệu giống trang tính Dữ liệu 1.",
+    "- Bản xem trước của Bảng 2 có đủ đường kẻ giữa các ô và khung ngoài đậm như Hình 10.1a.",
+    "- Luyện tập 1: In trang tính có thể chọn in vùng đang chọn, trang tính hiện thời hoặc toàn bộ bảng tính (nhiều trang tính); đường lưới không tự in nên phải kẻ khung. In văn bản chỉ chọn in cả tệp, trang hiện tại hoặc theo số trang, bảng trong văn bản in ra vẫn có đường kẻ."
+   ]
+  },
+  {
+   "minutes": 7,
+   "muc_tieu": "Vận dụng các thao tác kẻ khung và thiết lập in vào một bảng của lớp.",
+   "noi_dung": "Tình huống: lớp trưởng cần in 2 bản Bảng phân công trực nhật tháng 1 (vùng A1:G8, 7 cột rộng) trên một trang A4, có đủ đường kẻ.",
+   "san_pham": "Trình tự thao tác và các thông số in nhóm đề xuất; bảng phân công tự lập ở nhà (nộp tiết sau).",
+   "danh_gia": "Đối chiếu đề xuất của các nhóm với đáp án: đủ bước kẻ khung, đúng vùng in, đúng hướng giấy và số bản.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV nêu tình huống: bảng phân công có 7 cột, khi xem trước ở hướng giấy dọc thì cột thứ 7 bị đẩy sang trang 2 và không có đường kẻ. Em hãy giúp lớp trưởng in 2 bản trên một trang."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- Nhóm 4 HS thảo luận 3 phút, ghi trình tự thao tác vào bảng nhóm (dựa vào Hình 10.4, 10.5, SGK tr.52–53)."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 nhóm trình bày; GV thử ngay đề xuất trên máy chiếu với bảng mẫu."
+     ]
+    },
+    {
+     "name": "Bước 4. Giao nhiệm vụ về nhà",
+     "lines": [
+      "- Lập Bảng phân công trực nhật của tổ mình trong một trang tính mới tên TrucNhat, kẻ khung và xem trước khi in.",
+      "- Đọc trước mục 3 Thực hành (SGK tr.53–54), mang tệp THXanh.xlsx cho tiết sau."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Chọn A1:G8 → Format Cells → Border → Inside và Outline → OK.",
+    "- File/Print: Copies = 2; vùng in Print Selection (hoặc Print Active Sheets); Landscape Orientation; A4; xem trước thấy bảng nằm gọn một trang → Print.",
+    "- Nếu vẫn tràn: thu hẹp độ rộng cột hoặc chọn chế độ Fit Sheet on One Page ở mục No Scaling."
+   ]
+  }
+ ]
+}

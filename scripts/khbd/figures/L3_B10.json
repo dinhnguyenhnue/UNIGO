@@ -1,0 +1,41 @@
+{
+ "book": "Tin học 3",
+ "out_dir": "KHBD_Tin_học/Lớp_3/_hinh_SGK/Bai_10",
+ "figures": {
+  "59": {
+   "src": "SGK/Lớp_3/_trang_render/p48_1140x1600.jpeg",
+   "box": [
+    108,
+    38,
+    1037,
+    490
+   ],
+   "printed_page": 47,
+   "caption": "Hình 59. Thông tin có thể lưu trữ trong máy tính"
+  },
+  "60": {
+   "src": "SGK/Lớp_3/_trang_render/p48_1140x1600.jpeg",
+   "box": [
+    228,
+    623,
+    932,
+    914
+   ],
+   "printed_page": 47,
+   "caption": "Hình 60. Các cách trao đổi thông tin",
+   "width_cm": 8
+  },
+  "61": {
+   "src": "SGK/Lớp_3/_trang_render/p49_1140x1600.jpeg",
+   "box": [
+    563,
+    770,
+    1007,
+    1037
+   ],
+   "printed_page": 48,
+   "caption": "Hình 61. Kẻ xấu lợi dụng thông tin cá nhân để đe doạ, bắt nạt",
+   "width_cm": 6.5
+  }
+ }
+}

@@ -1,6 +1,8 @@
 {
  "grade": 4,
- "classes": ["4C1"],
+ "classes": [
+  "4C1"
+ ],
  "subject": "Tin học",
  "topic": "Chủ đề 5: Ứng dụng tin học",
  "lesson_no": "9",
@@ -24,20 +26,71 @@
   "Các bước tạo bài trình chiếu bốn trang có hiệu ứng chuyển trang và lưu tệp với tên mới."
  ],
  "nl_dac_thu": [
-  {"code": "NLa", "text": "Tạo bốn trang chiếu giới thiệu Hồ Hoàn Kiếm, đặt hiệu ứng Wipe, Rotate, Zoom, Pan và lưu tệp Ho Hoan Kiem vào thư mục tên em", "acts": [3]},
-  {"code": "NLc", "text": "Thử các lựa chọn trong Effect Options và chọn hướng chuyển phù hợp với nội dung từng trang", "acts": [2]}
+  {
+   "code": "NLa",
+   "text": "Tạo bốn trang chiếu giới thiệu Hồ Hoàn Kiếm, đặt hiệu ứng Wipe, Rotate, Zoom, Pan và lưu tệp Ho Hoan Kiem vào thư mục tên em",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "code": "NLc",
+   "text": "Thử các lựa chọn trong Effect Options và chọn hướng chuyển phù hợp với nội dung từng trang",
+   "acts": [
+    2
+   ]
+  }
  ],
  "nls": [
-  {"code": "3.2", "desc": 0, "text": "HS kết hợp chữ, ảnh Tháp Rùa, Tháp Bút với hiệu ứng chuyển trang để tạo bài giới thiệu Hồ Hoàn Kiếm và tinh chỉnh hướng hiệu ứng bằng Effect Options", "acts": [2, 3]},
-  {"code": "3.1", "desc": 1, "text": "HS tự chọn hiệu ứng theo ý thích cho tệp The thao và nói được vì sao chọn như vậy", "acts": [4]}
+  {
+   "code": "3.2",
+   "desc": 0,
+   "text": "HS kết hợp chữ, ảnh Tháp Rùa, Tháp Bút với hiệu ứng chuyển trang để tạo bài giới thiệu Hồ Hoàn Kiếm và tinh chỉnh hướng hiệu ứng bằng Effect Options",
+   "acts": [
+    2,
+    3
+   ]
+  },
+  {
+   "code": "3.1",
+   "desc": 1,
+   "text": "HS tự chọn hiệu ứng theo ý thích cho tệp The thao và nói được vì sao chọn như vậy",
+   "acts": [
+    4
+   ]
+  }
  ],
  "nl_chung": [
-  {"name": "Giải quyết vấn đề và sáng tạo", "text": "Chọn hiệu ứng hợp với từng trang: trang thông tin dùng hiệu ứng nhẹ nhàng, trang mời đến thăm dùng hiệu ứng ấn tượng", "acts": [4]},
-  {"name": "Giao tiếp và hợp tác", "text": "Trình chiếu bài Hồ Hoàn Kiếm cho bạn cùng bàn xem và góp ý theo tiêu chí “hiệu ứng không làm rối mắt”", "acts": [3]}
+  {
+   "name": "Giải quyết vấn đề và sáng tạo",
+   "text": "Chọn hiệu ứng hợp với từng trang: trang thông tin dùng hiệu ứng nhẹ nhàng, trang mời đến thăm dùng hiệu ứng ấn tượng",
+   "acts": [
+    4
+   ]
+  },
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Trình chiếu bài Hồ Hoàn Kiếm cho bạn cùng bàn xem và góp ý theo tiêu chí “hiệu ứng không làm rối mắt”",
+   "acts": [
+    3
+   ]
+  }
  ],
  "pham_chat": [
-  {"name": "Yêu nước", "text": "Tự hào khi giới thiệu Hồ Gươm, Đền Ngọc Sơn, Cầu Thê Húc, Tháp Bút của Thủ đô Hà Nội", "acts": [3]},
-  {"name": "Nhân ái", "text": "Góp ý sản phẩm của bạn nhẹ nhàng, nêu điều bạn làm tốt trước rồi mới nêu điều cần sửa", "acts": [3]}
+  {
+   "name": "Yêu nước",
+   "text": "Tự hào khi giới thiệu Hồ Gươm, Đền Ngọc Sơn, Cầu Thê Húc, Tháp Bút của Thủ đô Hà Nội",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Nhân ái",
+   "text": "Góp ý sản phẩm của bạn nhẹ nhàng, nêu điều bạn làm tốt trước rồi mới nêu điều cần sửa",
+   "acts": [
+    3
+   ]
+  }
  ],
  "equipment": {
   "gv": [
@@ -62,19 +115,31 @@
    "san_pham": "Tên hiệu ứng của bốn trang do HS gọi; đáp án câu Luyện tập 1.",
    "danh_gia": "Đếm số HS trả lời đúng tên hiệu ứng để biết cả lớp đã nhớ bài chưa.",
    "steps": [
-    {"name": "Bước 1. Giao nhiệm vụ", "lines": [
-     "- GV trình chiếu tệp Canh dep que huong của một HS, yêu cầu cả lớp đoán tên hiệu ứng mỗi khi chuyển trang.",
-     "- GV hỏi câu Luyện tập 1 (SGK trang 41): các nút lệnh hiệu ứng chuyển trang nằm trên dải lệnh nào (Design, Animations, Home hay Transitions)?"
-    ]},
-    {"name": "Bước 2. HS thực hiện", "lines": [
-     "- HS quan sát, giơ tay đoán tên hiệu ứng."
-    ]},
-    {"name": "Bước 3. Báo cáo", "lines": [
-     "- HS trả lời; GV mở dải lệnh Transitions để cả lớp kiểm tra."
-    ]},
-    {"name": "Bước 4. Kết luận", "lines": [
-     "- GV hỏi thêm: Nếu muốn trang chiếu trượt vào từ bên trái thay vì từ bên phải thì làm thế nào? → dẫn vào Hoạt động 2."
-    ]}
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV trình chiếu tệp Canh dep que huong của một HS, yêu cầu cả lớp đoán tên hiệu ứng mỗi khi chuyển trang.",
+      "- GV hỏi câu Luyện tập 1 (SGK trang 41): các nút lệnh hiệu ứng chuyển trang nằm trên dải lệnh nào (Design, Animations, Home hay Transitions)?"
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS quan sát, giơ tay đoán tên hiệu ứng."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- HS trả lời; GV mở dải lệnh Transitions để cả lớp kiểm tra."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV hỏi thêm: Nếu muốn trang chiếu trượt vào từ bên trái thay vì từ bên phải thì làm thế nào? → dẫn vào Hoạt động 2."
+     ]
+    }
    ],
    "ket_qua": [
     "- Trang 1 Push, trang 2 Flip, trang 3 Shape, trang 4 Box.",
@@ -88,21 +153,35 @@
    "san_pham": "HS nêu được Effect Options dùng để làm gì và thử được ít nhất hai hướng của hiệu ứng Push.",
    "danh_gia": "Quan sát thao tác; hỏi: “Push và From Left khác From Right thế nào?”.",
    "steps": [
-    {"name": "Bước 1. Giao nhiệm vụ", "lines": [
-     "- GV yêu cầu HS mở tệp Canh dep que huong, chọn trang 1 (hiệu ứng Push), nháy Effect Options trên dải lệnh Transitions, thử lần lượt các lựa chọn và quan sát.",
-     {"fig": "36"}
-    ]},
-    {"name": "Bước 2. HS thực hiện", "lines": [
-     "- HS thử trên máy, nói với bạn cùng bàn điều thay đổi sau mỗi lựa chọn.",
-     "- *Mức cơ bản:* thử hai hướng From Bottom và From Left của Push.",
-     "- *Mức nâng cao:* chọn trang có hiệu ứng Shape, thử Effect Options và cho biết lựa chọn thay đổi điều gì."
-    ]},
-    {"name": "Bước 3. Báo cáo", "lines": [
-     "- 2 HS lên máy GV minh hoạ; cả lớp nhận xét."
-    ]},
-    {"name": "Bước 4. Kết luận", "lines": [
-     "- GV chốt kiến thức (cột bên phải)."
-    ]}
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV yêu cầu HS mở tệp Canh dep que huong, chọn trang 1 (hiệu ứng Push), nháy Effect Options trên dải lệnh Transitions, thử lần lượt các lựa chọn và quan sát.",
+      {
+       "fig": "36"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS thử trên máy, nói với bạn cùng bàn điều thay đổi sau mỗi lựa chọn.",
+      "- *Mức cơ bản:* thử hai hướng From Bottom và From Left của Push.",
+      "- *Mức nâng cao:* chọn trang có hiệu ứng Shape, thử Effect Options và cho biết lựa chọn thay đổi điều gì."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- 2 HS lên máy GV minh hoạ; cả lớp nhận xét."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV chốt kiến thức (cột bên phải)."
+     ]
+    }
    ],
    "ket_qua": [
     "- Effect Options nằm cạnh nhóm Transition to This Slide trên dải lệnh Transitions.",
@@ -118,21 +197,35 @@
    "san_pham": "Tệp Ho Hoan Kiem bốn trang có đủ chữ, ảnh và hiệu ứng theo yêu cầu, lưu trong thư mục tên em.",
    "danh_gia": "Cặp đôi đánh giá chéo theo 3 tiêu chí (đủ nội dung 4 trang, đúng hiệu ứng, đã lưu); GV kiểm tra lại bằng F5.",
    "steps": [
-    {"name": "Bước 1. Giao nhiệm vụ", "lines": [
-     "- GV chiếu gợi ý bốn trang chiếu và yêu cầu hiệu ứng: trang 1 Wipe, trang 2 Rotate, trang 3 Zoom, trang 4 Pan.",
-     {"fig": "38"}
-    ]},
-    {"name": "Bước 2. HS thực hiện", "lines": [
-     "- *Mức cơ bản:* mở tệp Ho Hoan Kiem GV đã chuẩn bị sẵn chữ và ảnh, chỉ đặt bốn hiệu ứng rồi lưu.",
-     "- *Mức nâng cao:* tự tạo bốn trang (tiêu đề, thông tin Hồ Gươm, ba điểm đến nổi bật, lời mời), chèn ảnh Tháp Rùa, Tháp Bút, đặt hiệu ứng và chỉnh Effect Options cho ít nhất một trang.",
-     "- GV đi các máy hỗ trợ tìm hiệu ứng Rotate, Pan trong nhóm Dynamic Content."
-    ]},
-    {"name": "Bước 3. Báo cáo", "lines": [
-     "- HS trình chiếu cho bạn cùng bàn, hai bạn góp ý cho nhau theo 3 tiêu chí; 1–2 sản phẩm được chiếu lên màn hình lớn."
-    ]},
-    {"name": "Bước 4. Kết luận", "lines": [
-     "- GV nhận xét, khen sản phẩm có bố cục rõ và hiệu ứng hợp nội dung."
-    ]}
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV chiếu gợi ý bốn trang chiếu và yêu cầu hiệu ứng: trang 1 Wipe, trang 2 Rotate, trang 3 Zoom, trang 4 Pan.",
+      {
+       "fig": "38"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- *Mức cơ bản:* mở tệp Ho Hoan Kiem GV đã chuẩn bị sẵn chữ và ảnh, chỉ đặt bốn hiệu ứng rồi lưu.",
+      "- *Mức nâng cao:* tự tạo bốn trang (tiêu đề, thông tin Hồ Gươm, ba điểm đến nổi bật, lời mời), chèn ảnh Tháp Rùa, Tháp Bút, đặt hiệu ứng và chỉnh Effect Options cho ít nhất một trang.",
+      "- GV đi các máy hỗ trợ tìm hiệu ứng Rotate, Pan trong nhóm Dynamic Content."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- HS trình chiếu cho bạn cùng bàn, hai bạn góp ý cho nhau theo 3 tiêu chí; 1–2 sản phẩm được chiếu lên màn hình lớn."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV nhận xét, khen sản phẩm có bố cục rõ và hiệu ứng hợp nội dung."
+     ]
+    }
    ],
    "ket_qua": [
     "- Trang 1: tiêu đề Hồ Hoàn Kiếm và ảnh Tháp Rùa – hiệu ứng Wipe.",
@@ -149,18 +242,30 @@
    "san_pham": "Tệp The thao có hiệu ứng chuyển trang do HS tự chọn; lí do lựa chọn.",
    "danh_gia": "GV hỏi 2 HS lí do chọn hiệu ứng; phần còn lại làm tiếp ở nhà hoặc giờ sau.",
    "steps": [
-    {"name": "Bước 1. Giao nhiệm vụ", "lines": [
-     "- GV nêu nhiệm vụ Vận dụng 1, gợi ý: hiệu ứng có hợp với môn thể thao trên trang không (ví dụ bơi lội – Ripple)?"
-    ]},
-    {"name": "Bước 2. HS thực hiện", "lines": [
-     "- HS chọn hiệu ứng cho ít nhất hai trang của tệp The thao."
-    ]},
-    {"name": "Bước 3. Báo cáo", "lines": [
-     "- 2 HS nói hiệu ứng mình chọn và lí do."
-    ]},
-    {"name": "Bước 4. Kết luận, dặn dò", "lines": [
-     "- GV dặn HS hoàn thành hiệu ứng cho các trang còn lại của tệp The thao và lưu lại; chuẩn bị bài sau theo PPCT."
-    ]}
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV nêu nhiệm vụ Vận dụng 1, gợi ý: hiệu ứng có hợp với môn thể thao trên trang không (ví dụ bơi lội – Ripple)?"
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS chọn hiệu ứng cho ít nhất hai trang của tệp The thao."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- 2 HS nói hiệu ứng mình chọn và lí do."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, dặn dò",
+     "lines": [
+      "- GV dặn HS hoàn thành hiệu ứng cho các trang còn lại của tệp The thao và lưu lại; chuẩn bị bài sau theo PPCT."
+     ]
+    }
    ],
    "ket_qua": [
     "- HS chọn được hiệu ứng và giải thích theo nội dung trang (chuyển động gợi đến môn thể thao, không làm rối mắt)."
@@ -168,8 +273,23 @@
   }
  ],
  "rubric": [
-  {"tieu_chi": "Sử dụng Effect Options", "T": "Tự thay đổi được hướng hiệu ứng và nói đúng công dụng của Effect Options.", "H": "Thay đổi được hướng khi có GV hướng dẫn.", "C": "Chưa tìm được nút Effect Options."},
-  {"tieu_chi": "Bài trình chiếu Hồ Hoàn Kiếm", "T": "Đủ nội dung 4 trang, có ảnh, đúng 4 hiệu ứng, đã lưu đúng tên.", "H": "Đúng hiệu ứng trên tệp có sẵn nội dung (mức cơ bản), đã lưu.", "C": "Thiếu hiệu ứng ở 2 trang trở lên hoặc chưa lưu."},
-  {"tieu_chi": "Góp ý sản phẩm của bạn", "T": "Nêu được điều bạn làm tốt và một điều cần sửa theo tiêu chí.", "H": "Nêu được nhận xét chung.", "C": "Chưa đưa ra được nhận xét."}
+  {
+   "tieu_chi": "Sử dụng Effect Options",
+   "T": "Tự thay đổi được hướng hiệu ứng và nói đúng công dụng của Effect Options.",
+   "H": "Thay đổi được hướng khi có GV hướng dẫn.",
+   "C": "Chưa tìm được nút Effect Options."
+  },
+  {
+   "tieu_chi": "Bài trình chiếu Hồ Hoàn Kiếm",
+   "T": "Đủ nội dung 4 trang, có ảnh, đúng 4 hiệu ứng, đã lưu đúng tên.",
+   "H": "Đúng hiệu ứng trên tệp có sẵn nội dung (mức cơ bản), đã lưu.",
+   "C": "Thiếu hiệu ứng ở 2 trang trở lên hoặc chưa lưu."
+  },
+  {
+   "tieu_chi": "Góp ý sản phẩm của bạn",
+   "T": "Nêu được điều bạn làm tốt và một điều cần sửa theo tiêu chí.",
+   "H": "Nêu được nhận xét chung.",
+   "C": "Chưa đưa ra được nhận xét."
+  }
  ]
 }

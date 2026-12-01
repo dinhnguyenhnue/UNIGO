@@ -1,0 +1,9 @@
+{
+ "book": "Tin học 8",
+ "out_dir": "KHBD_Tin_học/Lớp_8/_hinh_SGK/Bai_09a",
+ "figures": {
+  "9a.5": {"src": "SGK/Lớp_8/all_extracted_images/p45_img1_1141x1613.jpeg", "box": [212, 608, 940, 1048], "printed_page": 44, "caption": "Hình 9a.5. Văn bản sau khi bổ sung nội dung, đánh số trang, thêm đầu trang và chân trang"},
+  "9a.6": {"src": "SGK/Lớp_8/all_extracted_images/p45_img1_1141x1613.jpeg", "box": [246, 1264, 936, 1490], "printed_page": 44, "caption": "Hình 9a.6. Nhóm lệnh Header & Footer"},
+  "9a.7": {"src": "SGK/Lớp_8/all_extracted_images/p46_img1_1141x1613.jpeg", "box": [208, 998, 966, 1492], "printed_page": 45, "caption": "Hình 9a.7. Mẫu bổ sung đường thẳng vào đầu trang, chân trang"}
+ }
+}

@@ -1,0 +1,300 @@
+{
+ "grade": 3,
+ "classes": [
+  "3A1",
+  "3C1"
+ ],
+ "subject": "Tin học",
+ "duration": 35,
+ "kind": "bai_hoc",
+ "topic": "Chủ đề 6: Giải quyết vấn đề với sự trợ giúp của máy tính",
+ "lesson_no": "14",
+ "lesson_title": "Em thực hiện công việc như thế nào?",
+ "tiet_in_lesson": 1,
+ "tiet_total": 2,
+ "ppct": 30,
+ "week": 31,
+ "prep_date": "27/02/2027",
+ "teach_dates": {
+  "3A1": "01/03/2027",
+  "3C1": "05/03/2027"
+ },
+ "sgk_pages": "63–64, 66",
+ "output": "KHBD_Tin_học/Lớp_3/Tuần_31/KHBD_Tin_hoc_Lớp_3_Tiet30_Bai_14_Em_thuc_hien_cong_viec_nhu_the_nao_Tiet_1.docx",
+ "figures_from": "KHBD_Tin_học/Lớp_3/_hinh_SGK/Bai_14/figures.json",
+ "yccd": [
+  "Nêu được một số công việc hằng ngày có thể thực hiện theo từng bước, mỗi bước là một việc nhỏ, các bước phải được sắp xếp theo thứ tự.",
+  "Nhận biết được nên chia một việc thành những việc nhỏ hơn để dễ hiểu và dễ thực hiện; nêu được ví dụ về một việc có thể chia thành những việc nhỏ hơn."
+ ],
+ "knowledge": [
+  "Công việc thực hiện theo từng bước, mỗi bước là một việc nhỏ.",
+  "Thứ tự của các bước: thực hiện đúng thứ tự đã sắp xếp thì công việc dễ hoàn thành.",
+  "Ví dụ công việc theo từng bước: chuẩn bị đi học buổi sáng, vẽ ngôi nhà, vẽ máy bay, bơm mực vào bút."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLc",
+   "text": "Xác định thứ tự bốn bước vẽ ngôi nhà và bốn bước vẽ máy bay từ các hình vẽ trong SGK trang 64",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "code": "NLc",
+   "text": "Giải thích được vì sao bước Lau sạch ngòi bút phải làm sau bước Bơm mực và trước bước Đóng nắp bút",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "5.3",
+   "desc": 1,
+   "text": "HS sắp xếp lại các thẻ việc buổi sáng của An, các bước vẽ ngôi nhà và các bước bơm mực theo đúng thứ tự để công việc hoàn thành",
+   "acts": [
+    1,
+    2,
+    3
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Cặp đôi xếp thẻ các bước rửa tay, mỗi bạn đọc to một bước để bạn kia kiểm tra thứ tự",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Tự chủ và tự học",
+   "text": "Tự kể lại theo đúng thứ tự những việc mình làm mỗi sáng trước khi đi học",
+   "acts": [
+    1,
+    4
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Chăm chỉ",
+   "text": "Tự giác làm các việc buổi sáng theo thứ tự đã kể để đến lớp đúng giờ",
+   "acts": [
+    4
+   ]
+  },
+  {
+   "name": "Trách nhiệm",
+   "text": "Ghi vào vở các bước của một việc nhà mình đảm nhận và làm việc đó cùng gia đình",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy chiếu; bộ thẻ 5 việc buổi sáng của An (Hình 80) và bộ thẻ 5 bước rửa tay cho mỗi cặp.",
+   "Hình SGK đã trích: Hình 80, hình bốn bước vẽ ngôi nhà, hình vẽ máy bay a)–d) (SGK tr.63–64) và hình các bước bơm mực (SGK tr.66)."
+  ],
+  "hs": [
+   "SGK Tin học 3 (Kết nối tri thức với cuộc sống), trang 63–64, 66.",
+   "Vở, bút chì để vẽ."
+  ]
+ },
+ "methods": [
+  "Dạy học từ trải nghiệm hằng ngày của HS.",
+  "Trò chơi xếp thẻ theo thứ tự.",
+  "Hỏi – đáp, cặp đôi kiểm tra chéo."
+ ],
+ "activities": [
+  {
+   "minutes": 5,
+   "muc_tieu": "Nhận ra các việc buổi sáng được làm theo một thứ tự.",
+   "noi_dung": "Hoạt động 1 “Thực hiện công việc theo từng bước” (SGK tr.63, Hình 80): sắp thứ tự 5 việc của An; kể các việc em làm mỗi sáng.",
+   "san_pham": "Dãy thẻ đã xếp đúng thứ tự; lời kể của HS.",
+   "danh_gia": "GV gọi HS xếp thẻ trên bảng; cả lớp nhận xét.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV chiếu Hình 80, dán 5 thẻ lộn xộn lên bảng, hỏi: An làm những việc này theo thứ tự nào? Mỗi sáng em làm gì trước khi đi học?",
+      {
+       "fig": "80"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS suy nghĩ, 1 HS lên bảng xếp thẻ."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- HS khác nhận xét; 2 HS kể việc buổi sáng của mình."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV hỏi: Có thể Đi giày dép trước khi Thức dậy không? Từ đó dẫn vào bài."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Thứ tự hợp lí: Thức dậy → Vệ sinh cá nhân → Thay quần áo → Ăn sáng → Đi giày dép (Thay quần áo và Ăn sáng có thể đổi chỗ).",
+    "- Không thể đi giày dép trước khi thức dậy: có những bước bắt buộc phải làm trước."
+   ]
+  },
+  {
+   "minutes": 12,
+   "muc_tieu": "Hiểu công việc được thực hiện theo từng bước có thứ tự.",
+   "noi_dung": "Đọc mục 1 (SGK tr.63–64), hộp kiến thức; trả lời câu hỏi 1, 2 (SGK tr.64): bước vẽ ngôi nhà, bước vẽ máy bay.",
+   "san_pham": "Đáp án ghép việc với bước vẽ ngôi nhà; các bước vẽ máy bay HS nêu.",
+   "danh_gia": "Giơ thẻ chữ a, b, c, d cho từng bước; GV kiểm tra lời nêu các bước vẽ máy bay.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV cho HS đọc mục 1 (SGK tr.63–64); chiếu hình vẽ ngôi nhà: xếp các việc a), b), c), d) vào Bước 1 – Bước 4.",
+      {
+       "fig": "nha"
+      },
+      "- GV chiếu hình vẽ máy bay, yêu cầu nêu các bước vẽ.",
+      {
+       "fig": "maybay"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS làm cá nhân rồi so với bạn bên cạnh.",
+      "- *Mức cơ bản:* xếp đúng bốn việc vẽ ngôi nhà.",
+      "- *Mức nâng cao:* nêu đủ bốn bước vẽ máy bay và giải thích vì sao phải vẽ thân trước khi vẽ cánh."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- Cả lớp giơ thẻ cho từng bước; 2 HS nêu các bước vẽ máy bay."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt kiến thức (cột bên phải)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Vẽ ngôi nhà: Bước 1 – c) khung và mái nhà; Bước 2 – d) khung cửa ra vào; Bước 3 – a) cánh cửa ra vào; Bước 4 – b) hai cửa sổ.",
+    "- Vẽ máy bay: vẽ thân (a) → thêm cánh lớn (b) → thêm cánh đuôi (c) → tô màu hoàn chỉnh (d).",
+    "**Chốt kiến thức** (theo hộp kiến thức SGK tr.64): Nhiều công việc được làm theo từng bước, mỗi bước là một việc nhỏ, và các bước phải theo một thứ tự nhất định; làm đúng thứ tự thì công việc dễ hoàn thành."
+   ]
+  },
+  {
+   "minutes": 13,
+   "muc_tieu": "Nhận ra công việc từ dãy bước và sắp xếp đúng thứ tự các bước của công việc quen thuộc.",
+   "noi_dung": "Luyện tập 1 (SGK tr.66): các bước Bước 1 – Bước 4 mô tả công việc gì; trò chơi xếp thẻ 5 bước rửa tay.",
+   "san_pham": "Tên công việc và việc ở mỗi bước; dãy thẻ rửa tay đúng thứ tự.",
+   "danh_gia": "GV kiểm tra dãy thẻ của từng cặp; hỏi: đổi chỗ bước 2 và bước 4 có được không?",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV chiếu hình các bước ở Luyện tập 1, hỏi: Đây là công việc gì? Mỗi bước làm gì?",
+      {
+       "fig": "bommuc"
+      },
+      "- GV phát bộ thẻ rửa tay xáo trộn: Lau khô tay; Làm ướt tay; Xả nước rửa sạch; Xoa xà phòng; Chà kĩ lòng bàn tay, mu bàn tay, kẽ ngón tay."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS trả lời Luyện tập 1, rồi cặp đôi xếp thẻ rửa tay.",
+      "- *Mức cơ bản:* nêu đúng tên công việc và xếp đúng thẻ rửa tay.",
+      "- *Mức nâng cao:* nêu điều gì xảy ra nếu đóng nắp bút trước khi lau ngòi."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 cặp đọc dãy thẻ; cả lớp nhận xét."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV kết luận: đổi chỗ các bước có thể làm việc không thành (tay còn xà phòng mà đã lau khô)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Luyện tập 1: công việc bơm mực vào bút máy; Bước 1 mở nắp bút, Bước 2 bơm mực từ lọ vào bút, Bước 3 lau sạch ngòi bút, Bước 4 đóng nắp bút.",
+    "- Rửa tay: Làm ướt tay → Xoa xà phòng → Chà kĩ lòng bàn tay, mu bàn tay, kẽ ngón tay → Xả nước rửa sạch → Lau khô tay.",
+    "- Mức nâng cao: mực còn dính ở ngòi sẽ làm bẩn nắp và tay."
+   ]
+  },
+  {
+   "minutes": 5,
+   "muc_tieu": "Nêu được một việc ở nhà thực hiện theo từng bước.",
+   "noi_dung": "Câu hỏi 2 Hoạt động 1 (SGK tr.63) mở rộng: kể một việc nhà em làm theo 3–4 bước.",
+   "san_pham": "Vở ghi 3–4 bước của một việc nhà.",
+   "danh_gia": "GV nhận xét lời kể: đủ bước, đúng thứ tự.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV nêu: Kể một việc em giúp bố mẹ ở nhà theo đúng thứ tự các bước."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS ghi nhanh vào vở."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2–3 HS đọc."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV dặn HS làm việc đó ở nhà theo đúng các bước đã ghi; tiết sau học cách chia một việc thành việc nhỏ hơn."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Ví dụ tưới cây: lấy bình tưới → hứng nước → tưới vào gốc cây → cất bình tưới.",
+    "- Ví dụ gấp quần áo: trải áo → gập hai tay áo → gập đôi thân áo → xếp vào tủ."
+   ]
+  }
+ ],
+ "rubric": [
+  {
+   "tieu_chi": "Sắp xếp thứ tự các bước",
+   "T": "Xếp đúng việc buổi sáng, bước vẽ nhà, bước vẽ máy bay, bước rửa tay.",
+   "H": "Xếp đúng 3 trong 4 nội dung.",
+   "C": "Xếp đúng dưới 3 nội dung."
+  },
+  {
+   "tieu_chi": "Nhận ra công việc từ dãy bước",
+   "T": "Nêu đúng tên công việc bơm mực và giải thích được thứ tự các bước.",
+   "H": "Nêu đúng tên công việc và việc ở mỗi bước.",
+   "C": "Chưa nêu được công việc."
+  },
+  {
+   "tieu_chi": "Liên hệ việc của bản thân",
+   "T": "Kể được việc nhà có 4 bước đúng thứ tự.",
+   "H": "Kể được 3 bước.",
+   "C": "Chưa kể được."
+  }
+ ]
+}

@@ -1,0 +1,310 @@
+{
+ "grade": 4,
+ "kind": "bai_hoc",
+ "classes": [
+  "4C1"
+ ],
+ "teach_dates": {
+  "4C1": "01/03/2027"
+ },
+ "subject": "Tin học",
+ "topic": "Chủ đề 6: Giải quyết vấn đề với sự trợ giúp của máy tính",
+ "lesson_no": "14",
+ "lesson_title": "Khám phá môi trường lập trình trực quan",
+ "tiet_in_lesson": 1,
+ "tiet_total": 2,
+ "ppct": 30,
+ "week": 31,
+ "prep_date": "27/02/2027",
+ "duration": 35,
+ "sgk_pages": "63–65, 67",
+ "output": "KHBD_Tin_học/Lớp_4/Tuần_31/KHBD_Tin_hoc_Lớp_4_Tiet30_Bai_14_Kham_pha_moi_truong_lap_trinh_truc_quan_Tiet_1.docx",
+ "figures_from": "KHBD_Tin_học/Lớp_4/_hinh_SGK/Bai_14/figures.json",
+ "yccd": [
+  "Nhận biết nhóm lệnh và các lệnh thuộc nhóm.",
+  "Thao tác kéo thả lệnh, xóa lệnh, ghép các lệnh thành khối lệnh."
+ ],
+ "knowledge": [
+  "Nhóm lệnh và lệnh trong Scratch: mỗi nhóm lệnh và các lệnh của nhóm có cùng màu; tên nhóm gợi ý công dụng.",
+  "Một số lệnh của chương trình “Điều khiển rô-bốt” (Bảng 4): Khi bấm vào cờ xanh, di chuyển 10 bước, đợi 1 giây, các lệnh Bút vẽ.",
+  "Bốn thao tác đưa lệnh vào chương trình: chọn nhân vật, chọn nhóm lệnh, chọn lệnh, kéo thả vào vùng tạo chương trình.",
+  "Khối lệnh: các lệnh ghép nối với nhau, được thực hiện lần lượt từ trên xuống dưới; xoá lệnh bằng cách kéo lệnh trả lại khu vực nhóm lệnh."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLa",
+   "text": "Kéo thả các lệnh Khi bấm vào cờ xanh, di chuyển, xoay, đợi vào vùng tạo chương trình, ghép thành khối và kéo lệnh thừa trả về khu vực nhóm lệnh để xoá",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "code": "NLc",
+   "text": "So sánh bốn chương trình ở câu Luyện tập 1 để chọn chương trình làm mèo di chuyển 60 bước rồi quay phải 15 độ",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "3.4",
+   "desc": 0,
+   "text": "HS sắp xếp ba lệnh di chuyển, xoay, đợi theo thứ tự từ trên xuống thành khối lệnh như Hình 65 và giải thích thứ tự thực hiện",
+   "acts": [
+    2,
+    3
+   ]
+  },
+  {
+   "code": "5.1",
+   "desc": 0,
+   "text": "HS nhận ra lệnh chưa gắn khít vào khối thì không được thực hiện và kéo lại cho khớp",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Tự chủ và tự học",
+   "text": "Tự tìm lệnh cần dùng theo màu của nhóm lệnh trong Bảng 4",
+   "acts": [
+    2,
+    3
+   ]
+  },
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Cùng bạn ghép ba lệnh đi tới vị trí ngẫu nhiên, phát âm thanh Meow, nói Xin chào với đúng nhóm lệnh",
+   "acts": [
+    2
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Chăm chỉ",
+   "text": "Chạy khối lệnh nhiều lần để quan sát mèo đi thêm 10 bước và quay thêm 15 độ sau mỗi lần",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Trung thực",
+   "text": "Báo đúng kết quả khi chạy thử chương trình đã chọn ở Luyện tập 1, kể cả khi mình đoán sai",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính có Scratch 3, máy chiếu; tệp Robot của Bài 13 để chạy lại đầu giờ.",
+   "Hình SGK đã trích: Bảng 4, Hình 64, Hình 65, bảng câu hỏi ghép lệnh (SGK Tin học 4, trang 64–65) và bốn chương trình của câu Luyện tập 1 (trang 67).",
+   "Thẻ màu xanh lam, vàng, cam, xanh lục, tím, hồng ứng với các nhóm lệnh; thẻ A/B/C/D."
+  ],
+  "hs": [
+   "SGK Tin học 4, trang 63–67.",
+   "Máy tính phòng thực hành."
+  ]
+ },
+ "methods": [
+  "Dạy học khám phá: HS quan sát màu sắc để tự rút ra quan hệ nhóm lệnh – lệnh.",
+  "Làm mẫu bốn thao tác theo Hình 64, HS thực hành ghép khối lệnh.",
+  "Dự đoán – chạy thử kiểm chứng."
+ ],
+ "activities": [
+  {
+   "minutes": 5,
+   "muc_tieu": "Tạo mong muốn tự tạo ra chương trình như trò chơi đã chơi ở Bài 13.",
+   "noi_dung": "Phần Khởi động (SGK trang 63): chạy lại chương trình Robot; câu hỏi: để tự tạo được chương trình này, em cần biết những gì?",
+   "san_pham": "Ý kiến của HS (cần biết có những lệnh nào, lấy lệnh ở đâu, ghép thế nào).",
+   "danh_gia": "Hỏi – đáp; GV ghi các ý lên bảng làm mục tiêu tiết học.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV mở tệp Robot, nháy cờ xanh cho cả lớp xem lại; nêu tình huống bạn An muốn tự tạo chương trình (SGK trang 63)."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS suy nghĩ, trao đổi với bạn."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- 2–3 HS nêu ý kiến."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV: muốn tạo chương trình, trước hết cần biết lệnh và nhóm lệnh, cách đưa lệnh vào chương trình."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- HS nêu được: cần biết các lệnh làm mèo đi, quay, vẽ; lệnh nằm ở đâu; ghép lệnh theo thứ tự nào."
+   ]
+  },
+  {
+   "minutes": 12,
+   "muc_tieu": "Nhận biết nhóm lệnh, lệnh trong nhóm và cách đưa lệnh vào vùng tạo chương trình.",
+   "noi_dung": "Hoạt động “Nhận biết các lệnh trong các nhóm lệnh” (SGK trang 63), Bảng 4 và Hình 64 (trang 64), Hình 65 và hộp kiến thức (trang 65); câu hỏi ghép lệnh với nhóm lệnh (trang 65).",
+   "san_pham": "Nhận xét về màu sắc nhóm Chuyển động và các lệnh của nhóm; bốn thao tác đưa lệnh; kết quả ghép a–c với 1–3.",
+   "danh_gia": "Giơ thẻ màu khi GV đọc tên lệnh; kiểm tra kết quả ghép của từng cặp.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV yêu cầu HS quan sát màn hình Scratch: có những nhóm lệnh nào? Nhóm Chuyển động màu gì, các lệnh trong nhóm màu gì?",
+      "- GV chiếu Bảng 4 và Hình 64, Hình 65:",
+      {
+       "fig": "B4"
+      },
+      {
+       "fig": "64"
+      },
+      {
+       "fig": "65"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS đọc SGK trang 63–65, làm câu hỏi ghép theo cặp:",
+      {
+       "fig": "CH"
+      },
+      "- *Mức cơ bản:* nêu đúng màu của nhóm Chuyển động, Sự kiện, Điều khiển và kể bốn thao tác ở Hình 64.",
+      "- *Mức nâng cao:* giải thích vì sao lệnh “nói Xin chào!” thuộc nhóm Hiển thị chứ không thuộc nhóm Âm thanh."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- GV đọc tên lệnh, HS giơ thẻ màu nhóm; 2 cặp báo cáo kết quả ghép."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV chốt kiến thức (cột bên phải)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Nhóm Chuyển động và các lệnh của nó cùng màu xanh lam; nhóm Sự kiện màu vàng, Điều khiển màu cam, Bút vẽ màu xanh lục.",
+    "- Bốn thao tác (Hình 64): 1. chọn nhân vật; 2. chọn nhóm lệnh; 3. chọn lệnh trong nhóm; 4. kéo thả lệnh vào vùng tạo chương trình.",
+    "- Khối lệnh Hình 65 được thực hiện từ trên xuống: di chuyển 100 bước → xoay trái 90 độ → đợi 1 giây.",
+    "- Câu hỏi ghép: a) Hiển thị – 3) nói Xin chào!; b) Chuyển động – 1) đi tới vị trí ngẫu nhiên; c) Âm thanh – 2) phát âm thanh Meow đến hết. Lệnh “nói” chỉ hiện bóng chữ trên sân khấu, không phát ra tiếng.",
+    "**Chốt kiến thức** (theo SGK trang 65): Trong Scratch, mỗi nhóm lệnh gồm nhiều lệnh cùng màu với nhóm; mỗi lệnh điều khiển nhân vật làm một hành động."
+   ]
+  },
+  {
+   "minutes": 13,
+   "muc_tieu": "Thực hiện được kéo thả, ghép và xoá lệnh để tạo một khối lệnh chạy được.",
+   "noi_dung": "Thực hành theo bốn thao tác ở Hình 64 (SGK trang 64): tạo khối lệnh Khi bấm vào cờ xanh – di chuyển 10 bước – xoay 15 độ – đợi 1 giây; xoá lệnh theo lưu ý ở SGK trang 66.",
+   "san_pham": "Khối lệnh 4 lệnh gắn liền trong vùng tạo chương trình, chạy được bằng cờ xanh.",
+   "danh_gia": "GV kiểm tra từng máy: các lệnh gắn khít, đúng thứ tự, nháy cờ xanh mèo chuyển động; HS xoá được một lệnh thừa.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV làm mẫu kéo lệnh “Khi bấm vào cờ xanh” (nhóm Sự kiện), rồi ghép nối tiếp “di chuyển 10 bước”, “xoay 15 độ” (Chuyển động), “đợi 1 giây” (Điều khiển); kéo thêm một lệnh bất kì rồi kéo trả lại khu vực nhóm lệnh để xoá."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS mở Scratch, làm theo, nháy cờ xanh nhiều lần và quan sát mèo.",
+      "- *Mức cơ bản:* ghép đủ bốn lệnh, chạy được.",
+      "- *Mức nâng cao:* cố ý kéo lệnh “đợi” ra xa khối, chạy thử để thấy lệnh đứng riêng không được thực hiện, rồi gắn lại."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- 2 HS chiếu thao tác; cả lớp mô tả mèo thay đổi thế nào sau mỗi lần nháy cờ xanh."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV nhận xét; nhắc: khi gắn đúng, lệnh mới hút khít vào dưới lệnh trước."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Mỗi lần nháy cờ xanh, mèo tiến thêm 10 bước, quay thêm 15 độ rồi dừng 1 giây; sau nhiều lần, mèo đổi hướng dần.",
+    "- Lệnh để rời khối không chạy; kéo lệnh về khu vực nhóm lệnh thì lệnh bị xoá khỏi chương trình."
+   ]
+  },
+  {
+   "minutes": 5,
+   "muc_tieu": "Đọc được chương trình để chọn chương trình đúng với yêu cầu.",
+   "noi_dung": "Luyện tập 1 (SGK trang 67): chọn chương trình điều khiển mèo di chuyển 60 bước rồi quay phải 15 độ; Luyện tập 2 – tạo chương trình để kiểm tra.",
+   "san_pham": "Đáp án Luyện tập 1 và chương trình kiểm tra trên máy.",
+   "danh_gia": "Giơ thẻ A/B/C/D; HS nâng cao chạy thử để kiểm chứng trước lớp.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV chiếu bốn chương trình, yêu cầu đọc từng lệnh và chú ý chiều mũi tên của lệnh xoay:",
+      {
+       "fig": "LT1"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- *Mức cơ bản:* chọn đáp án và giải thích vì sao loại A, D.",
+      "- *Mức nâng cao:* sửa khối lệnh vừa tạo thành chương trình đã chọn (gõ 60 vào ô số bước) và chạy thử."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- Cả lớp giơ thẻ; 1 HS chạy thử trên máy chiếu."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, dặn dò",
+     "lines": [
+      "- GV dặn tiết sau tạo hoàn chỉnh chương trình “Điều khiển rô-bốt” vẽ hình vuông."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Đáp án B: di chuyển 60 bước rồi xoay theo chiều kim đồng hồ (quay phải) 15 độ.",
+    "- A sai số bước (10), C quay trái, D làm ngược thứ tự (quay trước, đi sau)."
+   ]
+  }
+ ],
+ "rubric": [
+  {
+   "tieu_chi": "Nhận biết nhóm lệnh và lệnh",
+   "T": "Nêu đúng màu các nhóm, ghép đúng cả ba lệnh với nhóm và giải thích được.",
+   "H": "Ghép đúng hai lệnh, nêu được màu nhóm Chuyển động.",
+   "C": "Chưa nhận ra lệnh thuộc nhóm nào."
+  },
+  {
+   "tieu_chi": "Kéo thả, ghép, xoá lệnh",
+   "T": "Tự ghép khối bốn lệnh chạy được, xoá được lệnh thừa.",
+   "H": "Ghép được khối khi có hỗ trợ, chưa tự xoá lệnh.",
+   "C": "Các lệnh chưa ghép thành khối."
+  },
+  {
+   "tieu_chi": "Đọc chương trình",
+   "T": "Chọn đúng B và nêu được lỗi của A, C, D.",
+   "H": "Chọn đúng B.",
+   "C": "Chọn sai đáp án."
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "book": "Tin học 5",
+ "out_dir": "KHBD_Tin_học/Lớp_5/_hinh_SGK/Bai_12",
+ "figures": {
+  "bang_NV1": {
+   "src": "SGK/Lớp_5/all_extracted_images/p59_img1_2280x3201.jpeg",
+   "box": [
+    232,
+    2258,
+    1375,
+    2930
+   ],
+   "printed_page": 59,
+   "caption": "Bảng hành động – lệnh của Nhiệm vụ 1"
+  },
+  "78": {
+   "src": "SGK/Lớp_5/all_extracted_images/p59_img1_2280x3201.jpeg",
+   "box": [
+    1632,
+    2295,
+    2075,
+    2785
+   ],
+   "printed_page": 59,
+   "caption": "Hình 78. Khối lệnh được lặp"
+  },
+  "79": {
+   "src": "SGK/Lớp_5/all_extracted_images/p60_img1_2280x3201.jpeg",
+   "box": [
+    1590,
+    195,
+    2050,
+    830
+   ],
+   "printed_page": 60,
+   "caption": "Hình 79. Khối lệnh vẹt bay 10 lần"
+  },
+  "80": {
+   "src": "SGK/Lớp_5/all_extracted_images/p60_img1_2280x3201.jpeg",
+   "box": [
+    1590,
+    1040,
+    2060,
+    1825
+   ],
+   "printed_page": 60,
+   "caption": "Hình 80. Chương trình vẹt bay 10 lần"
+  },
+  "81": {
+   "src": "SGK/Lớp_5/all_extracted_images/p60_img1_2280x3201.jpeg",
+   "box": [
+    1582,
+    1995,
+    2068,
+    2800
+   ],
+   "printed_page": 60,
+   "caption": "Hình 81. Vẹt bay liên tục"
+  },
+  "82": {
+   "src": "SGK/Lớp_5/_trang_render/p61_img1.jpg",
+   "box": [
+    1420,
+    540,
+    2075,
+    1305
+   ],
+   "printed_page": 61,
+   "caption": "Hình 82. Vẹt bay liên tục cho đến khi nháy chuột"
+  }
+ }
+}

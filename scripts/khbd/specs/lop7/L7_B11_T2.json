@@ -1,0 +1,319 @@
+{
+ "grade": 7,
+ "kind": "bai_hoc",
+ "classes": [
+  "7A1"
+ ],
+ "teach_dates": {
+  "7A1": "26/01/2027"
+ },
+ "subject": "Tin học",
+ "topic": "Chủ đề 4: Ứng dụng tin học",
+ "lesson_no": "11",
+ "lesson_title": "Tạo bài trình chiếu",
+ "tiet_in_lesson": 2,
+ "tiet_total": 2,
+ "ppct": 26,
+ "week": 26,
+ "prep_date": "23/01/2027",
+ "duration": 45,
+ "sgk_pages": "58–60",
+ "output": "KHBD_Tin_học/Lớp_7/Tuần_26/KHBD_Tin_hoc_Lớp_7_Tiet26_Bai_11_Tao_bai_trinh_chieu_Tiet_2.docx",
+ "figures_from": "KHBD_Tin_học/Lớp_7/_hinh_SGK/Bai_11/figures.json",
+ "yccd": [
+  "Tạo bài trình chiếu có tiêu đề, cấu trúc phân cấp."
+ ],
+ "knowledge": [
+  "Các bước tạo bài trình chiếu trong PowerPoint: nhập tiêu đề, phụ đề ở trang tiêu đề; New Slide, Layout Title and Content, nhập tiêu đề trang và nội dung.",
+  "Lệnh Increase List Level (phím Tab) và Decrease List Level (Shift + Tab) để tăng, giảm bậc phân cấp; sự thay đổi lề và cỡ chữ khi đổi bậc.",
+  "Hộp thoại Bullets and Numbering: đổi kí hiệu đầu dòng (Bulleted), đánh số thứ tự (Numbered), đổi màu kí hiệu (Color).",
+  "Lưu bài trình chiếu với tên Truonghocxanh.pptx."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLa",
+   "text": "Dùng New Slide, Layout Title and Content, phím Tab và Shift + Tab trong PowerPoint để tạo trang Nội dung trình bày có ba cấp ý như Hình 11.8",
+   "acts": [
+    2,
+    3
+   ]
+  },
+  {
+   "code": "NLd",
+   "text": "Tạo trang chiếu ghi các công việc cần làm trong ngày của bản thân theo cấu trúc phân cấp",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "code": "NLe",
+   "text": "Cùng nhóm ghép các trang chiếu do từng bạn soạn thành một tệp Truonghocxanh.pptx thống nhất trong thư mục chung của lớp",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "3.1",
+   "desc": 0,
+   "text": "HS tạo và chỉnh sửa tệp trình chiếu Truonghocxanh.pptx gồm trang tiêu đề và các trang nội dung có kí hiệu đầu dòng nhiều cấp",
+   "acts": [
+    2,
+    3
+   ]
+  },
+  {
+   "code": "2.4",
+   "desc": 0,
+   "text": "HS chọn thư mục chung trên máy chủ phòng thực hành để nhóm cùng lưu, mở và ghép các trang chiếu của bài báo cáo dự án",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Tự chủ và tự học",
+   "text": "Làm theo hướng dẫn mục 4 (SGK tr.58–60) để tạo bài trình chiếu, tự so sánh trang chiếu của mình với Hình 11.8 và Hình 11.9",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Hướng dẫn bạn cùng nhóm cách dùng Tab và Shift + Tab khi bạn đặt nhầm cấp ý",
+   "acts": [
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Giải quyết vấn đề và sáng tạo",
+   "text": "Dự đoán thao tác để biến Hình 11.7 thành Hình 11.8 và kiểm chứng trên máy",
+   "acts": [
+    1
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Chăm chỉ",
+   "text": "Hoàn thành trang tiêu đề và ít nhất hai trang nội dung có phân cấp trong thời gian thực hành",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Trách nhiệm",
+   "text": "Lưu tệp đúng tên Truonghocxanh.pptx, đúng thư mục để nhóm dùng tiếp ở Bài 12",
+   "acts": [
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Trung thực",
+   "text": "Ghi tên đúng người thực hiện từng trang chiếu ở phần ghi chú của trang",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính có Microsoft PowerPoint, máy chiếu; thư mục chung 7A1_Truonghocxanh trên máy chủ phòng thực hành.",
+   "Hình SGK đã trích: Hình 11.1, 11.2, 11.5–11.6, 11.7–11.8, 11.9 (SGK Tin học 7, trang 58–60).",
+   "Bảng kiểm 5 mục cho tệp Truonghocxanh.pptx."
+  ],
+  "hs": [
+   "SGK Tin học 7, trang 58–60.",
+   "Dàn ý phân cấp dự án cá nhân và bảng phân công nhóm đã làm ở tiết 25."
+  ]
+ },
+ "methods": [
+  "Thực hành theo mẫu: GV làm mẫu – HS làm theo – HS tự làm phần mở rộng.",
+  "Dạy học dự án (tiếp tục sản phẩm báo cáo Trường học xanh).",
+  "Kĩ thuật “bạn kiểm tra bạn” theo bảng kiểm."
+ ],
+ "activities": [
+  {
+   "minutes": 5,
+   "muc_tieu": "Kích hoạt kiến thức về cấu trúc phân cấp và đặt vấn đề cần thao tác gì trên phần mềm để tạo được các cấp ý (SGK tr.59).",
+   "noi_dung": "So sánh Hình 11.7 và Hình 11.8; dự đoán thao tác biến trang chưa phân cấp thành trang đã phân cấp.",
+   "san_pham": "Dự đoán của HS về phím/lệnh dùng để hạ, nâng cấp một dòng.",
+   "danh_gia": "GV ghi các dự đoán lên bảng, kiểm chứng ở Hoạt động 2.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV thu dàn ý tiết trước, chiếu hai trang chiếu cùng nội dung:",
+      {
+       "fig": "11.7-11.8"
+      },
+      "- GV hỏi: Những dòng nào ở Hình 11.8 đã bị “thụt vào”? Theo em, dùng phím hoặc lệnh nào để làm được như vậy?"
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS quan sát, trao đổi cặp đôi 1 phút."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2–3 HS nêu dự đoán (phím cách, phím Tab, nút căn lề...)."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV ghi nhận, nêu nhiệm vụ: tạo bài trình chiếu Truonghocxanh.pptx có tiêu đề và cấu trúc phân cấp."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Các dòng Vai trò của cây xanh, Đề xuất dự án, Khảo sát, Thực hiện, Kết quả dự kiến lùi vào 1 bậc; Phân công, Thời gian lùi 2 bậc, chữ nhỏ dần.",
+    "- Dự đoán đúng: phím Tab (tăng bậc) hoặc lệnh Increase List Level."
+   ]
+  },
+  {
+   "minutes": 15,
+   "muc_tieu": "Hình thành các thao tác tạo trang tiêu đề, trang nội dung, tạo và thay đổi kí hiệu của cấu trúc phân cấp trong PowerPoint.",
+   "noi_dung": "Hướng dẫn mục 4a–4c (SGK tr.58–60) qua Hình 11.1, 11.2, 11.5–11.6, 11.9; GV làm mẫu, HS làm theo trên máy.",
+   "san_pham": "Tệp nháp có trang tiêu đề và một trang nội dung đã phân cấp hai bậc.",
+   "danh_gia": "Quan sát màn hình HS; câu hỏi kiểm tra: “Muốn đưa ý Thời gian trở lại ngang cấp Thực hiện thì nhấn gì?”.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV làm mẫu bước tạo trang tiêu đề và trang nội dung:",
+      {
+       "fig": "11.1"
+      },
+      {
+       "fig": "11.2"
+      },
+      "- GV làm mẫu tạo phân cấp: chọn hai dòng Vai trò của cây xanh, Đề xuất dự án → nhấn Tab.",
+      {
+       "fig": "11.5-11.6"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS làm theo trên máy: nhập DỰ ÁN TRƯỜNG HỌC XANH vào Click to add title, nhập Chi đội 7A1, Trường..., Ngày... vào Click to add subtitle; tạo trang 2 bằng New Slide, chọn Layout Title and Content.",
+      "- HS kiểm chứng dự đoán ở Hoạt động 1 bằng phím Tab, Shift + Tab.",
+      "- *Mức nâng cao:* mở Bullets and Numbering đổi kí hiệu cấp 1 thành ô vuông màu đỏ, cấp 2 thành mũi tên như Hình 11.9.",
+      {
+       "fig": "11.9"
+      }
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 1 HS thao tác trên máy GV tăng, giảm bậc cho ý Thời gian; lớp nhận xét sự thay đổi lề và cỡ chữ."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt các bước (cột bên phải)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "**4. Tạo bài trình chiếu có tiêu đề, cấu trúc phân cấp** (SGK tr.58–60)",
+    "- Trang tiêu đề: nhập chủ đề vào Click to add title, nhập tên người thực hiện, thời gian vào Click to add subtitle.",
+    "- Trang nội dung: Home → New Slide → Layout → Title and Content → nhập tiêu đề trang (Click to add title) và nội dung (Click to add text).",
+    "- Phân cấp: đặt con trỏ đầu dòng (hoặc chọn nhiều dòng) → Increase List Level / Tab để tăng bậc (lùi sang phải, chữ nhỏ hơn); Decrease List Level / Shift + Tab để giảm bậc.",
+    "- Đổi kí hiệu: Home → mũi tên cạnh Bullets hoặc Numbering → Bullets and Numbering → Bulleted (kí hiệu), Numbered (số thứ tự), Color (màu).",
+    "- Lưu: File → Save As → tên Truonghocxanh.pptx.",
+    "- Câu hỏi kiểm tra: đặt con trỏ đầu dòng Thời gian → Shift + Tab.",
+    "**Chốt kiến thức:** Bài trình chiếu được tạo từ trang tiêu đề và các trang nội dung có tiêu đề trang; cấu trúc phân cấp tạo bằng cách tăng, giảm bậc từng dòng, có thể đổi kí hiệu, màu hoặc đánh số đầu dòng (SGK tr.58–60)."
+   ]
+  },
+  {
+   "minutes": 17,
+   "muc_tieu": "Tạo được bài trình chiếu báo cáo dự án Trường học xanh có tiêu đề và cấu trúc phân cấp; làm Luyện tập 2 (SGK tr.60).",
+   "noi_dung": "Thực hành tạo Truonghocxanh.pptx: trang 1 tiêu đề, trang 2 Nội dung trình bày (3 cấp như Hình 11.8), trang 3 Kế hoạch; Luyện tập 2: trang chiếu Công việc trong ngày có phân cấp.",
+   "san_pham": "Tệp Truonghocxanh.pptx đạt bảng kiểm; trang chiếu Công việc trong ngày.",
+   "danh_gia": "Bạn kiểm tra bạn theo bảng kiểm 5 mục: (1) trang tiêu đề có tiêu đề và phụ đề; (2) các trang nội dung có tiêu đề trang; (3) có ít nhất 3 cấp ý; (4) không dùng phím cách để thụt lề; (5) tên tệp đúng.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV giao: hoàn thành 3 trang chiếu của bài báo cáo theo phần việc được phân công; sau đó làm Luyện tập 2 (SGK tr.60): tạo trang chiếu ghi các công việc cần làm trong ngày, dùng cấu trúc phân cấp."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS làm cá nhân trên máy, ngồi theo nhóm.",
+      "- *Mức cơ bản:* trang tiêu đề và trang Nội dung trình bày có 2 cấp ý.",
+      "- *Mức nâng cao:* đủ 3 trang, trang 2 có 3 cấp như Hình 11.8, đổi kí hiệu đầu dòng; trang Công việc trong ngày đánh số cấp 1 bằng Numbered.",
+      "- GV hỗ trợ HS dùng phím cách hoặc Enter để “thụt lề” thay cho Tab."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- HS đổi máy với bạn bên cạnh, chấm theo bảng kiểm; GV chiếu 2 trang chiếu Công việc trong ngày tiêu biểu."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV nhận xét lỗi thường gặp: quên tiêu đề trang, một trang quá nhiều dòng, cấp 3 chữ quá nhỏ."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Trang 1: DỰ ÁN TRƯỜNG HỌC XANH; phụ đề Chi đội 7A1, Trường..., Ngày...",
+    "- Trang 2 “Nội dung trình bày”: Ý tưởng (Vai trò của cây xanh, Đề xuất dự án); Kế hoạch (Khảo sát; Thực hiện → Phân công, Thời gian; Kết quả dự kiến); Kết luận.",
+    "- Trang Công việc trong ngày, ví dụ: 1. Buổi sáng → Học trên lớp, Ăn trưa; 2. Buổi chiều → Câu lạc bộ Tin học, Đá cầu; 3. Buổi tối → Làm bài tập Toán, Đọc sách 30 phút."
+   ]
+  },
+  {
+   "minutes": 8,
+   "muc_tieu": "Ghép sản phẩm của nhóm và bắt đầu bài trình chiếu Vận dụng từ dàn ý đã lập (SGK tr.60).",
+   "noi_dung": "Nhóm ghép các trang chiếu thành tệp chung; mỗi HS tạo tệp Baitaptinhoc7.pptx từ dàn ý dự án cá nhân.",
+   "san_pham": "Tệp Truonghocxanh.pptx của nhóm trong thư mục chung; tệp Baitaptinhoc7.pptx có trang tiêu đề và ít nhất 1 trang nội dung.",
+   "danh_gia": "GV mở thư mục chung kiểm tra số tệp, tên tệp của các nhóm; tệp Baitaptinhoc7.pptx hoàn thiện ở nhà.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV hướng dẫn ghép trang: mở tệp của bạn → chọn trang ở khung bên trái → Ctrl+C → mở tệp chung → Ctrl+V; lưu vào thư mục 7A1_Truonghocxanh."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- Nhóm trưởng ghép trang; các thành viên còn lại tạo tệp Baitaptinhoc7.pptx theo dàn ý cá nhân."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 1 nhóm trình chiếu nhanh tệp đã ghép (F5) để lớp xem thứ tự trang."
+     ]
+    },
+    {
+     "name": "Bước 4. Giao nhiệm vụ về nhà",
+     "lines": [
+      "- Hoàn thiện Baitaptinhoc7.pptx: trang tiêu đề, các trang nội dung có tiêu đề trang và cấu trúc phân cấp.",
+      "- Chuẩn bị Ôn tập Đánh giá định kỳ 3 (Bài 9, 10, 11)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Tệp chung có thứ tự: Trang tiêu đề → Nội dung trình bày → Ý tưởng → Kế hoạch → Kết luận.",
+    "- Baitaptinhoc7.pptx có trang tiêu đề ghi tên dự án, họ tên HS và trang nội dung đầu tiên có ít nhất 2 cấp ý."
+   ]
+  }
+ ]
+}

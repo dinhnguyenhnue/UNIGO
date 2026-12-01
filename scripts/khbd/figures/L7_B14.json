@@ -1,0 +1,10 @@
+{
+ "book": "Tin học 7",
+ "out_dir": "KHBD_Tin_học/Lớp_7/_hinh_SGK/Bai_14",
+ "figures": {
+  "14.1": {"src": "SGK/Lớp_7/all_extracted_images/p73_img1_1140x1600.jpeg", "box": [116, 118, 1054, 806], "printed_page": 72, "caption": "Hình 14.1. Sơ đồ khối mô tả thuật toán tìm kiếm tuần tự địa chỉ khách hàng"},
+  "B14.1": {"src": "SGK/Lớp_7/all_extracted_images/p73_img1_1140x1600.jpeg", "box": [156, 962, 1010, 1201], "printed_page": 72, "caption": "Bảng 14.1. Danh sách khách hàng"},
+  "B14.2": {"src": "SGK/Lớp_7/all_extracted_images/p73_img1_1140x1600.jpeg", "box": [156, 1306, 1010, 1458], "printed_page": 72, "caption": "Bảng 14.2. Các bước tìm địa chỉ khách hàng (mẫu kẻ vào vở)"},
+  "B14.3": {"src": "SGK/Lớp_7/all_extracted_images/p74_img1_1140x1600.jpeg", "box": [102, 1110, 1038, 1298], "printed_page": 73, "caption": "Bảng 14.3. Các bước tìm kiếm tuần tự (mẫu kẻ vào vở)"}
+ }
+}

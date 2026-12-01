@@ -1,0 +1,355 @@
+{
+ "grade": 6,
+ "kind": "bai_hoc",
+ "classes": [
+  "6A1"
+ ],
+ "teach_dates": {
+  "6A1": "29/01/2027"
+ },
+ "teach_date": "29/01/2027",
+ "subject": "Tin học",
+ "topic": "Chủ đề 5: Ứng dụng tin học",
+ "lesson_no": "11",
+ "lesson_title": "Định dạng văn bản",
+ "tiet_in_lesson": 1,
+ "tiet_total": 2,
+ "ppct": 25,
+ "week": 26,
+ "prep_date": "23/01/2027",
+ "duration": 45,
+ "sgk_pages": "54–56",
+ "output": "KHBD_Tin_học/Lớp_6/Tuần_26/KHBD_Tin_hoc_Lớp_6_Tiet25_Bai_11_Dinh_dang_van_ban_Tiet_1.docx",
+ "figures_from": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_11/figures.json",
+ "yccd": [
+  "Nêu chức năng đặc trưng của phần mềm soạn thảo văn bản.",
+  "Trình bày tác dụng của công cụ căn lề, định dạng văn bản.",
+  "Định dạng văn bản, trình bày trang văn bản và in."
+ ],
+ "knowledge": [
+  "Chức năng cơ bản của phần mềm soạn thảo văn bản: tạo và định dạng văn bản; biên tập, chỉnh sửa; lưu trữ; in. Chức năng nâng cao: theo dõi thay đổi, lưu trữ đám mây, cộng tác trên cùng tài liệu.",
+  "Đoạn văn bản và dấu ngắt đoạn (xuất hiện khi nhấn Enter); lệnh định dạng đoạn ở nhóm Paragraph của thẻ Home: căn thẳng lề trái, căn giữa, căn thẳng lề phải, căn thẳng hai lề, tăng/giảm mức thụt lề trái, khoảng cách giữa các dòng, giữa các đoạn.",
+  "Định dạng trang ở nhóm Page Setup của thẻ Page Layout: hướng trang (Portrait – trang đứng, Landscape – trang ngang), lề trang (Left, Right, Top, Bottom), khổ giấy (Size, phổ biến là A4).",
+  "In văn bản bằng File → Print: chọn máy in, nhập trang cần in, xem trước khi in."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLa",
+   "text": "Chỉ đúng vị trí và tác dụng của bốn nút căn lề, hai nút thụt lề và nút giãn dòng trong nhóm Paragraph trên Microsoft Word của máy thực hành",
+   "acts": [
+    2,
+    3
+   ]
+  },
+  {
+   "code": "NLc",
+   "text": "Chọn hướng trang và kiểu căn lề phù hợp cho đơn xin nghỉ học, báo cáo tổng kết, sổ lưu niệm, sách ảnh phong cảnh, bài thơ lục bát và giải thích lí do",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "5.2",
+   "desc": 1,
+   "text": "HS chọn phần mềm phù hợp cho từng phần nội dung sổ lưu niệm: soạn thảo văn bản cho bài viết, danh sách; phần mềm sơ đồ tư duy cho dàn ý; phần mềm xem, chỉnh ảnh cho ảnh chụp",
+   "acts": [
+    1
+   ]
+  },
+  {
+   "code": "3.2",
+   "desc": 0,
+   "text": "HS thử thay đổi căn lề, khoảng cách dòng, lề trang trên đoạn văn mẫu “Cảm nghĩ về nhóm bạn thân lớp 6A” và giải thích bố cục thay đổi ra sao",
+   "acts": [
+    2,
+    3
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Cặp đôi đọc Hình 5.4 – 5.7: một bạn nêu tên lệnh, bạn kia chỉ vị trí lệnh trên màn hình Word rồi đổi vai",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "name": "Giải quyết vấn đề và sáng tạo",
+   "text": "Phát hiện lỗi trình bày trong trang văn bản chưa định dạng (tiêu đề lệch trái, các đoạn sát nhau, lề quá hẹp) và đề xuất lệnh sửa từng lỗi",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Trách nhiệm",
+   "text": "Luôn xem trước khi in và chỉ in số trang cần thiết để tiết kiệm giấy, mực của phòng máy",
+   "acts": [
+    2,
+    4
+   ]
+  },
+  {
+   "name": "Chăm chỉ",
+   "text": "Lập vào vở bảng ba cột Lệnh – Thẻ, nhóm lệnh – Tác dụng để tự ôn trước tiết thực hành",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Phòng máy có Microsoft Word, máy chiếu; tệp DoanVanMau.docx chứa bài “Cảm nghĩ về nhóm bạn thân lớp 6A” chưa định dạng.",
+   "Hình SGK đã trích: Hình 5.4, 5.5, 5.6, 5.7 (SGK Tin học 6, tr.55–56).",
+   "Phiếu học tập: bảng Lệnh – Thẻ, nhóm lệnh – Tác dụng (để trống cột thứ ba)."
+  ],
+  "hs": [
+   "SGK Tin học 6 (Kết nối tri thức với cuộc sống), trang 54–56.",
+   "Sơ đồ tư duy Sổ lưu niệm (tệp SoLuuNiem.emm của nhóm ở Bài 10)."
+  ]
+ },
+ "methods": [
+  "Dạy học trực quan kết hợp thao tác mẫu trên Word.",
+  "Kĩ thuật cặp đôi hỏi – chỉ lệnh; thực hành khám phá trên tệp mẫu.",
+  "Vấn đáp gợi mở từ nhu cầu làm sổ lưu niệm trên máy tính."
+ ],
+ "activities": [
+  {
+   "minutes": 5,
+   "muc_tieu": "Xác định công cụ phù hợp để làm sổ lưu niệm trên máy tính và các chức năng cần có (Hoạt động 1, SGK tr.54).",
+   "noi_dung": "Đọc đoạn hội thoại An – Minh – Khoa; trả lời câu 1, 2 Hoạt động 1 (SGK tr.54) dựa vào sơ đồ tư duy Sổ lưu niệm đã làm ở Bài 10.",
+   "san_pham": "Danh sách phần mềm cần dùng và chức năng cần có do lớp thống nhất.",
+   "danh_gia": "Hỏi – đáp; GV nhận xét lựa chọn phần mềm có hợp với từng nhánh của sơ đồ không.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV mở sơ đồ SoLuuNiem.emm của một nhóm, hỏi câu 1, 2 Hoạt động 1 (SGK tr.54): cần những phần mềm nào để tạo nội dung cho từng nhánh? Phần mềm đó cần có chức năng gì?"
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- Cặp đôi ghi tên phần mềm cạnh từng nhánh của sơ đồ trong 2 phút."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 3 cặp trình bày; lớp bổ sung."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV nhận xét: phần lớn nội dung sổ là văn bản nên phần mềm soạn thảo văn bản là công cụ chính; dẫn vào bài."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Bài viết cảm nghĩ, danh sách thành viên, giới thiệu hoạt động: phần mềm soạn thảo văn bản (Word); dàn ý nội dung: phần mềm sơ đồ tư duy; ảnh chụp: phần mềm xem, chỉnh sửa ảnh.",
+    "- Chức năng cần có: nhập, sửa chữ; chèn ảnh; định dạng cho đẹp; lưu tệp; in ra; gửi cho bạn bè, thầy cô góp ý."
+   ]
+  },
+  {
+   "minutes": 22,
+   "muc_tieu": "Hình thành hiểu biết về chức năng của phần mềm soạn thảo, các lệnh định dạng đoạn, định dạng trang và lệnh in.",
+   "noi_dung": "Nhiệm vụ 1: đọc mục 1 (SGK tr.54) và trả lời câu hỏi tr.54. Nhiệm vụ 2: định dạng đoạn văn bản – Hình 5.4, 5.5 (SGK tr.55). Nhiệm vụ 3: định dạng trang và in – Hình 5.6, 5.7 (SGK tr.55–56).",
+   "san_pham": "Câu trả lời về chức năng phần mềm; phiếu Lệnh – Thẻ, nhóm lệnh – Tác dụng đã điền.",
+   "danh_gia": "Chấm phiếu theo đáp án; GV gọi ngẫu nhiên HS chỉ lệnh trên máy chiếu (ví dụ “Căn thẳng hai lề ở đâu?”).",
+   "steps": [
+    {
+     "name": "Nhiệm vụ 1. Phần mềm soạn thảo văn bản (5 phút)",
+     "lines": []
+    },
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV yêu cầu HS đọc hộp kiến thức mục 1 (SGK tr.54) và trả lời câu hỏi: em sẽ dùng những chức năng nào để tạo nội dung cho cuốn sổ lưu niệm?"
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS gạch chân 4 chức năng cơ bản và 3 chức năng nâng cao trong SGK."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 HS trả lời, nối mỗi chức năng với một việc cụ thể khi làm sổ."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt chức năng của phần mềm soạn thảo (cột bên phải)."
+     ]
+    },
+    {
+     "name": "Nhiệm vụ 2. Định dạng đoạn văn bản (10 phút)",
+     "lines": []
+    },
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV giải thích đoạn văn bản là phần nằm giữa hai dấu ngắt đoạn (nhấn Enter), bật nút ¶ để HS thấy dấu ngắt đoạn; chiếu Hình 5.4 và Hình 5.5:",
+      {
+       "fig": "5.4"
+      },
+      {
+       "fig": "5.5"
+      },
+      "- Câu hỏi: trong Hình 5.5, những phần nào được căn giữa, phần nào căn thẳng hai lề? Khoảng cách nào được điều chỉnh?"
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- Cặp đôi một bạn nêu tên lệnh, bạn kia chỉ vị trí trên màn hình Word; HS mở DoanVanMau.docx, chọn đoạn thứ hai và thử lần lượt 4 nút căn lề."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 1 HS thao tác trên máy GV: căn giữa tiêu đề, căn thẳng hai lề hai đoạn nội dung; lớp nhận xét."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt các lệnh định dạng đoạn."
+     ]
+    },
+    {
+     "name": "Nhiệm vụ 3. Định dạng trang văn bản và in (7 phút)",
+     "lines": []
+    },
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV chiếu Hình 5.6, hỏi: lề trên, dưới, trái, phải là khoảng cách nào? Trang đang đặt hướng gì, khổ giấy nào?",
+      {
+       "fig": "5.6"
+      },
+      "- GV chiếu Hình 5.7, giới thiệu vùng Chọn máy in, Nhập trang cần in, Xem trước khi in:",
+      {
+       "fig": "5.7"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS mở thẻ Page Layout tìm nhóm Page Setup; mở File → Print để xem trước tệp mẫu (không bấm in)."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- HS trả lời câu hỏi; điền tiếp phiếu Lệnh – Thẻ, nhóm lệnh – Tác dụng."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt định dạng trang, lệnh in; nhắc luôn xem trước khi in để tránh in hỏng."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "**1. Phần mềm soạn thảo văn bản** (SGK tr.54)",
+    "- Chức năng cơ bản: tạo và định dạng; biên tập, chỉnh sửa; lưu trữ; in. Nâng cao: xem lại, theo dõi thay đổi; lưu trên đám mây; cộng tác.",
+    "- Làm sổ lưu niệm dùng: nhập và định dạng bài viết, sửa nội dung, lưu tệp, in sổ, gửi cho thầy cô góp ý.",
+    "**Chốt kiến thức:** Mọi phần mềm soạn thảo văn bản đều tạo, định dạng, chỉnh sửa, lưu và in được văn bản; nhiều phần mềm còn cho lưu đám mây và cùng soạn với người khác (SGK tr.54).",
+    "**2. Định dạng văn bản và in** (SGK tr.55–56)",
+    "- Hình 5.5: tiêu đề, ảnh, dòng “Tớ là An” căn giữa; các đoạn nội dung căn thẳng hai lề; có chỉnh khoảng cách giữa các dòng trong đoạn và giữa hai đoạn.",
+    "- Định dạng đoạn: Home → Paragraph (căn trái, giữa, phải, hai lề; thụt lề; giãn dòng, giãn đoạn).",
+    "- Định dạng trang: Page Layout → Page Setup: Orientation (Portrait/Landscape), Margins (Left, Right, Top, Bottom), Size (A4).",
+    "- In: File → Print: chọn máy in, nhập trang cần in, xem trước ở khung bên phải, nháy Print.",
+    "**Chốt kiến thức:** Định dạng đoạn thay đổi cách trình bày từng đoạn; định dạng trang quyết định hướng, lề và khổ giấy của cả trang; xem trước khi in giúp kiểm tra bố cục trước khi in ra giấy."
+   ]
+  },
+  {
+   "minutes": 13,
+   "muc_tieu": "Vận dụng hiểu biết về hướng trang, căn lề để lựa chọn cách trình bày cho các loại văn bản thường gặp.",
+   "noi_dung": "Luyện tập 1, 2 (SGK tr.58) và nhiệm vụ “bắt lỗi trình bày” trên tệp DoanVanMau.docx.",
+   "san_pham": "Đáp án Luyện tập 1, 2; danh sách lỗi trình bày và lệnh sửa của mỗi cặp.",
+   "danh_gia": "Chữa chung; GV yêu cầu HS giải thích lí do lựa chọn, không chỉ nêu đáp án.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- *Mức cơ bản:* Luyện tập 1 (SGK tr.58): chọn hướng trang cho a) đơn xin nghỉ học, b) báo cáo tổng kết năm học, c) sổ lưu niệm của lớp, d) sách ảnh phong cảnh; Luyện tập 2: căn lề cho bài thơ lục bát.",
+      "- *Mức nâng cao:* trên tệp DoanVanMau.docx (tiêu đề lệch trái, các đoạn dính nhau, lề trái 0,5 cm), tìm 3 lỗi trình bày và sửa bằng lệnh phù hợp."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS làm cặp đôi, ghi đáp án vào phiếu; nhóm nâng cao sửa trực tiếp trên máy."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- Đại diện trả lời từng câu; 1 HS mức nâng cao chiếu tệp đã sửa."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt nguyên tắc chọn hướng trang: nội dung cao hơn rộng thì dùng trang đứng; ảnh, bảng rộng thì dùng trang ngang."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Luyện tập 1: a) trang đứng; b) trang đứng (bảng số liệu quá rộng thì có thể dùng trang ngang cho trang đó); c) trang đứng hoặc ngang tuỳ thiết kế, thường dùng trang đứng; d) trang ngang vì ảnh phong cảnh thường rộng hơn cao.",
+    "- Luyện tập 2: căn giữa, để câu 6 chữ và câu 8 chữ cân đối, đúng hình thức thơ lục bát.",
+    "- Mức nâng cao: căn giữa tiêu đề (Home → Center); thêm khoảng cách giữa các đoạn (Line and Paragraph Spacing); đặt lại lề trang (Page Layout → Margins → Normal)."
+   ]
+  },
+  {
+   "minutes": 5,
+   "muc_tieu": "Liên hệ cách trình bày của văn bản thật và chuẩn bị nội dung cho tiết thực hành.",
+   "noi_dung": "Quan sát một trang SGK Tin học 6 để nhận diện hướng trang và kiểu căn lề; chuẩn bị bài viết cảm nghĩ cho sổ lưu niệm.",
+   "san_pham": "Nhận xét về hướng trang, căn lề của trang SGK; dàn ý bài viết cảm nghĩ (khoảng 150 chữ) và một ảnh minh hoạ.",
+   "danh_gia": "GV hỏi nhanh 2 HS; kiểm tra dàn ý đầu tiết sau.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV yêu cầu HS mở SGK tr.55, cho biết trang sách dùng hướng trang nào, đoạn văn được căn lề kiểu gì."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS quan sát, trao đổi nhanh với bạn cùng bàn."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 HS trả lời."
+     ]
+    },
+    {
+     "name": "Bước 4. Giao nhiệm vụ về nhà",
+     "lines": [
+      "- Viết dàn ý bài cảm nghĩ về bạn bè, thầy cô hoặc mái trường (khoảng 150 chữ), chuẩn bị một ảnh (chụp hoặc vẽ) để chèn vào bài ở tiết sau.",
+      "- Hoàn thành phiếu Lệnh – Thẻ, nhóm lệnh – Tác dụng vào vở."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Trang SGK dùng hướng trang đứng; phần lớn đoạn văn căn thẳng hai lề, tiêu đề mục căn trái, chú thích hình căn giữa.",
+    "- HS có dàn ý bài viết và ảnh để dùng ở tiết thực hành."
+   ]
+  }
+ ]
+}

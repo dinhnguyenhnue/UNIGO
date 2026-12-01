@@ -1,0 +1,298 @@
+{
+ "grade": 7,
+ "kind": "on_tap",
+ "classes": [
+  "7A1"
+ ],
+ "teach_dates": {
+  "7A1": "09/02/2027"
+ },
+ "subject": "Tin học",
+ "topic": "Chủ đề 4: Ứng dụng tin học",
+ "lesson_no": "9–11",
+ "lesson_title": "Ôn tập Đánh giá định kỳ 3",
+ "tiet_in_lesson": 1,
+ "tiet_total": 1,
+ "ppct": 27,
+ "week": 28,
+ "prep_date": "06/02/2027",
+ "duration": 45,
+ "sgk_pages": "45–60",
+ "output": "KHBD_Tin_học/Lớp_7/Tuần_28/KHBD_Tin_hoc_Lớp_7_Tiet27_On_tap_Danh_gia_dinh_ky_3.docx",
+ "yccd": [
+  "Hệ thống hóa kiến thức chuẩn bị Đánh giá định kỳ 3."
+ ],
+ "knowledge": [
+  "Bài 9: định dạng dữ liệu số (số chữ số thập phân, phân cách hàng nghìn, phần trăm, ngày tháng kiểu Việt Nam); chèn, xoá, ẩn, hiện hàng, cột; gộp ô; tính chất bỏ qua ô văn bản, ô trống của các hàm SUM, AVERAGE, COUNT, MAX, MIN.",
+  "Bài 10: thao tác với trang tính; kẻ đường viền, khung; các bước và thông số in bảng tính.",
+  "Bài 11: chức năng cơ bản của phần mềm trình chiếu; trang tiêu đề, tiêu đề trang, mẫu bố trí; tạo cấu trúc phân cấp bằng Tab, Shift + Tab.",
+  "Dạng câu hỏi trắc nghiệm và bài thực hành trên máy của Đánh giá định kỳ 3."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLc",
+   "text": "Tính nhẩm kết quả của COUNT, AVERAGE trên vùng có ô chữ, ô trống và chỉ ra địa chỉ, giá trị còn lại sau khi gộp ô trong các câu trắc nghiệm ôn tập",
+   "acts": [
+    1,
+    3
+   ]
+  },
+  {
+   "code": "NLa",
+   "text": "Hoàn thành bài thực hành ôn tập Quỹ lớp 7A1: đổi tên trang tính, định dạng ngày và số tiền, tính tổng bằng SUM, kẻ khung, xem trước khi in",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "code": "NLd",
+   "text": "Lập sơ đồ tư duy ba nhánh Bài 9, Bài 10, Bài 11 làm tài liệu tự ôn trước Đánh giá định kỳ 3",
+   "acts": [
+    2
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "5.4",
+   "desc": 0,
+   "text": "HS tự đánh giá mức thành thạo từng kĩ năng bảng tính và trình chiếu đã học trong giai đoạn, chỉ ra kĩ năng cần luyện thêm",
+   "acts": [
+    4
+   ]
+  },
+  {
+   "code": "1.3",
+   "desc": 0,
+   "text": "HS lưu bài thực hành ôn tập đúng tên, đúng thư mục và tìm lại được tệp THXanh.xlsx, Truonghocxanh.pptx để tự ôn",
+   "acts": [
+    3,
+    4
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Tự chủ và tự học",
+   "text": "Tự lập kế hoạch ôn tập 3 buổi trước ngày Đánh giá định kỳ 3 dựa trên kết quả tự đánh giá",
+   "acts": [
+    4
+   ]
+  },
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Cùng nhóm hoàn thiện một nhánh sơ đồ tư duy và giải thích nhánh đó cho các nhóm khác",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "name": "Giải quyết vấn đề và sáng tạo",
+   "text": "Tìm ra nguyên nhân khi tổng tiền quỹ lớp hiển thị sai hoặc bản in bị tràn trang và tự sửa",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Trung thực",
+   "text": "Tự chấm bài trắc nghiệm theo đáp án GV công bố, ghi đúng số câu làm đúng",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Chăm chỉ",
+   "text": "Làm đủ bài thực hành ôn tập, làm thêm phần trình chiếu khi xong sớm",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Trách nhiệm",
+   "text": "Giữ gìn máy tính và tệp của lớp, đóng đúng chương trình sau khi lưu bài ôn tập",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính, máy chiếu; tệp OnTap3.xlsx (trang tính Sheet1 có bảng quỹ lớp chưa định dạng); bộ câu hỏi trắc nghiệm 10 câu trình chiếu.",
+   "Giấy A0, bút dạ cho 3 nhóm vẽ sơ đồ tư duy; phiếu tự đánh giá 9 kĩ năng.",
+   "Thẻ A, B, C, D cho trò chơi khởi động."
+  ],
+  "hs": [
+   "SGK Tin học 7, trang 45–60; vở ghi Bài 9, 10, 11.",
+   "Các tệp THXanh.xlsx, Truonghocxanh.pptx, Baitaptinhoc7.pptx trong thư mục lớp 7A1."
+  ]
+ },
+ "methods": [
+  "Trò chơi giơ thẻ trả lời nhanh.",
+  "Dạy học hợp tác, sơ đồ tư duy; kĩ thuật phòng tranh.",
+  "Luyện tập theo dạng đề đánh giá: trắc nghiệm và thực hành trên máy."
+ ],
+ "activities": [
+  {
+   "minutes": 5,
+   "muc_tieu": "Gợi nhớ nhanh kiến thức trọng tâm của Bài 9, 10, 11 và phát hiện phần HS còn nhầm lẫn.",
+   "noi_dung": "Trò chơi “Giơ thẻ”: 4 câu hỏi nhanh, mỗi câu 10 giây.",
+   "san_pham": "Đáp án giơ thẻ của từng HS; GV ghi số HS sai ở mỗi câu.",
+   "danh_gia": "Thống kê nhanh tỉ lệ đúng từng câu để chọn nội dung cần nhấn mạnh ở Hoạt động 2.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV chiếu lần lượt: (1) Ô chứa 0.25 định dạng Percentage 0 chữ số thập phân hiển thị gì? A. 0.25 B. 25% C. 2.5% D. 25. (2) Lệnh sao chép một trang tính? A. Copy B. Move or Copy + Create a copy C. Insert D. Rename. (3) Trang đầu tiên của bài trình chiếu thường là? A. Trang nội dung B. Trang kết luận C. Trang tiêu đề D. Trang trống. (4) Phím giảm bậc phân cấp? A. Tab B. Enter C. Shift + Tab D. Ctrl + Tab."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS suy nghĩ, giơ thẻ sau tín hiệu của GV."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- GV công bố đáp án sau mỗi câu, mời 1 HS chọn sai nói lí do chọn."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV nêu mục tiêu tiết ôn tập và cấu trúc bài Đánh giá định kỳ 3 (trắc nghiệm + thực hành trên máy)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- (1) B; (2) B; (3) C; (4) C."
+   ]
+  },
+  {
+   "minutes": 12,
+   "muc_tieu": "Hệ thống hoá kiến thức Bài 9, Bài 10, Bài 11 thành sơ đồ tư duy do HS tự lập.",
+   "noi_dung": "Ba nhóm, mỗi nhóm lập một nhánh sơ đồ tư duy (Bài 9: Trình bày bảng tính; Bài 10: Hoàn thiện bảng tính; Bài 11: Tạo bài trình chiếu), ghi lệnh và ví dụ cụ thể.",
+   "san_pham": "Sơ đồ tư duy ba nhánh trên giấy A0, mỗi nhánh có ít nhất 4 ý kèm lệnh.",
+   "danh_gia": "GV đối chiếu từng nhánh với danh sách kiến thức trọng tâm; các nhóm nhận xét chéo theo phòng tranh.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV chia 3 nhóm, giao nhánh; yêu cầu mỗi ý ghi: tên thao tác – đường dẫn lệnh – ví dụ trong dự án Trường học xanh."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- Nhóm mở SGK (tr.45–60) và vở ghi, vẽ nhánh của mình.",
+      "- *Mức cơ bản:* ghi đủ tên thao tác và lệnh.",
+      "- *Mức nâng cao:* thêm “lỗi hay gặp” cho mỗi ý (ví dụ quên tích Create a copy, gộp ô làm mất dữ liệu)."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- Treo 3 nhánh cạnh nhau; đại diện mỗi nhóm trình bày 1 phút, các nhóm khác bổ sung."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV ghép thành sơ đồ hoàn chỉnh và chốt kiến thức (cột bên phải)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "**Nhánh Bài 9 – Trình bày bảng tính:** Home → Number → Format Cells: Decimal places, Use 1000 Separator, Percentage, Date (Locale Vietnamese); Insert, Delete, Hide, Unhide hàng/cột; Merge & Center (ô gộp mang địa chỉ ô trên trái, dữ liệu ô khác bị xoá); SUM, AVERAGE, COUNT, MAX, MIN bỏ qua ô chữ, ô trống.",
+    "**Nhánh Bài 10 – Hoàn thiện bảng tính:** tạo (+), xoá (Delete), chèn (Insert/Worksheet), đổi tên (nháy đúp), di chuyển (kéo thả), sao chép (Move or Copy + Create a copy); Format Cells → Border: Outline, Inside, None; File/Print: Copies, Printer, Print Selection/Active Sheets/Entire Workbook, Pages, Portrait/Landscape, A4.",
+    "**Nhánh Bài 11 – Tạo bài trình chiếu:** hai chức năng tạo và trình chiếu; trang tiêu đề (Title Slide), trang nội dung (Title and Content), layout; cấu trúc phân cấp: Tab/Increase List Level, Shift + Tab/Decrease List Level; Bullets and Numbering.",
+    "**Chốt kiến thức:** Định dạng chỉ đổi cách hiển thị, không đổi giá trị; xoá và gộp ô có thể làm mất dữ liệu; muốn bản in có đường kẻ phải kẻ khung; bài trình chiếu tốt có trang tiêu đề, tiêu đề trang và cấu trúc phân cấp rõ ràng."
+   ]
+  },
+  {
+   "minutes": 20,
+   "muc_tieu": "Luyện tập theo dạng câu hỏi của bài Đánh giá định kỳ 3: trắc nghiệm và thực hành trên máy.",
+   "noi_dung": "Phần A: 6 câu trắc nghiệm (8 phút). Phần B: bài thực hành Quỹ lớp 7A1 trên tệp OnTap3.xlsx (12 phút).",
+   "san_pham": "Bài trắc nghiệm tự chấm; tệp OnTap3.xlsx đã hoàn thành lưu trong thư mục lớp.",
+   "danh_gia": "HS tự chấm phần A theo đáp án; GV kiểm tra phần B tại 4 điểm: tên trang tính QuyLop, ô ngày dạng d/m/yyyy, ô D8 = 545,000, có khung kẻ.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- Phần A (chiếu lần lượt):",
+      "- Câu 1. Vùng A1:A5 chứa 4; “vắng”; 6; (trống); 10. Kết quả =COUNT(A1:A5) là: A. 5 B. 4 C. 3 D. 2.",
+      "- Câu 2. Với vùng trên, =AVERAGE(A1:A5) cho kết quả gần nhất với: A. 4 B. 5 C. 6.67 D. 20.",
+      "- Câu 3. Gộp vùng B2:C3 khi B2 = “Lớp”, C3 = 35. Sau khi gộp: A. Ô B2 chứa “Lớp” B. Ô C3 chứa 35 C. Ô B2 chứa “Lớp 35” D. Ô B2 trống.",
+      "- Câu 4. Bản in bảng tính không có đường kẻ vì: A. Máy in hết mực B. Đường lưới mặc định không được in C. Chưa định dạng số D. Chưa gộp ô.",
+      "- Câu 5. Muốn chỉ in vùng đang chọn, trong Settings chọn: A. Print Active Sheets B. Print Entire Workbook C. Print Selection D. Portrait Orientation.",
+      "- Câu 6. Phát biểu sai: A. Phần mềm trình chiếu dùng để tạo và trình chiếu bài trình chiếu B. Tiêu đề trang làm nổi bật nội dung trang C. Cấu trúc phân cấp gồm các dòng ngang cấp nhau D. Có sẵn các mẫu bố trí trang chiếu.",
+      "- Phần B: mở OnTap3.xlsx, bảng A3:D8 gồm STT, Ngày, Nội dung chi, Số tiền với 4 khoản: 9/5/2026 Mua bóng 150000; 9/12/2026 Phô tô tài liệu 85000; 10/20/2026 Hoa tặng cô 250000; 11/15/2026 Giấy màu 60000 (ngày nhập theo tháng/ngày/năm). Yêu cầu: (a) đổi tên Sheet1 thành QuyLop; (b) cột Ngày hiển thị kiểu Việt Nam; (c) ô D8 tính tổng bằng SUM, cột Số tiền có phân cách hàng nghìn; (d) gộp và căn giữa tiêu đề QUỸ LỚP 7A1 trên A1:D1, kẻ khung A3:D8; (e) xem trước khi in theo chiều ngang."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS làm phần A trên giấy, phần B trên máy.",
+      "- *Mức cơ bản:* phần B làm (a), (b), (c).",
+      "- *Mức nâng cao:* làm đủ (a) – (e) và tạo thêm tệp QuyLop.pptx gồm trang tiêu đề và 1 trang “Các khoản chi” có 2 cấp ý."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- GV công bố đáp án phần A, HS tự chấm; 1 HS trình bày phần B trên máy GV, giải thích công thức ở D8."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV tổng kết các lỗi hay gặp: gõ ngày theo kiểu ngày/tháng làm Excel hiểu sai; gõ tay tổng thay vì dùng SUM; kẻ khung thiếu hàng tiêu đề cột."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Phần A: 1C; 2C (20 : 3 ≈ 6.67); 3A (C3 bị xoá); 4B; 5C; 6C.",
+    "- Phần B: Ngày hiển thị 5/9/2026, 12/9/2026, 20/10/2026, 15/11/2026; D8 = SUM(D4:D7) = 545000, hiển thị 545,000.",
+    "- Mức nâng cao: QuyLop.pptx có trang tiêu đề “Quỹ lớp 7A1” và trang “Các khoản chi” → Học tập (Phô tô tài liệu, Giấy màu); Hoạt động lớp (Mua bóng, Hoa tặng cô)."
+   ]
+  },
+  {
+   "minutes": 8,
+   "muc_tieu": "Tự đánh giá mức độ thành thạo các kĩ năng của giai đoạn và lập kế hoạch ôn tập cá nhân.",
+   "noi_dung": "Phiếu tự đánh giá 9 kĩ năng (3 kĩ năng mỗi bài) theo 3 mức: làm tốt, làm được nhưng còn chậm, chưa làm được; kế hoạch ôn tập 3 buổi.",
+   "san_pham": "Phiếu tự đánh giá đã điền và kế hoạch ôn tập ghi vào vở.",
+   "danh_gia": "GV thu phiếu, tổng hợp các kĩ năng nhiều HS chọn “chưa làm được” để hỗ trợ trước buổi đánh giá.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV phát phiếu: Bài 9 (định dạng số, ẩn/hiện, gộp ô); Bài 10 (sao chép trang tính, kẻ khung, in); Bài 11 (tạo trang tiêu đề, trang nội dung, phân cấp)."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS đánh dấu mức độ, chọn 2 kĩ năng yếu nhất, ghi kế hoạch: buổi, tệp dùng để luyện, việc cụ thể."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 HS chia sẻ kế hoạch; GV góp ý để kế hoạch cụ thể, làm được."
+     ]
+    },
+    {
+     "name": "Bước 4. Giao nhiệm vụ về nhà",
+     "lines": [
+      "- Thực hiện kế hoạch ôn tập; làm lại phần B trên tệp THXanh.xlsx (định dạng, kẻ khung trang tính 6. Hoàn thiện) và hoàn thiện Baitaptinhoc7.pptx."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Ví dụ kế hoạch: Buổi 1 – luyện định dạng ngày, phần trăm trên THXanh.xlsx; Buổi 2 – sao chép trang tính, kẻ khung, xem trước khi in; Buổi 3 – tạo lại trang Nội dung trình bày có 3 cấp ý trong Baitaptinhoc7.pptx."
+   ]
+  }
+ ]
+}

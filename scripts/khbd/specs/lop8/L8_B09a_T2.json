@@ -1,0 +1,316 @@
+{
+ "grade": 8,
+ "classes": [
+  "8A1"
+ ],
+ "subject": "Tin học",
+ "kind": "bai_hoc",
+ "topic": "Chủ đề 4: Ứng dụng tin học",
+ "lesson_no": "9a",
+ "lesson_title": "Tạo đầu trang, chân trang cho văn bản",
+ "tiet_in_lesson": 2,
+ "tiet_total": 2,
+ "ppct": 21,
+ "week": 22,
+ "prep_date": "26/12/2026",
+ "teach_date": "01/01/2027",
+ "teach_dates": {
+  "8A1": "01/01/2027"
+ },
+ "duration": 45,
+ "sgk_pages": "44–45",
+ "output": "KHBD_Tin_học/Lớp_8/Tuần_22/KHBD_Tin_hoc_Lớp_8_Tiet21_Bai_9a_Tao_dau_trang_chan_trang_cho_van_ban_Tiet_2.docx",
+ "figures_from": "KHBD_Tin_học/Lớp_8/_hinh_SGK/Bai_09a/figures.json",
+ "yccd": [
+  "Thực hiện thao tác đánh số trang, thêm đầu trang (Header) và chân trang (Footer) cho văn bản."
+ ],
+ "knowledge": [
+  "Nhóm lệnh Header & Footer trên dải lệnh Insert gồm ba lệnh Header, Footer, Page Number (Hình 9a.6).",
+  "Cách đánh số trang ở giữa phía dưới trang (Page Number → Bottom of Page → Plain Number 2) và cách đặt lại số trang sang bên trái chân trang.",
+  "Mẫu đầu trang, chân trang Blank, ô [Type here] và định dạng chữ trong vùng đầu trang, chân trang (căn phải, in nghiêng, đổi màu).",
+  "Lệnh Close Header and Footer để trở về vùng nội dung chính của văn bản.",
+  "Hình đồ hoạ (đường thẳng) trong đầu trang, chân trang làm tài liệu dự án gọn, đẹp (Hình 9a.7)."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLa",
+   "text": "Dùng đúng các lệnh Header, Footer, Page Number trong nhóm Header & Footer để tệp CLBTinhoc.docx có đầu trang, chân trang và số trang giống Hình 9a.5",
+   "acts": [
+    2,
+    3
+   ]
+  },
+  {
+   "code": "NLc",
+   "text": "Đối chiếu tệp CLBTinhoc.docx của mình với mẫu Hình 9a.5 để phát hiện chỗ chưa khớp (vị trí số trang, căn lề, màu chữ) và sửa lại, kể cả khi số trang bị mất sau khi chọn mẫu Footer",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "code": "NLd",
+   "text": "Bổ sung tên nhóm vào đầu trang, đặt số trang sang trái chân trang và kẻ đường thẳng trang trí theo Hình 9a.7 cho tài liệu dự án Thành lập CLB Tin học",
+   "acts": [
+    3,
+    4
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "3.1",
+   "desc": 0,
+   "text": "HS chỉ ra và thực hiện cách chèn, chỉnh sửa chữ trong vùng đầu trang, chân trang của CLBTinhoc.docx, phân biệt với việc sửa phần nội dung chính",
+   "acts": [
+    2,
+    3
+   ]
+  },
+  {
+   "code": "1.3",
+   "desc": 0,
+   "text": "HS đánh số trang tự động, ghi tên tài liệu và tên CLB ở đầu trang, chân trang để các trang của bộ tài liệu dự án dễ sắp xếp, dễ tra cứu khi in",
+   "acts": [
+    3,
+    4
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Tự chủ và tự học",
+   "text": "Tự tìm cách chèn đường thẳng vào vùng đầu trang, chân trang theo gợi ý phần Vận dụng (tr.45) trước khi xem GV làm mẫu",
+   "acts": [
+    4
+   ]
+  },
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Kiểm tra chéo tệp của bạn ngồi cạnh theo 5 tiêu chí trên phiếu và chỉ ra cụ thể chỗ cần sửa",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Giải quyết vấn đề và sáng tạo",
+   "text": "Đề xuất cách bố trí “Nhóm 1” bên trái và “Tài liệu dự án” bên phải trên cùng một dòng đầu trang",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Chăm chỉ",
+   "text": "Làm đủ hai yêu cầu Luyện tập a), b) trên tệp CLBTinhoc.docx trước khi chuyển sang nhiệm vụ mở rộng",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Trách nhiệm",
+   "text": "Lưu tệp đúng tên CLBTinhoc.docx vào thư mục lớp 8A1 sau mỗi phần việc để nhóm dự án dùng tiếp ở các bài sau",
+   "acts": [
+    3,
+    4
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính có Microsoft Word, máy chiếu; tệp CLBTinhoc.docx dự phòng (cho HS chưa lưu được tệp ở Bài 8a) và tệp kết quả mẫu như Hình 9a.5.",
+   "Hình SGK đã trích: Hình 9a.5, 9a.6 (trang 44), Hình 9a.7 (trang 45) – SGK Tin học 8.",
+   "Phiếu kiểm tra chéo 5 tiêu chí: (1) “Tài liệu dự án” ở đầu trang, căn phải, nghiêng, màu cam; (2) số trang ở chân trang; (3) “CLB Tin học” ở chân trang, căn phải; (4) có trang Phiếu khảo sát; (5) tệp lưu đúng tên."
+  ],
+  "hs": [
+   "SGK Tin học 8 (Kết nối tri thức với cuộc sống), trang 44–45.",
+   "Tệp CLBTinhoc.docx đã tạo ở Bài 8a (phần Luyện tập) trong thư mục lớp 8A1."
+  ]
+ },
+ "methods": [
+  "Thực hành theo sản phẩm mẫu: HS phân tích Hình 9a.5 thành các yêu cầu rồi tự thực hiện.",
+  "GV làm mẫu từng lệnh trên máy chiếu, HS làm theo; hỗ trợ cá nhân tại máy.",
+  "Kĩ thuật kiểm tra chéo theo phiếu tiêu chí; hỏi – đáp nhanh."
+ ],
+ "activities": [
+  {
+   "minutes": 5,
+   "muc_tieu": "Gợi lại vị trí, tác dụng của đầu trang, chân trang và số trang đã học ở tiết 1 để chuẩn bị cho phần thực hành.",
+   "noi_dung": "Chỉ vị trí đầu trang, chân trang trên một trang in của tài liệu dự án; trả lời câu hỏi chọn phương án sai về đánh số trang (SGK tr.44).",
+   "san_pham": "Câu trả lời miệng của HS, phương án được chọn kèm lí do.",
+   "danh_gia": "Hỏi – đáp nhanh, GV ghi nhận HS trả lời đúng.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV phát cho mỗi bàn một trang in của tệp CLBTinhoc.docx (chưa có đầu trang, chân trang) và hỏi: Nếu tài liệu này dài 5 trang, những thông tin nào nên xuất hiện lặp lại ở mọi trang? Đặt chúng ở đâu?",
+      "- GV chiếu câu hỏi SGK tr.44: chọn phương án sai trong bốn phương án A–D về đánh số trang."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS trao đổi theo bàn 1 phút, khoanh vùng đầu trang, chân trang trên tờ giấy và chọn đáp án."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 bàn báo cáo; các bàn khác bổ sung."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt: tiết này thực hành đánh số trang, thêm đầu trang, chân trang cho chính tệp CLBTinhoc.docx của em."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Thông tin lặp lại: tên tài liệu (“Tài liệu dự án”), tên CLB (“CLB Tin học”), số trang.",
+    "- Vị trí: đầu trang ở lề trên, chân trang ở lề dưới của mỗi trang.",
+    "- Câu hỏi tr.44: phương án sai là D – phần mềm soạn thảo có chức năng đánh số trang tự động."
+   ]
+  },
+  {
+   "minutes": 13,
+   "muc_tieu": "Xác định được các yêu cầu của sản phẩm mẫu và trình tự lệnh trong nhóm Header & Footer để đánh số trang, thêm đầu trang, chân trang.",
+   "noi_dung": "Phân tích Hình 9a.5 (SGK tr.44) thành danh sách yêu cầu; quan sát GV làm mẫu theo Hình 9a.6 và hướng dẫn SGK tr.44–45.",
+   "san_pham": "Bảng “Yêu cầu – Lệnh cần dùng” của mỗi cặp HS.",
+   "danh_gia": "Quan sát, chấm nhanh bảng của 3 cặp; câu hỏi kiểm tra: “Chọn Plain Number 2 thì số trang nằm ở đâu?”.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV chiếu Hình 9a.5 và yêu cầu mỗi cặp liệt kê: trang văn bản mẫu có những gì ở đầu trang, chân trang; trang 2 có nội dung mới nào?",
+      {
+       "fig": "9a.5"
+      },
+      "- GV chiếu Hình 9a.6, yêu cầu HS ghép mỗi yêu cầu vừa liệt kê với lệnh Header, Footer hoặc Page Number.",
+      {
+       "fig": "9a.6",
+       "width_cm": 8
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS lập bảng 2 cột “Yêu cầu – Lệnh cần dùng” theo hướng dẫn SGK tr.44–45.",
+      "- *Mức cơ bản:* ghép đúng ba yêu cầu với ba lệnh.",
+      "- *Mức nâng cao:* giải thích vì sao chỉ cần gõ “Tài liệu dự án” một lần mà cả trang 1 và trang 2 đều có; dự đoán vị trí số trang nếu chọn Plain Number 1 hoặc Plain Number 3."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 1 cặp đọc bảng; GV làm mẫu ngay trên tệp CLBTinhoc.docx theo đúng thứ tự cặp vừa nêu: Page Number → Bottom of Page → Plain Number 2; Header → Blank → gõ vào ô [Type here]; Footer → Blank; Close Header and Footer.",
+      "- GV cố ý để lộ một tình huống: sau khi chọn mẫu Footer Blank, số trang ở chân trang biến mất. Cả lớp tìm nguyên nhân."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt kiến thức (cột bên phải), nhấn mạnh việc định dạng chữ ở đầu trang, chân trang giống hệt định dạng chữ ở phần nội dung."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "**Bảng yêu cầu – lệnh (theo Hình 9a.5, SGK tr.44):**",
+    "- Số trang ở giữa, phía dưới trang → Insert → Page Number → Bottom of Page → Plain Number 2.",
+    "- “Tài liệu dự án” ở đầu trang, căn phải, nghiêng, màu cam → Insert → Header → Blank → gõ vào ô [Type here] → định dạng.",
+    "- “CLB Tin học” ở chân trang, căn phải, nghiêng, màu cam → Insert → Footer → Blank → gõ nội dung → định dạng.",
+    "- Trang 2 có thêm phần “C. Tài liệu dự án – PHIẾU KHẢO SÁT”: gõ ở phần nội dung chính.",
+    "- Mức nâng cao: nội dung đầu trang, chân trang tự động có ở mọi trang; Plain Number 1 → bên trái, Plain Number 3 → bên phải.",
+    "- Tình huống: chọn mẫu Footer có sẵn sẽ thay cả chân trang cũ nên số trang bị mất; cách sửa: đặt con trỏ trong chân trang → Page Number → Current Position → Plain Number.",
+    "**Chốt kiến thức** (theo hướng dẫn SGK tr.44–45): Mở thẻ Insert, nhóm Header & Footer: Header để thêm đầu trang, Footer để thêm chân trang, Page Number để đánh số trang; nhập nội dung vào ô [Type here], định dạng như văn bản thường; nháy Close Header and Footer để kết thúc, rồi lưu tệp."
+   ]
+  },
+  {
+   "minutes": 20,
+   "muc_tieu": "Thực hiện trên máy việc đánh số trang, thêm đầu trang, chân trang cho tệp CLBTinhoc.docx và làm hai yêu cầu Luyện tập (SGK tr.45).",
+   "noi_dung": "Hoàn thành Nhiệm vụ của mục 3 (SGK tr.44) theo mẫu Hình 9a.5; Luyện tập a) thêm tên người/nhóm vào đầu trang, b) đặt số trang sang bên trái chân trang.",
+   "san_pham": "Tệp CLBTinhoc.docx có 2 trang, đầu trang, chân trang, số trang đúng mẫu và đã làm Luyện tập a), b); phiếu kiểm tra chéo đã điền.",
+   "danh_gia": "Phiếu kiểm tra chéo 5 tiêu chí; GV xem trực tiếp trên máy 5–6 HS.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- Yêu cầu chung: thêm trang 2 “PHIẾU KHẢO SÁT” (Họ và tên, Lớp, câu hỏi chọn 1 trong 6 nội dung: Ngôn ngữ lập trình, Mạng máy tính, Đồ hoạ máy tính, Bảng tính điện tử, Soạn thảo văn bản, Phần mềm trình chiếu) như Hình 9a.5; đánh số trang, thêm đầu trang, chân trang; lưu tệp.",
+      "- *Mức cơ bản:* hoàn thành yêu cầu chung và Luyện tập a) (thêm “Nhóm 1” hoặc tên em vào đầu trang).",
+      "- *Mức nâng cao:* làm thêm Luyện tập b) (số trang sang bên trái chân trang, “CLB Tin học” vẫn ở bên phải) và đặt “Nhóm 1” bên trái, “Tài liệu dự án” bên phải trên cùng một dòng đầu trang."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS làm cá nhân trên máy; sau mỗi lệnh, cuộn xuống trang 2 để kiểm tra nội dung đầu trang, chân trang đã tự động xuất hiện.",
+      "- GV đi các máy, hỗ trợ lỗi hay gặp: gõ “Tài liệu dự án” vào phần nội dung thay vì vào ô [Type here]; không tìm thấy nút Close Header and Footer (nháy đúp vào vùng nội dung chính cũng thoát được)."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- Hai bạn cạnh nhau đổi chỗ, chấm tệp của nhau theo phiếu 5 tiêu chí.",
+      "- GV chiếu 1 bài đạt đủ 5 tiêu chí và 1 bài còn lỗi để cả lớp chỉ ra chỗ cần sửa."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV nhận xét, tuyên dương HS hoàn thành mức nâng cao; nhắc HS lưu lại tệp (Ctrl+S) trước khi chuyển hoạt động."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Trang 1 và trang 2 đều có “Tài liệu dự án” ở góc trên bên phải, chữ nghiêng, màu cam; chân trang có số trang (1, 2) và “CLB Tin học” căn phải.",
+    "- Luyện tập a): đầu trang có thêm “Nhóm 1” (hoặc tên người thực hiện); nháy đúp vào vùng đầu trang để sửa, không cần chèn lại Header.",
+    "- Luyện tập b): Page Number → Bottom of Page → Plain Number 1 (hoặc chọn số trang rồi căn trái); nếu mẫu số trang thay mất chữ “CLB Tin học” thì gõ lại chữ, nhấn Tab để đẩy sang phải.",
+    "- Đặt hai nội dung trên một dòng: gõ “Nhóm 1”, nhấn Tab hai lần (hoặc dùng căn trái/căn phải bằng Tab), gõ “Tài liệu dự án”.",
+    "- Tệp được lưu với tên CLBTinhoc.docx."
+   ]
+  },
+  {
+   "minutes": 7,
+   "muc_tieu": "Mở rộng cách trang trí đầu trang, chân trang bằng hình đồ hoạ theo phần Vận dụng (SGK tr.45).",
+   "noi_dung": "Quan sát Hình 9a.7, tìm cách kẻ đường thẳng dưới nội dung đầu trang và trên nội dung chân trang của tệp CLBTinhoc.docx.",
+   "san_pham": "Tệp CLBTinhoc.docx có đường kẻ ở đầu trang, chân trang (hoàn thành tại lớp hoặc ở nhà).",
+   "danh_gia": "GV xem kết quả của 2–3 HS làm xong sớm; các HS khác nộp tệp ở tiết sau.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV chiếu Hình 9a.7, hỏi: đầu trang, chân trang trong mẫu khác Hình 9a.5 ở điểm nào? Em đoán dùng lệnh nào để thêm đường thẳng?",
+      {
+       "fig": "9a.7"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS nháy đúp vào vùng đầu trang, thử Insert → Shapes → Line, kéo đường thẳng (giữ phím Shift để thẳng), đổi màu đường bằng Shape Outline; làm tương tự ở chân trang."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 1–2 HS trình bày thao tác trên máy GV."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, giao nhiệm vụ về nhà",
+     "lines": [
+      "- Hoàn thiện tệp theo Hình 9a.7, nộp vào thư mục lớp trước tiết sau.",
+      "- Đọc trước Bài 10a. Định dạng nâng cao cho trang chiếu (SGK tr.46–47): tìm hiểu ý nghĩa của màu nóng, màu lạnh, màu trung tính."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Khác biệt: Hình 9a.7 có “Nhóm 1” ở đầu trang và có đường thẳng màu đỏ dưới đầu trang, trên chân trang.",
+    "- Cách làm: ở chế độ sửa đầu trang/chân trang → Insert → Shapes → Line → kéo thả (giữ Shift) → Shape Outline chọn màu. Đường thẳng đặt trong vùng đầu trang, chân trang nên lặp lại ở mọi trang.",
+    "- Có thể chèn biểu trưng (logo) CLB bằng Insert → Pictures khi đang ở vùng đầu trang."
+   ]
+  }
+ ]
+}

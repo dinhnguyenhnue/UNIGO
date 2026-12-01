@@ -35,6 +35,14 @@ Trình bày do `render_khbd.py` đảm bảo: mẫu TH `Khung_KHBD_Tieu_hoc_UNIG
 > [!CAUTION]
 > **KHÔNG có mục "Ma trận kết nối Mục tiêu – Hoạt động – Sản phẩm – Phương pháp đánh giá"** (GV yêu cầu 12/2026: không có trong mẫu công văn).
 > Các chỗ khác trong skill này hoặc trong `KHBD_TIEU_HOC.md` còn nhắc ma trận là quy định cũ, bỏ qua.
+> **Dữ liệu SGK_json KHÔNG đáng tin ở nhiều bài (phát hiện khi soạn HK2, 12/2026)** — luôn đối chiếu ảnh trang gốc:
+> - Lớp 8 Bài 9a, 10a, 11a, 12, 13, 16: toàn văn JSON sai hẳn so với sách (tên tệp, thao tác, câu hỏi bịa); chủ đề sai.
+> - Lớp 5 Bài 10–12: nội dung bản thảo khác sách in (sách: Xin chào!, MeoDiChuyen, VetBay1–3); số hình lệch.
+> - Lớp 6 Bài 12 (sách: "Trao tín gậy"; mục 3 "Chỉnh sửa bảng"), mốc trang lệch 3–5; Lớp 7 Bảng 14.1 sai địa chỉ;
+>   Lớp 4 Hình 40 mô tả sai, có lưu ý không có trong sách.
+> - `yccd_khdh_data.json` đánh số bài/PPCT lệch với SGK và lịch ở Lớp 3–8: tra theo TÊN bài, thiếu thì lấy khung mục tiêu SGK.
+> - Ảnh trang SGK: `SGK/Lớp_X/all_extracted_images` (đến ~trang 60) + trang render bổ sung ở `SGK/Lớp_X/_trang_render/`
+>   (Lớp 3–6) hoặc ngay trong `all_extracted_images` (Lớp 7–8). Lớp 3 ảnh gốc bị cắt thành dải ngang — dùng trang ghép.
 > **THCS không có mục Rubric/"Đánh giá kết quả học tập" riêng**: đúng mẫu công văn (Phụ lục IV CV 5512) — I. Mục tiêu, II. Thiết bị dạy học và học liệu, III. Tiến trình dạy học, rồi Rút kinh nghiệm và chữ ký. Rubric 3 mức chỉ có ở Tiểu học (mục V của mẫu trường). Spec THCS không cần trường `rubric`.
 
 ## ROLE & PERSONA

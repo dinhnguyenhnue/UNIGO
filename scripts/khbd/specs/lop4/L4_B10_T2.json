@@ -1,0 +1,300 @@
+{
+ "grade": 4,
+ "kind": "bai_hoc",
+ "classes": [
+  "4C1"
+ ],
+ "teach_dates": {
+  "4C1": "11/01/2027"
+ },
+ "subject": "Tin học",
+ "topic": "Chủ đề 5: Ứng dụng tin học",
+ "lesson_no": "10",
+ "lesson_title": "Phần mềm soạn thảo văn bản",
+ "tiet_in_lesson": 2,
+ "tiet_total": 2,
+ "ppct": 23,
+ "week": 24,
+ "prep_date": "09/01/2027",
+ "duration": 35,
+ "sgk_pages": "44–46",
+ "output": "KHBD_Tin_học/Lớp_4/Tuần_24/KHBD_Tin_hoc_Lớp_4_Tiet23_Bai_10_Phan_mem_soan_thao_van_ban_Tiet_2.docx",
+ "figures_from": "KHBD_Tin_học/Lớp_4/_hinh_SGK/Bai_10/figures.json",
+ "yccd": [
+  "Nhận biết biểu tượng, khởi động phần mềm Word.",
+  "Soạn thảo văn bản tiếng Việt có dấu, thực hiện thao tác chọn, xóa, lưu bài."
+ ],
+ "knowledge": [
+  "Phím Delete: xoá kí tự bên phải con trỏ soạn thảo; phím Backspace: xoá kí tự bên trái con trỏ soạn thảo.",
+  "Xoá một phần văn bản: chọn phần văn bản rồi nhấn Delete hoặc Backspace.",
+  "Quy trình sửa chữ gõ sai: đưa con trỏ đến chỗ sai, xoá, gõ lại cho đúng.",
+  "Lưu văn bản vào thư mục tên mình với tên tệp theo yêu cầu (Bai1)."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLa",
+   "text": "Dùng phím Delete, Backspace và thao tác chọn để sửa các chữ gõ sai trong khổ thơ Trăng ơi... từ đâu đến? rồi lưu thành tệp Bai1",
+   "acts": [
+    2,
+    3
+   ]
+  },
+  {
+   "code": "NLd",
+   "text": "Tự viết đoạn văn ngắn miêu tả con vật, loài cây hoặc người em yêu thích bằng phần mềm soạn thảo",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "1.3",
+   "desc": 1,
+   "text": "HS lưu tệp Bai1 vào đúng thư mục mang tên mình để Bài 11 mở lại được",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "code": "3.1",
+   "desc": 1,
+   "text": "HS chọn đề tài và gõ những câu văn thể hiện tình cảm của mình với con vật, loài cây hay người thân trong tệp Vận dụng",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Giải quyết vấn đề và sáng tạo",
+   "text": "Dự đoán kết quả khi nhấn Backspace hoặc Delete tại vị trí con trỏ trong câu Cảnh ddepj quê em",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Đổi chỗ đọc soát khổ thơ của bạn, chỉ ra chữ gõ sai để bạn tự sửa",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Trách nhiệm",
+   "text": "Kiểm tra lại tên tệp Bai1 và thư mục lưu trước khi đóng Word vì tệp sẽ được dùng ở bài sau",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Nhân ái",
+   "text": "Viết những câu văn trìu mến về người, cây hay con vật mình yêu quý",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính có Word, máy chiếu; tệp mẫu có câu gõ sai “Cảnh ddepj quê em” để làm mẫu xoá.",
+   "Hình SGK đã trích: Hình 40, Hình 41 (SGK Tin học 4, trang 44).",
+   "Bộ thẻ A/B/C/D."
+  ],
+  "hs": [
+   "SGK Tin học 4, trang 44–46.",
+   "Máy tính phòng thực hành; thư mục tên em (đã có tệp CayGao từ tiết trước)."
+  ]
+ },
+ "methods": [
+  "Dạy học nêu vấn đề: từ một câu gõ sai, HS tìm cách sửa.",
+  "Làm mẫu – thực hành; đọc soát chéo theo cặp.",
+  "Kĩ thuật dự đoán – kiểm chứng trên máy."
+ ],
+ "activities": [
+  {
+   "minutes": 5,
+   "muc_tieu": "Nảy sinh nhu cầu sửa chữ gõ sai trong văn bản.",
+   "noi_dung": "Hoạt động 2 “Chỉnh sửa văn bản sau khi gõ” (SGK trang 44) với câu mẫu “Cảnh ddepj quê em”.",
+   "san_pham": "HS chỉ ra chữ gõ sai và nêu ý tưởng sửa.",
+   "danh_gia": "Hỏi – đáp; GV ghi các cách HS đề xuất (gõ lại cả câu, xoá chữ sai...).",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV chiếu trong Word câu “Cảnh ddepj quê em”, hỏi: Chữ nào gõ sai? Sau khi gõ xong, em sẽ làm gì để có câu đúng (SGK trang 44)?"
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS đọc câu, trao đổi nhanh với bạn bên cạnh."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- 2–3 HS trả lời."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV: không cần gõ lại cả câu, chỉ cần xoá đúng chữ sai – đó là nội dung mục 2 “Xoá văn bản”."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Chữ “ddepj” là do gõ Telex chưa đúng, cần sửa thành “đẹp”: xoá các kí tự sai rồi gõ lại."
+   ]
+  },
+  {
+   "minutes": 10,
+   "muc_tieu": "Phân biệt tác dụng của phím Delete và Backspace; biết cách xoá một phần văn bản.",
+   "noi_dung": "Mục 2 “Xoá văn bản”: Hình 40, Hình 41, hộp kiến thức (SGK trang 44–45); câu hỏi “Phát biểu nào không đúng” (SGK trang 45).",
+   "san_pham": "Dự đoán và kết quả thử trên máy với hai phím; đáp án câu hỏi trang 45.",
+   "danh_gia": "GV cho HS dự đoán trước, rồi bấm thử trên máy chiếu để cả lớp tự kiểm tra; giơ thẻ cho câu hỏi trang 45.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV đặt con trỏ giữa “dde” và “pj”, hỏi: nhấn Backspace thì câu thành gì? Nhấn Delete thì sao? Sau đó chiếu Hình 40 để đối chiếu:",
+      {
+       "fig": "40"
+      },
+      "- GV làm mẫu chọn cả từ “ddepj” (kéo thả chuột) rồi nhấn Delete:",
+      {
+       "fig": "41"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS đọc SGK trang 44–45, ghi dự đoán vào nháp.",
+      "- *Mức cơ bản:* nêu đúng phím nào xoá kí tự bên trái, phím nào xoá kí tự bên phải con trỏ.",
+      "- *Mức nâng cao:* dự đoán câu nhận được khi nhấn Backspace hai lần liên tiếp ở vị trí con trỏ trong Hình 40."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- HS nêu dự đoán; GV bấm thử trên máy chiếu; cả lớp giơ thẻ cho câu hỏi SGK trang 45."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV chốt kiến thức (cột bên phải)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Con trỏ ở giữa “dde|pj”: nhấn Backspace xoá chữ e bên trái → “Cảnh ddpj quê em”; nhấn Delete xoá chữ p bên phải → “Cảnh ddej quê em” (Hình 40).",
+    "- Nhấn Backspace hai lần → xoá “e” rồi “d” → “Cảnh dpj quê em”.",
+    "- Chọn “ddepj” rồi nhấn Delete (hoặc Backspace) → “Cảnh quê em”; sau đó gõ “đẹp” vào chỗ con trỏ (Hình 41).",
+    "- Câu hỏi trang 45: phát biểu không đúng là A, vì phím mũi tên xuống chỉ di chuyển con trỏ, không xoá văn bản.",
+    "**Chốt kiến thức** (theo SGK trang 45): Có thể xoá từng kí tự hoặc cả một phần văn bản đã chọn bằng phím Delete hoặc Backspace."
+   ]
+  },
+  {
+   "minutes": 15,
+   "muc_tieu": "Gõ được khổ thơ, tự soát và sửa lỗi bằng thao tác chọn, xoá; lưu đúng tên, đúng thư mục.",
+   "noi_dung": "Luyện tập 2 (SGK trang 46): gõ khổ thơ “Trăng ơi... từ đâu đến?” (Theo Trần Đăng Khoa), sửa lỗi theo Bước 4 của Nhiệm vụ 1 (SGK trang 46), lưu tệp tên Bai1 vào thư mục tên em.",
+   "san_pham": "Tệp Bai1 đúng sáu dòng như SGK, không còn lỗi chính tả, lưu trong thư mục tên em.",
+   "danh_gia": "Cặp đôi đọc soát chéo; GV kiểm tra tên tệp và vị trí lưu ở từng máy (tệp này dùng lại ở Bài 11).",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV yêu cầu gõ đúng thứ tự sáu dòng ở SGK trang 46: “Trăng ơi... từ đâu đến?”, “(Theo Trần Đăng Khoa)”, rồi bốn dòng của khổ thơ; mỗi dòng nhấn Enter.",
+      "- GV nhắc: gõ xong mới soát lỗi; đưa con trỏ đến chỗ sai, xoá bằng Delete/Backspace và gõ lại."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS gõ, sau đó đổi chỗ đọc soát cho bạn cùng bàn.",
+      "- *Mức cơ bản:* gõ đủ sáu dòng, sửa các lỗi bạn chỉ ra bằng Delete hoặc Backspace.",
+      "- *Mức nâng cao:* tự phát hiện lỗi; với từ sai nhiều kí tự thì chọn cả từ rồi xoá một lần."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- HS lưu bằng File → Save, đặt tên Bai1 trong thư mục tên mình; 2 HS mở thư mục trên máy chiếu."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV nhận xét lỗi hay gặp: “dâu” thay vì “đâu” do chưa gõ dd, thiếu dấu ở “Lửng lơ”, quên viết hoa đầu dòng."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Nội dung tệp Bai1: Trăng ơi... từ đâu đến? / (Theo Trần Đăng Khoa) / Trăng ơi... từ đâu đến? / Hay từ cánh rừng xa / Trăng hồng như quả chín / Lửng lơ lên trước nhà.",
+    "- Mỗi dòng bắt đầu bằng chữ hoa (giữ Shift), không còn lỗi dấu.",
+    "- Tệp tên Bai1 trong thư mục tên em."
+   ]
+  },
+  {
+   "minutes": 5,
+   "muc_tieu": "Dùng phần mềm soạn thảo để viết đoạn văn của riêng mình.",
+   "noi_dung": "Vận dụng (SGK trang 46): soạn đoạn văn miêu tả một người, một loài cây hoặc con vật em yêu thích, lưu với tên phù hợp.",
+   "san_pham": "Tệp có ít nhất câu mở đoạn và một câu tả, đặt tên theo nội dung (ví dụ ConMeoNhaEm).",
+   "danh_gia": "GV xem tên tệp và câu mở đầu của một số HS; phần còn lại hoàn thành ở giờ sau hoặc ở nhà (nếu có máy).",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV nêu nhiệm vụ Vận dụng; gợi ý đặt tên tệp không dấu, gợi nội dung (ConMeoNhaEm, CayBangSanTruong)."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS mở Word mới, gõ câu mở đoạn và ít nhất một câu tả, lưu vào thư mục tên mình."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- 2 HS đọc câu đã gõ và nói tên tệp."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, dặn dò",
+     "lines": [
+      "- GV dặn hoàn thành đoạn văn 4–5 câu và giữ tệp này cùng tệp Bai1 cho Bài 11."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Ví dụ: “Nhà em có một chú mèo mướp. Bộ lông chú màu tro, có vằn đen...”, lưu tên ConMeoNhaEm trong thư mục tên em."
+   ]
+  }
+ ],
+ "rubric": [
+  {
+   "tieu_chi": "Phân biệt Delete và Backspace",
+   "T": "Nêu đúng tác dụng hai phím, dự đoán đúng kết quả ở Hình 40 và chọn đúng đáp án A.",
+   "H": "Nêu đúng tác dụng hai phím nhưng dự đoán sai một trường hợp.",
+   "C": "Còn nhầm hai phím."
+  },
+  {
+   "tieu_chi": "Gõ và sửa khổ thơ",
+   "T": "Gõ đủ sáu dòng, tự phát hiện và sửa hết lỗi, biết chọn cả từ để xoá.",
+   "H": "Gõ đủ sáu dòng, sửa được lỗi khi bạn chỉ ra.",
+   "C": "Chưa gõ xong hoặc còn nhiều lỗi chưa sửa."
+  },
+  {
+   "tieu_chi": "Lưu tệp Bai1 và tệp Vận dụng",
+   "T": "Lưu đúng tên Bai1, đúng thư mục; tệp Vận dụng có tên gợi nội dung.",
+   "H": "Lưu được nhưng cần GV nhắc tên hoặc thư mục.",
+   "C": "Chưa lưu được tệp."
+  }
+ ]
+}

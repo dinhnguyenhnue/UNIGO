@@ -1,0 +1,299 @@
+{
+ "grade": 8,
+ "classes": [
+  "8A1"
+ ],
+ "subject": "Tin học",
+ "kind": "bai_hoc",
+ "topic": "Chủ đề 5: Giải quyết vấn đề với sự trợ giúp của máy tính",
+ "lesson_no": "12",
+ "lesson_title": "Từ thuật toán đến chương trình",
+ "tiet_in_lesson": 1,
+ "tiet_total": 2,
+ "ppct": 26,
+ "week": 26,
+ "prep_date": "23/01/2027",
+ "teach_date": "29/01/2027",
+ "teach_dates": {
+  "8A1": "29/01/2027"
+ },
+ "duration": 45,
+ "sgk_pages": "73–75",
+ "output": "KHBD_Tin_học/Lớp_8/Tuần_26/KHBD_Tin_hoc_Lớp_8_Tiet26_Bai_12_Tu_thuat_toan_den_chuong_trinh_Tiet_1.docx",
+ "figures_from": "KHBD_Tin_học/Lớp_8/_hinh_SGK/Bai_12/figures.json",
+ "yccd": [
+  "Mô tả kịch bản dưới dạng thuật toán; tạo chương trình đơn giản.",
+  "Hiểu chương trình là dãy lệnh điều khiển máy tính thực hiện thuật toán."
+ ],
+ "knowledge": [
+  "Kịch bản nhân vật di chuyển theo đường đi là tam giác đều: lặp 3 lần hai hành động di chuyển 60 bước và quay trái 120 độ.",
+  "Góc quay của nhân vật ở mỗi đỉnh tam giác đều (120 độ) và mối liên hệ với góc trong 60 độ.",
+  "Thuật toán dùng cấu trúc tuần tự và cấu trúc lặp, mô tả bằng sơ đồ khối (Hình 12.3a).",
+  "Sự tương ứng giữa từng bước trong sơ đồ khối và từng lệnh Scratch (Hình 12.3b).",
+  "Chương trình là dãy các lệnh điều khiển máy tính thực hiện một thuật toán."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLc",
+   "text": "Phân tích đường đi tam giác đều để xác định góc quay 120 độ và số lần lặp 3, từ đó mô tả thuật toán bằng ngôn ngữ tự nhiên",
+   "acts": [
+    1,
+    2
+   ]
+  },
+  {
+   "code": "NLa",
+   "text": "Khởi động Scratch, thay nhân vật Mèo bằng Bọ rùa và kéo thả đúng các lệnh lặp lại, di chuyển, xoay để chạy chương trình Hình 12.3b",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "code": "NLd",
+   "text": "Suy ra số lần lặp và góc quay cho đường đi hình vuông, lục giác đều từ chương trình tam giác đều",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "3.4",
+   "desc": 0,
+   "text": "HS liệt kê dãy chỉ dẫn “di chuyển 60 bước, quay trái 120 độ, lặp 3 lần” rồi chuyển thành các lệnh Scratch điều khiển chú Bọ rùa",
+   "acts": [
+    2,
+    3
+   ]
+  },
+  {
+   "code": "5.3",
+   "desc": 1,
+   "text": "HS cùng nhóm phân tích hình tam giác đều trên giấy, thống nhất góc quay của nhân vật trước khi lập trình trên máy",
+   "acts": [
+    1,
+    2
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Một bạn đóng vai nhân vật đi theo lời đọc thuật toán của bạn kia để kiểm tra thuật toán đúng hay sai",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "name": "Giải quyết vấn đề và sáng tạo",
+   "text": "Tìm vị trí hợp lí để thêm lệnh đợi 1 giây vào cả sơ đồ khối và chương trình Scratch",
+   "acts": [
+    2
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Chăm chỉ",
+   "text": "Chạy thử chương trình nhiều lần, thay đổi số bước, góc quay để quan sát và ghi lại kết quả",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Trung thực",
+   "text": "Báo cáo đúng kết quả chạy chương trình của mình, kể cả khi nhân vật không quay về điểm xuất phát",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính có Scratch 3.0 (giao diện tiếng Việt), máy chiếu; thước đo góc, giấy A4 có vẽ sẵn tam giác đều cạnh 6 cm.",
+   "Hình SGK đã trích: Hình 12.1, 12.2 (trang 73), Hình 12.3 (trang 74) – SGK Tin học 8."
+  ],
+  "hs": [
+   "SGK Tin học 8, trang 73–75.",
+   "Máy tính phòng thực hành có Scratch 3.0."
+  ]
+ },
+ "methods": [
+  "Dạy học giải quyết vấn đề: từ hình tam giác đều → thuật toán → chương trình.",
+  "Đóng vai (một HS làm “nhân vật” đi theo lệnh); thảo luận cặp đôi.",
+  "Thực hành lập trình trên máy theo các bước hướng dẫn."
+ ],
+ "activities": [
+  {
+   "minutes": 5,
+   "muc_tieu": "Nêu được vấn đề cần giải quyết: điều khiển nhân vật di chuyển theo đường đi là một hình tam giác đều.",
+   "noi_dung": "Tình huống mở đầu SGK tr.73 (bạn Khoa), quan sát Hình 12.1.",
+   "san_pham": "Dự đoán của HS về các hành động nhân vật phải lặp lại.",
+   "danh_gia": "Hỏi – đáp.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV chiếu Hình 12.1 và hỏi: Để chú Bọ rùa đi hết một vòng tam giác đều rồi trở về chỗ cũ, chú phải làm những hành động nào? Hành động nào lặp lại?",
+      {
+       "fig": "12.1",
+       "width_cm": 5
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS suy nghĩ cá nhân, dùng ngón tay “đi” trên tam giác vẽ sẵn trên giấy."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 HS trả lời."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV dẫn dắt vào mục 1 “Từ thuật toán đến chương trình”."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Nhân vật lặp lại: đi thẳng hết một cạnh rồi đổi hướng (quay), làm như vậy 3 lần."
+   ]
+  },
+  {
+   "minutes": 17,
+   "muc_tieu": "Mô tả được kịch bản dưới dạng thuật toán và hiểu chương trình là dãy lệnh điều khiển máy tính thực hiện thuật toán.",
+   "noi_dung": "Hoạt động 1 (SGK tr.73): góc quay khi đi hết một cạnh, các bước của thuật toán; đọc mục 1 (tr.73–74) với Hình 12.2, 12.3; câu hỏi tr.74 về thêm lệnh đợi 1 giây.",
+   "san_pham": "Lời giải Hoạt động 1; bảng nối “bước trong sơ đồ khối – lệnh Scratch”; câu trả lời câu hỏi tr.74.",
+   "danh_gia": "Đóng vai kiểm tra thuật toán; câu hỏi kiểm tra: “Nếu quay 60 độ thì nhân vật đi theo hình gì?”.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV nêu 2 câu hỏi của Hoạt động 1; phát giấy có tam giác đều và thước đo góc.",
+      {
+       "fig": "12.2",
+       "width_cm": 5
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS đo góc, thảo luận cặp, viết thuật toán bằng ngôn ngữ tự nhiên.",
+      "- Một cặp đóng vai: một bạn đọc thuật toán, một bạn đi trên sàn lớp theo đúng lời đọc.",
+      "- *Mức cơ bản:* xác định đúng góc quay 120 độ và viết 2 hành động lặp 3 lần.",
+      "- *Mức nâng cao:* giải thích vì sao góc quay là 120 độ chứ không phải 60 độ (góc quay là góc ngoài = 180° − 60°)."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- GV chiếu Hình 12.3, HS nối từng khối của sơ đồ (a) với lệnh Scratch tương ứng (b).",
+      {
+       "fig": "12.3"
+      },
+      "- HS trả lời câu hỏi tr.74: thêm lệnh đợi 1 giây sau khi đi hết mỗi cạnh vào đâu?"
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt kiến thức (cột bên phải)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Hoạt động 1: (1) Góc quay ở mỗi đỉnh là 120 độ (Hình 12.2). (2) Thuật toán: Bước 1 – di chuyển 60 bước; Bước 2 – quay trái 120 độ; lặp lại Bước 1, 2 đủ 3 lần thì kết thúc.",
+    "- Thuật toán dùng cấu trúc tuần tự và cấu trúc lặp; số lần lặp bằng 3 (số cạnh tam giác).",
+    "- Nối Hình 12.3: “Lần lặp ← 1”, “Lần lặp ≤ 3”, “Tăng Lần lặp lên 1 đơn vị” ↔ khối “lặp lại 3”; “Di chuyển 60 bước” ↔ “di chuyển 60 bước”; “Quay trái 120 độ” ↔ “xoay ↺ 120 độ”.",
+    "- Câu hỏi tr.74: trong sơ đồ khối, thêm khối “Đợi 1 giây” ngay sau “Di chuyển 60 bước” (hoặc sau “Quay trái 120 độ”), vẫn nằm trong vòng lặp; trong Scratch đặt lệnh “đợi 1 giây” bên trong khối “lặp lại 3”.",
+    "- Câu hỏi kiểm tra: quay 60 độ thì nhân vật không khép kín tam giác (đi theo nửa lục giác đều).",
+    "**Chốt kiến thức** (hộp kiến thức SGK tr.74): Chương trình là dãy các lệnh điều khiển máy tính thực hiện một thuật toán; mỗi bước của thuật toán được thể hiện bằng lệnh tương ứng của ngôn ngữ lập trình."
+   ]
+  },
+  {
+   "minutes": 16,
+   "muc_tieu": "Tạo được chương trình Scratch điều khiển nhân vật di chuyển theo đường đi tam giác đều.",
+   "noi_dung": "Nhiệm vụ 1 của mục 2 (SGK tr.74–75): Bước 1–4 – khởi động Scratch, thay nhân vật Mèo bằng Bọ rùa, kéo thả chương trình như Hình 12.3b, chạy chương trình.",
+   "san_pham": "Chương trình tam giác đều chạy đúng trên máy của HS; bảng ghi kết quả khi thay đổi số bước, góc quay.",
+   "danh_gia": "GV quan sát nhân vật trên sân khấu của từng máy: đi đủ 3 cạnh và quay về đúng vị trí, hướng ban đầu.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV nêu Nhiệm vụ 1 và các bước hướng dẫn (SGK tr.75).",
+      "- *Mức cơ bản:* tạo đúng chương trình Hình 12.3b và chạy bằng lá cờ xanh.",
+      "- *Mức nâng cao:* đổi 60 bước thành 100 bước, đổi “xoay ↺” thành “xoay ↻”, ghi lại sự thay đổi của đường đi."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS thực hành; GV hỗ trợ: tìm nhân vật Ladybug (Bọ rùa) trong thư viện; khối “lặp lại” phải bao lấy hai lệnh di chuyển, xoay."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 HS chạy chương trình trên máy GV; HS mức nâng cao báo cáo kết quả thay đổi."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV nhận xét: chương trình chỉ làm nhân vật di chuyển, chưa để lại nét vẽ – sẽ bổ sung ở tiết 2 (Nhiệm vụ 2)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Chương trình: Khi bấm vào lá cờ → lặp lại 3 [di chuyển 60 bước; xoay ↺ 120 độ].",
+    "- Nhân vật đi đủ 3 cạnh, trở về vị trí xuất phát, hướng như ban đầu (90°).",
+    "- 100 bước: tam giác lớn hơn (có thể chạm mép sân khấu); xoay ↻: tam giác nằm phía dưới đường đi ban đầu thay vì phía trên."
+   ]
+  },
+  {
+   "minutes": 7,
+   "muc_tieu": "Vận dụng thuật toán tam giác đều cho các đa giác đều khác.",
+   "noi_dung": "Phần Vận dụng SGK tr.75: đường đi là hình vuông, lục giác đều thì những số nào trong chương trình Hình 12.3 cần thay đổi?",
+   "san_pham": "Bảng số lần lặp và góc quay cho hình vuông, lục giác đều; chương trình hình vuông chạy thử (nếu còn thời gian).",
+   "danh_gia": "Đối chiếu bảng của HS với đáp án; kiểm tra chương trình chạy thử.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV nêu câu hỏi Vận dụng, gợi ý: tổng các góc quay khi đi hết một vòng luôn bằng 360 độ."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS tính, lập bảng, sửa nhanh chương trình để thử hình vuông."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 HS báo cáo; lớp kiểm tra bằng chương trình."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, giao nhiệm vụ về nhà",
+     "lines": [
+      "- Lưu chương trình (tạm đặt tên TamGiac.sb3).",
+      "- Ôn tập chuẩn bị tiết Ôn tập Đánh giá định kỳ 3; đọc trước Nhiệm vụ 2 và phần Luyện tập (SGK tr.75)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Thay hai số: số lần lặp (= số cạnh) và góc quay (= 360 : số cạnh).",
+    "- Hình vuông: lặp lại 4, xoay 90 độ. Lục giác đều: lặp lại 6, xoay 60 độ.",
+    "- Số bước có thể giữ nguyên (cạnh 60 bước) hoặc thay đổi để hình to, nhỏ."
+   ]
+  }
+ ]
+}

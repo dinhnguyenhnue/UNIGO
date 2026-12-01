@@ -1,0 +1,326 @@
+{
+ "grade": 6,
+ "kind": "bai_hoc",
+ "classes": [
+  "6A1"
+ ],
+ "teach_dates": {
+  "6A1": "15/01/2027"
+ },
+ "teach_date": "15/01/2027",
+ "subject": "Tin học",
+ "topic": "Chủ đề 5: Ứng dụng tin học",
+ "lesson_no": "10",
+ "lesson_title": "Sơ đồ tư duy",
+ "tiet_in_lesson": 1,
+ "tiet_total": 2,
+ "ppct": 23,
+ "week": 24,
+ "prep_date": "09/01/2027",
+ "duration": 45,
+ "sgk_pages": "48–51",
+ "output": "KHBD_Tin_học/Lớp_6/Tuần_24/KHBD_Tin_hoc_Lớp_6_Tiet23_Bai_10_So_do_tu_duy_Tiet_1.docx",
+ "figures_from": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_10/figures.json",
+ "yccd": [
+  "Sắp xếp logic và trình bày ý tưởng/khái niệm dưới dạng sơ đồ tư duy.",
+  "Giải thích lợi ích và nhu cầu sử dụng phần mềm sơ đồ tư duy.",
+  "Tạo được sơ đồ tư duy đơn giản bằng phần mềm."
+ ],
+ "knowledge": [
+  "Sơ đồ tư duy: cách trình bày thông tin trực quan bằng từ khoá, hình ảnh và đường nối; người sáng tạo là Tony Buzan.",
+  "Các thành phần của sơ đồ tư duy: chủ đề chính, chủ đề nhánh, ý chi tiết (nhánh con) và đường nối giữa chúng.",
+  "Lợi ích của sơ đồ tư duy: thấy bức tranh tổng thể, dễ ghi nhớ, thúc đẩy tư duy, tăng khả năng sáng tạo, tiết kiệm thời gian.",
+  "Các bước tạo sơ đồ tư duy: viết chủ đề chính ở giữa → vẽ chủ đề nhánh → phát triển ý chi tiết bằng từ khoá, hình ảnh → mở rộng thêm nhánh con; nên dùng màu sắc.",
+  "Ưu điểm và hạn chế của sơ đồ tư duy vẽ thủ công trên giấy."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLd",
+   "text": "Đọc Hình 5.2 để chỉ đúng chủ đề chính, bốn chủ đề nhánh và ba ý chi tiết của nhánh Thành phần",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "code": "NLc",
+   "text": "Sắp xếp các ý về cuốn sổ lưu niệm lớp 6A1 thành chủ đề nhánh và ý chi tiết, vẽ được sơ đồ tư duy trên giấy A3 theo gợi ý Hình 5.3",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "1.3",
+   "desc": 1,
+   "text": "HS sắp xếp các nội dung dự kiến của sổ lưu niệm (bài viết cảm nghĩ, giới thiệu thành viên, giáo viên, hoạt động – sự kiện) theo cấu trúc phân cấp chủ đề chính – nhánh – ý chi tiết",
+   "acts": [
+    2,
+    3
+   ]
+  },
+  {
+   "code": "5.3",
+   "desc": 1,
+   "text": "Cả nhóm cùng động não, chọn từ khoá ngắn gọn thay cho câu dài ở từng nhánh của sơ đồ Sổ lưu niệm",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Tự chủ và tự học",
+   "text": "Tự viết ba điều thích thú, một điều hạnh phúc và một điều buồn khi tưởng tượng mở lại cuốn sổ lưu niệm lúc 50 tuổi",
+   "acts": [
+    1
+   ]
+  },
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Trong nhóm 4 bạn, phân vai người giữ bút, người đề xuất từ khoá, người chọn màu, người trình bày khi vẽ sơ đồ Sổ lưu niệm",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Nhân ái",
+   "text": "Trân trọng kỉ niệm chung của tập thể, đề xuất đưa vào sổ những hoạt động có sự góp mặt của mọi bạn trong lớp",
+   "acts": [
+    1,
+    3
+   ]
+  },
+  {
+   "name": "Chăm chỉ",
+   "text": "Vẽ thêm ở nhà sơ đồ tư duy tóm tắt một bài Ngữ văn hoặc Lịch sử và Địa lí đã học để luyện cách chọn từ khoá",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính, máy chiếu; bút dạ nhiều màu, giấy A3 cho mỗi nhóm.",
+   "Hình SGK đã trích: Hình 5.1, Hình 5.2, Hình 5.3 (SGK Tin học 6, tr.48–50).",
+   "Phiếu học tập Hoạt động 2 (4 câu hỏi về Hình 5.2) và 2 câu trắc nghiệm SGK tr.49."
+  ],
+  "hs": [
+   "SGK Tin học 6 (Kết nối tri thức với cuộc sống), trang 48–51.",
+   "Bút màu, thước kẻ; giấy ghi ý chính Bài 9 đã chuẩn bị (giữ lại để dùng ở tiết 2 của bài)."
+  ]
+ },
+ "methods": [
+  "Dạy học trực quan: so sánh cùng một nội dung trình bày bằng văn bản (Hình 5.1) và bằng sơ đồ tư duy (Hình 5.2).",
+  "Hoạt động nhóm vẽ sơ đồ tư duy trên giấy; kĩ thuật động não chọn từ khoá.",
+  "Kĩ thuật phòng tranh: các nhóm treo sản phẩm, đi xem và góp ý."
+ ],
+ "activities": [
+  {
+   "minutes": 5,
+   "muc_tieu": "Khơi gợi nhu cầu lưu giữ kỉ niệm của lớp và xác định các thông tin cần có trong cuốn sổ lưu niệm (Hoạt động 1, SGK tr.48).",
+   "noi_dung": "Đọc đoạn hội thoại An – Minh – Khoa gặp nhau năm 50 tuổi; trả lời câu 1, 2 Hoạt động 1 (SGK tr.48).",
+   "san_pham": "Năm điều mỗi HS viết ra; danh sách thông tin cần có trong sổ lưu niệm do lớp đề xuất.",
+   "danh_gia": "GV ghi các đề xuất lên bảng, nhận xét mức độ đầy đủ; giữ lại danh sách để dùng ở Hoạt động 3.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV cho HS đọc đoạn hội thoại (SGK tr.48), nêu câu 1: tưởng tượng năm 50 tuổi tìm thấy cuốn sổ lưu niệm của lớp, viết ra 3 điều thích thú, 1 điều hạnh phúc, 1 điều gợi kỉ niệm buồn; câu 2: sổ lưu niệm sẽ gồm những thông tin gì?"
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS viết nhanh vào giấy nhớ trong 2 phút."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 3–4 HS đọc ý kiến; GV ghi các thông tin lên bảng theo dạng liệt kê."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV hỏi: danh sách liệt kê dài trên bảng có dễ nhìn tổng thể không? Có cách nào ghi lại gọn, dễ nhớ hơn? → giới thiệu sơ đồ tư duy."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Ví dụ điều thích thú: ảnh cả lớp đi dã ngoại, lời chúc của bạn thân, chữ kí của thầy cô; điều hạnh phúc: lớp đạt giải văn nghệ; điều buồn: một bạn chuyển trường.",
+    "- Thông tin của sổ: danh sách và ảnh thành viên (họ tên, ngày sinh, sở thích, địa chỉ liên lạc), thầy cô, bài viết cảm nghĩ, hoạt động – sự kiện của lớp."
+   ]
+  },
+  {
+   "minutes": 18,
+   "muc_tieu": "Hình thành khái niệm, thành phần, lợi ích của sơ đồ tư duy và các bước tạo sơ đồ tư duy.",
+   "noi_dung": "Nhiệm vụ 1: so sánh Hình 5.1 và Hình 5.2, trả lời 4 câu hỏi Hoạt động 2 và 2 câu trắc nghiệm (SGK tr.48–49). Nhiệm vụ 2: đọc mục 2 “Cách tạo sơ đồ tư duy” (SGK tr.50), quan sát GV vẽ mẫu.",
+   "san_pham": "Phiếu học tập Hoạt động 2 đã hoàn thành; sơ đồ mẫu “Lớp 6A1 của em” GV vẽ cùng HS trên bảng.",
+   "danh_gia": "Chấm nhanh phiếu theo đáp án; hỏi kiểm tra: “Bước nào làm trước – vẽ nhánh hay viết chủ đề chính?”.",
+   "steps": [
+    {
+     "name": "Nhiệm vụ 1. Sơ đồ tư duy (11 phút)",
+     "lines": []
+    },
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV chiếu lần lượt đoạn văn giới thiệu sơ đồ tư duy và sơ đồ tư duy biểu diễn cùng nội dung:",
+      {
+       "fig": "5.1"
+      },
+      {
+       "fig": "5.2"
+      },
+      "- GV phát phiếu với 4 câu hỏi Hoạt động 2 (SGK tr.49): cách biểu diễn nào dễ hiểu, dễ nhớ hơn; lợi ích của sơ đồ tư duy; tên chủ đề chính, các chủ đề nhánh; các ý chi tiết của nhánh “Thành phần”."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS làm theo cặp, dùng bút chì khoanh chủ đề chính, đánh số các nhánh trên Hình 5.2 trong SGK.",
+      "- *Mức cơ bản:* trả lời câu 1, 3, 4.",
+      "- *Mức nâng cao:* trả lời thêm câu 2 và giải thích vì sao sơ đồ dùng chữ viết tay, màu khác nhau cho từng nhánh."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 cặp báo cáo; cả lớp làm 2 câu trắc nghiệm SGK tr.49 bằng thẻ chữ cái."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt khái niệm, thành phần và lợi ích của sơ đồ tư duy (cột bên phải)."
+     ]
+    },
+    {
+     "name": "Nhiệm vụ 2. Cách tạo sơ đồ tư duy (7 phút)",
+     "lines": []
+    },
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV yêu cầu HS đọc 4 bước ở mục 2 (SGK tr.50) và lời nhắc về màu sắc; sau đó cùng GV vẽ sơ đồ “Lớp 6A1 của em” trên bảng."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS lần lượt lên bảng: 1 HS viết chủ đề chính trong hình elip, 3 HS vẽ 3 nhánh (Thành viên, Thầy cô, Hoạt động), các HS khác thêm ý chi tiết bằng từ khoá."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- Lớp nhận xét: ý nào đang viết thành câu dài cần rút thành từ khoá; nhánh nào nên đổi màu."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt các bước tạo sơ đồ tư duy và lưu ý dùng màu sắc."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "**1. Sơ đồ tư duy** (SGK tr.48–49)",
+    "- Câu 1: sơ đồ tư duy (Hình 5.2) dễ hiểu, dễ nhớ và thú vị hơn văn bản (Hình 5.1).",
+    "- Câu 2: giúp nhìn thấy bức tranh tổng thể, dễ ghi nhớ, thúc đẩy tư duy, tăng khả năng sáng tạo, đơn giản, dễ hiểu, tiết kiệm thời gian.",
+    "- Câu 3: chủ đề chính “Sơ đồ tư duy”; chủ đề nhánh: Người sáng tạo, Lợi ích, Làm gì?, Thành phần.",
+    "- Câu 4: nhánh Thành phần gồm Từ khoá, Hình ảnh, Đường nối.",
+    "- Trắc nghiệm tr.49: câu 1 – A, C, D; câu 2 – A, B, C.",
+    "**Chốt kiến thức** (theo hộp kiến thức SGK tr.49): Sơ đồ tư duy trình bày thông tin một cách trực quan bằng chữ, hình ảnh và đường nối; tận dụng khả năng ghi nhớ hình ảnh của bộ não nên giúp dễ nhớ chi tiết, dễ tổng hợp và phân tích vấn đề.",
+    "**2. Cách tạo sơ đồ tư duy** (SGK tr.50)",
+    "- (1) Viết chủ đề chính ở giữa trang, bao quanh bằng một hình; (2) từ chủ đề chính vẽ các chủ đề nhánh; (3) phát triển ý chi tiết cho mỗi nhánh bằng từ khoá hoặc hình ảnh; (4) có thể thêm nhánh con vì sơ đồ mở rộng được về mọi phía.",
+    "**Chốt kiến thức:** Tạo sơ đồ tư duy đi từ trung tâm ra ngoài: chủ đề chính → nhánh → ý chi tiết; mỗi nhánh nên có một màu để kích thích ghi nhớ."
+   ]
+  },
+  {
+   "minutes": 16,
+   "muc_tieu": "Vận dụng các bước tạo sơ đồ tư duy để ghi lại nội dung cuốn sổ lưu niệm của lớp trên giấy và nhận ra hạn chế của cách vẽ thủ công.",
+   "noi_dung": "Hoạt động 3 (SGK tr.50): nhóm vẽ sơ đồ tư duy nội dung sổ lưu niệm lớp 6A1 theo gợi ý Hình 5.3; trả lời câu 2 Hoạt động 3 và câu hỏi ưu điểm của sơ đồ vẽ tay (SGK tr.51).",
+   "san_pham": "Sơ đồ tư duy “Sổ lưu niệm lớp 6A1” trên giấy A3 của mỗi nhóm; câu trả lời về hạn chế và ưu điểm của sơ đồ vẽ tay.",
+   "danh_gia": "Phòng tranh: các nhóm dán sơ đồ, đi xem và đánh dấu sao cho sơ đồ rõ ràng nhất; GV nhận xét theo 3 tiêu chí: đủ 4 nhánh chính, ý chi tiết là từ khoá, có màu và hình minh hoạ.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV chiếu Hình 5.3 làm gợi ý, giao nhóm 4 bạn vẽ sơ đồ trên giấy A3, dùng danh sách thông tin đã ghi ở Hoạt động 1:",
+      {
+       "fig": "5.3"
+      },
+      "- *Mức cơ bản:* vẽ đủ 4 nhánh như Hình 5.3, mỗi nhánh ít nhất 2 ý chi tiết.",
+      "- *Mức nâng cao:* điền hết các chỗ còn trống trong Hình 5.3 và thêm một nhánh riêng của lớp (ví dụ “Ước mơ của chúng mình”) có hình vẽ minh hoạ."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- Nhóm phân vai (giữ bút, đề xuất từ khoá, chọn màu, trình bày), vẽ trong 9 phút; GV đi các nhóm nhắc viết từ khoá thay câu dài."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- Các nhóm dán sơ đồ quanh lớp, đi xem trong 3 phút; GV hỏi câu 2 Hoạt động 3: vẽ trên giấy có hạn chế gì? và câu trắc nghiệm SGK tr.51 về ưu điểm của sơ đồ vẽ tay."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV nhận xét, tuyên dương nhóm có sơ đồ rõ, đẹp; nhấn mạnh hạn chế khi muốn chèn thêm nhánh vào giữa sơ đồ giấy đã kín."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Sơ đồ có chủ đề chính “Sổ lưu niệm lớp 6A1”; nhánh Các bài viết cảm nghĩ (về bạn, về trường lớp, về thầy cô); Giới thiệu thành viên (họ tên, ngày sinh, địa chỉ liên lạc, ảnh, sở thích); Giáo viên (giáo viên chủ nhiệm, giáo viên bộ môn); Hoạt động, sự kiện (khai giảng, dã ngoại, văn nghệ, thể thao).",
+    "- Hạn chế khi vẽ tay: khó sửa, thêm bớt nhánh phải vẽ lại; khó sắp xếp lại bố cục; khó lưu giữ lâu, khó gửi cho nhiều người, khó đưa vào bài trình chiếu.",
+    "- Câu hỏi tr.51: đáp án D – vẽ tay làm được ở bất cứ đâu, chỉ cần giấy bút, thể hiện phong cách riêng (A, B, C là ưu điểm của phần mềm)."
+   ]
+  },
+  {
+   "minutes": 6,
+   "muc_tieu": "Nêu được nhu cầu dùng phần mềm sơ đồ tư duy và luyện chọn từ khoá cho nội dung các môn học khác.",
+   "noi_dung": "Thảo luận: muốn sửa, chia sẻ sơ đồ Sổ lưu niệm cho cả lớp thì cần công cụ gì? Nhiệm vụ về nhà: vẽ sơ đồ tư duy một bài môn khác; chuẩn bị cho phần thực hành bằng phần mềm (SGK tr.51).",
+   "san_pham": "Ý kiến của HS về nhu cầu dùng phần mềm; sơ đồ tư duy một bài môn khác (nộp tiết sau).",
+   "danh_gia": "GV nhận xét ý kiến; kiểm tra sơ đồ ở nhà theo tiêu chí có chủ đề chính, ít nhất 3 nhánh, dùng từ khoá.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV hỏi: nếu muốn gửi sơ đồ Sổ lưu niệm cho cô chủ nhiệm góp ý và sửa nhiều lần, em sẽ dùng cách nào? Đọc đoạn đầu mục 3 (SGK tr.51) để kể tên một số phần mềm sơ đồ tư duy."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS đọc SGK, trao đổi cặp đôi 1 phút."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 HS trả lời; lớp bổ sung tên phần mềm."
+     ]
+    },
+    {
+     "name": "Bước 4. Giao nhiệm vụ về nhà",
+     "lines": [
+      "- Vẽ sơ đồ tư duy tóm tắt một bài Ngữ văn hoặc Lịch sử và Địa lí vừa học.",
+      "- Mang sơ đồ A3 của nhóm đến phòng máy để tiết sau chuyển thành sơ đồ trên phần mềm MindMaple Lite."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Cần phần mềm tạo sơ đồ tư duy để dễ sửa, thêm bớt nhánh, lưu thành tệp, gửi qua mạng và in khi cần.",
+    "- Một số phần mềm: MindMaple Lite, FreeMind, iMindMap, Mind Manager; cũng có thể dùng công cụ vẽ hình trong phần mềm soạn thảo văn bản."
+   ]
+  }
+ ]
+}

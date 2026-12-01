@@ -1,0 +1,325 @@
+{
+ "grade": 3,
+ "classes": [
+  "3A1",
+  "3C1"
+ ],
+ "subject": "Tin học",
+ "duration": 35,
+ "kind": "bai_hoc",
+ "topic": "Chủ đề 5: Ứng dụng tin học",
+ "lesson_no": "12",
+ "lesson_title": "Tìm hiểu về thế giới tự nhiên",
+ "tiet_in_lesson": 1,
+ "tiet_total": 1,
+ "ppct": 28,
+ "week": 29,
+ "prep_date": "13/02/2027",
+ "teach_dates": {
+  "3A1": "15/02/2027",
+  "3C1": "19/02/2027"
+ },
+ "sgk_pages": "55–58",
+ "output": "KHBD_Tin_học/Lớp_3/Tuần_29/KHBD_Tin_hoc_Lớp_3_Tiet28_Bai_12_Tim_hieu_ve_the_gioi_tu_nhien.docx",
+ "figures_from": "KHBD_Tin_học/Lớp_3/_hinh_SGK/Bai_12/figures.json",
+ "yccd": [
+  "Nhận thấy nhờ sử dụng máy tính mà con người quan sát được và biết thêm về thế giới tự nhiên một cách sinh động và trực quan.",
+  "Kể lại được những hiểu biết mới đã học được sau khi quan sát."
+ ],
+ "knowledge": [
+  "Phần mềm Kids Games Learning Science: cách khởi động và các biểu tượng nội dung khám phá.",
+  "Khám phá Hệ Mặt Trời với Space Mission: chọn nhân vật, lắp ráp tên lửa, chọn hành tinh, điều khiển tên lửa, quan sát hành tinh.",
+  "Đặc điểm của Kim tinh: hành tinh sáng nhất và nóng nhất.",
+  "Vòng đời của bướm gồm bốn giai đoạn: trứng → sâu bướm → nhộng → bướm.",
+  "Vai trò của máy tính: giúp quan sát thế giới tự nhiên sinh động, trực quan, kể cả những điều khó nhìn thấy trực tiếp."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLa",
+   "text": "Khởi động Kids Games Learning Science, chọn Space Mission, kéo thả các bộ phận để lắp tên lửa và nháy chọn Kim tinh",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "code": "NLd",
+   "text": "Dùng phần mềm sắp xếp bốn giai đoạn Eggs, Caterpillar, Pupa, Butterfly trong vòng đời của bướm và ghi lại vào vở",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "5.3",
+   "desc": 0,
+   "text": "HS nhận ra phần mềm khám phá khoa học trên máy tính giúp mình thấy được Kim tinh và vòng đời của bướm – những điều khó quan sát bằng mắt thường",
+   "acts": [
+    2,
+    3
+   ]
+  },
+  {
+   "code": "1.1",
+   "desc": 1,
+   "text": "HS chuyển qua lại giữa các nội dung của phần mềm bằng biểu tượng quả địa cầu, nút Thoát và nút Chọn loài động vật khác",
+   "acts": [
+    3,
+    4
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Kể cho bạn nghe hai điều mới biết về Kim tinh và vòng đời của bướm, cùng bạn trả lời hai câu hỏi của Nhiệm vụ 3",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Tự chủ và tự học",
+   "text": "Tự chọn thêm một hành tinh hoặc một loài vật khác trong phần mềm để khám phá và ghi lại",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Chăm chỉ",
+   "text": "Ghi đủ đặc điểm Kim tinh và bốn giai đoạn phát triển của bướm vào vở ngay khi quan sát",
+   "acts": [
+    2,
+    3
+   ]
+  },
+  {
+   "name": "Trách nhiệm",
+   "text": "Chỉ dùng phần mềm học tập trong thời gian thầy cô cho phép, không tự mở trò chơi khác",
+   "acts": [
+    3,
+    4
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính đã cài phần mềm Kids Games Learning Science (biểu tượng trên màn hình nền), máy chiếu; tai nghe cho HS.",
+   "Hình SGK đã trích: Hình 69–76 (SGK Tin học 3, trang 55–58).",
+   "Phiếu ghi chép “Em khám phá”: 2 ô ghi đặc điểm Kim tinh, 4 ô vòng đời của bướm."
+  ],
+  "hs": [
+   "SGK Tin học 3 (Kết nối tri thức với cuộc sống), trang 55–58.",
+   "Vở, bút màu."
+  ]
+ },
+ "methods": [
+  "Học qua trải nghiệm với phần mềm khám phá khoa học.",
+  "Thực hành có hướng dẫn từng bước kết hợp quan sát hình SGK.",
+  "Kĩ thuật kể chuyện cặp đôi “Điều mới em biết”."
+ ],
+ "activities": [
+  {
+   "minutes": 4,
+   "muc_tieu": "Nhận ra máy tính giúp tìm hiểu những điều khó quan sát trực tiếp như Hệ Mặt Trời.",
+   "noi_dung": "Đoạn hội thoại của Khoa, Minh, An ở phần Khởi động (SGK tr.55).",
+   "san_pham": "Câu trả lời của HS: vì sao khó chụp ảnh Hệ Mặt Trời, máy tính giúp được gì.",
+   "danh_gia": "Hỏi – đáp; GV ghi nhận ý “ở rất xa”, “quá lớn”, “cần phần mềm, Internet”.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV cho 3 HS đọc phân vai (SGK tr.55), hỏi: Vì sao bạn An nói chụp Hệ Mặt Trời thì khó? Bạn Khoa đề nghị dùng gì để khám phá?"
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS trao đổi cặp đôi."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 HS trả lời."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV giới thiệu phần mềm Kids Games Learning Science và nhiệm vụ: khám phá Kim tinh và vòng đời của bướm."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Hệ Mặt Trời ở rất xa, không thể chụp bằng máy ảnh thông thường.",
+    "- Nhờ người lớn dùng máy tính có Internet, phần mềm để xem hình ảnh, đoạn phim, trò chơi về thế giới tự nhiên."
+   ]
+  },
+  {
+   "minutes": 13,
+   "muc_tieu": "Biết mở phần mềm, khám phá Hệ Mặt Trời và quan sát Kim tinh.",
+   "noi_dung": "Nhiệm vụ 1 Bước 1–8 (SGK tr.55–57, Hình 69–74).",
+   "san_pham": "HS điều khiển tên lửa tới Kim tinh; phiếu ghi ít nhất 2 đặc điểm Kim tinh.",
+   "danh_gia": "GV quan sát máy HS ở các bước lắp tên lửa, điều khiển tên lửa; xem phiếu ghi chép.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV giới thiệu màn hình phần mềm, chỉ Thông tin dành cho phụ huynh và Bảng nhãn dán khen thưởng.",
+      {
+       "fig": "69"
+      },
+      "- GV làm mẫu: Space Mission → chọn nhân vật → kéo thả các bộ phận lắp tên lửa → chọn Kim tinh.",
+      {
+       "fig": "70"
+      },
+      {
+       "fig": "71"
+      },
+      {
+       "fig": "72"
+      },
+      "- GV hướng dẫn nháy chuột sang trái, sang phải tên lửa để lấy sao, tránh thiên thạch; quan sát hành tinh khi về đích.",
+      {
+       "fig": "73"
+      },
+      {
+       "fig": "74"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS làm theo trên máy (đeo tai nghe), ghi đặc điểm Kim tinh vào phiếu (Bước 8).",
+      "- *Mức cơ bản:* đưa tên lửa tới Kim tinh, ghi 1–2 đặc điểm.",
+      "- *Mức nâng cao:* đọc số sao thu được trên màn hình và kể tên 3 hành tinh khác trên Hình 72."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 HS đọc phiếu ghi; cả lớp bổ sung."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt kiến thức (cột bên phải)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Thứ tự thao tác: Space Mission → chọn nhân vật → lắp ráp tên lửa → chọn Kim tinh → điều khiển tên lửa → quan sát Kim tinh (Welcome to Venus).",
+    "- Kim tinh là hành tinh sáng nhất và nóng nhất trong Hệ Mặt Trời.",
+    "- Các hành tinh khác trên Hình 72: Thuỷ tinh, Trái Đất, Hoả tinh, Mộc tinh, Thổ tinh, Thiên Vương tinh, Hải Vương tinh.",
+    "**Chốt kiến thức** (theo mục tiêu bài, SGK tr.55): Nhờ máy tính và phần mềm, em quan sát được thế giới tự nhiên – kể cả những nơi rất xa như Hệ Mặt Trời – một cách sinh động, trực quan và biết thêm nhiều điều mới."
+   ]
+  },
+  {
+   "minutes": 13,
+   "muc_tieu": "Khám phá vòng đời của động vật và kể lại hiểu biết mới.",
+   "noi_dung": "Nhiệm vụ 2 (SGK tr.57, Hình 75) và Nhiệm vụ 3 (SGK tr.58): trả lời 2 câu hỏi trắc nghiệm; Luyện tập 1, 2 (SGK tr.58) dành cho HS làm nhanh.",
+   "san_pham": "Phiếu ghi bốn giai đoạn vòng đời của bướm; đáp án 2 câu hỏi Nhiệm vụ 3.",
+   "danh_gia": "Giơ thẻ A/B/C cho 2 câu hỏi; GV kiểm tra phiếu ghi.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV hướng dẫn: nháy biểu tượng quả địa cầu → chọn loài sâu bướm → kéo thả hình vào đúng vị trí.",
+      {
+       "fig": "75"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS thực hành, ghi bốn giai đoạn vào phiếu; trao đổi cặp đôi trả lời 2 câu hỏi Nhiệm vụ 3.",
+      "- *Mức cơ bản:* xếp đúng vòng đời của bướm, trả lời 2 câu hỏi.",
+      "- *Mức nâng cao:* làm Luyện tập 1 hoặc 2 (SGK tr.58): quan sát thêm một hành tinh hoặc vòng đời của gà, ếch và ghi lại."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- Cả lớp giơ thẻ chọn đáp án; 2 cặp kể cho lớp nghe điều mới biết."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV nhận xét; nhấn mạnh: phần mềm hiện thông báo khi kéo đúng, giúp em tự kiểm tra."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Vòng đời của bướm: trứng (Eggs) → sâu bướm (Caterpillar) → nhộng (Pupa) → bướm (Butterfly).",
+    "- Câu 1 Nhiệm vụ 3: B (Kim tinh là hành tinh sáng nhất và nóng nhất).",
+    "- Câu 2 Nhiệm vụ 3: C (bốn giai đoạn: trứng, sâu bướm, nhộng, bướm).",
+    "- Mức nâng cao: ví dụ vòng đời của ếch: trứng → nòng nọc → ếch con → ếch trưởng thành."
+   ]
+  },
+  {
+   "minutes": 5,
+   "muc_tieu": "Mở rộng khám phá các nội dung khác của phần mềm.",
+   "noi_dung": "Câu Vận dụng (SGK tr.58, Hình 76): khám phá tiếp một nội dung khác trong phần mềm.",
+   "san_pham": "Lời kể ngắn của HS về một nội dung mới khám phá.",
+   "danh_gia": "GV nhận xét lời kể theo hai ý: nói đúng tên nội dung, nêu được một điều mới.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV chiếu Hình 76, cho HS chọn một biểu tượng khác để khám phá trong 3 phút.",
+      {
+       "fig": "76"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS khám phá, ghi một điều mới vào vở."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2–3 HS kể lại."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV kết luận, dặn HS kể cho người thân điều mới biết và nhờ người lớn cùng khám phá tiếp."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- HS kể được một điều mới, ví dụ: cây cần nước để lớn, chú vịt con nở ra từ trứng..."
+   ]
+  }
+ ],
+ "rubric": [
+  {
+   "tieu_chi": "Sử dụng phần mềm",
+   "T": "Tự thực hiện đủ các bước của Nhiệm vụ 1, 2, chuyển được giữa các nội dung.",
+   "H": "Thực hiện được khi có GV nhắc bước.",
+   "C": "Chưa hoàn thành Nhiệm vụ 1."
+  },
+  {
+   "tieu_chi": "Ghi chép hiểu biết mới",
+   "T": "Ghi đúng đặc điểm Kim tinh và đủ 4 giai đoạn vòng đời của bướm.",
+   "H": "Ghi đúng một trong hai nội dung.",
+   "C": "Ghi chép thiếu hoặc sai."
+  },
+  {
+   "tieu_chi": "Kể lại điều quan sát được",
+   "T": "Kể rõ ràng, đúng 2 câu hỏi Nhiệm vụ 3, kể thêm nội dung tự khám phá.",
+   "H": "Đúng 2 câu hỏi Nhiệm vụ 3.",
+   "C": "Đúng dưới 2 câu."
+  }
+ ]
+}

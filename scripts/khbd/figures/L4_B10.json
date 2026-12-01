@@ -1,0 +1,11 @@
+{
+ "book": "Tin học 4",
+ "out_dir": "KHBD_Tin_học/Lớp_4/_hinh_SGK/Bai_10",
+ "figures": {
+  "39": {"src": "SGK/Lớp_4/_trang_render/p45.jpg", "box": [140, 1035, 975, 1365], "printed_page": 43, "caption": "Hình 39. Màn hình làm việc của một phần mềm soạn thảo văn bản"},
+  "40": {"src": "SGK/Lớp_4/_trang_render/p46.jpg", "box": [160, 868, 950, 1060], "printed_page": 44, "caption": "Hình 40. Xoá kí tự phía bên trái và bên phải con trỏ soạn thảo"},
+  "41": {"src": "SGK/Lớp_4/_trang_render/p46.jpg", "box": [215, 1188, 860, 1340], "printed_page": 44, "caption": "Hình 41. Xoá phần văn bản được chọn"},
+  "42": {"src": "SGK/Lớp_4/_trang_render/p47.jpg", "box": [110, 655, 995, 955], "printed_page": 45, "caption": "Hình 42. Soạn thảo văn bản tiếng Việt"},
+  "LT1": {"src": "SGK/Lớp_4/_trang_render/p48.jpg", "box": [98, 742, 850, 810], "printed_page": 46, "width_cm": 10, "caption": "Các biểu tượng ở câu Luyện tập 1"}
+ }
+}

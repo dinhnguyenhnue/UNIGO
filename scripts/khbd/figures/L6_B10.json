@@ -1,0 +1,84 @@
+{
+ "book": "Tin học 6",
+ "out_dir": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_10",
+ "figures": {
+  "5.1": {
+   "src": "SGK/Lớp_6/all_extracted_images/p49_img1_1140x1630.png",
+   "box": [
+    566,
+    1038,
+    1052,
+    1482
+   ],
+   "printed_page": 48,
+   "caption": "Hình 5.1. Giới thiệu sơ đồ tư duy",
+   "width_cm": 7
+  },
+  "5.2": {
+   "src": "SGK/Lớp_6/all_extracted_images/p50_img1_1140x1630.png",
+   "box": [
+    126,
+    183,
+    1030,
+    680
+   ],
+   "printed_page": 49,
+   "caption": "Hình 5.2. Sơ đồ tư duy"
+  },
+  "5.3": {
+   "src": "SGK/Lớp_6/all_extracted_images/p51_img1_1140x1630.png",
+   "box": [
+    108,
+    862,
+    1062,
+    1258
+   ],
+   "printed_page": 50,
+   "caption": "Hình 5.3. Sơ đồ tư duy ghi lại các nội dung có trong cuốn sổ lưu niệm lớp em"
+  },
+  "10.a": {
+   "src": "SGK/Lớp_6/all_extracted_images/p52_img1_1140x1630.png",
+   "box": [
+    104,
+    1008,
+    1036,
+    1487
+   ],
+   "printed_page": 51,
+   "caption": "Giao diện phần mềm MindMaple Lite"
+  },
+  "10.b": {
+   "src": "SGK/Lớp_6/all_extracted_images/p53_img1_1140x1630.png",
+   "box": [
+    104,
+    193,
+    1032,
+    584
+   ],
+   "printed_page": 52,
+   "caption": "Các bước tạo sơ đồ tư duy mới trong MindMaple Lite (File → New → chọn mẫu → Create)"
+  },
+  "10.d": {
+   "src": "SGK/Lớp_6/all_extracted_images/p53_img1_1140x1630.png",
+   "box": [
+    124,
+    1060,
+    1036,
+    1483
+   ],
+   "printed_page": 52,
+   "caption": "Sơ đồ tư duy Sổ lưu niệm lớp 6A đang hoàn thiện các nhánh"
+  },
+  "10.e": {
+   "src": "SGK/Lớp_6/all_extracted_images/p54_img1_1140x1630.png",
+   "box": [
+    152,
+    1088,
+    932,
+    1508
+   ],
+   "printed_page": 53,
+   "caption": "Sơ đồ tư duy gợi ý tóm tắt Bài 9. An toàn thông tin trên Internet"
+  }
+ }
+}

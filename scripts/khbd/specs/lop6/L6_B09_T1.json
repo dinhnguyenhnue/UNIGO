@@ -1,0 +1,335 @@
+{
+ "grade": 6,
+ "kind": "bai_hoc",
+ "classes": [
+  "6A1"
+ ],
+ "teach_dates": {
+  "6A1": "01/01/2027"
+ },
+ "teach_date": "01/01/2027",
+ "subject": "Tin học",
+ "topic": "Chủ đề 4: Đạo đức, pháp luật và văn hoá trong môi trường số",
+ "lesson_no": "9",
+ "lesson_title": "An toàn thông tin trên Internet",
+ "tiet_in_lesson": 1,
+ "tiet_total": 2,
+ "ppct": 21,
+ "week": 22,
+ "prep_date": "26/12/2026",
+ "duration": 45,
+ "sgk_pages": "42–44",
+ "output": "KHBD_Tin_học/Lớp_6/Tuần_22/KHBD_Tin_hoc_Lớp_6_Tiet21_Bai_9_An_toan_thong_tin_tren_Internet_Tiet_1.docx",
+ "figures_from": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_09/figures.json",
+ "yccd": [
+  "Biết tác hại/nguy cơ khi sử dụng Internet; nêu và thực hiện biện pháp phòng ngừa.",
+  "Trình bày tầm quan trọng của sự an toàn và hợp pháp của thông tin cá nhân/tập thể.",
+  "Bảo vệ thông tin/tài khoản cá nhân; nhận diện thông điệp lừa đảo hoặc nội dung xấu."
+ ],
+ "knowledge": [
+  "Năm nhóm tác hại, nguy cơ khi dùng Internet: thông tin cá nhân bị lộ hoặc bị đánh cắp; máy tính nhiễm virus, mã độc; bị lừa đảo, dụ dỗ, đe doạ, bắt nạt trên mạng; tiếp nhận thông tin không chính xác; nghiện Internet, nghiện trò chơi trên mạng.",
+  "Nguyên nhân sự cố trong tình huống của bạn Minh: tải, cài phần mềm trò chơi không rõ nguồn gốc và bỏ qua cảnh báo của phần mềm chống virus.",
+  "Năm quy tắc an toàn khi sử dụng Internet: Giữ an toàn – Không gặp gỡ – Đừng chấp nhận – Kiểm tra độ tin cậy – Hãy nói ra.",
+  "Việc nên làm và không nên làm khi dùng dịch vụ trên Internet (thư của người lạ, phần mềm miễn phí không kiểm duyệt, trang web tìm tư liệu học tập)."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLb",
+   "text": "Đối chiếu việc làm của Minh (tải trò chơi trên mạng, bỏ qua cảnh báo khi cài đặt) với năm quy tắc an toàn để chỉ ra chỗ sai và cách ứng xử đúng",
+   "acts": [
+    1,
+    2
+   ]
+  },
+  {
+   "code": "NLc",
+   "text": "Phân loại 8 thẻ tình huống dùng Internet vào đúng nhóm tác hại, nguy cơ của SGK và chọn quy tắc an toàn phù hợp cho từng tình huống",
+   "acts": [
+    2,
+    3
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "4.1",
+   "desc": 1,
+   "text": "HS gọi đúng tên rủi ro trong từng tình huống (phần mềm bẻ khoá chứa mã độc, tin đồn chữa bệnh, người lạ dọa tung ảnh, thư báo trúng thưởng đòi mật khẩu) và xếp vào năm nhóm tác hại",
+   "acts": [
+    2,
+    3
+   ]
+  },
+  {
+   "code": "4.3",
+   "desc": 1,
+   "text": "HS chọn quy tắc Không gặp gỡ và Hãy nói ra để xử lí tình huống bạn quen trong trò chơi trực tuyến hẹn gặp và tình huống bị nhắn tin đe doạ trong nhóm lớp",
+   "acts": [
+    3,
+    4
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Thảo luận nhóm 4 bạn, mỗi bạn kể một tình huống đã gặp hoặc đã nghe khi dùng Internet để cả nhóm lập bảng phân loại tác hại, nguy cơ",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "name": "Tự chủ và tự học",
+   "text": "Tự ghi thời gian dùng Internet, chơi trò chơi trên mạng mỗi ngày trong một tuần để nhận ra dấu hiệu dùng quá mức",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Trung thực",
+   "text": "Kể thật những lần bản thân từng mở thư lạ, tải phần mềm không rõ nguồn để cả lớp rút kinh nghiệm, không che giấu vì sợ bị chê",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "name": "Trách nhiệm",
+   "text": "Làm thẻ nhắc nhở một quy tắc an toàn dán cạnh máy tính gia đình và nhắc người thân không cài phần mềm không rõ nguồn gốc",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính, máy chiếu; đoạn hội thoại Minh – An và tranh máy tính nhiễm virus (SGK Tin học 6, tr.42).",
+   "Hình SGK đã trích: tranh máy tính nhiễm virus (tr.42), hộp kiến thức Tác hại, nguy cơ khi dùng Internet (tr.43), Năm quy tắc an toàn (tr.44), câu vè ghi nhớ và Góc cha mẹ (tr.44).",
+   "Phiếu học tập nhóm gồm 8 thẻ tình huống; bộ 5 thẻ tên quy tắc và 5 thẻ nội dung quy tắc để ghép; 4 thẻ tình huống mới cho phần luyện tập."
+  ],
+  "hs": [
+   "SGK Tin học 6 (Kết nối tri thức với cuộc sống), trang 42–44.",
+   "Vở ghi, bút màu; bảng nhóm khổ A3."
+  ]
+ },
+ "methods": [
+  "Dạy học giải quyết vấn đề xuất phát từ tình huống máy tính của bạn Minh bị treo sau khi cài trò chơi.",
+  "Thảo luận nhóm với thẻ tình huống; kĩ thuật ghép thẻ (tên quy tắc – nội dung quy tắc).",
+  "Hỏi – đáp nhanh, kĩ thuật suy nghĩ – cặp đôi – chia sẻ."
+ ],
+ "activities": [
+  {
+   "minutes": 5,
+   "muc_tieu": "Nhận ra Internet có thể gây hại khi dùng thiếu hiểu biết, qua sự cố máy tính của bạn Minh (SGK tr.42).",
+   "noi_dung": "Đọc phân vai đoạn hội thoại Minh – An, trả lời câu 1 Hoạt động 1 (SGK tr.42): Bạn Minh đã gặp rắc rối gì? Vì sao?",
+   "san_pham": "Câu trả lời của HS nêu đúng sự cố, nguyên nhân và cách xử lí ban đầu.",
+   "danh_gia": "Hỏi – đáp; GV đối chiếu câu trả lời với hai ý: sự cố (máy treo, nguy cơ mất ảnh) và nguyên nhân (bỏ qua cảnh báo).",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV mời 2 HS đọc phân vai Minh – An (SGK tr.42), chiếu tranh minh hoạ:",
+      {
+       "fig": "9.a"
+      },
+      "- GV hỏi: Bạn Minh đã gặp rắc rối gì? Theo em, lỗi nằm ở việc làm nào của Minh?"
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS suy nghĩ cá nhân 1 phút, gạch chân trong SGK câu nói cho biết nguyên nhân sự cố."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2–3 HS trả lời; HS khác bổ sung việc Minh nên làm tiếp theo."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV nhận xét, dẫn dắt: Internet rất hữu ích nhưng cũng có nhiều nguy cơ; tiết này tìm hiểu các tác hại, nguy cơ và quy tắc để dùng Internet an toàn."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Máy tính của Minh bị khởi động lại rồi treo sau khi cài phần mềm trò chơi tải trên mạng; Minh lo mất các tệp ảnh dã ngoại.",
+    "- Nguyên nhân: Minh vì háo hức đã bỏ qua cảnh báo của phần mềm chống virus khi cài đặt → máy có thể đã nhiễm virus hoặc mã độc.",
+    "- Cách xử lí: báo bố mẹ, nhờ người có chuyên môn kiểm tra máy; không tiếp tục cài phần mềm lạ."
+   ]
+  },
+  {
+   "minutes": 22,
+   "muc_tieu": "Hình thành hiểu biết về năm nhóm tác hại, nguy cơ khi dùng Internet và năm quy tắc an toàn khi sử dụng Internet.",
+   "noi_dung": "Nhiệm vụ 1: thảo luận câu 2 Hoạt động 1, đọc mục 1 (SGK tr.42–43), phân loại 8 thẻ tình huống, trả lời 2 câu hỏi tr.43. Nhiệm vụ 2: Hoạt động 2 Quy tắc an toàn (SGK tr.43–44), ghép thẻ tên quy tắc với nội dung quy tắc.",
+   "san_pham": "Bảng nhóm phân loại 8 tình huống theo 5 nhóm tác hại; bộ thẻ quy tắc đã ghép đúng; đáp án 2 câu hỏi trắc nghiệm tr.43.",
+   "danh_gia": "GV chấm nhanh bảng nhóm theo đáp án 8 tình huống; quan sát việc ghép thẻ; hỏi kiểm tra: “Tình huống số 6 vi phạm quy tắc nào?”.",
+   "steps": [
+    {
+     "name": "Nhiệm vụ 1. Tác hại và nguy cơ khi sử dụng Internet (12 phút)",
+     "lines": []
+    },
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV chia lớp thành nhóm 4 bạn, phát 8 thẻ tình huống: (1) Lan đăng ảnh kèm địa chỉ nhà lên mạng xã hội; (2) Hùng tải bản “bẻ khoá” của một trò chơi; (3) Người lạ nhắn tin doạ tung ảnh nếu không gửi mã thẻ cào; (4) Tin “uống nước muối chữa khỏi mọi bệnh” được chia sẻ khắp nơi; (5) Nam chơi trò chơi trực tuyến đến 1 giờ sáng, bỏ bài tập; (6) Thư báo trúng thưởng điện thoại, yêu cầu nhập mật khẩu thư điện tử; (7) Một nhóm bạn lập trang để chế giễu bạn cùng lớp; (8) Mai vào trang web của Bộ Giáo dục và Đào tạo tìm tài liệu học.",
+      "- Yêu cầu: đọc mục 1 (SGK tr.42–43), xếp mỗi thẻ vào một trong năm nhóm tác hại hoặc vào cột “Không phải nguy cơ”."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS thảo luận câu 2 Hoạt động 1, dán thẻ lên bảng nhóm A3.",
+      "- *Mức cơ bản:* xếp đúng ít nhất 6/8 thẻ.",
+      "- *Mức nâng cao:* với mỗi thẻ là nguy cơ, ghi thêm hậu quả có thể xảy ra với người trong tình huống."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 nhóm treo bảng, các nhóm khác so sánh, tranh luận ở các thẻ xếp khác nhau (thẻ 6 có thể thuộc hai nhóm).",
+      "- Cả lớp trả lời nhanh 2 câu hỏi trắc nghiệm SGK tr.43 bằng cách giơ thẻ A/B/C/D."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chiếu hộp kiến thức, chốt năm nhóm tác hại, nguy cơ:",
+      {
+       "fig": "9.b"
+      }
+     ]
+    },
+    {
+     "name": "Nhiệm vụ 2. Một số quy tắc an toàn khi sử dụng Internet (10 phút)",
+     "lines": []
+    },
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV nêu câu 1 Hoạt động 2 (SGK tr.43): Em đã từng gặp một trong các nguy cơ trên chưa? Nếu gặp, em đã làm gì?",
+      "- Phát cho mỗi nhóm 5 thẻ tên quy tắc (GIỮ AN TOÀN, KHÔNG GẶP GỠ, ĐỪNG CHẤP NHẬN, KIỂM TRA ĐỘ TIN CẬY, HÃY NÓI RA) và 5 thẻ nội dung đã xáo trộn; yêu cầu ghép cặp rồi gắn mỗi quy tắc với ít nhất một thẻ tình huống ở Nhiệm vụ 1 (câu 2 Hoạt động 2)."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS chia sẻ trải nghiệm trong nhóm, ghép thẻ, đối chiếu với SGK tr.44:",
+      {
+       "fig": "9.c"
+      }
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- Mỗi nhóm trình bày một quy tắc và tình huống tương ứng; GV ghi lên bảng sơ đồ “quy tắc – tình huống”."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt năm quy tắc, cả lớp đọc câu vè ghi nhớ; GV giới thiệu lời nhắn Góc cha mẹ để HS mang về chia sẻ:",
+      {
+       "fig": "9.d"
+      }
+     ]
+    }
+   ],
+   "ket_qua": [
+    "**1. Tác hại và nguy cơ khi sử dụng Internet** (SGK tr.42–43)",
+    "- Thẻ (1) lộ thông tin cá nhân; (2) nhiễm virus, mã độc; (3) bị đe doạ, lừa đảo; (4) tiếp nhận thông tin không chính xác; (5) nghiện trò chơi trên mạng; (6) bị lừa đảo và đánh cắp tài khoản; (7) bị bắt nạt trên mạng; (8) không phải nguy cơ – việc làm được khuyến khích.",
+    "- Câu hỏi tr.43: Câu 1 – phương án sai là C (tin tưởng mọi nguồn thông tin); Câu 2 – D (vào trang tìm kiếm để tìm tư liệu làm bài).",
+    "**Chốt kiến thức** (diễn đạt theo hộp kiến thức SGK tr.43): Dùng Internet thiếu cẩn trọng có thể khiến thông tin cá nhân bị lộ, bị đánh cắp; máy tính nhiễm virus, mã độc; bản thân bị lừa đảo, dụ dỗ, đe doạ, bắt nạt; tiếp nhận tin sai lệch và dễ nghiện mạng, nghiện trò chơi.",
+    "**2. Quy tắc an toàn khi sử dụng Internet** (SGK tr.43–44)",
+    "- Giữ an toàn: không tiết lộ thông tin cá nhân, gia đình cho người lạ, trên mạng xã hội → thẻ (1).",
+    "- Không gặp gỡ: không một mình gặp người chỉ quen qua mạng; muốn gặp phải đi cùng người lớn.",
+    "- Đừng chấp nhận: chỉ mở thư, tin nhắn của người quen; từ chối lời mời vào nhóm lạ; cảnh giác virus, tin rác → thẻ (2), (6).",
+    "- Kiểm tra độ tin cậy: tìm thông tin ở nguồn có kiểm duyệt, nhờ người lớn kiểm tra → thẻ (4).",
+    "- Hãy nói ra: bị bắt nạt, đe doạ, lừa đảo thì báo ngay thầy cô, người lớn trong gia đình → thẻ (3), (7).",
+    "**Chốt kiến thức:** Năm quy tắc Giữ an toàn – Không gặp gỡ – Đừng chấp nhận – Kiểm tra độ tin cậy – Hãy nói ra giúp em phòng tránh phần lớn các nguy cơ khi dùng Internet (SGK tr.44)."
+   ]
+  },
+  {
+   "minutes": 12,
+   "muc_tieu": "Vận dụng năm quy tắc an toàn vào các tình huống mới và đề xuất cách giữ bí mật thông tin cá nhân.",
+   "noi_dung": "Trả lời 2 câu hỏi SGK tr.44 (giải pháp giữ bí mật thông tin cá nhân; quy tắc quan trọng nhất) và xử lí 4 thẻ tình huống mới.",
+   "san_pham": "Phiếu cá nhân ghép 4 tình huống với quy tắc phù hợp; danh sách giải pháp giữ bí mật thông tin cá nhân của mỗi cặp.",
+   "danh_gia": "GV chữa nhanh theo đáp án 4 tình huống; nhận xét lập luận chọn quy tắc quan trọng nhất (chấp nhận nhiều phương án nếu có lí do hợp lí).",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV chiếu 4 tình huống: (a) bạn quen trong trò chơi trực tuyến hẹn gặp ở công viên vào chiều Chủ nhật; (b) tin nhắn từ số lạ kèm đường liên kết “nhận quà Tết miễn phí”; (c) bài đăng “ngày mai trường cho nghỉ học” từ một trang không rõ nguồn; (d) em bị một tài khoản lạ nhắn tin đe doạ trong nhóm lớp.",
+      "- *Mức cơ bản:* ghép mỗi tình huống với một quy tắc và nêu việc em sẽ làm.",
+      "- *Mức nâng cao:* trả lời thêm câu 2 SGK tr.44: quy tắc nào quan trọng nhất với em? Vì sao?"
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS làm cá nhân 4 phút, sau đó trao đổi cặp đôi câu 1 SGK tr.44: liệt kê ít nhất 3 giải pháp giữ bí mật thông tin cá nhân."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- GV gọi lần lượt 4 HS trả lời 4 tình huống; 2 cặp đọc danh sách giải pháp, lớp bổ sung, loại bỏ giải pháp chưa đúng."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV nhận xét, nhấn mạnh: khi gặp tình huống chưa biết xử lí, luôn áp dụng quy tắc Hãy nói ra với người tin cậy."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- (a) Không gặp gỡ: từ chối, nếu cần gặp phải có bố mẹ đi cùng; (b) Đừng chấp nhận: không nhấn vào liên kết, xoá tin nhắn; (c) Kiểm tra độ tin cậy: hỏi lại GV chủ nhiệm hoặc xem thông báo chính thức của trường; (d) Hãy nói ra: chụp lại tin nhắn, báo bố mẹ, thầy cô, chặn tài khoản.",
+    "- Giải pháp giữ bí mật thông tin cá nhân: không đăng địa chỉ, số điện thoại, ảnh giấy tờ lên mạng; không cho người lạ mật khẩu; đặt chế độ riêng tư cho tài khoản mạng xã hội; không điền thông tin vào trang web lạ.",
+    "- Câu hỏi quy tắc quan trọng nhất: chấp nhận mọi lựa chọn có lí do (ví dụ Giữ an toàn vì thông tin bị lộ là nguồn gốc của nhiều nguy cơ khác)."
+   ]
+  },
+  {
+   "minutes": 6,
+   "muc_tieu": "Liên hệ thói quen dùng Internet của bản thân và lan toả quy tắc an toàn tới gia đình.",
+   "noi_dung": "Tự kiểm tra thời gian dùng Internet trong một tuần; làm thẻ nhắc nhở một quy tắc an toàn cho máy tính ở nhà (gợi ý từ Góc cha mẹ, SGK tr.44).",
+   "san_pham": "Bảng tự theo dõi thời gian dùng Internet 7 ngày; thẻ nhắc nhở quy tắc an toàn (nộp ảnh chụp ở tiết sau).",
+   "danh_gia": "GV kiểm tra bảng theo dõi và thẻ nhắc nhở ở đầu tiết 2; khen các bảng ghi trung thực, có nhận xét của phụ huynh.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV hướng dẫn kẻ bảng 3 cột: Ngày – Thời gian dùng Internet – Việc đã làm trên mạng (học tập, giải trí, trò chơi)."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS kẻ bảng vào vở, ghi thử số liệu của ngày hôm qua; chọn một quy tắc để làm thẻ nhắc nhở."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 HS chia sẻ số giờ dùng Internet ngày hôm qua; lớp nhận xét mức hợp lí."
+     ]
+    },
+    {
+     "name": "Bước 4. Giao nhiệm vụ về nhà",
+     "lines": [
+      "- Hoàn thành bảng 7 ngày, nhờ bố mẹ kí xác nhận; dán thẻ nhắc nhở cạnh máy tính hoặc điện thoại của gia đình.",
+      "- Đọc trước mục 3 “An toàn thông tin” (SGK tr.44–46) và ghi lại mật khẩu của em có những loại kí tự nào (không ghi mật khẩu thật)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Bảng theo dõi giúp HS tự nhận ra dấu hiệu nghiện mạng: dùng nhiều giờ liên tục, thức khuya, bỏ bê việc học.",
+    "- Thẻ nhắc nhở ghi đúng tên và nội dung một quy tắc, ví dụ: “ĐỪNG CHẤP NHẬN – Không mở thư, tin nhắn của người lạ”."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,349 @@
+{
+ "grade": 3,
+ "classes": [
+  "3A1",
+  "3C1"
+ ],
+ "subject": "Tin học",
+ "duration": 35,
+ "kind": "bai_hoc",
+ "topic": "Chủ đề 4: Đạo đức, pháp luật và văn hoá trong môi trường số",
+ "lesson_no": "10",
+ "lesson_title": "Bảo vệ thông tin khi dùng máy tính",
+ "tiet_in_lesson": 1,
+ "tiet_total": 1,
+ "ppct": 23,
+ "week": 24,
+ "prep_date": "09/01/2027",
+ "teach_dates": {
+  "3A1": "11/01/2027",
+  "3C1": "15/01/2027"
+ },
+ "sgk_pages": "46–49",
+ "output": "KHBD_Tin_học/Lớp_3/Tuần_24/KHBD_Tin_hoc_Lớp_3_Tiet23_Bai_10_Bao_ve_thong_tin_khi_dung_may_tinh.docx",
+ "figures_from": "KHBD_Tin_học/Lớp_3/_hinh_SGK/Bai_10/figures.json",
+ "yccd": [
+  "Biết được thông tin cá nhân và gia đình có thể được lưu trữ và trao đổi nhờ máy tính.",
+  "Có ý thức bảo vệ thông tin cá nhân và gia đình khi giao tiếp qua máy tính; biết được việc người xấu có thể lợi dụng những thông tin này gây hại cho em và gia đình."
+ ],
+ "knowledge": [
+  "Thông tin cá nhân, gia đình có thể lưu trong máy tính: họ tên, địa chỉ, ngày sinh, mật khẩu, thông tin ngân hàng, số điện thoại, giọng nói, ảnh, video.",
+  "Hai cách trao đổi thông tin giữa các máy tính: qua thiết bị lưu trữ (USB, thẻ nhớ) và qua Internet.",
+  "Nguy cơ khi thông tin cá nhân rơi vào tay kẻ xấu: bị đe doạ, bắt nạt, lừa đảo, mạo danh.",
+  "Ba việc cần làm để bảo vệ thông tin: không cho người lạ biết tên, địa chỉ; không gửi, nhận tệp với người không quen biết; giữ kín mật khẩu."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLa",
+   "text": "Kể được các loại thông tin trên Hình 59 có thể lưu trong máy tính và chỉ ra hai cách trao đổi thông tin ở Hình 60",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "code": "NLb",
+   "text": "Từ chối đúng cách trong các tình huống người lạ hỏi địa chỉ nhà, xin mật khẩu hoặc gửi tệp lạ ở trò chơi Nên – Không nên",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "4.2",
+   "desc": 1,
+   "text": "HS phân loại thông tin không nên chia sẻ rộng rãi (địa chỉ nhà, số điện thoại của bố, nơi làm việc của mẹ) với thông tin có thể chia sẻ (bài thơ em thích)",
+   "acts": [
+    2,
+    3
+   ]
+  },
+  {
+   "code": "4.1",
+   "desc": 1,
+   "text": "HS nêu được rủi ro khi nhận tệp từ người không quen hoặc để lộ mật khẩu máy tính của gia đình",
+   "acts": [
+    2,
+    3
+   ]
+  },
+  {
+   "code": "2.2",
+   "desc": 0,
+   "text": "HS nhận ra USB, thẻ nhớ và thư điện tử là những cách gửi tệp ảnh cho bạn và cần nhờ người lớn khi gửi",
+   "acts": [
+    2
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Thảo luận nhóm bốn bạn, ghi lên giấy A4 ít nhất ba cách bảo vệ thông tin của em và gia đình",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "name": "Giải quyết vấn đề và sáng tạo",
+   "text": "Đề xuất cách xử lí khi có người lạ nhắn tin hỏi tên trường, lớp và giờ tan học của em",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Trách nhiệm",
+   "text": "Cùng bố mẹ thống nhất 3–5 điều lưu ý của gia đình khi trao đổi thông tin qua máy tính",
+   "acts": [
+    4
+   ]
+  },
+  {
+   "name": "Nhân ái",
+   "text": "Động viên bạn bị người lạ bắt nạt qua mạng và khuyên bạn báo ngay với người lớn",
+   "acts": [
+    3,
+    4
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính, máy chiếu; một chiếc USB và một thẻ nhớ thật để HS quan sát.",
+   "Hình SGK đã trích: Hình 59, 60, 61 (SGK Tin học 3, trang 47–48).",
+   "Bộ 6 thẻ tình huống cho trò chơi Nên – Không nên; giấy A4, bút dạ cho nhóm; thẻ Đúng/Sai."
+  ],
+  "hs": [
+   "SGK Tin học 3 (Kết nối tri thức với cuộc sống), trang 46–49.",
+   "Thẻ Đúng/Sai, thẻ A/B/C/D."
+  ]
+ },
+ "methods": [
+  "Dạy học qua tình huống gần gũi (kẻ trộm vào nhà – kẻ xấu vào máy tính).",
+  "Thảo luận nhóm, kĩ thuật khăn trải bàn ghi cách bảo vệ thông tin.",
+  "Trò chơi Nên – Không nên với thẻ tình huống."
+ ],
+ "activities": [
+  {
+   "minutes": 4,
+   "muc_tieu": "Nhận ra thông tin trong máy tính cũng cần được bảo vệ như đồ đạc trong nhà.",
+   "noi_dung": "Đoạn hội thoại An – Minh ở phần Khởi động (SGK tr.46).",
+   "san_pham": "Câu trả lời của HS về cách gia đình giữ an toàn cho ngôi nhà và liên hệ với máy tính.",
+   "danh_gia": "Hỏi – đáp; GV ghi các ý “khoá cửa”, “không cho người lạ vào” để dùng lại ở Hoạt động 2.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV mời 2 HS đọc phân vai hội thoại (SGK tr.46), hỏi: Nhà em làm gì để kẻ trộm không vào được? Theo em, máy tính có gì quý cần giữ?"
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS suy nghĩ, trao đổi với bạn bên cạnh."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2–3 HS trả lời."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV dẫn dắt: máy tính chứa nhiều thông tin của em và gia đình; hôm nay ta tìm hiểu đó là thông tin gì và cách “khoá cửa” cho thông tin."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Giữ nhà: khoá cửa, không mở cửa cho người lạ, cất đồ quý.",
+    "- Máy tính chứa ảnh, bài làm, số điện thoại... của gia đình nên cũng cần được bảo vệ."
+   ]
+  },
+  {
+   "minutes": 16,
+   "muc_tieu": "Biết thông tin nào được lưu, trao đổi nhờ máy tính; biết tác hại khi lộ thông tin và cách bảo vệ.",
+   "noi_dung": "Hoạt động 1 và câu hỏi mục 1 (SGK tr.46–48, Hình 59, 60); Hoạt động 2 và câu hỏi mục 2 (SGK tr.48–49, Hình 61).",
+   "san_pham": "Đáp án các câu hỏi Đúng/Sai, trắc nghiệm; giấy A4 của nhóm ghi cách bảo vệ thông tin.",
+   "danh_gia": "Giơ thẻ Đúng/Sai, thẻ A/B/C/D; GV chấm giấy A4 theo ba ý trong hộp kiến thức.",
+   "steps": [
+    {
+     "name": "Nhiệm vụ 1. Lưu trữ, trao đổi thông tin nhờ máy tính (8 phút)",
+     "lines": []
+    },
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV nêu hai câu hỏi của Hoạt động 1 (SGK tr.46), cho HS quan sát Hình 59, 60 và chiếc USB, thẻ nhớ thật.",
+      {
+       "fig": "59"
+      },
+      {
+       "fig": "60"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS kể thông tin của mình, gia đình có thể lưu trong máy; giơ thẻ Đúng/Sai cho 4 ý của câu hỏi 1 (SGK tr.48) và chọn đáp án câu hỏi 2 (SGK tr.48).",
+      "- *Mức cơ bản:* kể được ít nhất 3 loại thông tin trên Hình 59.",
+      "- *Mức nâng cao:* giải thích vì sao ý b) “chỉ trao đổi được khi có Internet” là sai."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- GV đọc từng ý, cả lớp giơ thẻ; HS giơ sai được mời giải thích lại."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt ý 1 của hộp kiến thức (SGK tr.47)."
+     ]
+    },
+    {
+     "name": "Nhiệm vụ 2. Bảo vệ thông tin khi giao tiếp qua máy tính (8 phút)",
+     "lines": []
+    },
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV giao Hoạt động 2 (SGK tr.48): nhóm 4 bạn tìm cách bảo vệ thông tin trong máy tính và khi trao đổi qua Internet; chiếu Hình 61.",
+      {
+       "fig": "61"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- Nhóm ghi ý kiến lên giấy A4 theo kĩ thuật khăn trải bàn, sau đó đọc đoạn SGK tr.48 để bổ sung."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 nhóm dán giấy lên bảng, trình bày; cả lớp làm hai câu hỏi trắc nghiệm ở SGK tr.49."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt kiến thức (cột bên phải)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Thông tin có thể lưu trong máy: họ tên, địa chỉ, ngày sinh, mật khẩu, thông tin ngân hàng, số điện thoại, giọng nói, giọng hát, ảnh, video.",
+    "- Câu hỏi 1 (tr.48): a) Đúng; b) Sai (còn trao đổi được bằng USB, thẻ nhớ); c) Đúng; d) Sai (máy tính lưu được giọng nói).",
+    "- Câu hỏi 2 (tr.48): C. Cả A và B.",
+    "- Câu hỏi mục 2 (tr.49): câu 1 – D. Tất cả các ý trên; câu 2 – A, C, D (không nên chia sẻ rộng rãi); bài thơ em thích (B) có thể chia sẻ.",
+    "**Chốt kiến thức** (theo hộp kiến thức SGK tr.47 và tr.48): Thông tin của em và gia đình có thể được lưu trong máy tính và trao đổi qua thiết bị lưu trữ hoặc Internet. Để bảo vệ: không cho người lạ biết tên, địa chỉ; không gửi, nhận tệp với người không quen; giữ kín mật khẩu."
+   ]
+  },
+  {
+   "minutes": 10,
+   "muc_tieu": "Vận dụng hiểu biết để ghép đúng việc làm với lí do và ứng xử đúng trong tình huống cụ thể.",
+   "noi_dung": "Luyện tập 1, 2 (SGK tr.49) và trò chơi Nên – Không nên với 6 thẻ tình huống.",
+   "san_pham": "Đáp án ghép cột A – B; kết quả giơ thẻ Nên/Không nên cho 6 tình huống.",
+   "danh_gia": "GV đếm số HS giơ đúng mỗi tình huống; hỏi “Vì sao?” với tình huống có nhiều ý kiến khác nhau.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV giao Luyện tập 1 (kể 3 ví dụ thông tin) và Luyện tập 2 (ghép cột A với cột B, SGK tr.49).",
+      "- Trò chơi: GV đọc 6 tình huống: (1) Người lạ nhắn tin xin địa chỉ nhà để gửi quà; (2) Bạn thân hỏi mật khẩu máy tính của bố; (3) Nhận tệp “tro choi hay” từ người không quen; (4) Gửi ảnh vẽ của em cho cô giáo qua thư điện tử nhờ mẹ giúp; (5) Đặt mật khẩu cho máy tính cùng bố mẹ; (6) Đăng số điện thoại của mẹ lên trang trò chơi trực tuyến."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS làm Luyện tập 2 vào vở, sau đó chơi giơ thẻ.",
+      "- *Mức cơ bản:* làm đúng Luyện tập 2 và 4/6 tình huống.",
+      "- *Mức nâng cao:* nêu cách xử lí khi người lạ nhắn tin hỏi tên trường, lớp và giờ tan học của em."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- HS đọc đáp án ghép; giải thích tình huống (2), (6)."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV nhận xét, tuyên dương HS ứng xử đúng."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Luyện tập 1: ví dụ họ tên, ngày sinh, ảnh gia đình.",
+    "- Luyện tập 2: 1 – c; 2 – a; 3 – b.",
+    "- Trò chơi: Nên ở tình huống (4), (5); Không nên ở (1), (2), (3), (6).",
+    "- Mức nâng cao: không trả lời, không gửi thông tin, báo ngay bố mẹ hoặc thầy cô."
+   ]
+  },
+  {
+   "minutes": 5,
+   "muc_tieu": "Đưa việc bảo vệ thông tin vào thói quen của gia đình.",
+   "noi_dung": "Vận dụng 1, 2 (SGK tr.49): thống nhất với bố mẹ 3–5 điều lưu ý; kể ví dụ về hậu quả của việc lộ thông tin cá nhân.",
+   "san_pham": "Bản nháp “Điều lưu ý của gia đình em” (hoàn thiện cùng bố mẹ ở nhà).",
+   "danh_gia": "GV nhận xét 2–3 bản nháp; tiết sau HS mang bản đã có chữ kí của bố mẹ.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV nêu hai câu Vận dụng (SGK tr.49)."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS ghi nháp 3 điều lưu ý; 1–2 HS kể ví dụ hậu quả em biết."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 HS đọc điều lưu ý của mình."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV dặn HS hoàn thiện cùng bố mẹ; nhắc: khi bị đe doạ, bắt nạt trên mạng phải báo ngay người lớn."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Ví dụ điều lưu ý: không nói mật khẩu cho người khác; không mở tệp, đường link người lạ gửi; hỏi bố mẹ trước khi gửi ảnh lên mạng; không đăng địa chỉ nhà, số điện thoại lên mạng.",
+    "- Ví dụ hậu quả: kẻ xấu mạo danh người thân để vay tiền, gửi tin nhắn doạ nạt."
+   ]
+  }
+ ],
+ "rubric": [
+  {
+   "tieu_chi": "Thông tin được lưu và trao đổi nhờ máy tính",
+   "T": "Kể đúng từ 5 loại thông tin, nêu đủ hai cách trao đổi, đúng cả 4 ý Đúng/Sai.",
+   "H": "Kể được 3 loại thông tin, đúng 3 ý Đúng/Sai.",
+   "C": "Kể được dưới 3 loại thông tin."
+  },
+  {
+   "tieu_chi": "Hiểu tác hại và cách bảo vệ",
+   "T": "Nêu đủ ba cách bảo vệ trong hộp kiến thức và lấy được ví dụ tác hại.",
+   "H": "Nêu được hai cách bảo vệ.",
+   "C": "Chưa nêu được cách bảo vệ."
+  },
+  {
+   "tieu_chi": "Ứng xử trong tình huống",
+   "T": "Đúng 6/6 tình huống, giải thích được lí do.",
+   "H": "Đúng 4–5 tình huống.",
+   "C": "Đúng dưới 4 tình huống."
+  }
+ ]
+}

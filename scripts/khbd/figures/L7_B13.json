@@ -1,0 +1,8 @@
+{
+ "book": "Tin học 7",
+ "out_dir": "KHBD_Tin_học/Lớp_7/_hinh_SGK/Bai_13",
+ "figures": {
+  "13.1": {"src": "SGK/Lớp_7/all_extracted_images/p70_img1_1140x1600.jpeg", "box": [104, 1010, 1038, 1468], "printed_page": 69, "caption": "Hình 13.1. Tạo hiệu ứng cho đối tượng"},
+  "13.2": {"src": "SGK/Lớp_7/all_extracted_images/p71_img1_1140x1600.jpeg", "box": [104, 158, 1038, 622], "printed_page": 70, "caption": "Hình 13.2. Tạo hiệu ứng chuyển trang chiếu"}
+ }
+}
