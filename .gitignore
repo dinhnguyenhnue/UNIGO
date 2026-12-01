@@ -22,3 +22,6 @@ SGK/Lớp_8/bai1_images/bai1_p*.jpeg
 # Large raw robotics scanned textbook PDFs and raw converted DOCXs (>70MB - text is already OCR extracted to skills/references)
 Phân phối chương trình/Robotics/*.docx
 Phân phối chương trình/Robotics/*.pdf
+
+# Claude: junction to .agents/skills (shared skills, avoid duplicate tracking)
+.claude/skills/
