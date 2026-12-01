@@ -84,6 +84,19 @@ body{background:radial-gradient(900px 420px at 90% -8%,var(--g1),transparent 62%
 .toast-container{position:fixed;top:16px;right:16px;z-index:200;display:grid;gap:8px;max-width:340px;pointer-events:none}
 .unigo-toast{background:var(--sf);color:var(--tx);border:2px solid var(--ac);border-left-width:6px;border-radius:12px;padding:10px 14px;box-shadow:0 10px 26px rgba(15,23,42,.18);font-size:.9rem;font-weight:600;pointer-events:auto;animation:in .2s ease}
 .unigo-toast.warn{border-color:var(--gd)}.unigo-toast.error{border-color:var(--er)}.unigo-toast.ok{border-color:var(--ok)}
+
+.topbar{align-items:center}.tools{justify-content:flex-end}
+.brand{display:flex;gap:12px;align-items:center;min-width:0}.brand h1{font-size:clamp(1.35rem,4.6vw,1.75rem)}
+.grades{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.grade{min-height:64px;border-radius:14px;border:2px solid var(--ln);background:var(--sf);color:var(--ac);font-size:1.6rem;font-weight:800;font-variant-numeric:tabular-nums;transition:transform .12s,border-color .15s}
+.grade:hover{border-color:var(--ac)}.grade:active{transform:scale(.97)}.grade.on{background:var(--ac);border-color:var(--ac);color:var(--ax)}
+.fld{display:grid;gap:4px}.pcopt{padding:6px 12px}.pcopt summary{font-weight:500;color:var(--mu);font-size:.9rem}.pcopt .inp{margin-top:8px;max-width:240px}
+.modes{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+.mode{display:grid;grid-template-columns:52px 1fr;column-gap:12px;align-items:center;text-align:left;min-height:80px;padding:12px 14px;border-radius:14px;border:2px solid var(--ln);background:var(--sf);transition:transform .12s,border-color .15s}
+.mode:hover{border-color:var(--ac);transform:translateY(-2px)}.mode .ic{grid-row:span 2;width:52px;height:52px;border-radius:12px;background:var(--as);display:grid;place-items:center;font-size:1.6rem}
+.mode b{font-size:1.05rem;align-self:end}.mode .mu{align-self:start;font-size:.86rem}
+.hist-btn{justify-self:start}.end-actions{justify-content:flex-start}
+@media (max-width:480px){.topbar{flex-direction:column;align-items:stretch}.tools{justify-content:flex-start;gap:6px}.tools .btn{flex:1 1 auto;padding:6px 10px;font-size:.84rem}.idgrid{grid-template-columns:1fr}.grades{gap:8px}.grade{min-height:56px;font-size:1.4rem}}
 </style>
 </head>
 <body>
@@ -253,73 +266,53 @@ function ensureStudentIdentity(){
 }
 
 function buildIdentityBar(){
-  const box=el("section","idbar");
+  const box=el("section","card idbar");
   box.id="hk1-idbar";
+  box.append(el("h2",null,"2. Tên của em"));
+  if(!lop){box.append(el("p","mu","Em chọn lớp ở bước 1 trước nhé."));return box}
   const classes=GRADE_CLASSES[lop]||["Lớp "+lop];
   if(!classes.includes(curClass))curClass=classes[0];
   const rosters=getRosters();
-
-  const head=el("div","row");
-  head.append(
-    el("strong",null,"🧑‍🎓 Thông tin học sinh ghi nhận Điểm & Số lần làm (Đồng bộ Trang tính 2)"),
-    el("span","chip",curStudent?"Đã chọn: "+curStudent+" ("+curClass+")":"Chưa chọn tên")
-  );
-
-  const errMsg=el("div","id-err-msg","⚠️ Em cần chọn tên trong danh sách hoặc nhập Họ tên của mình trước khi vào làm bài!");
+  const errMsg=el("div","id-err-msg","Em chọn tên trong danh sách hoặc tự nhập họ tên trước khi bắt đầu nhé!");
   errMsg.id="hk1-id-error";
   errMsg.hidden=true;
+  const fld=(label,ctrl)=>{const f=el("label","fld");f.append(el("span","mu",label),ctrl);return f};
 
-  const grid=el("div","idgrid");
-  // Chọn lớp
   const selCls=el("select","inp");
-  selCls.setAttribute("aria-label","Chọn lớp");
-  classes.forEach(c=>{const op=el("option",null,"Lớp "+c);op.value=c;if(c===curClass)op.selected=true;selCls.append(op)});
-
-  // Chọn tên từ danh sách lớp
+  classes.forEach(c=>{const op=el("option",null,c);op.value=c;if(c===curClass)op.selected=true;selCls.append(op)});
   const selName=el("select","inp");
   selName.id="hk1-student-select";
-  selName.setAttribute("aria-label","Chọn họ và tên học sinh");
   const customInp=el("input","inp");
   customInp.id="hk1-student-custom";
   customInp.type="text";
-  customInp.placeholder="Hoặc tự nhập họ tên nếu chưa có...";
+  customInp.autocomplete="name";
+  customInp.placeholder="Không có tên? Gõ họ tên ở đây";
+  customInp.setAttribute("aria-label","Tự nhập họ và tên");
 
   function populateNames(){
     selName.textContent="";
-    const op0=el("option",null,"-- Chọn tên học sinh ("+curClass+") --");
-    op0.value="";
-    selName.append(op0);
-    const names=rosters[curClass]||[];
+    const op0=el("option",null,"— Chọn tên —");op0.value="";selName.append(op0);
     let matched=false;
-    names.forEach(n=>{
-      const op=el("option",null,n);
-      op.value=n;
-      if(n===curStudent){op.selected=true;matched=true}
-      selName.append(op);
-    });
-    if(curStudent&&!matched)customInp.value=curStudent;
+    (rosters[curClass]||[]).forEach(n=>{const op=el("option",null,n);op.value=n;if(n===curStudent){op.selected=true;matched=true}selName.append(op)});
+    customInp.value=curStudent&&!matched?curStudent:"";
   }
   populateNames();
 
-  // Chọn số máy
   const selPc=el("select","inp");
-  selPc.setAttribute("aria-label","Chọn số máy tính");
-  const pc0=el("option",null,"💻 Máy tự do");pc0.value="Máy tự do";selPc.append(pc0);
-  for(let i=1;i<=35;i++){
-    const v="Máy "+(i<10?"0"+i:i);
-    const op=el("option",null,"💻 "+v);op.value=v;
-    if(v===curPc)op.selected=true;
-    selPc.append(op);
-  }
+  const pc0=el("option",null,"Máy tự do");pc0.value="Máy tự do";selPc.append(pc0);
+  for(let i=1;i<=35;i++){const v="Máy "+(i<10?"0"+i:i),op=el("option",null,v);op.value=v;if(v===curPc)op.selected=true;selPc.append(op)}
 
-  selCls.onchange=()=>{curClass=selCls.value;curStudent="";customInp.value="";clearIdentityError();populateNames();save();home()};
-  selName.onchange=()=>{if(selName.value){curStudent=selName.value;customInp.value="";clearIdentityError()}else if(!customInp.value.trim()){curStudent=""}save();home()};
-  customInp.oninput=()=>{if(customInp.value.trim())clearIdentityError()};
-  customInp.onchange=()=>{if(customInp.value.trim()){curStudent=customInp.value.trim();selName.value="";clearIdentityError()}save();home()};
+  selCls.onchange=()=>{curClass=selCls.value;curStudent="";clearIdentityError();populateNames();save()};
+  selName.onchange=()=>{curStudent=selName.value||customInp.value.trim();if(selName.value)customInp.value="";if(curStudent)clearIdentityError();save()};
+  customInp.oninput=()=>{const v=customInp.value.trim();if(v){curStudent=v;selName.value="";clearIdentityError()}else if(!selName.value)curStudent="";save()};
   selPc.onchange=()=>{curPc=selPc.value;save()};
 
-  grid.append(selCls,selName,customInp,selPc);
-  box.append(head,errMsg,grid);
+  const grid=el("div","idgrid");
+  if(classes.length>1)grid.append(fld("Lớp",selCls));
+  grid.append(fld("Họ và tên",selName),fld("Hoặc tự nhập",customInp));
+  const more=el("details","pcopt");more.append(el("summary",null,"Số máy tính (không bắt buộc)"),selPc);
+  selPc.setAttribute("aria-label","Chọn số máy tính");
+  box.append(errMsg,grid,more);
   return box;
 }
 
@@ -400,90 +393,83 @@ const tbtn=()=>{const dk=isDark(),b=el("button","btn sec sm","Giao diện: "+(dk
 const xpbar=f=>{const b=el("div","bar"),i=el("i");b.append(i);requestAnimationFrame(()=>i.style.transform="scaleX("+f+")");return b};
 function confetti(){const c=el("div","cf");c.setAttribute("aria-hidden","true");const C=["#1d4ed8","#0284c7","#d97706","#047857","#38bdf8"];for(let i=0;i<26;i++){const p=el("i");p.style.left=Math.random()*100+"%";p.style.background=C[i%5];p.style.animationDelay=Math.random()*.5+"s";c.append(p)}document.body.append(c);setTimeout(()=>c.remove(),2600)}
 
-function pickClass(){
-  stopQuizTimer();
-  const w=el("div","wrap stage");
-  const nav=el("div","row");
-  const backMain=el("a","btn sec sm back-link","🏠 Về Trang chủ Website Ôn tập UNIGO");
-  backMain.href="index.html";
-  const rightNav=el("div","row");rightNav.append(tbtn(),sbtn());
-  nav.append(backMain,rightNav);
-  w.append(nav);
+const stationList=()=>{const d=D[lop],ents=[];d.cs.forEach((c,ci)=>{const ql=d.q.filter(q=>q.c===ci);if(ql.length)ents.push([c,ci,ql])});return ents};
+function startStation(i){const [c,ci,ql]=stationList()[i];quiz(take(ql,Math.min(10,ql.length)),"Trạm "+(i+1)+": "+c.n,ci)}
+const leave=()=>{stopQuizTimer();S&&S.ci!=null?stations():home()};
 
-  const h=el("section","hero hg");h.append(BOT("happy"));
-  const x=el("div","grid");
-  x.append(el("h1",null,"Ôn tập Tin học Cuối học kì 1 (Lớp 1 – Lớp 8)"),el("p","mu","Chọn khối lớp để bắt đầu hành trình cùng robot ROBO. Hệ thống tự động lưu Số lần làm bài và Điểm số thang 10 của từng học sinh."));
-  h.append(x);
-  const g=el("div","grid g2");
-  for(let l=1;l<=8;l++){
-    const d=D[l],p=ST["l"+l],b=el("button","pick");
-    b.append(el("span","num","Lớp "+l),el("span","mu",d.q.length+" câu trắc nghiệm · "+d.e.length+" tự luận"),el("span","mu",p?"Cấp "+lvl(p.xp).c+" · "+p.xp+" XP":"Chưa chơi"));
-    b.onclick=()=>{lop=l;curClass=(GRADE_CLASSES[l]||["Lớp "+l])[0];save();home()};
-    g.append(b);
-  }
-  w.append(h,g);view(w,h.querySelector("h1"));
+function topBar(left){
+  const r=el("div","row topbar"),t=el("div","row tools"),b=el("a","btn sec sm back-link","Trang chủ UNIGO");
+  b.href="index.html"+(lop?"?grade="+(lop>=3?lop:6)+"&period=CK1":"");
+  t.append(tbtn(),sbtn(),b);r.append(left,t);return r;
 }
 
-function home(){
+function home(keep){
   stopQuizTimer();
-  if(!lop||!D[lop])return pickClass();
-  const d=D[lop],p=P(),t=day(),w=el("div","wrap stage"),L=lvl(p.xp);
-  const m=d.q.filter(learned).length,due=d.q.filter(isDue).length,wr=d.q.filter(q=>{const r=p.q[q.i];return r&&r.w>0&&r.b<3}).length;
+  const w=el("div","wrap stage home");
+  const brand=el("div","brand"),bt=el("div");
+  bt.append(el("h1",null,"Ôn tập Tin học học kì 1"),el("p","mu","Chọn lớp, tên và phần ôn tập là bắt đầu được."));
+  brand.append(BOT("happy"),bt);
 
-  const top=el("div","row");
-  const leftNav=el("div","row");
-  const backMain=el("a","btn sec sm back-link","🏠 Trang chủ UNIGO");
-  backMain.href="index.html?grade="+(lop>=3?lop:6)+"&period=CK1";
-  leftNav.append(backMain,el("span","chip","Khối Lớp "+lop));
-  const tb=el("div","row");
-  const ch=el("button","btn sec sm","Đổi khối lớp");ch.onclick=pickClass;
-  tb.append(tbtn(),sbtn(),ch);
-  top.append(leftNav,tb);
+  const c1=el("section","card");c1.append(el("h2",null,"1. Em học lớp mấy?"));
+  const gg=el("div","grades");
+  for(let l=1;l<=8;l++){
+    const b=el("button","grade"+(l===lop?" on":""),String(l));
+    b.type="button";b.setAttribute("aria-label","Lớp "+l);b.setAttribute("aria-pressed",String(l===lop));
+    b.onclick=()=>{if(lop!==l){lop=l;curClass=(GRADE_CLASSES[l]||["Lớp "+l])[0];curStudent="";save()}home(true)};
+    gg.append(b);
+  }
+  c1.append(gg);
 
-  const idBar=buildIdentityBar();
+  const c3=el("section","card");c3.append(el("h2",null,"3. Chọn phần ôn tập"));
+  if(!lop)c3.append(el("p","mu","Các phần ôn tập sẽ hiện ra khi em chọn lớp."));
+  else{
+    const d=D[lop],p=P(),n=Math.min(10,d.q.length),ns=stationList().length;
+    const wrong=d.q.filter(q=>{const r=p.q[q.i];return r&&r.w>0&&r.b<3});
+    const modes=[
+      ["🗺️","Ôn theo trạm",ns+" trạm kiến thức, làm lần lượt từng trạm",stations],
+      ["⚡","Ôn nhanh",n+" câu trọng tâm hôm nay",()=>quiz(take(d.q,n),"Ôn nhanh hôm nay ("+n+" câu)")],
+      ["🏆","Thi thử cuối kì",Math.min(20,d.q.length)+" câu, chấm điểm thang 10",()=>quiz(sh(d.q).slice(0,Math.min(20,d.q.length)),"Đề thi thử Cuối kì 1 (20 câu)")],
+      ["✍️","Tự luận",d.e.length+" câu, tự đối chiếu đáp án mẫu",essay]
+    ];
+    if(wrong.length)modes.push(["🔁","Ôn câu hay sai",wrong.length+" câu em từng làm sai",()=>quiz(take(wrong,10,1),"Ôn câu hay sai")]);
+    const g=el("div","modes");
+    modes.forEach(([ic,t,ds,fn])=>{
+      const b=el("button","mode");b.type="button";
+      b.append(el("span","ic",ic),el("b",null,t),el("span","mu",ds));
+      b.querySelector(".ic").setAttribute("aria-hidden","true");
+      b.onclick=()=>{if(ensureStudentIdentity())fn()};
+      g.append(b);
+    });
+    const hb=el("button","btn sec sm hist-btn","📊 Xem kết quả của em");hb.type="button";hb.onclick=historyPage;
+    c3.append(g,hb);
+  }
+  w.append(topBar(brand),c1,buildIdentityBar(),c3);
+  if(keep){const y=window.scrollY;app.replaceChildren(w);window.scrollTo(0,y)}else view(w);
+  save();
+}
 
-  const hero=el("section","hero");const hg=el("div","hg");hg.append(BOT("happy"));
-  const hx=el("div","grid");hx.append(el("h1",null,"Hành trình Ôn tập Cuối kì 1 – Lớp "+lop),el("p","mu","Cấp "+L.c+" · "+L.t+" · "+p.xp+" XP"),xpbar(L.p));hg.append(hx);hero.append(hg);
-  const n=Math.min(10,d.q.length);
-  hero.append(el("p",null,due?due+" câu đến hạn ôn lại. ROBO sẽ đưa câu cũ trước, câu mới sau.":"Hôm nay chưa có câu nào đến hạn. ROBO chọn "+n+" câu trọng tâm để em rèn luyện."));
-  const btnRow=el("div","row");
-  const go=el("button","btn","▶️ Ôn nhanh hôm nay ("+n+" câu)");
-  go.onclick=()=>{if(ensureStudentIdentity())quiz(take(d.q,n),"Ôn nhanh hôm nay ("+n+" câu)")};
-  const exam20=el("button","btn em","🏆 Thi thử Đề chuẩn Cuối kì 1 (20 câu tính điểm)");
-  exam20.onclick=()=>{if(ensureStudentIdentity())quiz(sh(d.q).slice(0,Math.min(20,d.q.length)),"Đề thi thử Cuối kì 1 (20 câu)")};
-  btnRow.append(go,exam20);
-  hero.append(btnRow);
-
-  const st=el("div","grid g2"),t1=el("div","tile");t1.append(el("span","mu","Đã thuộc vững"),el("b",null,m+"/"+d.q.length),xpbar(m/d.q.length));
-  const t2=el("div","tile");t2.append(el("span","mu","Câu đến hạn ôn"),el("b",null,String(due)));
-  const t3=el("div","tile");t3.append(el("span","mu","Ngày ôn liên tiếp"),el("b",null,(p.ld===t||p.ld===t-1?p.sd:0)+" ngày"));
-  st.append(t1,t2,t3);
-
-  const histCard=buildStudentHistoryCard();
-
-  const mp=el("section","card");mp.append(el("h2",null,"Bản đồ hành trình kiến thức Học kì 1"),el("p","mu","Mỗi trạm là một chủ đề SGK từ đầu năm đến Cuối kì 1. Đúng ngay lần đầu từ 70% được 2 sao, từ 90% được 3 sao."));
-  const pt=el("div","path"),ents=[];d.cs.forEach((c,ci)=>{const ql=d.q.filter(q=>q.c===ci);if(ql.length)ents.push([c,ci,ql])});
-  const cur=ents.findIndex(e=>!(p.s[e[1]]||0));
+function stations(){
+  stopQuizTimer();
+  const p=P(),ents=stationList(),w=el("div","wrap stage");
+  const bk=el("button","btn sec sm","← Chọn phần khác");bk.type="button";bk.onclick=()=>home();
+  const mp=el("section","card");
+  mp.append(el("h1",null,"Ôn theo trạm – Lớp "+lop),el("p","mu","Làm lần lượt từng trạm. Đúng từ 70% được 2 sao, từ 90% được 3 sao."));
+  const pt=el("div","path"),cur=ents.findIndex(e=>!(p.s[e[1]]||0));
   ents.forEach(([c,ci,ql],i)=>{
     const s=p.s[ci]||0,k=ql.filter(learned).length,nd=el("div","node"),pin=el("div","pin"+(s?" st":i===cur?" go":""),String(i+1)),nc=el("div","nc");pin.setAttribute("aria-hidden","true");
-    const sr=el("div","row");sr.append(el("span","stars","★".repeat(s)+"☆".repeat(3-s)),el("span","mu","Sao "+s+"/3 · Thuộc "+k+"/"+ql.length));
-    const b=el("button","btn sec sm",s?"Làm lại trạm "+(i+1):"Vào trạm "+(i+1));
+    const sr=el("div","row");sr.append(el("span","stars","★".repeat(s)+"☆".repeat(3-s)),el("span","mu","Thuộc "+k+"/"+ql.length+" câu"));
+    const b=el("button","btn"+(i===cur?"":" sec")+" sm",s?"Làm lại":"Vào trạm "+(i+1));
     b.setAttribute("aria-label",b.textContent+": "+c.n);
-    b.onclick=()=>{if(ensureStudentIdentity())quiz(take(ql,Math.min(10,ql.length)),"Trạm "+(i+1)+": "+c.n,ci)};
+    b.onclick=()=>startStation(i);
     nc.append(el("h3",null,c.n),sr,xpbar(k/ql.length),b);nd.append(pin,nc);pt.append(nd);
   });
   mp.append(pt);
+  w.append(topBar(bk),mp);view(w,mp.querySelector("h1"));
+}
 
-  const more=el("section","card");more.append(el("h2",null,"Thử thách nâng cao & Tự luận"));const g=el("div","grid g2");
-  const b1=el("button","btn sec","Thử thách tổng hợp (15 câu)");b1.onclick=()=>{if(ensureStudentIdentity())quiz(take(d.q,15,6),"Thử thách tổng hợp (15 câu)")};
-  const b2=el("button","btn sec","Ôn câu hay sai ("+wr+")");b2.disabled=!wr;b2.onclick=()=>{if(ensureStudentIdentity())quiz(take(d.q.filter(q=>{const r=p.q[q.i];return r&&r.w>0&&r.b<3}),10,1),"Ôn câu hay sai")};
-  const b3=el("button","btn sec","Tự luận tự đối chiếu ("+d.e.length+" câu)");b3.onclick=()=>{if(ensureStudentIdentity())essay()};
-  g.append(b1,b2,b3);more.append(g);
-
-  const tips=el("details");tips.append(el("summary",null,"Cách ôn tập hiệu quả"));const u=el("ul");
-  ["Ôn ít mà đều: 10 đến 15 phút mỗi ngày tốt hơn học dồn một buổi.","Tự trả lời trước, chỉ xem gợi ý khi thật sự cần. Cố nhớ lại giúp em nhớ lâu hơn.","Mỗi lần hoàn thành bài, hệ thống tự động lưu Điểm số (thang 10) và Số lần làm bài của em lên Bảng điểm của thầy cô.","Với tự luận, hãy tự viết ra giấy trước khi xem đáp án mẫu."].forEach(x=>u.append(el("li",null,x)));tips.append(u);
-
-  w.append(top,idBar,hero,st,histCard,mp,more,tips);view(w);save();
+function historyPage(){
+  const w=el("div","wrap stage"),bk=el("button","btn sec sm","← Quay lại");bk.type="button";bk.onclick=()=>home();
+  w.append(topBar(bk),buildStudentHistoryCard());view(w);
 }
 
 function bar(){
@@ -493,7 +479,7 @@ function bar(){
   const tPill=el("span","chip timer-pill","⏱ 00:00");tPill.id="hk1-timer";rr.append(tPill);
   if(S.sk>=2)rr.append(el("span","chip","Chuỗi đúng ×"+S.sk));
   rr.append(tbtn(),sbtn());
-  const x=el("button","btn sec sm","Thoát");x.onclick=()=>{stopQuizTimer();home()};rr.append(x);r.append(rr);
+  const x=el("button","btn sec sm","Thoát");x.onclick=leave;rr.append(x);r.append(rr);
   const ds=el("div","dots");ds.setAttribute("aria-hidden","true");S.q.forEach((q,i)=>ds.append(el("i",i===S.i?"cur":S.dot[i]||"")));
   const w=el("div","grid");w.append(r,ds);return w;
 }
@@ -566,13 +552,21 @@ function end(){
     const dt=el("details"),u=el("ul");dt.append(el("summary",null,"Các câu em chưa đúng"));miss.forEach(q=>{const li=el("li");li.append(el("b",null,q.s),el("br"),el("span","mu","Đáp án: "+q.o[q.a]));u.append(li)});dt.append(u);c.append(dt);
     const b=el("button","btn","Ôn lại các câu này ngay");b.onclick=()=>quiz(sh(miss),"Ôn lại câu vừa sai");c.append(b);w.append(c);
   }
-  const actRow=el("div","row");
-  const retryBtn=el("button","btn","🔄 Làm lại bài này (Tăng lần làm tiếp theo)");
-  retryBtn.onclick=()=>quiz(sh(r.map(x=>x.q)),S.title,S.ci);
-  const h=el("button","btn sec","🗺️ Về bản đồ lớp "+lop);h.onclick=home;
-  actRow.append(retryBtn,h);
+  const actRow=el("div","row end-actions"),ci=S.ci,title=S.title;
+  const retryBtn=el("button","btn sec","🔄 Làm lại bài này");
+  retryBtn.onclick=()=>quiz(sh(r.map(x=>x.q)),title,ci);
+  if(ci!=null){
+    const ents=stationList(),i=ents.findIndex(e=>e[1]===ci),nx=ents[i+1];
+    const mapBtn=el("button","btn sec","🗺️ Bản đồ trạm");mapBtn.onclick=stations;
+    const nextBtn=el("button","btn",nx?"Trạm tiếp theo: "+(i+2)+". "+nx[0].n+" ▶":"🎉 Xong tất cả trạm – Thi thử cuối kì");
+    nextBtn.onclick=nx?()=>startStation(i+1):()=>quiz(sh(D[lop].q).slice(0,Math.min(20,D[lop].q.length)),"Đề thi thử Cuối kì 1 (20 câu)");
+    actRow.append(nextBtn,retryBtn,mapBtn);
+  }else{
+    const h=el("button","btn","Chọn phần ôn khác");h.onclick=()=>home();
+    actRow.append(h,retryBtn);
+  }
   w.append(actRow);
-  view(w);if(acc>=.7){confetti();fx.win()}
+  view(w);(actRow.querySelector(".btn:not(.sec)")||actRow.firstChild).focus();if(acc>=.7){confetti();fx.win()}
 }
 
 function endEssay(rec,pts,maxPts,xp){
@@ -598,7 +592,7 @@ function endEssay(rec,pts,maxPts,xp){
 
   const actRow=el("div","row");
   const again=el("button","btn","✍️ Luyện tiếp 6 câu Tự luận");again.onclick=essay;
-  const h=el("button","btn sec","🗺️ Về bản đồ lớp "+lop);h.onclick=home;
+  const h=el("button","btn sec","Chọn phần ôn khác");h.onclick=()=>home();
   actRow.append(again,h);
   w.append(actRow);
   view(w);
@@ -612,7 +606,7 @@ function eq(){
   r.append(el("span","mu",(curStudent?curStudent+" ("+curClass+") · ":"")+"Tự luận "+(S.i+1)+"/"+S.q.length+" · "+S.xp+" XP"));
   const rr=el("div","row");
   const tPill=el("span","chip timer-pill","⏱ 00:00");tPill.id="hk1-timer";rr.append(tPill,tbtn(),sbtn());
-  const x=el("button","btn sec sm","Thoát");x.onclick=()=>{stopQuizTimer();home()};rr.append(x);r.append(rr);w.append(r);
+  const x=el("button","btn sec sm","Thoát");x.onclick=leave;rr.append(x);r.append(rr);w.append(r);
   const c=el("section","card");c.append(el("span","chip",LV[q.l]+" · "+q.b));const h=el("h2",null,q.s);const ta=el("textarea");ta.setAttribute("aria-label","Câu trả lời của em");ta.placeholder="Em viết câu trả lời ở đây hoặc viết ra giấy rồi bấm Xem đáp án mẫu.";
   const sb=el("button","btn","Xem đáp án mẫu"),box=el("div");
   sb.onclick=()=>{
