@@ -25,3 +25,6 @@ Phân phối chương trình/Robotics/*.pdf
 
 # Claude: junction to .agents/skills (shared skills, avoid duplicate tracking)
 .claude/skills/
+
+# Delegation logs from scripts/delegate.ps1
+.agents/runs/
