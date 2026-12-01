@@ -1588,6 +1588,29 @@
         overflow: visible;
       }
     }
+
+    /* ===== TRANG CHỦ GỌN (giống trang HK1): chỉ chọn lớp, tên, phần ôn ===== */
+    .stepper-bar { display: none; }
+    .app-container:has(#screen-start.active) .top-bar-left > span.badge-pill { display: none !important; }
+    #screen-start .byte-avatar, #screen-start .game-subtitle { display: none; }
+    #screen-start .hero-header { margin-bottom: 12px; }
+    #screen-start .hk1-banner { padding: 12px 16px; border-width: 1.5px; }
+    #screen-start .setup-section-header { border-bottom: 0; padding-bottom: 0; margin-bottom: 10px; }
+    #screen-start .setup-section-title { font-size: 1.1rem; }
+    /* Bước 1: chỉ còn ô chọn lớp, chọn tên, tự nhập tên, số máy */
+    #screen-start .student-dropzone, #student-search-input, #student-chips-pool, .roster-box > .header-sub-note { display: none; }
+    #screen-start .identity-grid { grid-template-columns: 1fr; }
+    #screen-start .roster-box > .flex-row-gap { border-top: 0 !important; padding-top: 0 !important; }
+    #screen-start .roster-box select, #screen-start .roster-box input { min-height: 44px; }
+    /* Bước 2 & 4: bỏ mô tả dài, chỉ giữ tên lựa chọn */
+    #screen-start .period-card-desc, #screen-start .act-desc { display: none; }
+    @media (max-width: 480px) {
+      .top-bar { padding: 10px 12px; gap: 6px; }
+      .top-bar-left, .top-bar-right { gap: 6px; }
+      .top-bar .icon-btn, .top-bar .badge-pill { padding: 6px 10px; font-size: 0.84rem; }
+      #screen-start .grade-selector-container { grid-template-columns: repeat(3, 1fr); gap: 8px; }
+      #screen-start .btn-grade-tab { padding: 8px 4px; }
+    }
   </style>
 </head>
 <body>
@@ -1663,19 +1686,18 @@
     <section class="screen active" id="screen-start">
       <div class="hero-header">
         <div class="byte-avatar" id="robot-home" aria-hidden="true">🤖</div>
-        <h1 class="game-title">HỆ THỐNG ÔN TẬP & KIỂM TRA TIN HỌC UNIGO</h1>
+        <h1 class="game-title">Ôn tập Tin học UNIGO</h1>
         <p class="game-subtitle" id="grade-hero-subtitle">Chuẩn Chương trình GDPT 2018 & SGK Kết nối tri thức với cuộc sống • Năm học 2026 – 2027</p>
       </div>
 
       <!-- BANNER TÍCH HỢP CHUYÊN TRANG HÀNH TRÌNH ÔN TẬP CUỐI HỌC KÌ 1 (LỚP 1 - LỚP 8) -->
       <div class="hk1-banner">
         <div class="hk1-banner-body">
-          <div class="hk1-banner-badge">MỚI • ÔN TẬP CUỐI HỌC KÌ 1 (LỚP 1 – LỚP 8)</div>
-          <div class="hk1-banner-title">🤖 Hành Trình Ôn Tập Cuối Học Kì 1 cùng Robot ROBO (80 câu/khối • Đủ 4 mức độ)</div>
-          <div class="hk1-banner-desc">Tích hợp bản đồ trạm kiến thức, Thi thử 20 câu, Tự luận đối chiếu • Tự động lưu <strong>Số lần làm bài</strong> & <strong>Điểm số</strong> sang Trang tính thứ 2 (<code>OnTap_HK1</code>).</div>
+          <div class="hk1-banner-title">🗺️ Ôn tập cuối học kì 1</div>
+          <div class="hk1-banner-desc">Đi qua từng trạm kiến thức, thi thử và tự luận.</div>
         </div>
         <button type="button" class="btn-action btn-hk1-launch" id="btn-open-hk1-robo">
-          🚀 Mở Hành Trình Ôn Tập HK1
+          Vào ôn tập ▶
         </button>
       </div>
 
@@ -1695,10 +1717,8 @@
       <div class="setup-section" id="section-step-1">
         <div class="setup-section-header">
           <div class="setup-section-title">
-            <span>1️⃣</span>
-            <span>BƯỚC 1: CHỌN KHỐI LỚP & XÁC NHẬN TÊN CỦA EM</span>
+            <span>1. Chọn lớp và tên của em</span>
           </div>
-          <span class="header-sub-note">Kéo thẻ tên vào ô bên phải hoặc chạm/chọn từ danh sách</span>
         </div>
 
         <div class="grade-selector-container" id="grade-tabs-container">
@@ -1726,7 +1746,7 @@
 
             <!-- Phương án dự phòng cho học sinh không kéo thả được -->
             <div class="flex-row-gap" style="padding-top:4px; border-top:1px dashed #cbd5e1;">
-              <label for="student-fallback-select" class="header-sub-note">⌨️ Chọn bằng menu/bàn phím:</label>
+              <label for="student-fallback-select" class="header-sub-note">Tên của em:</label>
               <select id="student-fallback-select" class="form-select" style="flex-grow:1;">
                 <option value="">-- Chọn tên từ menu --</option>
               </select>
@@ -1767,10 +1787,8 @@
       <div class="setup-section" id="section-step-2">
         <div class="setup-section-header">
           <div class="setup-section-title">
-            <span>2️⃣</span>
-            <span>BƯỚC 2: CHỌN HÌNH THỨC & ĐỢT ÔN TẬP</span>
+            <span>2. Chọn đợt ôn tập</span>
           </div>
-          <span class="header-sub-note">Chuẩn phân phối 35 tiết/năm học UNIGO</span>
         </div>
 
         <div class="period-grid" id="period-cards-container">
@@ -1801,8 +1819,7 @@
       <div class="setup-section" id="section-step-3">
         <div class="setup-section-header">
           <div class="setup-section-title">
-            <span>3️⃣</span>
-            <span id="step3-heading-text">BƯỚC 3: CHỌN BÀI HỌC HOẶC BỘ ĐỀ TƯƠNG ỨNG</span>
+            <span id="step3-heading-text">3. Chọn bài hoặc bộ đề</span>
           </div>
           <div class="lesson-filter-pills" id="lesson-subfilter-bar">
             <button type="button" class="filter-pill-btn active" data-subfilter="ALL">Tất cả cả năm</button>
@@ -1826,8 +1843,7 @@
       <div class="setup-section" id="section-step-4">
         <div class="setup-section-header">
           <div class="setup-section-title">
-            <span>4️⃣</span>
-            <span>BƯỚC 4: CHỌN TRÒ CHƠI TƯƠNG TÁC HOẶC CHẾ ĐỘ KIỂM TRA</span>
+            <span>4. Chọn cách ôn</span>
           </div>
           <span class="header-sub-note" id="selected-lesson-summary-tag">Đang chọn: ...</span>
         </div>
@@ -2769,7 +2785,7 @@
       const poolEl = document.getElementById("student-chips-pool");
       const fallbackSelect = document.getElementById("student-fallback-select");
       poolEl.innerHTML = "";
-      fallbackSelect.innerHTML = `<option value="">-- Chọn tên từ menu (${students.length} HS) --</option>`;
+      fallbackSelect.innerHTML = `<option value="">-- Chọn tên (${students.length} HS) --</option>`;
 
       const filtered = students.filter(name => !searchVal || removeVietnameseTones(name).includes(searchVal));
 
@@ -2930,11 +2946,11 @@
         const subBar = document.getElementById("lesson-subfilter-bar");
         if (state.selectedPeriod === "BY_LESSON") {
           subBar.style.display = "flex";
-          document.getElementById("step3-heading-text").textContent = "BƯỚC 3: CHỌN BÀI HỌC SGK CẦN ÔN TẬP";
+          document.getElementById("step3-heading-text").textContent = "3. Chọn bài cần ôn";
         } else {
           subBar.style.display = "none";
           const pCfg = loadPeriodConfigs()[state.selectedPeriod];
-          document.getElementById("step3-heading-text").textContent = `BƯỚC 3: CHỌN BỘ ĐỀ HOẶC BÀI HỌC THUỘC ĐỢT ${pCfg ? pCfg.name.toUpperCase() : state.selectedPeriod}`;
+          document.getElementById("step3-heading-text").textContent = `3. Chọn bộ đề – ${pCfg ? pCfg.name : state.selectedPeriod}`;
         }
 
         renderStagesForCurrentSelection();
