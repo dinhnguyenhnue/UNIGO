@@ -1,0 +1,373 @@
+{
+ "grade": 7,
+ "classes": [
+  "7A1"
+ ],
+ "subject": "Tin học",
+ "topic": "Chủ đề 4: Ứng dụng tin học",
+ "lesson_no": "9",
+ "lesson_title": "Trình bày bảng tính",
+ "tiet_in_lesson": 1,
+ "tiet_total": 2,
+ "ppct": 21,
+ "week": 22,
+ "prep_date": "26/12/2026",
+ "teach_date": "29/12/2026",
+ "duration": 45,
+ "sgk_pages": "45–48",
+ "output": "KHBD_Tin_học/Lớp_7/Tuần_22/KHBD_Tin_hoc_Lớp_7_Tiet21_Bai_9_Trinh_bay_bang_tinh_Tiet_1.docx",
+ "figures_from": "KHBD_Tin_học/Lớp_7/_hinh_SGK/Bai_09/figures.json",
+ "yccd": [
+  "Định dạng dữ liệu số và trình bày bảng tính."
+ ],
+ "knowledge": [
+  "Cửa sổ Format Cells (Home → nhóm Number) và các tham số định dạng dữ liệu số: số chữ số thập phân, dấu phân cách hàng nghìn, hàng triệu.",
+  "Kiểu định dạng phần trăm (Percentage) cho dữ liệu là tỉ lệ giữa hai giá trị.",
+  "Kiểu hiển thị ngày tháng của Việt Nam (d/m/yyyy) và phép cộng, trừ với dữ liệu ngày tháng.",
+  "Các lệnh chèn, xoá, ẩn, hiện hàng và cột (Insert, Delete, Hide, Unhide).",
+  "Lệnh gộp ô Merge & Center, địa chỉ của ô sau khi gộp và nguy cơ mất dữ liệu khi gộp.",
+  "Sự khác nhau giữa giá trị lưu trong ô và cách hiển thị giá trị đó."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLa",
+   "text": "Mở được cửa sổ Format Cells, đặt 1 chữ số thập phân cho cột Trung bình, dấu phân cách hàng nghìn cho cột Chi phí và kiểu Percentage cho cột Tỉ lệ trong tệp THXanh.xlsx",
+   "acts": [
+    2,
+    3
+   ]
+  },
+  {
+   "code": "NLc",
+   "text": "Phân tích ý nghĩa dữ liệu từng cột (số đo trung bình, số tiền, tỉ lệ, ngày tháng) để chọn kiểu định dạng phù hợp và giải thích vì sao định dạng không làm đổi giá trị trong ô",
+   "acts": [
+    1,
+    2
+   ]
+  },
+  {
+   "code": "NLd",
+   "text": "Dùng các lệnh Insert, Hide/Unhide và Merge & Center để trình bày bảng dữ liệu dự án Trường học xanh thành báo cáo dễ đọc",
+   "acts": [
+    3,
+    4
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "3.1",
+   "desc": 0,
+   "text": "HS chỉ ra và thực hiện đúng trình tự Home → Number → Format Cells để chỉnh cách hiển thị số thập phân, số tiền, phần trăm và ngày tháng trên bảng dữ liệu dự án",
+   "acts": [
+    2,
+    3
+   ]
+  },
+  {
+   "code": "1.3",
+   "desc": 1,
+   "text": "HS chèn, ẩn/hiện hàng, cột và gộp ô tiêu đề để sắp xếp bảng dữ liệu dự án thành cấu trúc rõ ràng, dễ tra cứu",
+   "acts": [
+    3,
+    4
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Tự chủ và tự học",
+   "text": "Tự đối chiếu giá trị trên thanh công thức trước và sau khi định dạng để kiểm tra kết quả làm của mình",
+   "acts": [
+    2,
+    3
+   ]
+  },
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Trong nhóm mảnh ghép, mỗi thành viên tìm hiểu một lệnh trình bày rồi hướng dẫn lại cho các bạn trong nhóm",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "name": "Giải quyết vấn đề và sáng tạo",
+   "text": "Phát hiện nguy cơ mất dữ liệu khi gộp vùng có nhiều ô chứa dữ liệu và đề xuất cách xử lí trước khi gộp",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Trung thực",
+   "text": "Giữ nguyên số liệu gốc của dự án, chỉ thay đổi cách hiển thị, không tự sửa số để bảng “đẹp hơn”",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Chăm chỉ",
+   "text": "Hoàn thành đủ các yêu cầu định dạng trên tệp thực hành, làm thêm nhiệm vụ nâng cao khi xong sớm",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Trách nhiệm",
+   "text": "Kiểm tra lại bảng của nhóm trước khi chia sẻ để số liệu dự án Trường học xanh vừa dễ đọc vừa chính xác",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính có Microsoft Excel, máy chiếu; tệp THXanh.xlsx gồm bảng dữ liệu dự án (như Hình 9.1) và trang tính Tiến độ thực hiện dự án (như Hình 9.3).",
+   "Hình SGK đã trích: Hình 9.1, 9.2, 9.3–9.4, 9.5, 9.6, 9.7, 9.8–9.9, 9.10–9.11 (SGK Tin học 7, trang 45–48).",
+   "Phiếu học tập Nhiệm vụ 1 (3 câu hỏi về định dạng số, phần trăm, ngày tháng); bảng nhóm cho kĩ thuật mảnh ghép."
+  ],
+  "hs": [
+   "SGK Tin học 7 (Kết nối tri thức với cuộc sống), trang 45–48.",
+   "Máy tính phòng thực hành, tệp THXanh.xlsx trong thư mục lớp 7A1."
+  ]
+ },
+ "methods": [
+  "Dạy học giải quyết vấn đề xuất phát từ bảng dữ liệu thật của dự án Trường học xanh.",
+  "Thực hành có hướng dẫn theo trình tự: GV làm mẫu – HS làm theo – HS tự làm và tự kiểm tra trên thanh công thức.",
+  "Kĩ thuật mảnh ghép (tìm hiểu các lệnh trình bày bảng tính), kĩ thuật suy nghĩ – cặp đôi – chia sẻ."
+ ],
+ "activities": [
+  {
+   "minutes": 6,
+   "muc_tieu": "Nhận ra nhu cầu định dạng dữ liệu số và trình bày lại bảng từ chính bảng dữ liệu của dự án Trường học xanh (Hình 9.1, SGK trang 45).",
+   "noi_dung": "Quan sát Hình 9.1, trả lời câu hỏi mở đầu và hai câu hỏi của Hoạt động 1 (cột Trung bình, cột Chi phí) trong SGK trang 45.",
+   "san_pham": "Nhận xét của từng cặp đôi chỉ ra ô cụ thể ở cột Trung bình, cột Chi phí cần trình bày lại và lí do.",
+   "danh_gia": "Hỏi – đáp; GV đối chiếu nhận xét của HS với hai vấn đề trọng tâm (số chữ số thập phân không thống nhất, số tiền khó đọc).",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV chiếu bảng dữ liệu dự án Trường học xanh:",
+      {
+       "fig": "9.1"
+      },
+      "- GV hỏi: Em có nhận xét gì về bảng này? Có cần chỉnh sửa, trình bày lại không?",
+      "- GV giao tiếp hai câu hỏi của Hoạt động 1 (SGK tr.45): cột Trung bình cần điều chỉnh gì để dễ so sánh? Cột Chi phí nên trình bày thế nào cho đúng kiểu số tiền?"
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS suy nghĩ cá nhân 1 phút, sau đó trao đổi cặp đôi; ghi vào nháp ít nhất một ô cụ thể cho mỗi câu (ví dụ M5, N8)."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2–3 cặp trình bày; GV ghi các ý lên bảng thành hai cột: “Cột Trung bình” và “Cột Chi phí”."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV nhận xét, nêu vấn đề: phần mềm bảng tính có lệnh định dạng để số hiển thị đúng mục đích mà không làm thay đổi giá trị – đó là nội dung của tiết học."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Cột Trung bình hiển thị số chữ số thập phân không thống nhất (14; 11.66666667; 12.6) → khó so sánh; nên thống nhất 1 chữ số thập phân.",
+    "- Cột Chi phí là số tiền nhưng có phần “.00” thừa, nhiều chữ số liền nhau (3132000.00) → nên bỏ phần thập phân và dùng dấu phân cách hàng nghìn (3,132,000).",
+    "- Tiêu đề bảng chưa được làm nổi bật, chưa căn giữa trên bảng."
+   ]
+  },
+  {
+   "minutes": 20,
+   "muc_tieu": "Hình thành cách định dạng dữ liệu số, phần trăm, ngày tháng và các lệnh trình bày bảng tính (chèn, xoá, ẩn, hiện hàng, cột; gộp ô).",
+   "noi_dung": "Nhiệm vụ 1: đọc mục 1a–1c (SGK tr.45–47), quan sát Hình 9.2–9.6, làm phiếu học tập. Nhiệm vụ 2: trả lời hai câu hỏi Hoạt động 2 và tìm hiểu các lệnh ở mục 2a–2b (SGK tr.47–48) theo kĩ thuật mảnh ghép.",
+   "san_pham": "Phiếu học tập Nhiệm vụ 1 đã hoàn thành; bảng nhóm ghi trình tự lệnh và thao tác minh hoạ của mỗi nhóm trên máy GV.",
+   "danh_gia": "Quan sát thao tác trên máy GV; chấm nhanh phiếu học tập theo đáp án; câu hỏi kiểm tra: “Ô M5 thực sự lưu giá trị nào?”.",
+   "steps": [
+    {
+     "name": "Nhiệm vụ 1. Định dạng dữ liệu số (12 phút)",
+     "lines": []
+    },
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV làm mẫu trên tệp THXanh.xlsx: chọn M4:M8 → Home → mũi tên nhóm Number → cửa sổ Format Cells, đặt Decimal places = 1; chọn N4:N8, đặt Decimal places = 0, tích Use 1000 Separator (,).",
+      {
+       "fig": "9.2"
+      },
+      "- GV phát phiếu học tập: (1) Sau khi định dạng, ô M5 hiển thị gì, thanh công thức hiển thị gì? (2) Để cột E của bảng Tiến độ hiện 98.21% thì chọn kiểu nào? (3) Để ngày hiện theo kiểu 14/3/2012 thì chọn những mục nào trong Format Cells?"
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS đọc SGK mục 1b, 1c (tr.46–47), quan sát hình, thảo luận cặp đôi và điền phiếu.",
+      {
+       "fig": "9.3-9.4"
+      },
+      {
+       "fig": "9.5"
+      },
+      "- *Mức cơ bản:* trả lời câu (1), (2) dựa vào Hình 9.2, 9.3–9.4.",
+      "- *Mức nâng cao:* giải thích vì sao 0.982142857 hiển thị thành 98.21%; tính thử ngày 31/3/2021 trừ 15/3/2021 theo Hình 9.6.",
+      {
+       "fig": "9.6"
+      }
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- Đại diện 2 cặp báo cáo phiếu; 1 HS lên máy GV định dạng cột E sang Percentage, cả lớp quan sát kết quả trên màn chiếu."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt kiến thức mục 1 (cột bên phải), nhấn mạnh: khi nhập ngày vẫn theo thứ tự tháng/ngày/năm của phần mềm, định dạng chỉ đổi cách hiển thị."
+     ]
+    },
+    {
+     "name": "Nhiệm vụ 2. Trình bày bảng tính (8 phút)",
+     "lines": []
+    },
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV nêu hai câu hỏi của Hoạt động 2 (SGK tr.47): định dạng dữ liệu và trình bày bảng tính có khác nhau không? Các lệnh này có làm thay đổi dữ liệu không?",
+      "- Chia lớp thành nhóm 3 người (mảnh ghép): bạn số 1 tìm hiểu lệnh xoá và chèn hàng, cột; bạn số 2 tìm hiểu lệnh ẩn, hiện; bạn số 3 tìm hiểu lệnh gộp ô (SGK tr.48)."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- Mỗi HS đọc phần của mình, thử ngay trên tệp mẫu, rồi hướng dẫn lại cho hai bạn còn lại trong nhóm.",
+      {
+       "fig": "9.7"
+      },
+      {
+       "fig": "9.8-9.9"
+      },
+      {
+       "fig": "9.10-9.11"
+      }
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- Ba HS ở ba nhóm khác nhau lần lượt thao tác trên máy GV: chèn một hàng trống phía trên hàng 4; ẩn rồi hiện lại cột D; gộp và căn giữa vùng A1:N1."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt kiến thức mục 2, cho HS dự đoán: gộp vùng A2:B3 khi B2 đang có dữ liệu thì điều gì xảy ra? (dữ liệu ở B2 bị xoá)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "**1. Định dạng dữ liệu số** (SGK tr.45–47)",
+    "- Chọn vùng dữ liệu → Home → mũi tên nhóm Number → cửa sổ Format Cells.",
+    "- Number: Decimal places (số chữ số thập phân); Use 1000 Separator (,) (phân cách hàng nghìn, hàng triệu).",
+    "- Percentage: hiển thị tỉ lệ dưới dạng phần trăm, ví dụ 0.982142857 → 98.21%.",
+    "- Date → Locale: Vietnamese → kiểu d/m/yyyy: hiển thị ngày kiểu Việt Nam.",
+    "- Ngày cộng số nguyên được ngày mới (3/1/2020 + 30 = 2/2/2020); ngày trừ ngày được số ngày (31/3/2021 − 15/3/2021 = 16).",
+    "- Đáp án phiếu: (1) M5 hiển thị 11.7, thanh công thức vẫn là 11.66666667; (2) Percentage; (3) Number → Date → Locale: Vietnamese → kiểu 14/3/2012 → OK.",
+    "**Chốt kiến thức** (theo hộp kiến thức SGK tr.47): Định dạng số cho phép chọn số chữ số thập phân, dấu phân cách hàng nghìn, hàng triệu; có thể hiển thị số dưới dạng phần trăm và hiển thị ngày theo kiểu Việt Nam dd/mm/yyyy. Định dạng chỉ thay đổi cách hiển thị, không thay đổi giá trị trong ô.",
+    "**2. Trình bày bảng tính** (SGK tr.47–48)",
+    "- Xoá: chọn hàng/cột → nháy nút phải chuột → Delete.",
+    "- Chèn: chọn hàng/cột → nháy nút phải chuột → Insert; hàng mới chèn phía trên, cột mới chèn bên trái vùng chọn.",
+    "- Ẩn: chọn hàng/cột → nháy nút phải chuột → Hide; hiện lại: chọn các hàng/cột hai bên vị trí ẩn → Unhide (nhận ra chỗ ẩn khi tên cột/hàng bị nhảy, ví dụ C → E).",
+    "- Gộp ô: chọn vùng → Home → Alignment → Merge & Center; ô gộp mang địa chỉ ô trên cùng bên trái (A2:B3 → A2), dữ liệu ở các ô còn lại bị xoá.",
+    "- Trả lời Hoạt động 2: định dạng dữ liệu thay đổi cách hiển thị giá trị; trình bày bảng tính thay đổi bố cục hàng, cột, ô. Cả hai không làm thay đổi giá trị dữ liệu, riêng lệnh xoá và gộp ô có thể làm mất dữ liệu.",
+    "**Chốt kiến thức:** Trình bày bảng tính gồm chèn, xoá, ẩn, hiện hàng, cột và gộp ô để bảng gọn, rõ; cần kiểm tra dữ liệu trước khi xoá hoặc gộp ô."
+   ]
+  },
+  {
+   "minutes": 12,
+   "muc_tieu": "Vận dụng các lệnh định dạng và trình bày vào bảng dữ liệu dự án Trường học xanh trên máy tính; trả lời câu hỏi Luyện tập 2 (SGK tr.50).",
+   "noi_dung": "Thực hành trên tệp THXanh.xlsx theo 3 yêu cầu phân hoá; trả lời câu hỏi: có gộp được các ô của một vùng không phải hình chữ nhật không?",
+   "san_pham": "Tệp THXanh.xlsx đã định dạng: cột Trung bình 1 chữ số thập phân, cột Chi phí có dấu phân cách, tiêu đề gộp và căn giữa (mức nâng cao: thêm cột ngày trồng hiển thị kiểu Việt Nam).",
+   "danh_gia": "GV dùng bảng kiểm 4 mục (thập phân, phân cách, gộp tiêu đề, giá trị gốc không đổi); HS tự kiểm tra trên thanh công thức trước khi báo hoàn thành.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV chiếu yêu cầu: (a) cột Trung bình hiển thị 1 chữ số thập phân; (b) cột Chi phí bỏ phần thập phân, có dấu phân cách hàng nghìn; (c) gộp và căn giữa tiêu đề DỰ ÁN TRƯỜNG HỌC XANH trên vùng A1:N1, ẩn cột Đơn giá khi trình bày với cả lớp.",
+      "- *Mức nâng cao:* chèn thêm cột “Ngày trồng” bên trái cột Tổng số cây, nhập 3 ngày theo thứ tự tháng/ngày/năm, định dạng hiển thị kiểu Việt Nam."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS làm cá nhân trên máy; sau mỗi yêu cầu, chọn một ô và đối chiếu giá trị trên thanh công thức với giá trị hiển thị.",
+      "- GV đi các máy, hỗ trợ HS chọn nhầm vùng (ví dụ chọn cả hàng tiêu đề khi định dạng số)."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- GV chiếu bài của 2 HS (một bài làm đúng, một bài có lỗi điển hình) để cả lớp nhận xét theo bảng kiểm.",
+      "- GV hỏi câu Luyện tập 2 (SGK tr.50): có gộp được các ô của một vùng không phải hình chữ nhật không? HS thử chọn vùng hình chữ L để kiểm chứng."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV nhận xét, tuyên dương; nhắc lỗi thường gặp: gõ lại số cho “tròn” thay vì định dạng (làm sai dữ liệu)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Ô M5 hiển thị 11.7; ô N8 hiển thị 3,132,000; thanh công thức vẫn giữ giá trị gốc.",
+    "- Tiêu đề nằm giữa vùng A1:N1 sau khi Merge & Center; cột Đơn giá ẩn, tên cột nhảy từ C sang E.",
+    "- Mức nâng cao: ngày nhập 12/15/2026 hiển thị 15/12/2026.",
+    "- Luyện tập 2: Không. Lệnh Merge & Center chỉ gộp được vùng hình chữ nhật."
+   ]
+  },
+  {
+   "minutes": 7,
+   "muc_tieu": "Xử lí một tình huống gộp ô làm mất dữ liệu và vận dụng định dạng vào bảng chi tiêu của bản thân.",
+   "noi_dung": "Tình huống: bạn Minh gộp vùng B4:B8 (cột Loại cây) khi các ô B5:B8 đang có dữ liệu. Nhiệm vụ về nhà: lập bảng chi tiêu ăn sáng trong một tuần.",
+   "san_pham": "Phương án xử lí tình huống của nhóm; bảng chi tiêu cá nhân có cột ngày kiểu Việt Nam và cột số tiền có dấu phân cách (nộp ở tiết sau).",
+   "danh_gia": "Nhận xét phương án của các nhóm theo hai tiêu chí: giữ được dữ liệu và bảng sau khi gộp vẫn dễ đọc.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV nêu tình huống: Minh chọn B4:B8 rồi nháy Merge & Center, phần mềm hiện cảnh báo và Minh vẫn chọn OK. Điều gì xảy ra? Minh nên làm gì trước khi gộp?"
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- Nhóm 3 người thảo luận 2 phút, có thể thử ngay trên một bản sao của trang tính."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 nhóm trình bày phương án; các nhóm khác bổ sung."
+     ]
+    },
+    {
+     "name": "Bước 4. Giao nhiệm vụ về nhà",
+     "lines": [
+      "- Lập bảng chi tiêu ăn sáng 7 ngày gồm cột Ngày (hiển thị kiểu Việt Nam) và cột Số tiền (có dấu phân cách hàng nghìn), gộp ô tiêu đề; lưu tệp vào thư mục cá nhân.",
+      "- Đọc trước mục 3 “Tính chất của các hàm trên bảng tính” (SGK tr.49) và mang tệp THXanh.xlsx cho tiết sau."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Sau khi gộp, chỉ còn dữ liệu của ô B4 (“Cây hoa”); dữ liệu ở B5:B8 bị xoá.",
+    "- Cách làm đúng: kiểm tra các ô trong vùng; chỉ gộp khi các ô còn lại trống, hoặc chuyển dữ liệu cần giữ sang vị trí khác trước khi gộp; nếu lỡ gộp thì dùng Undo (Ctrl+Z).",
+    "- Bảng chi tiêu ở nhà đạt yêu cầu khi ngày hiển thị dd/mm/yyyy và số tiền có dấu phân cách."
+   ]
+  }
+ ]
+}

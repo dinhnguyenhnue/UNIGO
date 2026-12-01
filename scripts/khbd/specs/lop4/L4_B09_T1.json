@@ -1,0 +1,177 @@
+{
+ "grade": 4,
+ "classes": ["4C1"],
+ "subject": "Tin học",
+ "topic": "Chủ đề 5: Ứng dụng tin học",
+ "lesson_no": "9",
+ "lesson_title": "Hiệu ứng chuyển trang",
+ "tiet_in_lesson": 1,
+ "tiet_total": 2,
+ "ppct": 20,
+ "week": 21,
+ "prep_date": "19/12/2026",
+ "teach_date": "21/12/2026",
+ "duration": 35,
+ "sgk_pages": "39–41",
+ "output": "KHBD_Tin_học/Lớp_4/Tuần_21/KHBD_Tin_hoc_Lớp_4_Tiet20_Bai_9_Hieu_ung_chuyen_trang_Tiet_1.docx",
+ "figures_from": "KHBD_Tin_học/Lớp_4/_hinh_SGK/Bai_09/figures.json",
+ "yccd": [
+  "Tạo và sử dụng được một vài hiệu ứng chuyển trang đơn giản (Transitions)."
+ ],
+ "knowledge": [
+  "Hiệu ứng chuyển trang: cách trang chiếu xuất hiện khi trình chiếu.",
+  "Hai bước tạo hiệu ứng chuyển trang: chọn trang chiếu, chọn hiệu ứng trong nhóm lệnh Transition to This Slide của dải lệnh Transitions.",
+  "Quy định mỗi trang chiếu chỉ dùng một kiểu hiệu ứng chuyển trang; lựa chọn None để bỏ hiệu ứng."
+ ],
+ "nl_dac_thu": [
+  {"code": "NLa", "text": "Mở tệp Canh dep que huong trong thư mục tên em, chọn đúng từng trang ở ngăn bên trái và đặt hiệu ứng Push, Flip, Shape, Box", "acts": [3]},
+  {"code": "NLd", "text": "Thêm hiệu ứng chuyển trang để bài trình chiếu giới thiệu cảnh đẹp quê hương xuất hiện sinh động khi trình chiếu", "acts": [3, 4]}
+ ],
+ "nls": [
+  {"code": "3.1", "desc": 0, "text": "HS nêu được hai bước thêm hiệu ứng chuyển trang và dùng chúng để chỉnh sửa tệp trình chiếu đã làm ở Bài 8", "acts": [2, 3]},
+  {"code": "1.3", "desc": 0, "text": "HS mở lại tệp Canh dep que huong từ thư mục tên mình và lưu lại đúng chỗ sau khi thêm hiệu ứng", "acts": [3]}
+ ],
+ "nl_chung": [
+  {"name": "Giao tiếp và hợp tác", "text": "Cùng bạn bên cạnh nói cho nhau nghe trang chiếu a chuyển sang trang chiếu b như thế nào khi xem thầy cô trình chiếu", "acts": [1, 2]},
+  {"name": "Tự chủ và tự học", "text": "Tự làm theo các bước hướng dẫn trong SGK trang 41 để thêm hiệu ứng cho bốn trang chiếu", "acts": [3]}
+ ],
+ "pham_chat": [
+  {"name": "Chăm chỉ", "text": "Thêm hiệu ứng đủ cho cả bốn trang chiếu và trình chiếu kiểm tra lại bằng phím F5", "acts": [3]},
+  {"name": "Trách nhiệm", "text": "Lưu tệp vào đúng thư mục tên mình, không mở và sửa tệp của bạn khác", "acts": [3]}
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính có PowerPoint, máy chiếu; tệp mẫu Canh dep que huong có sẵn hiệu ứng để trình chiếu mở đầu và một bản chưa có hiệu ứng.",
+   "Hình SGK đã trích: Hình 35, 36, 37 (SGK Tin học 4, trang 39–41).",
+   "Bộ thẻ Đúng/Sai cho câu hỏi kiểm tra kiến thức."
+  ],
+  "hs": [
+   "SGK Tin học 4 (Kết nối tri thức với cuộc sống), trang 39–41.",
+   "Máy tính phòng thực hành; tệp Canh dep que huong đã lưu ở Bài 8 trong thư mục tên em."
+  ]
+ },
+ "methods": [
+  "Dạy học trực quan: so sánh trình chiếu có và không có hiệu ứng chuyển trang.",
+  "Thực hành có hướng dẫn theo từng bước (GV làm mẫu trang 1 – HS tự làm trang 2 đến 4).",
+  "Kĩ thuật giơ thẻ Đúng/Sai, chia sẻ cặp đôi."
+ ],
+ "activities": [
+  {
+   "minutes": 5,
+   "muc_tieu": "Gợi tò mò về cách làm cho trang chiếu xuất hiện ấn tượng khi trình chiếu.",
+   "noi_dung": "Xem hai lần trình chiếu tệp Canh dep que huong: lần 1 không có hiệu ứng, lần 2 có hiệu ứng chuyển trang; trả lời câu hỏi của phần Khởi động (SGK trang 39).",
+   "san_pham": "Câu trả lời của HS về điểm khác nhau giữa hai lần trình chiếu.",
+   "danh_gia": "Hỏi – đáp; GV ghi nhận các từ HS dùng để mô tả (trượt, lật, mở ra...) để dùng lại ở Hoạt động 2.",
+   "steps": [
+    {"name": "Bước 1. Giao nhiệm vụ", "lines": [
+     "- GV trình chiếu tệp Canh dep que huong hai lần (không hiệu ứng rồi có hiệu ứng), hỏi: Hai lần trình chiếu khác nhau ở chỗ nào? Lần nào em thấy hấp dẫn hơn?"
+    ]},
+    {"name": "Bước 2. HS thực hiện", "lines": [
+     "- HS quan sát, nói với bạn bên cạnh điều mình thấy."
+    ]},
+    {"name": "Bước 3. Báo cáo", "lines": [
+     "- 2–3 HS trả lời; GV ghi các từ mô tả lên bảng."
+    ]},
+    {"name": "Bước 4. Kết luận", "lines": [
+     "- GV dẫn dắt theo phần Khởi động của SGK: làm thế nào để trang chiếu xuất hiện ấn tượng như vậy? Hôm nay chúng ta sẽ học cách làm."
+    ]}
+   ],
+   "ket_qua": [
+    "- HS nhận ra ở lần trình chiếu thứ hai, mỗi trang chiếu xuất hiện theo một kiểu chuyển động (trượt vào, lật, mở ra...)."
+   ]
+  },
+  {
+   "minutes": 13,
+   "muc_tieu": "Biết hiệu ứng chuyển trang là gì, các bước tạo hiệu ứng và quy định mỗi trang chiếu chỉ có một kiểu hiệu ứng.",
+   "noi_dung": "Hoạt động quan sát Hình 35 (SGK trang 39), đọc phần kiến thức và Hình 36 (SGK trang 40), trả lời câu hỏi Đúng/Sai (SGK trang 40).",
+   "san_pham": "Lời mô tả cách chuyển từ trang chiếu a sang b; đáp án Đúng/Sai của ba ý a), b), c).",
+   "danh_gia": "Giơ thẻ Đúng/Sai: GV quan sát cả lớp, gọi HS giơ thẻ sai giải thích lại.",
+   "steps": [
+    {"name": "Bước 1. Giao nhiệm vụ", "lines": [
+     "- GV trình chiếu chậm từ trang a sang trang b, yêu cầu HS quan sát và nhận xét cách chuyển tiếp:",
+     {"fig": "35"},
+     "- GV giới thiệu dải lệnh Transitions và các nhóm hiệu ứng:",
+     {"fig": "36"}
+    ]},
+    {"name": "Bước 2. HS thực hiện", "lines": [
+     "- HS đọc phần kiến thức trong SGK trang 39–40, tìm trên Hình 36: tên dải lệnh, tên nhóm lệnh, nút None.",
+     "- *Mức cơ bản:* chỉ được trên hình dải lệnh Transitions và một hiệu ứng bất kì.",
+     "- *Mức nâng cao:* kể tên một hiệu ứng ở nhóm nhẹ nhàng (Subtle) và một hiệu ứng ở nhóm sôi động (Exciting)."
+    ]},
+    {"name": "Bước 3. Báo cáo", "lines": [
+     "- HS nêu hai bước tạo hiệu ứng; cả lớp giơ thẻ Đúng/Sai cho ba ý của câu hỏi kiểm tra kiến thức (SGK trang 40)."
+    ]},
+    {"name": "Bước 4. Kết luận", "lines": [
+     "- GV chốt kiến thức (cột bên phải)."
+    ]}
+   ],
+   "ket_qua": [
+    "- Hiệu ứng chuyển trang là cách trang chiếu xuất hiện khi trình chiếu.",
+    "- Bước 1: chọn trang chiếu muốn tạo hiệu ứng. Bước 2: chọn một hiệu ứng trong nhóm lệnh Transition to This Slide của dải lệnh Transitions.",
+    "- Muốn bỏ hiệu ứng: chọn None.",
+    "- Câu hỏi Đúng/Sai: a) Sai – mỗi trang chiếu chỉ có một kiểu hiệu ứng; b) Đúng – các trang khác nhau có thể có hiệu ứng khác nhau; c) Đúng.",
+    "**Chốt kiến thức** (theo SGK trang 40): Thêm hiệu ứng chuyển trang giúp bài trình chiếu ấn tượng, hấp dẫn hơn; mỗi trang chiếu chỉ dùng được một kiểu hiệu ứng."
+   ]
+  },
+  {
+   "minutes": 12,
+   "muc_tieu": "Thêm được hiệu ứng chuyển trang cho tệp trình chiếu đã có và lưu lại.",
+   "noi_dung": "Nhiệm vụ thực hành mục 2 (SGK trang 40–41): thêm hiệu ứng Push, Flip, Shape, Box cho bốn trang của tệp Canh dep que huong.",
+   "san_pham": "Tệp Canh dep que huong có hiệu ứng chuyển trang đúng ở cả bốn trang, đã lưu.",
+   "danh_gia": "GV đi các máy, bấm F5 kiểm tra hiệu ứng từng trang; đánh dấu vào bảng kiểm: đủ 4 hiệu ứng, đúng tên, đã lưu.",
+   "steps": [
+    {"name": "Bước 1. Giao nhiệm vụ", "lines": [
+     "- GV làm mẫu trang 1: mở tệp (File → Open), chọn trang 1 ở ngăn bên trái, chọn dải lệnh Transitions, chọn Push.",
+     {"fig": "37"},
+     "- GV giao HS tự làm các trang còn lại: trang 2 Flip, trang 3 Shape, trang 4 Box; trình chiếu bằng F5 rồi lưu (Save)."
+    ]},
+    {"name": "Bước 2. HS thực hiện", "lines": [
+     "- HS thực hành trên máy theo các bước trong SGK trang 41.",
+     "- *Mức cơ bản:* hoàn thành bốn hiệu ứng theo yêu cầu; GV nhắc HS dùng nút mũi tên mở rộng để tìm Flip, Box.",
+     "- *Mức nâng cao:* làm xong thì bấm F5 kiểm tra và giúp bạn bên cạnh tìm hiệu ứng chưa thấy trên thanh lệnh."
+    ]},
+    {"name": "Bước 3. Báo cáo", "lines": [
+     "- 2 HS trình chiếu sản phẩm trên máy chiếu; cả lớp gọi tên hiệu ứng của từng trang."
+    ]},
+    {"name": "Bước 4. Kết luận", "lines": [
+     "- GV nhận xét, khen HS hoàn thành đúng; nhắc lỗi hay gặp: chọn hiệu ứng khi chưa chọn đúng trang chiếu."
+    ]}
+   ],
+   "ket_qua": [
+    "- Trang 1 Push, trang 2 Flip, trang 3 Shape, trang 4 Box; biểu tượng ngôi sao nhỏ xuất hiện bên cạnh các trang đã có hiệu ứng ở ngăn bên trái.",
+    "- Một số hiệu ứng (Flip, Box) nằm trong danh sách mở rộng, cần nháy nút mũi tên để thấy.",
+    "- Tệp được lưu lại với tên cũ trong thư mục tên em."
+   ]
+  },
+  {
+   "minutes": 5,
+   "muc_tieu": "Nêu được lựa chọn hiệu ứng phù hợp với nội dung trang chiếu.",
+   "noi_dung": "Câu hỏi chia sẻ: Trong tệp Canh dep que huong, em thích hiệu ứng nào nhất? Nó hợp với trang mở đầu hay trang kết thúc? Vì sao?",
+   "san_pham": "Câu trả lời ngắn của 2–3 HS kèm lí do.",
+   "danh_gia": "GV nhận xét lí do HS đưa ra (hiệu ứng nhẹ nhàng hợp trang nội dung, hiệu ứng ấn tượng hợp trang mở đầu, kết thúc).",
+   "steps": [
+    {"name": "Bước 1. Giao nhiệm vụ", "lines": [
+     "- GV nêu câu hỏi chia sẻ."
+    ]},
+    {"name": "Bước 2. HS thực hiện", "lines": [
+     "- HS suy nghĩ 1 phút."
+    ]},
+    {"name": "Bước 3. Báo cáo", "lines": [
+     "- 2–3 HS chia sẻ."
+    ]},
+    {"name": "Bước 4. Kết luận, dặn dò", "lines": [
+     "- GV nhắc: không nên dùng quá nhiều hiệu ứng sôi động làm rối mắt người xem.",
+     "- Dặn HS mang theo tệp The thao (Vận dụng Bài 8) cho tiết sau."
+    ]}
+   ],
+   "ket_qua": [
+    "- HS nêu được hiệu ứng mình thích và giải thích theo nội dung trang (ví dụ: Box cho trang kết thúc “Mời bạn đến thăm Huế” để gây ấn tượng)."
+   ]
+  }
+ ],
+ "rubric": [
+  {"tieu_chi": "Hiểu hiệu ứng chuyển trang", "T": "Nêu đúng khái niệm, hai bước tạo hiệu ứng và trả lời đúng cả ba ý Đúng/Sai.", "H": "Nêu được hai bước tạo hiệu ứng, đúng hai ý Đúng/Sai.", "C": "Chưa nêu được các bước tạo hiệu ứng."},
+  {"tieu_chi": "Thực hành thêm hiệu ứng", "T": "Đặt đúng 4 hiệu ứng cho 4 trang, tự tìm được hiệu ứng trong danh sách mở rộng.", "H": "Đặt đúng 3 trang hoặc cần GV gợi ý tìm hiệu ứng.", "C": "Đặt được dưới 3 trang hoặc đặt hiệu ứng nhầm trang."},
+  {"tieu_chi": "Lưu và quản lí tệp", "T": "Mở đúng tệp trong thư mục tên mình, lưu lại sau khi sửa.", "H": "Cần GV nhắc mới lưu tệp.", "C": "Không tìm được tệp hoặc không lưu."}
+ ]
+}

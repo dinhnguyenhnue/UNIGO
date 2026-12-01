@@ -1,0 +1,306 @@
+{
+ "grade": 7,
+ "classes": [
+  "7A1"
+ ],
+ "subject": "Tin học",
+ "topic": "Chủ đề 4: Ứng dụng tin học",
+ "lesson_no": "9",
+ "lesson_title": "Trình bày bảng tính",
+ "tiet_in_lesson": 2,
+ "tiet_total": 2,
+ "ppct": 22,
+ "week": 22,
+ "prep_date": "26/12/2026",
+ "teach_date": "29/12/2026",
+ "duration": 45,
+ "sgk_pages": "49–50",
+ "output": "KHBD_Tin_học/Lớp_7/Tuần_22/KHBD_Tin_hoc_Lớp_7_Tiet22_Bai_9_Trinh_bay_bang_tinh_Tiet_2.docx",
+ "figures_from": "KHBD_Tin_học/Lớp_7/_hinh_SGK/Bai_09/figures.json",
+ "yccd": [
+  "Áp dụng các hàm (MAX, MIN, SUM, AVERAGE, COUNT) vào dự án Trường học xanh."
+ ],
+ "knowledge": [
+  "Tính chất của các hàm SUM, AVERAGE, COUNT, MIN, MAX: chỉ tính trên các ô chứa dữ liệu số, bỏ qua ô chứa văn bản và ô trống.",
+  "Ý nghĩa của tính chất trên với bảng theo dõi tiến độ có các ô “Không”, “Đang làm”, “???”.",
+  "Quy trình hoàn thiện trang tính dự án: tạo trang tính mới, sao chép dữ liệu giữa các trang tính, chèn cột, lập công thức Chi phí = Đơn giá × Tổng số cây, định dạng và lưu.",
+  "Sao chép công thức từ trang tính này sang trang tính khác."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLc",
+   "text": "Dự đoán và kiểm chứng kết quả của COUNT, AVERAGE, MAX, SUM trên bảng tiến độ Hình 9.12, giải thích vì sao bảng vẫn cho kết quả đúng khi có ô văn bản",
+   "acts": [
+    1,
+    2
+   ]
+  },
+  {
+   "code": "NLa",
+   "text": "Tạo trang tính 5. Tổng kết, sao chép dữ liệu từ trang tính 3 và 4, chèn cột Đơn giá và cột Chi phí đúng vị trí",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "code": "NLd",
+   "text": "Dùng hàm SUM, AVERAGE và định dạng phần trăm để trả lời các câu hỏi số liệu phục vụ báo cáo dự án Trường học xanh",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "1.2",
+   "desc": 1,
+   "text": "HS diễn giải kết quả các hàm trên bảng tiến độ có lẫn ô văn bản và đánh giá được kết quả đó có tin cậy hay không",
+   "acts": [
+    1,
+    2
+   ]
+  },
+  {
+   "code": "3.2",
+   "desc": 0,
+   "text": "HS tích hợp dữ liệu từ trang tính 3. Tìm hiểu giống cây và 4. Dự kiến kết quả vào trang tính 5. Tổng kết, bổ sung cột Đơn giá, Chi phí để tạo bảng tổng hợp mới",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Tự chủ và tự học",
+   "text": "Đọc hướng dẫn thực hành mục 4 (SGK tr.49–50), tự làm theo trình tự a) – d) và đối chiếu ô N25 với số liệu Hình 9.13",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Làm việc theo cặp: một bạn thao tác, một bạn đối chiếu với Hình 9.13, đổi vai sau mỗi bước",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Giải quyết vấn đề và sáng tạo",
+   "text": "Phát hiện lỗi sao chép đơn giá lệch hàng do trang tính 5. Tổng kết có thêm các hàng trống giữa các loại cây và tự sửa",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Trung thực",
+   "text": "Ghi đúng kết quả mình tính được trên thẻ trả lời, không xem đáp án của bạn",
+   "acts": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Chăm chỉ",
+   "text": "Kiên trì hoàn thành đủ bốn bước thực hành dù phải sao chép dữ liệu qua nhiều trang tính",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Trách nhiệm",
+   "text": "Kiểm tra số liệu chi phí dự án trước khi lưu và nộp, vì số liệu được dùng cho báo cáo chung của khối 7",
+   "acts": [
+    3,
+    4
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính có Microsoft Excel, máy chiếu; tệp THXanh.xlsx có đủ các trang tính 3. Tìm hiểu giống cây, 4. Dự kiến kết quả và trang tính Tiến độ (như Hình 9.12).",
+   "Hình SGK đã trích: Hình 9.12, 9.13 (SGK Tin học 7, trang 49–50).",
+   "Bộ thẻ A, B, C, D cho trò chơi đoán kết quả hàm; bảng đáp án các ô cần kiểm tra (N9, N17, N24, N25)."
+  ],
+  "hs": [
+   "SGK Tin học 7, trang 49–50.",
+   "Tệp THXanh.xlsx đã định dạng ở tiết 1 trong thư mục lớp 7A1."
+  ]
+ },
+ "methods": [
+  "Trò chơi “Đoán kết quả hàm” để phát hiện tính chất bỏ qua ô văn bản, ô trống.",
+  "Dạy học dự án: hoàn thiện sản phẩm Trường học xanh qua chuỗi thao tác có kiểm tra số liệu.",
+  "Làm việc theo cặp đổi vai (người thao tác – người kiểm tra)."
+ ],
+ "activities": [
+  {
+   "minutes": 5,
+   "muc_tieu": "Tạo tình huống nhận thức: hàm tính toán xử lí thế nào khi trong vùng có ô văn bản hoặc ô trống.",
+   "noi_dung": "Trò chơi “Đoán kết quả hàm” với vùng A1:A4 gồm 5, “Không”, 7 và một ô trống.",
+   "san_pham": "Thẻ đáp án của từng HS cho ba câu hỏi =SUM(A1:A4), =COUNT(A1:A4), =AVERAGE(A1:A4).",
+   "danh_gia": "Đếm số HS chọn đúng từng câu để GV biết mức hiểu ban đầu của lớp.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV chiếu vùng A1:A4 gồm: 5 | Không | 7 | (trống), hỏi lần lượt kết quả của =SUM(A1:A4), =COUNT(A1:A4), =AVERAGE(A1:A4); mỗi câu có 4 phương án A, B, C, D."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS suy nghĩ độc lập, giơ thẻ đáp án sau 10 giây mỗi câu."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- GV gõ trực tiếp ba công thức trên máy chiếu để cả lớp đối chiếu; mời một HS chọn sai giải thích suy nghĩ của mình."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV dẫn vào mục 3: vì sao phần mềm “bỏ qua” chữ “Không” và ô trống? Tính chất này có lợi gì cho bảng theo dõi dự án?"
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- =SUM(A1:A4) = 12; =COUNT(A1:A4) = 2; =AVERAGE(A1:A4) = 6.",
+    "- HS nhận ra hàm chỉ tính trên các ô có số."
+   ]
+  },
+  {
+   "minutes": 13,
+   "muc_tieu": "Hình thành tính chất của các hàm SUM, AVERAGE, COUNT, MIN, MAX và giải thích được vì sao bảng tiến độ dự án vẫn cho kết quả đúng.",
+   "noi_dung": "Hoạt động 3 (SGK tr.49): phân tích bảng tiến độ Hình 9.12; trả lời câu hỏi a) – d) ngay sau phần kiến thức.",
+   "san_pham": "Kết quả bốn công thức a) – d) và lời giải thích dựa trên tính chất của hàm.",
+   "danh_gia": "Đối chiếu đáp án; GV hỏi thêm một HS giải thích kết quả ô J5 và H9.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV chiếu bảng tiến độ và nêu câu hỏi của Hoạt động 3: các kết quả trong bảng có luôn đúng không? Vì sao?",
+      {
+       "fig": "9.12"
+      },
+      "- GV giao bốn công thức của phần câu hỏi (SGK tr.49): a) =COUNT(C6:I6); b) =AVERAGE(C7:I7); c) =MAX(C4:I8); d) =SUM(C4:I8)."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS đọc phần kiến thức mục 3 (SGK tr.49), làm cá nhân rồi so sánh với bạn cùng bàn.",
+      "- *Mức cơ bản:* làm câu a) và b), có gợi ý “gạch bỏ các ô không phải số”.",
+      "- *Mức nâng cao:* làm cả bốn câu và kiểm tra lại công thức ở ô J5, H9."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- Bốn HS lần lượt nêu đáp án và cách tính; GV nhập công thức vào tệp mẫu để kiểm chứng."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt tính chất của các hàm (cột bên phải)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "**3. Tính chất của các hàm trên bảng tính** (SGK tr.49)",
+    "- J5 = SUM(C5:I5) = 12 + 12 + 11 = 35 (bỏ qua “Đang làm”, “???”, “Không”, ô trống).",
+    "- H9 = COUNT(H4:H8) = 3 (chỉ đếm 14, 10, 12).",
+    "- a) COUNT(C6:I6) = 3; b) AVERAGE(C7:I7) = (20 + 12 + 13) : 3 = 15; c) MAX(C4:I8) = 20; d) SUM(C4:I8) = 49 + 35 + 38 + 45 + 23 = 190.",
+    "**Chốt kiến thức** (theo SGK tr.49): Các hàm SUM, AVERAGE, COUNT, MIN, MAX chỉ tính trên những ô chứa dữ liệu số, bỏ qua ô văn bản và ô trống; nhờ vậy bảng theo dõi tiến độ vẫn cho kết quả đúng khi có ô ghi chú bằng chữ."
+   ]
+  },
+  {
+   "minutes": 20,
+   "muc_tieu": "Hoàn thiện trang tính 5. Tổng kết của dự án Trường học xanh: tạo trang tính, sao chép dữ liệu, lập công thức chi phí và định dạng.",
+   "noi_dung": "Thực hành mục 4 (SGK tr.49–50) theo các bước a) – d); trả lời câu hỏi Luyện tập 1 (SGK tr.50) về sao chép công thức giữa các trang tính.",
+   "san_pham": "Tệp THXanh.xlsx có trang tính 5. Tổng kết đúng số liệu như Hình 9.13 (các ô N9, N17, N24, N25 đúng).",
+   "danh_gia": "Bảng kiểm theo cặp: GV kiểm tra nhanh 4 ô N9, N17, N24, N25 và tên trang tính; HS tự đối chiếu sản phẩm với Hình 9.13 trước khi báo hoàn thành.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV chiếu mẫu cần đạt và nêu bốn bước theo SGK: a) tạo trang tính 5. Tổng kết; b) sao chép dữ liệu từ trang tính 4. Dự kiến kết quả, sửa tên bảng ở A2; c) chèn cột Đơn giá (trước cột 7A), sao chép đơn giá từ trang tính 3, thêm cột Chi phí ở cột N với công thức = Đơn giá × Tổng số cây; d) định dạng và lưu.",
+      {
+       "fig": "9.13"
+      },
+      "- Lưu ý cho HS: trang tính 5 có thêm hàng trống giữa các loại cây nên phải dán đơn giá đúng từng hàng."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS làm theo cặp, đổi vai người thao tác – người kiểm tra sau mỗi bước.",
+      "- *Mức cơ bản:* hoàn thành bước a) – c).",
+      "- *Mức nâng cao:* làm thêm bước d) theo Hình 9.13 và định dạng cột Trung bình 1 chữ số thập phân, cột Chi phí có dấu phân cách hàng nghìn.",
+      "- GV đi các máy, chú ý lỗi sao chép đơn giá lệch hàng và lỗi công thức tham chiếu sai cột."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- Hai cặp đọc giá trị các ô N9, N17, N24, N25 để cả lớp đối chiếu.",
+      "- GV hỏi câu Luyện tập 1 (SGK tr.50): có sao chép công thức từ trang tính này sang trang tính khác được không? HS thử sao chép công thức ở E9 sang N9."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV nhận xét theo bảng kiểm, chỉ ra lỗi thường gặp và cách sửa; nhắc lưu tệp."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Trang tính mới có tên 5. Tổng kết; ô A2 ghi “Bảng 5. Dự kiến phân bổ cây dự án Trường học xanh”.",
+    "- Công thức ở hàng 4: N4 = D4*L4 (Đơn giá × Tổng số cây), sao chép cho các hàng còn lại.",
+    "- Kết quả kiểm tra: N9 = 9 371 000; N17 = 10 359 000; N24 = 10 962 200; N25 = 30 692 200; L25 = 623.",
+    "- Luyện tập 1: Có. Công thức sao chép sang trang tính khác vẫn hoạt động, địa chỉ tương đối tự thay đổi theo vị trí mới và tham chiếu đến dữ liệu của trang tính đích, vì vậy cần kiểm tra lại địa chỉ sau khi sao chép."
+   ]
+  },
+  {
+   "minutes": 7,
+   "muc_tieu": "Dùng hàm và định dạng phần trăm để trả lời câu hỏi số liệu của dự án (Vận dụng, SGK tr.50).",
+   "noi_dung": "Vận dụng 1: tổng số cây toàn khối 7 và trung bình mỗi lớp; Vận dụng 2: tỉ lệ phần trăm từng loại cây hoa so với chỉ tiêu 50 cây.",
+   "san_pham": "Ô kết quả có công thức trên trang tính 5. Tổng kết; cột tỉ lệ phần trăm năm loại cây hoa.",
+   "danh_gia": "GV kiểm tra công thức (không chấp nhận gõ tay kết quả); bài Vận dụng 2 nộp ở tiết sau.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV giao Vận dụng 1 làm tại lớp: tổng số cây toàn khối 7 và trung bình mỗi lớp trồng bao nhiêu cây (dựa vào Hình 9.13)."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS lập công thức bằng hàm SUM, AVERAGE trên trang tính 5. Tổng kết."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 1–2 HS đọc công thức và kết quả; cả lớp đối chiếu với hàng 25 của bảng."
+     ]
+    },
+    {
+     "name": "Bước 4. Giao nhiệm vụ về nhà",
+     "lines": [
+      "- Vận dụng 2: tính tỉ lệ phần trăm số cây của từng loại cây hoa so với chỉ tiêu 50 cây, định dạng cột kết quả kiểu Percentage; lưu tệp vào thư mục cá nhân.",
+      "- Chuẩn bị bài sau theo PPCT."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Vận dụng 1: a) Tổng số cây toàn khối 7 là 623 cây (= SUM các ô tổng theo lớp); b) Trung bình mỗi lớp trồng 623 : 7 = 89 cây (= AVERAGE các ô tổng của 7 lớp).",
+    "- Vận dụng 2 (đáp án tham khảo): Hoa Mười giờ 56/50 = 112%; Hoa Dạ yến thảo 35/50 = 70%; Hoa Dừa cạn 63/50 = 126%; Hoa Cúc vàng 75/50 = 150%; Hoa Hồng 58/50 = 116%."
+   ]
+  }
+ ]
+}

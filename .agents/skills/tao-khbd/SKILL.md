@@ -10,6 +10,33 @@ description: >
 
 # Skill Tạo KHBD (Kế hoạch bài dạy)
 
+## ƯU TIÊN SỐ 1 — QUY TRÌNH SPEC → DOCX (Tin học, từ 12/2026)
+
+> [!IMPORTANT]
+> Mọi KHBD Tin học mới hoặc làm lại đi theo quy trình dưới đây. Không sinh KHBD bằng các script cũ
+> `generate_khbd_*.py` (chúng chèn câu khuôn mẫu, lặp năng lực giữa các bài, ảnh tự sinh na ná nhau).
+> Nội dung do người soạn (Claude/agent) viết riêng cho từng tiết; script chỉ lo trình bày và kiểm định.
+
+1. **Lịch:** `python scripts/khbd/schedule.py --week <N>` → lớp, ngày dạy, ngày soạn (thứ Bảy tuần trước), số tiết PPCT, tên bài (nguồn: `generate_lbg.py`).
+2. **SGK chính thức:** `python scripts/khbd/sgk_source.py --grade <3..8> --lesson <số> --out bai.md` (toàn văn có khối mục tiêu, hoạt động, hộp kiến thức, câu hỏi, hình kèm trang PDF). Trang in = trang PDF − độ lệch trong manifest. JSON có thể chèn thêm "Đáp án/Ghi chú" không có trong sách: đối chiếu trang scan `SGK/Lớp_X/all_extracted_images/p<trang PDF>_img1_*.jpeg`.
+3. **Hình SGK:** khai báo khung cắt trong `scripts/khbd/figures/L<lớp>_B<bài>.json` (Lớp 3–6: ảnh nhúng sẵn; Lớp 7–8: cắt từ trang scan, không cắt kèm dòng chú thích) → `python scripts/khbd/crop_figures.py <file>` → `KHBD_Tin_học/Lớp_X/_hinh_SGK/Bai_YY/` + `figures.json` (dùng lại cho slide).
+4. **Năng lực số:** `python scripts/khbd/nls_lookup.py --code <x.y> --grade <lớp>` lấy đúng mô tả theo dải lớp (L1-3, L4-5, L6-7, L8-9). Trong spec chỉ ghi mã, chỉ số mô tả (`desc`) và biểu hiện riêng của bài.
+5. **Spec nội dung:** `scripts/khbd/specs/lop<X>/L<X>_B<YY>_T<n>.json` (mẫu: `specs/lop7/L7_B09_T1.json` THCS, `specs/lop4/L4_B09_T1.json` TH). Quy tắc nội dung:
+   - Kiến thức = cụm danh từ, bám đúng phần SGK của tiết; chia bài nhiều tiết theo mục SGK.
+   - Mỗi câu năng lực/phẩm chất nêu hành vi quan sát được với dữ liệu/tệp/hình **của chính bài** và gắn hoạt động; không câu nào trùng tiết khác cùng khối; hai tiết cùng bài không dùng cùng cặp (thành tố NLS, mô tả).
+   - 2.4 Năng lực AI chỉ ghi khi tiết thật sự học về/với AI (QĐ 2422); không ghi dòng "không tích hợp AI".
+   - Mỗi hoạt động: mục tiêu ≠ nội dung; trang SGK; Bước 1–4 nêu việc cụ thể (câu hỏi thật, ô/tệp/hình cụ thể); phân hoá *Mức cơ bản* / *Mức nâng cao*; cột Kết quả có đáp án tính sẵn; HĐ2 có hình SGK và **Chốt kiến thức** (diễn đạt lại hộp kiến thức, ghi trang — không chép nguyên văn dài).
+   - Không dùng câu khuôn mẫu (danh sách `BOILERPLATE` trong `check_khbd.py`).
+6. **Xuất & kiểm định:** `python scripts/khbd/render_khbd.py <spec...>` rồi `python scripts/khbd/check_khbd.py "scripts/khbd/specs/lop<X>/*.json"` (phải ĐẠT). Xem trực quan: `scripts/khbd/preview_docx.ps1`.
+7. **Rà soát cả kho:** `audit` (mức lặp năng lực, ảnh, trang SGK, độ giống giữa các bài) — xem `scripts/khbd/README.md`.
+
+Trình bày do `render_khbd.py` đảm bảo: mẫu TH `Khung_KHBD_Tieu_hoc_UNIGO.docx` (lề 3/2/2/2 cm), THCS `PL4-Khung kế hoạch bài dạy (THCS).docx` (lề 2.54/1.27/1.27/1.27 cm), giữ header logo; Times New Roman 13pt (tiêu đề TH 14pt, chú thích hình 12pt nghiêng), giãn dòng 1.15, cách sau 3pt, căn đều; bảng đầu bài và bảng chữ ký không viền, bảng hoạt động/rubric viền đơn.
+
+> [!CAUTION]
+> **KHÔNG có mục "Ma trận kết nối Mục tiêu – Hoạt động – Sản phẩm – Phương pháp đánh giá"** (GV yêu cầu 12/2026: không có trong mẫu công văn).
+> Các chỗ khác trong skill này hoặc trong `KHBD_TIEU_HOC.md` còn nhắc ma trận là quy định cũ, bỏ qua.
+> **THCS không có mục Rubric/"Đánh giá kết quả học tập" riêng**: đúng mẫu công văn (Phụ lục IV CV 5512) — I. Mục tiêu, II. Thiết bị dạy học và học liệu, III. Tiến trình dạy học, rồi Rút kinh nghiệm và chữ ký. Rubric 3 mức chỉ có ở Tiểu học (mục V của mẫu trường). Spec THCS không cần trường `rubric`.
+
 ## ROLE & PERSONA
 
 Bạn là một Giáo viên dày dặn kinh nghiệm, đồng thời là Tổ trưởng chuyên môn môn
