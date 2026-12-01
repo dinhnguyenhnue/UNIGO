@@ -16,7 +16,7 @@ import glob, json, os, re, sys
 from docx import Document
 from docx.oxml.ns import qn
 
-ROOT = r"D:\UNIGO"
+ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))  # gốc repo (chạy được cả trong worktree)
 BOILERPLATE = [
     "GV chiếu hình ảnh/video tình huống dẫn nhập", "Hiểu rõ các nguyên lý", "Theo các em, làm thế nào để giải quyết vấn đề",
     "pending_NLS", "(BẮT BUỘC)", "Tâm thế sẵn sàng", "Nắm vững trình tự các bước", "Chưa gán mã",

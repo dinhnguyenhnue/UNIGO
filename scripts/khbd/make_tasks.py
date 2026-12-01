@@ -4,7 +4,7 @@
 """
 import argparse, glob, json, os, re, sys
 
-ROOT = r"D:\UNIGO"
+ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))  # gốc repo (chạy được cả trong worktree)
 
 
 def done_ppct(grade):

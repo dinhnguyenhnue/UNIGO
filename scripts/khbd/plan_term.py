@@ -10,7 +10,7 @@ import argparse, glob, json, os, re, sys
 sys.path.insert(0, os.path.dirname(__file__))
 from schedule import tin_schedule  # noqa: E402
 
-ROOT = r"D:\UNIGO"
+ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))  # gốc repo (chạy được cả trong worktree)
 
 
 def grade_of(lop):

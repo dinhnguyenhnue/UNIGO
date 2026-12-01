@@ -4,7 +4,7 @@ import sys, re, json, glob, os, collections
 from docx import Document
 from docx.oxml.ns import qn
 
-ROOT = r"D:\UNIGO\KHBD_Tin_học"
+ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "KHBD_Tin_học")
 OUT = sys.argv[1] if len(sys.argv) > 1 else "audit.json"
 
 def norm(s):

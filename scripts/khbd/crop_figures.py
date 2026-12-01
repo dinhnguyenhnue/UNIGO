@@ -11,7 +11,7 @@ Không cắt kèm dòng chú thích in trong SGK (chú thích do KHBD ghi lại,
 import json, os, sys
 from PIL import Image
 
-ROOT = r"D:\UNIGO"
+ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))  # gốc repo (chạy được cả trong worktree)
 
 
 def load(p):

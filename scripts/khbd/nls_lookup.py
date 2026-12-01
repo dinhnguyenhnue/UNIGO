@@ -7,7 +7,7 @@ Dữ liệu chia mô tả theo dải lớp: L1-3 (Bậc 1), L4-5 (Bậc 2), L6-7
 """
 import argparse, json, os, sys
 
-DATA = os.path.join(r"D:\UNIGO\.agents\skills\tao-khbd\references", "cv3456_full_data.json")
+DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", ".agents", "skills", "tao-khbd", "references", "cv3456_full_data.json")
 BANDS = [("L1-3", 1, 3, 1), ("L4-5", 4, 5, 2), ("L6-7", 6, 7, 3), ("L8-9", 8, 9, 4)]
 
 

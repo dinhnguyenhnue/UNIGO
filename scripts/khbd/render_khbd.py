@@ -21,7 +21,7 @@ from docx.shared import Cm, Pt, Emu
 sys.path.insert(0, os.path.dirname(__file__))
 import nls_lookup  # noqa: E402
 
-ROOT = r"D:\UNIGO"
+ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))  # gốc repo (chạy được cả trong worktree)
 TPL = {
     "TH": os.path.join(ROOT, r"Hệ thống mẫu văn bản\Khung_KHBD_Tieu_hoc_UNIGO.docx"),
     "THCS": os.path.join(ROOT, r"Hệ thống mẫu văn bản\PL4-Khung kế hoạch bài dạy (THCS).docx"),

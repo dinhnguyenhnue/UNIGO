@@ -8,7 +8,7 @@ manifest (references/sgk_json_manifest.json) khi có.
 """
 import argparse, json, os, re, sys
 
-ROOT = r"D:\UNIGO"
+ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))  # gốc repo (chạy được cả trong worktree)
 BOOKS = {
     3: r"SGK\SGK_json\th-full\03-sgk-tin-hoc-3_full.json",
     4: r"SGK\SGK_json\th-full\04-sgk-tin-hoc-4_full.json",
@@ -17,7 +17,7 @@ BOOKS = {
     7: r"SGK\SGK_json\thcs-full\07-sgk-tin-hoc-7_full.json",
     8: r"SGK\SGK_json\thcs-full\08-sgk-tin-hoc-8_full.json",
 }
-MANIFEST = os.path.join(ROOT, r".agents\skills\tao-khbd\references\sgk_json_manifest.json")
+MANIFEST = os.path.join(ROOT, ".agents", "skills", "tao-khbd", "references", "sgk_json_manifest.json")
 
 
 def lesson_code(lesson_id):
