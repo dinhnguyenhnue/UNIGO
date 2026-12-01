@@ -12,26 +12,29 @@ Bộ quy tắc chung cho mọi agent (Claude, Antigravity, Codex/ChatGPT, Gemini
   Nếu máy mới chưa có liên kết này, tạo lại bằng PowerShell:
   `New-Item -ItemType Junction -Path .claude\skills -Target .agents\skills`
   (`.claude/skills/` được bỏ qua trong `.gitignore` để Git không chép trùng skill.)
-- **Vai trò điều phối:** Claude là agent điều phối. Codex và Gemini đọc cùng quy chuẩn qua `AGENTS.md` và `GEMINI.md` ở gốc repo (hai file này chỉ trỏ về `.agents/AGENTS.md`).
+- **Vai trò điều phối:** Claude là agent điều phối. Codex và Antigravity CLI đọc cùng quy chuẩn qua `AGENTS.md` ở gốc repo (file này chỉ trỏ về `.agents/AGENTS.md`).
 
 ## Giao việc cho agent khác
 
-Luôn giao qua `scripts/delegate.ps1`, không gọi `codex`/`gemini` trực tiếp:
+Luôn giao qua `scripts/delegate.ps1`, không gọi `codex`/`agy` trực tiếp:
 
 ```powershell
-.\scripts\delegate.ps1 -Agent codex|gemini -Mode read|write -Task "..."   # hoặc -TaskFile file.md
+.\scripts\delegate.ps1 -Agent codex|antigravity -Mode read|write -Task "..."   # hoặc -TaskFile file.md
 ```
 
-- `read`: chạy chỉ đọc trong repo; script cảnh báo nếu repo bị thay đổi.
+- `read`: chạy chỉ đọc trong repo (Codex `-s read-only`, agy `--mode plan`); script cảnh báo nếu repo bị thay đổi.
 - `write`: agent làm trong worktree riêng `D:\UNIGO-worktrees\<run-id>` trên nhánh `agent/<run-id>`, không commit/merge/push.
+  Codex dùng `-s workspace-write`; agy dùng `--mode accept-edits` với quyền cấp riêng cho lượt chạy qua `--settings`
+  (ghi trong worktree, chỉ vài lệnh đọc, cấm git commit/push/merge và lệnh xóa). Không bao giờ dùng `--dangerously-skip-permissions`.
 - Nhật ký và câu trả lời lưu ở `.agents/runs/<run-id>/` (`prompt.md`, `result.md`, `log.txt`, `changes.txt`).
 - Việc chạy lâu thì chạy nền, không chờ.
 
 Phân công:
-- **Codex:** viết/sửa script Python (python-docx, python-pptx, LBG, check cuộc thi), soát code.
-- **Gemini:** OCR SGK, đọc PDF dài, trích nội dung từ ảnh/scan.
+- **Codex (ChatGPT):** viết/sửa và chạy script Python (python-docx, python-pptx, LBG, check cuộc thi), soát code.
+- **Antigravity CLI (`agy`, Gemini):** đọc và tóm tắt tài liệu dài, soạn/sửa nội dung văn bản, markdown, HTML website. agy không được chạy Python; việc cần chạy script thì giao Codex.
+- **OCR SGK:** chạy pipeline Python `scripts/sgk_pipeline.py` (Gemini API), không qua agent.
 - **Claude:** lên kế hoạch, soạn nội dung KHBD/slide theo skill, kiểm tra và ghép kết quả.
-- **Antigravity:** không có CLI; giao việc qua file trong repo, người dùng mở Antigravity làm, Claude soát qua `git diff`.
+- **Gemini CLI:** không dùng được với tài khoản Google cá nhân (đã chuyển sang Antigravity CLI); `-Agent gemini` chỉ chạy khi có `GEMINI_API_KEY`.
 
 Sau một lượt `write`:
 1. Xem `changes.txt` và `git -C <worktree> diff`; kiểm tra theo `.agents/AGENTS.md` (chạy script kiểm tra nếu là .docx/.pptx).

@@ -16,7 +16,7 @@
   .\scripts\delegate.ps1 -Agent codex -Mode write -TaskFile .agents\runs\task.md
 #>
 param(
-  [Parameter(Mandatory = $true)][ValidateSet('codex', 'gemini')][string]$Agent,
+  [Parameter(Mandatory = $true)][ValidateSet('codex', 'antigravity', 'gemini')][string]$Agent,
   [ValidateSet('read', 'write')][string]$Mode = 'read',
   [string]$Task,
   [string]$TaskFile,
@@ -80,6 +80,40 @@ if ($Agent -eq 'codex') {
   $cmdLine = "codex.cmd exec -C `"$workDir`" -s $sandbox --color never$modelArg -o `"$resultFile`" - < `"$promptFile`" > `"$logFile`" 2>&1"
   cmd.exe /d /c $cmdLine
   $exitCode = $LASTEXITCODE
+} elseif ($Agent -eq 'antigravity') {
+  # agy takes the prompt only as an argument, so it is told to read the UTF-8 prompt file itself.
+  # The copy lives under .agents/runs/ (git-ignored) inside the working folder.
+  $localPromptDir = Join-Path $workDir ".agents\runs\$runId"
+  New-Item -ItemType Directory -Force $localPromptDir | Out-Null
+  $localPrompt = Join-Path $localPromptDir 'prompt.md'
+  if ($localPrompt -ne $promptFile) { Copy-Item $promptFile $localPrompt }
+  $agyMode = if ($Mode -eq 'read') { 'plan' } else { 'accept-edits' }
+  $relPrompt = ".agents/runs/$runId/prompt.md"
+  $agyExe = 'agy'
+  if (-not (Get-Command agy -ErrorAction SilentlyContinue)) {
+    $found = Get-ChildItem "$env:LOCALAPPDATA\agy\bin\agy*" -ErrorAction SilentlyContinue | Where-Object { $_.Extension -in '.exe', '.cmd' } | Select-Object -First 1
+    if (-not $found) { throw 'Antigravity CLI (agy) not found. Install it and sign in once with: agy' }
+    $agyExe = "`"$($found.FullName)`""
+  }
+  # Narrow, per-run permissions (passed with --settings, never saved to agy's settings.json).
+  # Windows paths are matched without the drive letter and with forward slashes.
+  $toRule = { param($p) ($p -replace '^[A-Za-z]:', '') -replace '\\', '/' }
+  $allow = @(
+    "read_file($(& $toRule $workDir))",
+    'command(regex:(Get-Content|Get-ChildItem|Select-String|Test-Path|type|dir|cat|ls)( .*)?)',
+    'command(regex:git (status|diff|log|show)( .*)?)'
+  )
+  if ($Mode -eq 'write') { $allow += "write_file($(& $toRule $workDir))" }
+  $agySettings = @{ permissions = @{
+      allow = $allow
+      deny  = @('command(regex:git (push|commit|merge|reset|checkout|switch|branch|worktree)( .*)?)',
+                'command(regex:(rm|del|Remove-Item|rmdir)( .*)?)')
+    } } | ConvertTo-Json -Depth 5
+  $settingsFile = Join-Path $runDir 'agy-settings.json'
+  [IO.File]::WriteAllText($settingsFile, $agySettings, $utf8)
+  $cmdLine = "$agyExe -p `"Read the file $relPrompt (UTF-8) and carry out the instructions and TASK in it exactly. Use your file tools (not shell commands) to create or edit files.`" --mode $agyMode --settings `"$settingsFile`" --output-format text$modelArg > `"$resultFile`" 2> `"$logFile`""
+  Push-Location $workDir
+  try { cmd.exe /d /c $cmdLine; $exitCode = $LASTEXITCODE } finally { Pop-Location }
 } else {
   $approval = if ($Mode -eq 'read') { 'plan' } else { 'auto_edit' }
   $cmdLine = "gemini.cmd -p `"Carry out the task given above.`" --approval-mode $approval --skip-trust -o text$modelArg < `"$promptFile`" > `"$resultFile`" 2> `"$logFile`""
