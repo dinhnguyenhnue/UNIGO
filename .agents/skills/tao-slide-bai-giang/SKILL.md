@@ -60,19 +60,23 @@ Nội dung: [Hình ảnh máy tính với các mũi tên chỉ vào từng bộ 
 - Đọc file KHBD `.docx` tương ứng trong `KHBD_Tin_học/Lớp_{X}/Tuần_{YY}/` để hiểu mục tiêu và cấu trúc hoạt động
 - **QUAN TRỌNG:** KHBD chỉ là nguồn tham khảo mục tiêu — KHÔNG copy nội dung KHBD vào slide
 
-### Bước 2: Đọc SGK & Trích xuất hình ảnh (BẮT BUỘC)
+### Bước 2: Đọc SGK (Hybrid Text + Visual) & Trích xuất hình ảnh (BẮT BUỘC)
 
-> **QUY TẮC: MỌI slide hoạt động PHẢI có hình ảnh minh họa. TUYỆT ĐỐI KHÔNG để slide trống chỉ có emoji.**
+> **QUY TẮC:** Slide vừa cần **ngữ liệu chữ chính xác** (câu hỏi, hộp ghi nhớ, bài tập), vừa BẮT BUỘC có **hình ảnh minh họa trực quan** trên mọi slide hoạt động. TUYỆT ĐỐI KHÔNG chỉ đọc chữ từ JSON mà bỏ quên kênh hình.
 
-- Mở SGK PDF từ `D:\UNIGO\SGK\Lớp_{X}\`
-- Chạy script `d:\UNIGO\scripts\extract_sgk_all_images.py` để trích xuất:
-  - **Full page renders** (200 DPI) → `SGK/Lớp_{X}/bai1_images/full_pages/`
-  - **Individual embedded images** → `SGK/Lớp_{X}/bai1_images/`
+- **Đọc ngữ liệu text & số trang in chuẩn (Lớp 3–8):**
+  ```powershell
+  python d:\UNIGO\scripts\sgk_json_lookup.py --grade <3..8> --lesson <mã_bài> --extract-pages "<thư_mục_lưu_ảnh_trang>"
+  ```
+  - Lệnh này lấy nguyên văn câu hỏi, tình huống, hộp ghi nhớ (`:::note`) và **trang in SGK chuẩn** (tránh lệch trang hoặc sai index ở bài A/B của Lớp 4, 5, 8; tự cảnh báo nếu rơi vào Tin học 5 Bài 10, 11, 12 bị dị bản để đọc từ trang PDF vừa trích xuất).
+  - Bỏ qua `common_misconceptions` trong JSON.
+- **Trích xuất ảnh SGK PDF gốc (`pypdf` + `Pillow`):**
+  - Kho ảnh có sẵn tại `D:\UNIGO\SGK\Lớp_{X}\all_extracted_images\` hoặc `bai1_images/`. Nếu bài học ở nửa sau sách chưa có sẵn ảnh (hoặc `PyMuPDF/fitz` bị Windows chặn DLL `_mupdf`), dùng cờ `--extract-pages` của `sgk_json_lookup.py` (chạy thuần `pypdf` + `Pillow`).
 - **Chuỗi fallback ảnh (3 tầng)**:
-  1. ✅ **Ảnh riêng lẻ từ SGK** (`bai1_images/*.jpeg`) — ưu tiên cao nhất
-  2. ✅ **Full page SGK** (`full_pages/*.png`) — luôn có cho Lớp 3-8
-  3. ✅ **AI-generated** (`KHBD_Tin_học/{folder}/Bài_{XX}/images/`) — dùng `generate_image` tool
-- **Với các lớp không có SGK** (Tiền TH, Lớp 1, Lớp 2): BẮT BUỘC tạo ảnh AI gồm: `cover.png`, `activity.png`, `practice.png`, `summary.png`
+  1. ✅ **Ảnh riêng lẻ cắt từ SGK** (`all_extracted_images/` hoặc crop từ `pdf_page_*.png`) — ưu tiên cao nhất cho ảnh giao diện Word, Excel, Paint, Scratch, sơ đồ.
+  2. ✅ **Full page SGK** (`pdf_page_*.png` / `full_pages/*.png`) — luôn trích được cho Lớp 3–8 qua `pypdf`.
+  3. ✅ **AI-generated** (`KHBD_Tin_học/{folder}/Bài_{XX}/images/`) — dùng `generate_image` tool (100% nhãn Tiếng Việt chuẩn).
+- **Với các lớp không có SGK JSON (Tiền TH, Lớp 1, Lớp 2):** BẮT BUỘC tạo ảnh AI gồm: `cover.png`, `activity.png`, `practice.png`, `summary.png`
 - **Dùng `slide.shapes.add_picture()`** để chèn ảnh thật vào slide, KHÔNG dùng shape rỗng + emoji thay thế
 
 ### Bước 2.5: Tạo ảnh riêng cho từng gạch đầu dòng (Per-Bullet Images) — BẮT BUỘC
@@ -417,8 +421,8 @@ Ví dụ: `D:\UNIGO\KHBD_Tin_học\Lớp_3\Tuần_02\Slide_Tin_hoc_Lop_3_Bai01_T
 
 ## Thư viện sử dụng
 - `python-pptx`: Tạo .pptx
-- `PyMuPDF (fitz)`: Đọc SGK PDF, trích xuất hình
-- `Pillow`: Xử lý ảnh nếu cần crop
+- `pypdf` + `Pillow`: Trích xuất ảnh trang SGK PDF thuần Python (qua `scripts/sgk_json_lookup.py --extract-pages`), thay thế khi `PyMuPDF (fitz)` bị Windows Application Control chặn DLL `_mupdf`
+- `Pillow`: Crop vùng hình minh họa SGK (`PIL.Image.crop`) và tính đúng `aspect ratio`
 
 ## Cải tiến liên tục
 Sau mỗi lần tạo slide, ghi nhận feedback vào:
@@ -515,7 +519,7 @@ Sau mỗi lần tạo slide, ghi nhận feedback vào:
 > Slide **KHÔNG** phải bản sao KHBD, **KHÔNG** phải tài liệu hướng dẫn giáo viên và **TUYỆT ĐỐI KHÔNG** đưa kịch bản điều hành lớp học (`"GV tổ chức..."`, `"HS nhận ra..."`, `"Bước 1..."`) hoặc bảng mã năng lực chuyên môn (`NLa–NLe`, `CV 3456`) lên màn hình.
 
 ### 1. Quy trình 4 Bước Phân tích Trước khi Thiết kế Slide
-1. **Bước 1 – Đọc SGK (`D:\UNIGO\SGK\`):** Xác định tên bài, chủ đề, yêu cầu cần đạt, các đơn vị kiến thức, thuật ngữ chuẩn, hình ảnh minh họa gốc, sơ đồ/bảng biểu, câu hỏi luyện tập và nhiệm vụ vận dụng.
+1. **Bước 1 – Đọc SGK (`SGK_json` + PDF gốc):** Với Tin học Lớp 3–8, chạy `python d:\UNIGO\scripts\sgk_json_lookup.py --grade <X> --lesson <Y> --extract-pages <dir>` để lấy ngữ liệu văn bản chính xác + trang in SGK + ảnh trang PDF gốc (lưu ý Tin học 5 Bài 10–12 đọc trực tiếp từ ảnh trang PDF do JSON bị lệch bản thảo). Xác định tên bài, chủ đề, yêu cầu cần đạt, các đơn vị kiến thức, thuật ngữ chuẩn, hình ảnh minh họa gốc, sơ đồ/bảng biểu, câu hỏi luyện tập và nhiệm vụ vận dụng.
 2. **Bước 2 – Đọc KHBD tương ứng (`D:\UNIGO\KHBD_Tin_học_Chuẩn_Mới\` hoặc `D:\UNIGO\KHBD_Tin_học\`):** Nắm trình tự hoạt động, thời điểm xuất hiện từng nội dung và các điểm chốt kiến thức (không sao chép nguyên văn lời dẫn GV).
 3. **Bước 3 – Lập Bản đồ nội dung Slide (`Slide Content Map`):** Lưu tại `D:\UNIGO\UNIGO_TIN_HOC_SLIDE_PROJECT\03_LESSON_CONTENT_MAP\` với bảng 4 cột: `Thứ tự | Nội dung kiến thức (Ngôn ngữ HS) | Mục đích slide | Hình ảnh cần có`.
 4. **Bước 4 – Kiểm tra tính thống nhất:** Đối chiếu Bản đồ slide với SGK và KHBD, đảm bảo không thiếu kiến thức trọng tâm, không sai thuật ngữ SGK và không lẫn ngôn ngữ giáo viên.

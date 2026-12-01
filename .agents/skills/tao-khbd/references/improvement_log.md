@@ -66,3 +66,19 @@
   3. Trích xuất 330 hình ảnh SGK gốc + tạo mới 31 sơ đồ Infographic Tiếng Việt 100%.
   4. Xây dựng mới 105 bộ Slide bài giảng `.pptx` (12 slide/bài) đồng bộ 1-1 và nâng cấp toàn bộ các bộ slide hiện có.
   5. Cập nhật đồng bộ 5 Skills: `tao-khbd`, `tao-slide-bai-giang`, `nang-luc-so`, `unigo-giao-vien`, `sgk-ocr`.
+
+
+---
+
+## 2026-11-30 - Tích hợp Bộ dữ liệu `SGK_json` & Khắc phục 5 lỗi kỹ thuật cho KHBD + Slide
+
+- **Phạm vi kiểm định:** Đối chiếu 1-1 trên NotebookLM (`Notebook dùng chung UNIGO` & `UNIGO - Bộ SGK Tin học JSON (Lớp 3 - 12)`) và kiểm tra trực tiếp 12 file JSON (`d:\UNIGO\SGK\SGK_json\`) với 6 cuốn SGK KNTT PDF gốc Lớp 3–8.
+- **Các phát hiện đã xử lý triệt để:**
+  1. **PDF scan vs JSON text:** Các file PDF gốc Lớp 3, 6 có `0` ký tự text qua `pypdf`, Lớp 4 lỗi bảng mã font CMap. `SGK_json` giải quyết hoàn toàn việc đọc văn bản tiếng Việt sạch.
+  2. **Lệch số trang `<!-- page:X -->`:** Thẻ trang trong JSON bị lệch `±1..2` trang (và thiếu trang cuối ở Lớp 6 Bài 5, 8; nhảy lùi ở cụm 8B/9A Lớp 5) so với trang in SGK gốc. Đã lập bảng trang in chuẩn xác từ Mục lục gốc tại `references/sgk_json_manifest.json`.
+  3. **Lệch index bài A/B:** JSON xếp xen kẽ `8A/8B`, `8a/8b..11a/11b` đẩy Bài 12 Lớp 8 sang index 16. `scripts/sgk_json_lookup.py` khóa tra cứu theo `lesson_code` / `lesson_id`, cấm tra theo index.
+  4. **Nhiễu `common_misconceptions` & khóa Lớp 11 KHMT:** Đã loại bỏ `common_misconceptions` (20/20 bài Lớp 8 bị lặp lỗi địa chỉ `$`) và hỗ trợ song song `full_transcript_md`.
+  5. **Dị bản Tin học 5 (Bài 10, 11, 12):** Ba bài đầu Chủ đề 6 của Lớp 5 trong JSON bị khác bản thảo so với SGK KNTT in chính thức (Bài 13–16 khớp nguyên văn). Manifest gắn cờ `draft_mismatch_use_pdf` và CLI tự cảnh báo + trích xuất trang PDF gốc qua `pypdf` + `Pillow` (vượt lỗi Windows chặn DLL `_mupdf`).
+- **Tài sản mới & Skills đã cập nhật:**
+  - Tạo mới: `scripts/sgk_json_lookup.py`, `.agents/skills/tao-khbd/references/sgk_json_manifest.json`
+  - Cập nhật: `tao-khbd/SKILL.md`, `tao-slide-bai-giang/SKILL.md`, `unigo-giao-vien/SKILL.md`.

@@ -96,17 +96,28 @@ Nếu cấp = Lớp 6 / Lớp 7 / Lớp 8 / Lớp 9:
 **Thực hiện — PHÂN BIỆT NGUỒN TÀI LIỆU THEO MÔN HỌC:**
 
 #### A. Đối với môn TIN HỌC:
-- **Nguồn chính:** SGK tại `D:\UNIGO\SGK\Lớp_{X}\`
-- **Nguồn bổ sung — SGV (Sách giáo viên):** Truy vấn từ **NotebookLM** (Notebook "Notebook dùng chung UNIGO"):
-  - ID: `f6c754f2-0291-40f3-bdc8-8b8cd37ef396`
-  - SGV Lớp 3: source `758b8616-8e91-4e0d-9756-0596287a2298`
-  - SGV Lớp 6: source `d50aac9c-91b3-4ae8-a5ea-a0227761ce3c`
-  - SGK Lớp 3: source `7c79c430-0e40-4a91-92af-53ee80c06644`
-  - SGK Lớp 6: source `7a8ae116-e5cb-474e-a08e-ad4628bd3fd1`
+- **Nguồn văn bản chuẩn Tầng 1 (Khối 3 – 8, ưu tiên số 1):** Chạy CLI chuẩn hóa đọc `D:\UNIGO\SGK\SGK_json\`:
+  ```powershell
+  python d:\UNIGO\scripts\sgk_json_lookup.py --grade <3..8> --lesson <mã_bài_hoặc_tên_bài>
+  ```
+  *(Script tự động tra theo [sgk_json_manifest.json](file:///d:/UNIGO/.agents/skills/tao-khbd/references/sgk_json_manifest.json), ghép sẵn YCCĐ từ `yccd_khdh_data.json` & phân tiết từ `generate_lbg.py`, trả đúng số trang in SGK, lọc nhiễu và cảnh báo dị bản).*
+- **5 Quy tắc an toàn BẮT BUỘC khi khai thác `SGK_json`:**
+  1. **Phạm vi:** Bộ JSON chỉ có **Tin học Lớp 3–12**. Tiền Tiểu học, Lớp 1, Lớp 2 và toàn bộ môn Robotics **không dùng JSON này**.
+  2. **KHÔNG tra theo index mảng:** Các lớp có chủ đề lựa chọn A/B (Lớp 4 bài 12A/12B, Lớp 5 bài 8A/8B–9A/9B, Lớp 8 bài 8a/8b–11a/11b) bị xếp xen kẽ làm lệch số thứ tự phía sau (VD: Bài 12 Lớp 8 nằm ở index 16). Luôn tra qua `sgk_json_lookup.py` hoặc `lesson_id` / `lesson_title`.
+  3. **KHÔNG tin thẻ `<!-- page:X -->` thô trong JSON:** Thẻ này bị lệch `±1..2` trang hoặc thiếu trang cuối. Luôn lấy `printed_page_start–printed_page_end` từ `sgk_json_lookup.py` / `sgk_json_manifest.json` để ghi `(Trang SGK: X)`.
+  4. **KHÔNG dùng trường `common_misconceptions`:** Trường này có nhiễu chéo bài (20/20 bài Lớp 8 bị gắn nhầm lỗi địa chỉ tuyệt đối `$`). Chỉ lấy `learning_objectives`, `core_knowledge` và `full_transcript` (hoặc `full_transcript_md` với Lớp 11 KHMT).
+  5. **Cảnh báo dị bản Tin học Lớp 5 (Bài 10, 11, 12):** 3 bài *Cấu trúc tuần tự* (Bài 10), *Cấu trúc lặp* (Bài 11), *Thực hành sử dụng lệnh lặp* (Bài 12) trong `05-sgk-tin-hoc-5_full.json` bị lệch bản thảo so với SGK in chính thức. BẮT BUỘC trích ảnh trang PDF gốc bằng `--extract-pages` hoặc đọc từ nguồn PDF trên NotebookLM.
+- **Nguồn văn bản & ảnh gốc (Khối Tiền TH, 1–2, các bài dị bản & hình minh họa):**
+  - PDF & ảnh SGK tại `D:\UNIGO\SGK\Lớp_{X}\` (`python d:\UNIGO\scripts\sgk_json_lookup.py --grade <X> --lesson <Y> --extract-pages <dir>` dùng `pypdf` thuần Python — tránh lỗi Windows chặn DLL `_mupdf` của PyMuPDF).
+- **Nguồn bổ sung — SGV, PDF gốc & bản JSON trên NotebookLM:**
+  - **Notebook `"Notebook dùng chung UNIGO"`** (`f6c754f2-0291-40f3-bdc8-8b8cd37ef396`):
+    - SGK PDF gốc Lớp 3..8: `7c79c430...` (L3), `7300e43e...` (L4), `a9f8bf8e...` (L5), `7a8ae116...` (L6), `883a4a8d...` (L7), `5ba03c44...` (L8).
+    - SGK_JSON Markdown Lớp 3..8: `8354968a-1a9e-41a3-8c16-b7b73d19be77` (L3), `57b47146-8704-4c36-899a-2074956731bd` (L4), `b4422280-b788-4ab4-a497-eb40749ab58a` (L5), `0cb442a4-87b5-40d7-91a9-d57b1bb52733` (L6), `8c18d1b7-0d56-451d-bf1e-eb3eb12bab95` (L7), `e715126c-87c4-4db5-b122-cf314264ebac` (L8).
+    - SGV / BDGV Lớp 3..8: `758b8616...` (L3), `878fbee1...` (L4), `7678b4cb...` (L5), `d50aac9c...` (L6), `17590b51...` (L7), `aad2b61a...` (L8).
+  - **Notebook `"UNIGO - Bộ SGK Tin học JSON (Lớp 3 - 12)"`** (`5a8e7212-4a7d-4a6c-ace3-b04f6d4aba66`): Chứa đủ 12 cuốn Lớp 3–12.
 - **KHBD tham khảo (KHÔNG phải bản tiên quyết, CHỈ tham khảo):**
   - `D:\UNIGO\Phân phối chương trình\Tin học\KHBD TIN HỌC 3,4,5 KNTT (1)\`
-- SGK dạng PDF: Dùng `pypdf` hoặc `pdfplumber` để trích xuất văn bản.
-- SGK dạng ảnh quét: Dùng RapidOCR / PaddleOCR (`python d:\UNIGO\scripts\sgk_ocr.py <file>`).
+- SGK dạng ảnh quét chưa số hóa: Dùng `sgk_json_lookup.py --extract-pages` + `read_file` hoặc `python d:\UNIGO\scripts\sgk_ocr.py <file>`.
 
 #### Quy trình đọc SGK chi tiết (BẮT BUỘC):
 
@@ -417,7 +428,9 @@ D:\UNIGO\KHBD_Robotics\{Khối_lớp}\{Bài_XX}\
 ### 1. Tài liệu Môn Tin học
 | Tài liệu | Đường dẫn / Tên file |
 |:---|:---|
-| SGK Tin học | `D:\UNIGO\SGK\Lớp_{X}\` |
+| SGK Tin học (Text chuẩn Lớp 3–12) | `D:\UNIGO\SGK\SGK_json\` qua `python d:\UNIGO\scripts\sgk_json_lookup.py` |
+| Manifest chuẩn hóa SGK_json | `D:\UNIGO\.agents\skills\tao-khbd\references\sgk_json_manifest.json` |
+| SGK Tin học (PDF & ảnh gốc) | `D:\UNIGO\SGK\Lớp_{X}\` |
 | PPCT Tin học | `D:\UNIGO\Phân phối chương trình\` |
 | CT Tin học 2018 | `D:\UNIGO\Hệ thống mẫu văn bản\Công_văn_quy_định\16. CT_Tin hoc.docx` |
 | **NL đặc thù NLa-NLe (Tin học)** | `D:\UNIGO\.agents\skills\tao-khbd\references\KHBD_NANG_LUC_DAC_THU.md` |
@@ -478,8 +491,8 @@ Khi người dùng gọi các câu lệnh ngắn như:
 Agent **TỰ ĐỘNG KÍCH HOẠT** đầy đủ 10 quy trình bắt buộc sau (tuyệt đối không tạo giáo án rập khuôn/boilerplate):
 
 1. **Quy trình đọc và phân tích SGK & Kho tham chiếu chuẩn:**
-   - Tra cứu trực tiếp nội dung bài học từ `D:\UNIGO\SGK` và kho tham chiếu gốc `D:\UNIGO\Phân phối chương trình\Tin học\KHBD Tin học 345 KNTT` (hoặc kho chuẩn mới `D:\UNIGO\KHBD_Tin_học_Chuẩn_Mới`).
-   - Xác định chính xác trang SGK, tình huống mở đầu (nhân vật An, Minh, Khoa), kênh hình, câu hỏi hoạt động và *Hộp kiến thức ghi nhớ*.
+   - Với Tin học Lớp 3–8, ưu tiên chạy `python d:\UNIGO\scripts\sgk_json_lookup.py --grade <X> --lesson <Y>` để lấy văn bản chuẩn từ `SGK_json`, YCCĐ từ `yccd_khdh_data.json` và trang in chuẩn từ `sgk_json_manifest.json` (nếu là Tin học 5 Bài 10–12 bị cảnh báo dị bản, bắt buộc dùng `--extract-pages` đọc PDF gốc); kết hợp `D:\UNIGO\SGK\Lớp_{X}\` và kho `D:\UNIGO\Phân phối chương trình\Tin học\KHBD Tin học 345 KNTT` (hoặc `D:\UNIGO\KHBD_Tin_học_Chuẩn_Mới`).
+   - Xác định chính xác trang SGK bản in, tình huống mở đầu (nhân vật An, Minh, Khoa), kênh hình, câu hỏi hoạt động và *Hộp kiến thức ghi nhớ*.
 2. **Quy trình xác định mục tiêu bài học (Đo lường được & Cụm danh từ trực tiếp):**
    - Liệt kê đầy đủ gạch đầu dòng `+` dưới dòng `- Sau bài học này em sẽ:`.
    - Mục `1. Kiến thức:` viết bằng danh từ / cụm danh từ trực tiếp, không dùng động từ mơ hồ.

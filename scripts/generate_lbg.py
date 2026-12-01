@@ -77,23 +77,23 @@ PPCT_TIN = {
         14: 'Bạn Robot nghe lệnh',
         15: 'Đường đi đến kho báu',
         16: 'Robot bị lạc rồi!',
-        17: 'Em tìm quy luật & Em làm Robot bằng giấy',
+        17: 'Em tìm quy luật',
         18: 'Ôn tập tư duy máy tính',
         19: 'ĐÁNH GIÁ ĐỊNH KỲ 2',
-        20: 'Em kể chuyện bằng hình ảnh',
-        21: 'Nhân vật của em',
-        22: 'Ngôi nhà và khu vườn',
-        23: 'Nhân vật biết chuyển động',
-        24: 'Thêm âm thanh cho câu chuyện',
-        25: 'Câu chuyện của em',
-        26: 'Làm việc cùng bạn',
+        20: 'Em làm Robot bằng giấy',
+        21: 'Em kể chuyện bằng hình ảnh',
+        22: 'Nhân vật của em',
+        23: 'Ngôi nhà và khu vườn',
+        24: 'Nhân vật biết chuyển động',
+        25: 'Thêm âm thanh cho câu chuyện',
+        26: 'Câu chuyện của em',
         27: 'Ôn tập sáng tạo số',
         28: 'ĐÁNH GIÁ ĐỊNH KỲ 3',
-        29: 'Robot quanh em',
-        30: 'Điều khiển Robot',
-        31: 'Robot vượt mê cung',
-        32: 'AI quanh em',
-        33: 'Con người và máy thông minh',
+        29: 'Làm việc cùng bạn',
+        30: 'Robot quanh em',
+        31: 'Điều khiển Robot',
+        32: 'Robot vượt mê cung',
+        33: 'AI quanh em',
         34: 'ĐÁNH GIÁ ĐỊNH KỲ 4',
         35: 'Ngày hội Em khám phá công nghệ',
     },
@@ -115,23 +115,23 @@ PPCT_TIN = {
         14: 'Một việc – nhiều bước',
         15: 'Chỉ đường cho nhân vật',
         16: 'Mê cung của em',
-        17: 'Sửa lỗi đường đi & Làm quen lập trình trực quan',
+        17: 'Sửa lỗi đường đi',
         18: 'Ôn tập Coding cơ bản',
         19: 'ĐÁNH GIÁ ĐỊNH KỲ 2',
-        20: 'Kể chuyện số',
-        21: 'Tạo nhân vật',
-        22: 'Tạo bối cảnh',
-        23: 'Nhân vật chuyển động',
-        24: 'Âm thanh và lời kể',
-        25: 'Dự án: Câu chuyện số',
-        26: 'Chia sẻ và làm việc nhóm',
-        27: 'Hoàn thiện sản phẩm',
+        20: 'Làm quen lập trình trực quan',
+        21: 'Kể chuyện số',
+        22: 'Tạo nhân vật',
+        23: 'Tạo bối cảnh',
+        24: 'Nhân vật chuyển động',
+        25: 'Âm thanh và lời kể',
+        26: 'Dự án: Câu chuyện số',
+        27: 'Chia sẻ và làm việc nhóm',
         28: 'ĐÁNH GIÁ ĐỊNH KỲ 3',
-        29: 'Robot quanh em',
-        30: 'Điều khiển robot',
-        31: 'Robot thực hiện nhiệm vụ',
-        32: 'AI quanh em',
-        33: 'Sử dụng công nghệ an toàn',
+        29: 'Hoàn thiện sản phẩm',
+        30: 'Robot quanh em',
+        31: 'Điều khiển robot',
+        32: 'Robot thực hiện nhiệm vụ',
+        33: 'AI quanh em',
         34: 'ĐÁNH GIÁ ĐỊNH KỲ 4',
         35: 'Ngày hội Em sáng tạo số',
     },
@@ -153,23 +153,23 @@ PPCT_TIN = {
         14: 'Thu nhận và xử lý thông tin',
         15: 'Một nhiệm vụ thành nhiều bước',
         16: 'Thuật toán bằng lời và hình',
-        17: 'Lập trình trực quan: chuỗi lệnh & Lặp lại một hành động',
-        18: 'Chạy thử, sửa lỗi & Ôn tập Đánh giá định kỳ 2',
+        17: 'Lập trình trực quan: chuỗi lệnh',
+        18: 'Ôn tập Đánh giá định kỳ 2',
         19: 'ĐÁNH GIÁ ĐỊNH KỲ 2',
-        20: 'Thiết kế câu chuyện số',
-        21: 'Thiết kế nhân vật',
-        22: 'Thiết kế bối cảnh',
-        23: 'Animation: chuyển động',
-        24: 'Tương tác và âm thanh',
-        25: 'Dự án: Hoạt hình ngắn',
-        26: 'Thiết kế sản phẩm nhóm',
-        27: 'Kiểm thử và hoàn thiện',
+        20: 'Lặp lại một hành động',
+        21: 'Chạy thử và sửa lỗi',
+        22: 'Thiết kế câu chuyện số',
+        23: 'Thiết kế nhân vật',
+        24: 'Thiết kế bối cảnh',
+        25: 'Animation: chuyển động',
+        26: 'Tương tác và âm thanh',
+        27: 'Dự án: Hoạt hình ngắn',
         28: 'ĐÁNH GIÁ ĐỊNH KỲ 3',
-        29: 'Robot và cảm biến',
-        30: 'Lập trình robot theo nhiệm vụ',
-        31: 'Robot giải quyết vấn đề',
-        32: 'AI có thể làm gì?',
-        33: 'AI có thể sai – dữ liệu cần kiểm tra',
+        29: 'Thiết kế sản phẩm nhóm',
+        30: 'Kiểm thử và hoàn thiện',
+        31: 'Robot và cảm biến',
+        32: 'Lập trình robot theo nhiệm vụ',
+        33: 'AI có thể làm gì?',
         34: 'ĐÁNH GIÁ ĐỊNH KỲ 4',
         35: 'Ngày hội Young Innovator',
     },
@@ -540,26 +540,26 @@ PPCT_ROB['8'] = PPCT_ROB['5'].copy()
 PPCT_TIN_5C1_NEW = {
     13: 'Bài 6: Định dạng kí tự và bố trí hình ảnh trong văn bản (Tiết 1)',
     14: 'Bài 6: Định dạng kí tự và bố trí hình ảnh trong văn bản (Tiết 2)',
-    15: 'Bài 7: Thực hành soạn thảo văn bản (Tiết 1, 2)',
-    16: 'Bài 8A: Làm quen với phần mềm đồ họa',
-    17: 'Bài 9A: Sử dụng phần mềm đồ hoạ tạo sản phẩm số',
+    15: 'Bài 7: Thực hành soạn thảo văn bản (Tiết 1)',
+    16: 'Bài 7: Thực hành soạn thảo văn bản (Tiết 2)',
+    17: 'Bài 8A: Làm quen với phần mềm đồ họa',
     18: 'Ôn tập Đánh giá định kỳ 2',
     19: 'Đánh giá định kỳ 2',
-    20: 'Bài 10: Cấu trúc tuần tự (Tiết 1)',
-    21: 'Bài 10: Cấu trúc tuần tự (Tiết 2)',
-    22: 'Bài 11: Cấu trúc lặp (Tiết 1)',
-    23: 'Bài 11: Cấu trúc lặp (Tiết 2)',
-    24: 'Bài 12: Thực hành sử dụng lệnh lặp (Tiết 1)',
-    25: 'Bài 12: Thực hành sử dụng lệnh lặp (Tiết 2)',
+    20: 'Bài 9A: Sử dụng phần mềm đồ hoạ tạo sản phẩm số',
+    21: 'Bài 10: Cấu trúc tuần tự (Tiết 1)',
+    22: 'Bài 10: Cấu trúc tuần tự (Tiết 2)',
+    23: 'Bài 11: Cấu trúc lặp (Tiết 1)',
+    24: 'Bài 11: Cấu trúc lặp (Tiết 2)',
+    25: 'Bài 12: Thực hành sử dụng lệnh lặp (Tiết 1)',
     26: 'Ôn tập Đánh giá định kỳ 3',
     27: 'Đánh giá định kỳ 3',
-    28: 'Bài 13: Cấu trúc rẽ nhánh (Tiết 1)',
-    29: 'Bài 13: Cấu trúc rẽ nhánh (Tiết 2)',
-    30: 'Bài 14: Sử dụng biến trong chương trình (Tiết 1)',
-    31: 'Bài 14: Sử dụng biến trong chương trình (Tiết 2)',
+    28: 'Bài 12: Thực hành sử dụng lệnh lặp (Tiết 2)',
+    29: 'Bài 13: Cấu trúc rẽ nhánh (Tiết 1)',
+    30: 'Bài 13: Cấu trúc rẽ nhánh (Tiết 2)',
+    31: 'Bài 14: Sử dụng biến trong chương trình (Tiết 1)',
     32: 'Ôn tập Đánh giá định kỳ 4',
     33: 'Đánh giá định kỳ 4',
-    34: 'Tổng kết năm học',
+    34: 'Bài 14: Sử dụng biến trong chương trình (Tiết 2)',
     35: 'Tổng kết năm học',
 }
 
@@ -590,71 +590,55 @@ PPCT_ROB_5C1_NEW = {
 }
 
 # ─────────────────────────────────────────────────────────────────────────────
-# ĐIỀU CHỈNH BÙ / GỘP / ĐẨY TIẾT DO NGHỈ LỄ & SỰ KIỆN (TUẦN 5, 10, 12, 13, 16, 17)
-# Key: (tuan_so, lop, mon_int, ppct) -> Tên bài dạy nối tiếp & gộp bài đuổi kịp trước ĐGĐK
+# LẬP LỊCH TUẦN TỰ THEO THỜI GIAN THỰC (1 BÀI / 1 TIẾT, BÙ TIN VÀO ROBOTICS)
 # ─────────────────────────────────────────────────────────────────────────────
 
-CATCHUP_LESSON_OVERRIDES = {
-    # 0. Bù Nghỉ lễ Quốc khánh 02/09 & Tổng duyệt khai giảng (Tuần 5 -> Gộp ở Tuần 6 & Tuần 7)
-    # Các lớp học Chiều Thứ 5 (TTH 1, TTH2, 3A1 Tin; 1C1 Rob) và Chiều Thứ 6 (8A1 Rob) đã học ở Tuần 5 nên không cần gộp
-    (6, 'TT3', 'Tin học', 5): 'Làm quen với chuột & Kéo – thả thật vui',
-    (6, '1A1', 'Tin học', 5): 'Chuột: di chuyển và nhấp & Chuột: kéo – thả',
-    (6, '1C1', 'Tin học', 5): 'Chuột: di chuyển và nhấp & Chuột: kéo – thả',
-    (6, '1A1', 'Robotics', 5): 'Bài 4. Chú ốc sên chậm chạp & Bài 5. Xe cảnh sát tuần tra',
-    (6, '2A1', 'Tin học', 5): 'Mở, đóng và chuyển đổi ứng dụng & Tệp là gì?',
-    (6, '2C1', 'Tin học', 5): 'Mở, đóng và chuyển đổi ứng dụng & Tệp là gì?',
-    (6, '2A1', 'Robotics', 5): 'Bài 4. Đàn gà con & Bài 5. Những bạn nhỏ lễ phép',
-    (6, '2C1', 'Robotics', 5): 'Bài 4. Đàn gà con & Bài 5. Những bạn nhỏ lễ phép',
-    (6, '3C1', 'Tin học', 5): 'Bài 2: Xử lí thông tin (Tiết 2) & Bài 3: Máy tính và em (Tiết 1)',
-    (6, '3A1', 'Robotics', 5): 'Bài 4. Đàn gà con & Bài 5. Những bạn nhỏ lễ phép',
-    (6, '3C1', 'Robotics', 5): 'Bài 4. Đàn gà con & Bài 5. Những bạn nhỏ lễ phép',
-    (6, '4C1', 'Tin học', 5): 'Bài 2: Gõ bàn phím đúng cách (Tiết 2) & Bài 3: Thông tin trên trang Web (Tiết 1)',
-    (6, '4C1', 'Robotics', 5): 'Bài 4. Đàn gà con & Bài 5. Những bạn nhỏ lễ phép',
-    # Robotics Lớp 5C1, 6A1, 7A1 nghỉ 2 tiết ở Tuần 5 (PPCT 3, 4) -> Gộp ở Tuần 7 (PPCT 5, 6) trước ĐGĐK 1 (Tuần 9)
-    (7, '5C1', 'Robotics', 5): 'Bài 3. Robot nhận biết âm thanh & Bài 4. Bộ điều khiển từ xa',
-    (7, '5C1', 'Robotics', 6): 'Bài 5. Động cơ Dynamixel hoạt động thế nào? & Bài 6. Phương tiện giao thông qua các thời đại',
-    (7, '6A1', 'Robotics', 5): 'Bài 3. Robot nhận biết âm thanh & Bài 4. Bộ điều khiển từ xa',
-    (7, '6A1', 'Robotics', 6): 'Bài 5. Động cơ Dynamixel hoạt động thế nào? & Bài 6. Phương tiện giao thông qua các thời đại',
-    (7, '7A1', 'Robotics', 5): 'Bài 3. Robot nhận biết âm thanh & Bài 4. Bộ điều khiển từ xa',
-    (7, '7A1', 'Robotics', 6): 'Bài 5. Động cơ Dynamixel hoạt động thế nào? & Bài 6. Phương tiện giao thông qua các thời đại',
+# Bỏ cơ chế gộp 2 bài vào 1 tiết; giữ dict rỗng để tương thích import từ script khác
+CATCHUP_LESSON_OVERRIDES = {}
 
-    # 1. Lớp 2A1 - Tin học (Bù 1 tiết ĐÁNH GIÁ ĐỊNH KỲ 1 bị nghỉ Dã ngoại Tuần 12)
-    (13, '2A1', 'Tin học', 12): 'ĐÁNH GIÁ ĐỊNH KỲ 1',
-    (14, '2A1', 'Tin học', 13): 'Thông tin và dữ liệu & Thông tin dạng chữ, hình, âm thanh, video',
-
-    # 2. Lớp 3C1 - Robotics (Bù 1 tiết Bài 9. Môi trường biển bị nghỉ Dã ngoại Tuần 12)
-    (13, '3C1', 'Robotics', 12): 'Bài 9. Môi trường biển',
-    (14, '3C1', 'Robotics', 13): 'Bài 10. Cùng câu cá nào! & Bài 11. Thế giới khủng long',
-
-    # 3. Lớp 6A1 - Tin học (Bù Bài 5. Internet bị nghỉ Dã ngoại Tuần 12, đuổi kịp ở Tuần 16)
-    (14, '6A1', 'Tin học', 13): 'Bài 5. Internet (Tiết 1, 2)',
-    (14, '6A1', 'Tin học', 14): 'Bài 6. Mạng thông tin toàn cầu (Tiết 1)',
-    (16, '6A1', 'Tin học', 15): 'Bài 6. Mạng thông tin toàn cầu (Tiết 2)',
-    (16, '6A1', 'Tin học', 16): 'Bài 7. Tìm kiếm thông tin trên Internet (Tiết 1, 2)',
-
-    # 4. Lớp 8A1 - Tin học (Bù Bài 5 Tiết 2 & Bài 6 Tiết 1 bị nghỉ Dã ngoại Tuần 12, đuổi kịp ở Tuần 16)
-    (14, '8A1', 'Tin học', 13): 'Bài 5. Sử dụng bảng tính giải quyết bài toán thực tế (Tiết 2)',
-    (14, '8A1', 'Tin học', 14): 'Bài 6. Sắp xếp và lọc dữ liệu (Tiết 1, 2)',
-    (16, '8A1', 'Tin học', 15): 'Bài 7. Trình bày dữ liệu bằng biểu đồ (Tiết 1, 2)',
-    (16, '8A1', 'Tin học', 16): 'Bài 8a. Làm việc với danh sách dạng liệt kê và hình ảnh trong văn bản (Tiết 1)',
-
-    # 5. Lớp 8A1 - Robotics (Bù Bài 9 & Bài 10 bị nghỉ Lễ hội Halloween Tuần 13, đuổi kịp ở Tuần 17)
-    (15, '8A1', 'Robotics', 13): 'Bài 9. Số ngẫu nhiên',
-    (15, '8A1', 'Robotics', 14): 'Bài 10. Robot hút bụi',
-    (17, '8A1', 'Robotics', 15): 'Bài 11. Lực hấp dẫn & Bài 12. Domino trong Robotics',
-    (17, '8A1', 'Robotics', 16): 'Bài 13. Robot phục vụ đời sống',
-
-    # 6. Bù Mít tinh kỷ niệm ngày Nhà giáo Việt Nam 20-11 (Sáng Thứ Năm 19/11 Tuần 16 -> Gộp ở Tuần 17)
-    (17, 'TT3', 'Tin học', 16): 'Đường đi đến kho báu & Robot bị lạc rồi!',
-    (17, 'TTH 1', 'Tin học', 16): 'Đường đi đến kho báu & Robot bị lạc rồi!',
-    (17, '1A1', 'Robotics', 16): 'Bài 13. Hoạt động mùa hè & Bài 14. Bắt đầu chuyến hành trình cùng tàu hoả',
-
-    # 7. Bù Nghỉ lễ 24/11 (Thứ Ba 24/11 Tuần 17 -> Gộp ở Tuần 18 cho 1C1, TTH2 và Tuần 19 cho 7A1 Robotics)
-    (18, '1C1', 'Tin học', 17): 'Mê cung của em, Sửa lỗi đường đi & Làm quen lập trình trực quan',
-    (18, 'TTH2', 'Tin học', 17): 'Robot bị lạc rồi!, Em tìm quy luật & Em làm Robot bằng giấy',
-    (19, '7A1', 'Robotics', 17): 'Bài 13. Robot phục vụ đời sống & Ôn tập Đánh giá định kỳ 2',
-    (19, '7A1', 'Robotics', 18): 'Đánh giá định kỳ 2',
+# Các ô tiết Robotics được chuyển sang dạy bù môn Tin học ngay sau khi bị mất tiết do lễ/sự kiện
+# Key: (tuan_so, is_sang, day_idx, tiet_tkb) -> Mô tả lý do
+TIN_MAKEUP_IN_ROB_SLOTS = {
+    # Bù Nghỉ lễ 02/09 & Tổng duyệt khai giảng (Tuần 5) ngay ở Tuần 6:
+    (6, True, 3, 2): 'Bù Tin học Tuần 5 (Tổng duyệt khai giảng) cho 1A1',
+    (6, False, 3, 4): 'Bù Tin học Tuần 5 (Nghỉ lễ 02/09) cho 1C1',
+    (6, False, 2, 4): 'Bù Tin học Tuần 5 (Tổng duyệt khai giảng) cho 2A1',
+    (6, True, 3, 4): 'Bù Tin học Tuần 5 (Nghỉ lễ 02/09) cho 2C1',
+    (6, True, 4, 2): 'Bù Tin học Tuần 5 (Nghỉ lễ 02/09) cho 3C1',
+    (6, True, 0, 3): 'Bù Tin học Tuần 5 (Nghỉ lễ 02/09) cho 4C1',
+    # Bù Trải nghiệm Văn Miếu (Tuần 10) cho 6A1 ngay ở Tuần 11:
+    (11, True, 4, 4): 'Bù Tin học Tuần 10 (Văn Miếu) cho 6A1',
+    (11, True, 4, 5): 'Bù Tin học Tuần 10 (Văn Miếu) cho 6A1',
+    # Bù Dã ngoại toàn trường (Tuần 12) cho 2A1, 6A1, 8A1:
+    (13, False, 2, 4): 'Bù Tin học Tuần 12 (Dã ngoại 23/10) cho 2A1',
+    (13, True, 4, 4): 'Bù Tin học Tuần 12 (Dã ngoại 23/10) cho 6A1',
+    (13, True, 4, 5): 'Bù Tin học Tuần 12 (Dã ngoại 23/10) cho 6A1',
+    (15, False, 4, 1): 'Bù Tin học Tuần 12 (Dã ngoại 23/10) cho 8A1',
+    (15, False, 4, 2): 'Bù Tin học Tuần 12 (Dã ngoại 23/10) cho 8A1',
+    # Bù Nghỉ lễ 24/11 (Thứ Ba Tuần 17) cho 1C1 ngay trong Tuần 17:
+    (17, False, 3, 4): 'Bù Tin học Tuần 17 (Nghỉ lễ 24/11) cho 1C1',
 }
+
+
+def is_slot_cancelled(tuan_so, is_sang, day_idx, tiet):
+    """Kiểm tra tiết học có bị nghỉ do lễ / sự kiện toàn trường hay không."""
+    if tuan_so == 5:
+        if day_idx in (0, 1, 2):
+            return 'Nghỉ lễ 02/09'
+        if is_sang and day_idx in (3, 4):
+            return 'Tổng duyệt khai giảng'
+    if tuan_so == 10 and is_sang and day_idx == 4 and tiet in (4, 5):
+        return 'Chương trình học tập trải nghiệm giải mật thư tại Văn Miếu – Quốc Tử Giám'
+    if tuan_so == 12 and day_idx == 4:
+        return 'Dã ngoại toàn trường'
+    if tuan_so == 13 and (not is_sang) and day_idx == 4:
+        return 'Lễ hội Halloween toàn trường'
+    if tuan_so == 16 and is_sang and day_idx == 3:
+        return 'THAM GIA MÍT TINH KỈ NIỆM NGÀY 20-11'
+    if tuan_so == 17 and day_idx == 1:
+        return 'Nghỉ lễ 24/11'
+    return None
+
 
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -935,8 +919,142 @@ def merge_and_format_block(tbl, start_row, end_row, start_col, end_col, text):
     return merged
 
 
+_SEQUENTIAL_CACHE = {}
+
+
+def _build_regular_queue(data_dict):
+    """Lấy danh sách các bài thường (bỏ các tiết Ôn tập & Đánh giá định kỳ)."""
+    return [
+        data_dict[k]
+        for k in sorted(data_dict.keys())
+        if k >= 1 and 'định kỳ' not in data_dict[k].lower()
+    ]
+
+
+def build_sequential_schedule(max_tuan=35):
+    """Lập lịch tuần tự từ Tuần 1..max_tuan theo thời gian thực:
+    - 1 tiết TKB = 1 tiết PPCT (tuyệt đối không gộp bài).
+    - Tiết nghỉ lễ/sự kiện không tăng tiến độ (PPCT để trống).
+    - Các ô trong TIN_MAKEUP_IN_ROB_SLOTS chuyển sang Tin học (Phòng Tin học).
+    - Các tiết Ôn tập & Đánh giá định kỳ được giữ cố định ở tuần chốt;
+      bài Robotics chưa dạy kịp đẩy tuần tự sang sau kì đánh giá.
+    """
+    if max_tuan in _SEQUENTIAL_CACHE:
+        return _SEQUENTIAL_CACHE[max_tuan]
+
+    slots = {}
+    tin_cnt = {}
+    rob_cnt = {}
+    rob_queues = {}
+    tt_tin_queues = {}
+
+    tt_fixed_exams = {
+        11: 'Ôn tập: Bé làm chủ chuột',
+        12: 'ĐÁNH GIÁ ĐỊNH KỲ 1',
+        19: 'Ôn tập tư duy máy tính',
+        20: 'ĐÁNH GIÁ ĐỊNH KỲ 2',
+        28: 'Ôn tập sáng tạo số',
+        29: 'ĐÁNH GIÁ ĐỊNH KỲ 3',
+        34: 'ĐÁNH GIÁ ĐỊNH KỲ 4',
+    }
+    rob_fixed_single = {
+        9: 'Ôn tập Đánh giá định kỳ 1',
+        10: 'Đánh giá định kỳ 1',
+        19: 'Ôn tập Đánh giá định kỳ 2',
+        20: 'Đánh giá định kỳ 2',
+        27: 'Ôn tập Đánh giá định kỳ 3',
+        28: 'Đánh giá định kỳ 3',
+        33: 'Ôn tập Đánh giá định kỳ 4',
+        34: 'Đánh giá định kỳ 4',
+    }
+    rob_fixed_double = {
+        9: ('Ôn tập Đánh giá định kỳ 1', 'Đánh giá định kỳ 1'),
+        19: ('Ôn tập Đánh giá định kỳ 2', 'Đánh giá định kỳ 2'),
+        27: ('Ôn tập Đánh giá định kỳ 3', 'Đánh giá định kỳ 3'),
+        33: ('Ôn tập Đánh giá định kỳ 4', 'Đánh giá định kỳ 4'),
+    }
+
+    for w in range(1, max_tuan + 1):
+        sched_sang = MASTER_SCHEDULE_SANG_OLD if w <= 13 else MASTER_SCHEDULE_SANG_NEW
+        sched_chieu = MASTER_SCHEDULE_CHIEU_OLD if w <= 13 else MASTER_SCHEDULE_CHIEU_NEW
+        for day_idx in range(5):
+            for is_sang, mp in ((True, sched_sang), (False, sched_chieu)):
+                for tiet in range(1, 6):
+                    key = (day_idx, tiet)
+                    if key not in mp:
+                        continue
+                    lop, mon_display, is_rot = mp[key]
+                    p_idx = 0 if (day_idx, tiet - 1) not in mp else 1
+
+                    if w == 1:
+                        mon_lbl = 'Tin - Robotics' if is_rot else mon_display
+                        dd = rotation_do_dung(1) if is_rot else ('Phòng Tin học' if 'Tin' in mon_lbl else 'Bộ Kit Robotics')
+                        slots[(w, is_sang, day_idx, tiet)] = ('1', mon_lbl, lop, 'Tiết 0: Định hướng môn học', dd)
+                        continue
+
+                    if is_slot_cancelled(w, is_sang, day_idx, tiet):
+                        mon_lbl = 'Tin - Robotics' if is_rot else mon_display
+                        slots[(w, is_sang, day_idx, tiet)] = ('', mon_lbl, lop, '', '')
+                        continue
+
+                    orig_mon = rotation_mon(w) if is_rot else mon_display
+                    is_makeup_tin = (w, is_sang, day_idx, tiet) in TIN_MAKEUP_IN_ROB_SLOTS
+                    if is_makeup_tin:
+                        eff_mon = 'Tin học'
+                        mon_lbl = 'Tin học'
+                        dd = 'Phòng Tin học'
+                    else:
+                        eff_mon = orig_mon
+                        mon_lbl = 'Tin - Robotics' if is_rot else mon_display
+                        dd = rotation_do_dung(w) if is_rot else ('Phòng Tin học' if 'Tin' in eff_mon else 'Bộ Kit Robotics')
+
+                    if eff_mon == 'Tin học':
+                        tin_cnt[lop] = tin_cnt.get(lop, 0) + 1
+                        ppct_num = tin_cnt[lop]
+                        ppct_str = str(ppct_num)
+                        if lop.strip().upper().startswith('TT'):
+                            if lop not in tt_tin_queues:
+                                tt_tin_queues[lop] = _build_regular_queue(PPCT_TIN['TT3'])
+                            if w in tt_fixed_exams:
+                                lesson = tt_fixed_exams[w]
+                            else:
+                                lesson = tt_tin_queues[lop].pop(0) if tt_tin_queues[lop] else 'Ngày hội Em khám phá công nghệ'
+                        else:
+                            lesson = get_ppct_lesson(lop, 'Tin học', ppct_num, tuan_so=w)
+                    else:
+                        rob_cnt[lop] = rob_cnt.get(lop, 0) + 1
+                        ppct_num = rob_cnt[lop]
+                        ppct_str = str(ppct_num)
+                        grade = get_grade_key(lop)
+                        if lop not in rob_queues:
+                            rob_queues[lop] = _build_regular_queue(PPCT_ROB.get(grade, {}))
+                        lop_up = lop.strip().upper()
+                        fixed_lesson = None
+                        if lop_up in ('6A1', '7A1', '8A1'):
+                            if w in rob_fixed_double:
+                                fixed_lesson = rob_fixed_double[w][p_idx]
+                        elif lop_up == '5C1':
+                            if w == 9:
+                                fixed_lesson = rob_fixed_double[9][p_idx]
+                            elif w >= 14 and w in rob_fixed_single:
+                                fixed_lesson = rob_fixed_single[w]
+                        else:
+                            if w in rob_fixed_single:
+                                fixed_lesson = rob_fixed_single[w]
+
+                        if fixed_lesson:
+                            lesson = fixed_lesson
+                        else:
+                            lesson = rob_queues[lop].pop(0) if rob_queues[lop] else 'Tổng kết môn học & Triển lãm Robotics'
+
+                    slots[(w, is_sang, day_idx, tiet)] = (ppct_str, mon_lbl, lop, lesson, dd)
+
+    _SEQUENTIAL_CACHE[max_tuan] = slots
+    return slots
+
+
 def populate_lbg_table(tbl, schedule_map, tuan_so, start_date, is_sang=True):
-    is_even = (tuan_so % 2 == 0)
+    seq_slots = build_sequential_schedule(max(tuan_so, 35))
     for day_idx in range(5):
         d = start_date + timedelta(days=day_idx)
         d_lbl = day_label(d)
@@ -947,24 +1065,9 @@ def populate_lbg_table(tbl, schedule_map, tuan_so, start_date, is_sang=True):
             row = tbl.rows[ri]
             set_cell_text(row.cells[0], d_lbl)
             set_cell_text(row.cells[1], str(tiet))
-            key = (day_idx, tiet)
-            if key in schedule_map:
-                lop, mon_display, is_rot = schedule_map[key]
-                if is_rot:
-                    mon_int = rotation_mon(tuan_so)
-                    dd = rotation_do_dung(tuan_so)
-                    mon_lbl = 'Tin - Robotics'
-                    p_idx = 0 if (day_idx, tiet - 1) not in schedule_map else 1
-                    ppct = compute_rotation_ppct(tuan_so, day_idx, is_even, p_idx)
-                    lesson = get_ppct_lesson(lop, mon_int, ppct, tuan_so=tuan_so) if tuan_so > 1 else 'Tiết 0: Định hướng môn học'
-                else:
-                    mon_lbl = mon_display
-                    dd = 'Phòng Tin học' if 'Tin' in mon_lbl else 'Bộ Kit Robotics'
-                    ppct = compute_ppct(tuan_so, day_idx) if tuan_so > 1 else 0
-                    lesson = get_ppct_lesson(lop, mon_lbl, ppct, tuan_so=tuan_so) if tuan_so > 1 else 'Tiết 0: Định hướng môn học'
-                ppct_str = str(ppct) if tuan_so > 1 else '1'
-                if not lesson and ppct == 0:
-                    lesson = 'Tiết 0: Định hướng môn học'
+            skey = (tuan_so, is_sang, day_idx, tiet)
+            if skey in seq_slots:
+                ppct_str, mon_lbl, lop, lesson, dd = seq_slots[skey]
                 set_cell_text(row.cells[2], ppct_str)
                 set_cell_text(row.cells[3], mon_lbl)
                 set_cell_text(row.cells[4], lop)

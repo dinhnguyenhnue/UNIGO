@@ -23,7 +23,7 @@ giảng dạy hoàn chỉnh cho giáo viên trường UNIGO.
 ```
 User Request
     ↓
-    ├── [Tài liệu bài dạy]: Parse (Môn, Lớp, Bài) → [Đọc SGK OCR] → [Đọc PPCT]
+    ├── [Tài liệu bài dạy]: Parse (Môn, Lớp, Bài) → [Tra SGK_json (L3-8) + PDF/OCR + YCCĐ/PPCT]
     │       ├── tao-khbd → KHBD .docx (Tin học + Robotics) → D:\UNIGO\KHBD_[Môn]\
     │       ├── tao-slide-bai-giang → Slide .pptx (CHỈ TIN HỌC) → D:\UNIGO\KHBD_Tin_học\
     │       └── (tùy chọn) Phiếu bài tập, Đề kiểm tra
@@ -68,7 +68,10 @@ Từ câu lệnh của user, trích xuất:
 
 ```
 D:\UNIGO\
-├── SGK\Lớp_{X}\           # Input: SGK PDF
+├── SGK\
+│   ├── Lớp_{X}\           # Input: SGK PDF gốc & ảnh trích xuất
+│   └── SGK_json\          # Input: Dữ liệu văn bản SGK chuẩn hóa (Lớp 3–12)
+├── scripts\sgk_json_lookup.py # Tool tra cứu SGK_json + trang in + ảnh PDF
 ├── Công_văn_quy_định\     # Ref: Công văn, quy định
 ├── Hệ thống mẫu văn bản\ # Ref: Templates (KHBD, slide, v.v.)
 ├── Phân phối chương trình\ # Ref: PPCT
@@ -136,6 +139,8 @@ Sau mỗi phiên làm việc:
 
 | Cần gì | Đọc ở đâu |
 |--------|-----------|
+| **SGK Tin học (Text chuẩn L3–12)** | `SGK\SGK_json\` qua `python d:\UNIGO\scripts\sgk_json_lookup.py` |
+| **Manifest SGK_json & Số trang chuẩn** | `.agents\skills\tao-khbd\references\sgk_json_manifest.json` |
 | Mẫu KHBD Tiểu học | `Hệ thống mẫu văn bản\Khung  giáo án Unigo 2026-2027 Thang 7.2026.docx` |
 | Mẫu KHBD THCS | `Hệ thống mẫu văn bản\PL4-Khung kế hoạch bài dạy (THCS).docx` |
 | Mẫu slide | `Hệ thống mẫu văn bản\Mẫu slide có chân trang.pptx` |
@@ -176,7 +181,7 @@ Khi người dùng đưa ra các lệnh ngắn như:
 - *"Tiếp tục dự án từ checkpoint"*
 
 Agent **TỰ ĐỘNG** xác định (không hỏi lại các quy chuẩn đã lưu):
-1. **Tài liệu SGK cần sử dụng:** Tra tại `D:\UNIGO\SGK\Lớp_[X]\`.
+1. **Tài liệu SGK cần sử dụng:** Với Tin học Lớp 3–8, chạy `python d:\UNIGO\scripts\sgk_json_lookup.py --grade [X] --lesson [Y] --extract-pages <dir>` (kết hợp `D:\UNIGO\SGK\Lớp_[X]\` cho ảnh minh họa & Tin học 5 Bài 10–12). Với Tiền TH / Lớp 1–2 và Robotics, dùng giáo trình tương ứng.
 2. **KHBD tương ứng:** Tra tại `D:\UNIGO\KHBD_Tin_học_Chuẩn_Mới\Lớp_[X]\` và `D:\UNIGO\KHBD_Tin_học\Lớp_[X]\`.
 3. **Template UNIGO:**
    - Slide: `D:\UNIGO\Hệ thống mẫu văn bản\Mẫu slide có chân trang.pptx`.
