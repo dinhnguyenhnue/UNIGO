@@ -131,7 +131,10 @@ if __name__ == "__main__":
         s, e1, w1 = check_spec(p, pool)
         level = "TH" if int(str(s["grade"]).replace("TT", "0")) <= 5 else "THCS"
         out = os.path.join(ROOT, s["output"])
-        e2, w2, n = check_docx(out, level, s.get("kind", "bai_hoc")) if os.path.exists(out) else (["chưa xuất file docx"], [], 0)
+        # Lớp 1, 2, Tiền TH không có SGK → không bắt buộc hình (kind "khong_sgk" bỏ yêu cầu hình trong docx)
+        no_sgk = not (str(s["grade"]).isdigit() and 3 <= int(s["grade"]) <= 8)
+        kind = "khong_sgk" if no_sgk else s.get("kind", "bai_hoc")
+        e2, w2, n = check_docx(out, level, kind) if os.path.exists(out) else (["chưa xuất file docx"], [], 0)
         errs, warns = e1 + e2, w1 + w2
         total += len(errs)
         print(f"{'ĐẠT ' if not errs else 'LỖI '} {os.path.basename(p)}  ({n} hình)")
