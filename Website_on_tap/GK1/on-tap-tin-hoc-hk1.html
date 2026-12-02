@@ -129,6 +129,8 @@ if(urlParams.get("lop")&&D[urlParams.get("lop")])lop=parseInt(urlParams.get("lop
 let curClass=urlParams.get("cls")||ST.curClass||(lop?(GRADE_CLASSES[lop]||["6A1"])[0]:"");
 let curStudent=urlParams.get("name")||ST.curStudent||"";
 let curPc=urlParams.get("pc")||ST.curPc||"Máy tự do";
+// Đến từ trang chủ đã đăng nhập → không hỏi lại lớp, tên
+let idLocked=!!(lop&&urlParams.get("name"));
 
 const save=()=>{try{ST.lop=lop;ST.curClass=curClass;ST.curStudent=curStudent;ST.curPc=curPc;localStorage.setItem(KEY,JSON.stringify(ST))}catch(e){}};
 save();
@@ -407,7 +409,7 @@ function home(keep){
   stopQuizTimer();
   const w=el("div","wrap stage home");
   const brand=el("div","brand"),bt=el("div");
-  bt.append(el("h1",null,"Ôn tập Tin học học kì 1"),el("p","mu","Chọn lớp, tên và phần ôn tập là bắt đầu được."));
+  bt.append(el("h1",null,"Ôn tập Tin học học kì 1"),el("p","mu",idLocked?"Chọn phần ôn tập là bắt đầu được.":"Chọn lớp, tên và phần ôn tập là bắt đầu được."));
   brand.append(BOT("happy"),bt);
 
   const c1=el("section","card");c1.append(el("h2",null,"1. Em học lớp mấy?"));
@@ -420,7 +422,7 @@ function home(keep){
   }
   c1.append(gg);
 
-  const c3=el("section","card");c3.append(el("h2",null,"3. Chọn phần ôn tập"));
+  const c3=el("section","card");c3.append(el("h2",null,idLocked?"Chọn phần ôn tập":"3. Chọn phần ôn tập"));
   if(!lop)c3.append(el("p","mu","Các phần ôn tập sẽ hiện ra khi em chọn lớp."));
   else{
     const d=D[lop],p=P(),n=Math.min(10,d.q.length),ns=stationList().length;
@@ -443,7 +445,12 @@ function home(keep){
     const hb=el("button","btn sec sm hist-btn","📊 Xem kết quả của em");hb.type="button";hb.onclick=historyPage;
     c3.append(g,hb);
   }
-  w.append(topBar(brand),c1,buildIdentityBar(),c3);
+  if(idLocked){
+    const hi=el("section","card idbar row");
+    const chg=el("button","btn sec sm","Đổi");chg.type="button";chg.onclick=()=>{idLocked=false;home(true)};
+    hi.append(el("span",null,"Chào "+curStudent+" ("+curClass+")"),chg);
+    w.append(topBar(brand),hi,c3);
+  }else w.append(topBar(brand),c1,buildIdentityBar(),c3);
   if(keep){const y=window.scrollY;app.replaceChildren(w);window.scrollTo(0,y)}else view(w);
   save();
 }
