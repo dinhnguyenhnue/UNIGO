@@ -91,7 +91,7 @@ if ($Agent -eq 'codex') {
   $relPrompt = ".agents/runs/$runId/prompt.md"
   $agyExe = 'agy'
   if (-not (Get-Command agy -ErrorAction SilentlyContinue)) {
-    $found = Get-ChildItem "$env:LOCALAPPDATA\agy\bin\agy*" -ErrorAction SilentlyContinue | Where-Object { $_.Extension -in '.exe', '.cmd' } | Select-Object -First 1
+    $found = Get-ChildItem "$env:LOCALAPPDATA\agy\bin\agy*", "$env:USERPROFILE\.gemini\bin\agy*" -ErrorAction SilentlyContinue | Where-Object { $_.Extension -in '.exe', '.cmd' } | Select-Object -First 1
     if (-not $found) { throw 'Antigravity CLI (agy) not found. Install it and sign in once with: agy' }
     $agyExe = "`"$($found.FullName)`""
   }

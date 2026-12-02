@@ -183,3 +183,18 @@ Mỗi dòng ghi **mã câu → nội dung sau khi sửa** (câu hỏi ⇒ đáp 
   - OFF8.12–8.16: Excel cơ bản lớp 7.
 - **Lớp 1–2:** máy chưa có SGK Tin học 1–2 (không có JSON hay PDF trong `D:\UNIGO\SGK`), nên chưa đối chiếu được.
 - **Câu tự luận (E…) lớp 4–8 và câu vận dụng H…41–56:** mới đọc lướt, chưa soát từng câu.
+
+## Lượt 2: soát theo tài liệu tập huấn, bồi dưỡng giáo viên (2/12/2026)
+
+Antigravity (`agy`) đọc tài liệu TLTH/BDGV Tin học 3–8 (`Phân phối chương trình/Sach-giao-vien/`) cùng chốt neo SGK, rồi soát từng mục ở trên. Claude kiểm lại từng đề xuất trên SGK trước khi sửa.
+
+- `H3.43`: "mở tệp nhạc" → "mở bài hát" (khái niệm tệp thuộc Bài 8–9, học kì II).
+- `QG4_GK1_B1_9`: bỏ "hệ điều hành Windows"; hỏi "Phần mềm trò chơi thuộc loại nào? ⇒ Phần mềm" (SGK 4 Bài 1).
+- `QG4_GK1_B1_10`: bỏ "máy tính bảng, màn hình cảm ứng"; hỏi "Màn hình, ống kính, loa của điện thoại thông minh ⇒ Phần cứng" (SGK 4 Bài 1).
+- `QG4_GK1_B4_37`: bỏ "báo chính thống, trang .edu"; đáp án là "Tìm theo từ khoá, có thầy cô hoặc bố mẹ giúp đỡ" (YCCĐ Bài 4).
+- `QG5_GK1_B2_13`, `OFF5.5`: bỏ ".edu, .gov"; đáp án là "Trang của cơ quan, tổ chức chính thống" (SGK 5: nguồn tin cậy, chính thống).
+- `OFF5.3`: câu hỏi nói rõ "tìm thông tin bằng từ khoá trên một website".
+- `QG8_GK1_B5_40`: "ô tham chiếu" → "địa chỉ ô trong công thức" (cách gọi của SGK 8).
+- `OFF8.2`: đáp án theo đúng chữ SGK là "Mạch tích hợp cỡ rất lớn và bộ vi xử lí"; phương án nhiễu là công nghệ của các thế hệ khác. Giữ mốc 1974 – 1990 vì SGK 8 ghi đúng mốc này.
+
+Lớp 6 và lớp 7: không phát hiện vấn đề. Toàn bộ lưu ý ra đề từ tài liệu giáo viên nằm ở `.agents/runs/*-antigravity-read/result.md` (máy cục bộ).
