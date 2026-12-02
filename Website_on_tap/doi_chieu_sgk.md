@@ -198,3 +198,14 @@ Antigravity (`agy`) đọc tài liệu TLTH/BDGV Tin học 3–8 (`Phân phối 
 - `OFF8.2`: đáp án theo đúng chữ SGK là "Mạch tích hợp cỡ rất lớn và bộ vi xử lí"; phương án nhiễu là công nghệ của các thế hệ khác. Giữ mốc 1974 – 1990 vì SGK 8 ghi đúng mốc này.
 
 Lớp 6 và lớp 7: không phát hiện vấn đề. Toàn bộ lưu ý ra đề từ tài liệu giáo viên nằm ở `.agents/runs/*-antigravity-read/result.md` (máy cục bộ).
+
+## Lượt 3: đối chiếu bằng NotebookLM (sổ "UNIGO - Bộ SGK Tin học JSON", 02/12/2026)
+
+Soát 17 câu HK1 lớp 3–8 có phương án dạng "tất cả…/không có…" (dễ có hơn một đáp án đúng):
+
+- 16 câu khớp đáp án SGK, chỉ có một đáp án đúng; giữ nguyên.
+  Lớp 3: 54 · Lớp 4: 5, 41, 52 · Lớp 5: 9, 20, 43, 56 · Lớp 6: 30, 41, 47 · Lớp 7: 42, 45, 55 · Lớp 8: 14, 55.
+  Lớp 4 câu 5 tự đối chiếu với chốt neo, vì NotebookLM trả nhầm lượt.
+  Lớp 6 câu 47 (đứt cáp quang vào Router): SGK không nêu tình huống, nhưng là câu vận dụng kiến thức Bài 4; giữ nguyên.
+- Lớp 8 câu 30 (Bài 6): tuỳ chọn "Top 10…" của Number Filters nằm ngoài SGK.
+  Thay bằng câu về khái niệm lọc dữ liệu theo SGK: "chọn và chỉ hiển thị các hàng thỏa mãn tiêu chí, tạm thời ẩn các hàng không thỏa mãn".
