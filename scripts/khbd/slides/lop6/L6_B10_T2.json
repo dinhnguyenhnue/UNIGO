@@ -1,0 +1,28 @@
+{
+ "grade": 6,
+ "grade_label": "lớp 6",
+ "subject": "Tin học",
+ "topic": "Chủ đề 5: Ứng dụng tin học",
+ "lesson_no": "10",
+ "kind": "bai_hoc",
+ "khbd_spec": "scripts/khbd/specs/lop6/L6_B10_T2.json",
+ "figures_from": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_10/figures.json",
+ "output": "KHBD_Tin_học/Lớp_6/Tuần_24/Slide_Tin_hoc_Lớp_6_Tiet24_Bai_10_So_do_tu_duy_Tiet_2.pptx",
+ "slides": [
+  {"type": "cover", "title": "Bài 10. Sơ đồ tư duy", "lines": ["Tiết 2 – Tạo sơ đồ tư duy bằng phần mềm", "SGK trang 51–53"], "fig": "10.a"},
+  {"type": "question", "badge": "Khởi động", "title": "Chèn thêm nhánh vào sơ đồ giấy?", "fig": "5.3", "question": "Sơ đồ A3 đã kín chỗ. Muốn chèn nhánh **“Ước mơ của chúng mình”** vào giữa hai nhánh, hoặc gửi cho **30 bạn** cùng xem, em làm thế nào?", "hints": ["Giấy: phải tẩy xoá, vẽ lại", "Gửi 30 bạn: chụp ảnh, khó sửa", "Phần mềm: sửa, gửi tệp dễ dàng"]},
+  {"type": "explore", "badge": "3. Thực hành", "title": "a) Khởi động MindMaple Lite", "fig": "10.a", "tasks": ["Khởi động phần mềm **MindMaple Lite**", "Tìm **vùng thẻ lệnh** và **vùng làm việc**", "Phần mềm khác: FreeMind, iMindMap, Mind Manager…"]},
+  {"type": "explore", "badge": "3. Thực hành", "title": "b) Tạo sơ đồ tư duy mới", "fig": "10.b", "tasks": ["**File → New** → chọn một mẫu → **Create**", "Nháy vào khung **Central Topic**", "Gõ chủ đề chính: **SỔ LƯU NIỆM LỚP 6A1**"]},
+  {"type": "steps", "badge": "Làm theo", "title": "c) Tạo các chủ đề nhánh", "steps": ["Nháy chọn chủ đề **SỔ LƯU NIỆM LỚP 6A1**", "Chọn **Insert/Subtopic**", "Nháy vào nhánh mới, gõ **Giới thiệu thành viên**", "Làm tương tự với nhánh **Giáo viên**…"]},
+  {"type": "explore", "badge": "3. Thực hành", "title": "Sơ đồ đang hoàn thiện các nhánh", "fig": "10.d", "tasks": ["Tạo nhánh cho chủ đề nào thì **chọn chủ đề đó trước**", "Nhánh gắn nhầm chỗ? Kiểm tra chủ đề cha", "Lỡ tạo nhầm: dùng lệnh **Undo**"]},
+  {"type": "quiz", "title": "Nhánh bị gắn nhầm!", "question": "Nam muốn thêm ý “Họ tên” cho nhánh **Giới thiệu thành viên**, nhưng ý mới lại nối vào **chủ đề chính**. Vì sao?", "options": ["Chưa lưu tệp", "Chưa chọn đúng nhánh cha", "Chọn sai mẫu sơ đồ", "Máy tính bị lỗi"], "answer": 1, "explain": "Phải chọn nhánh Giới thiệu thành viên trước khi Insert/Subtopic."},
+  {"type": "steps", "badge": "Làm theo", "title": "d) Ghi lại kết quả", "steps": ["Hoàn thành các nhánh của sơ đồ", "Chọn **File/Save**", "Lưu tệp với tên **SoLuuNiem.emm**"]},
+  {"type": "knowledge", "title": "Em ghi nhớ: Sơ đồ tư duy bằng phần mềm", "points": ["Phần mềm sơ đồ tư duy: **MindMaple Lite**, FreeMind, iMindMap, Mind Manager…", "Tạo mới: **File → New** → chọn mẫu → **Create**; nhập chủ đề chính ở **Central Topic**", "Tạo nhánh: **chọn chủ đề** trước → **Insert/Subtopic**", "Phần mềm giúp tạo **nhanh**, **dễ sửa**, dễ **chia sẻ** và in ra giấy"]},
+  {"type": "practice", "title": "Luyện tập: Hoàn thiện Sổ lưu niệm", "basic": ["Chuyển đủ **4 nhánh** của sơ đồ A3 lên phần mềm", "Mỗi nhánh ít nhất 2 ý chi tiết", "Đổi **màu** cho từng nhánh"], "advanced": ["Thêm nhánh “Ước mơ của chúng mình”", "Chèn **biểu tượng, hình ảnh**; đổi **kiểu đường nối**", "Chép tệp vào thư mục chung để chia sẻ"]},
+  {"type": "truefalse", "title": "Phần mềm hay giấy bút?", "items": [["Trên phần mềm, chèn thêm nhánh vào giữa sơ đồ rất dễ", true, ""], ["Sơ đồ trên phần mềm không thể in ra giấy", false, "In được, gửi qua mạng được"], ["Muốn tạo nhánh con cho nhánh nào thì chọn nhánh đó trước", true, ""], ["Tệp sơ đồ MindMaple được lưu với đuôi **.docx**", false, "Đuôi .emm"]]},
+  {"type": "apply", "title": "Tóm tắt Bài 9 bằng sơ đồ tư duy", "fig": "10.e", "situation": "Em hãy hoàn thiện sơ đồ gợi ý tóm tắt **Bài 9. An toàn thông tin trên Internet**: điền các ô có dấu **?** (làm bằng phần mềm hoặc trên giấy).", "tip": "Nhánh Tác hại, nguy cơ: thêm **Thông tin không chính xác**, **Nghiện Internet, trò chơi**. Nhánh Quy tắc: Giữ an toàn, Không gặp gỡ, Đừng chấp nhận, Kiểm tra độ tin cậy, Hãy nói ra."},
+  {"type": "selfcheck", "levels": [["Tạo sơ đồ đủ 4 nhánh, có màu và biểu tượng", "Lưu và chia sẻ được tệp"], ["Tạo được chủ đề chính và các nhánh", "Lưu được tệp .emm"], ["Còn gắn nhánh nhầm chỗ", "Chưa lưu được tệp"]]},
+  {"type": "summary", "center": "Sơ đồ tư duy bằng phần mềm", "branches": ["File → New → Create", "Central Topic: chủ đề chính", "Insert/Subtopic: tạo nhánh", "Chọn đúng chủ đề cha", "File/Save: tệp .emm", "Nhanh, dễ sửa, dễ chia sẻ"]},
+  {"type": "thanks", "title": "Các em đã làm rất tốt!", "homework": ["Hoàn thiện sơ đồ Bài 9, lưu tệp AnToanThongTin.emm", "Chuẩn bị Bài 11: nghĩ một bài viết ngắn cảm nghĩ về bạn bè, thầy cô hoặc mái trường"]}
+ ]
+}

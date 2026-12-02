@@ -379,6 +379,8 @@ class Deck:
             bottom = self.stacked_figs(sl, [d["fig"]], 2.65, 1.9)
             cards = self.row_cards(sl, d["options"], bottom + 0.1, 5.55 if d.get("explain") else 6.25, WHITE, self.accent,
                                    prefix=lambda i: f"**{'ABCD'[i]}.**")
+            for c in cards:   # chừa chỗ phía trên cho nhãn đáp án ở MỌI thẻ (không lộ đáp án, không che chữ)
+                c.text_frame.margin_top = Inches(0.5)
             ans = cards[d["answer"]]
             mark = box(sl, Emu(ans.left).inches + Emu(ans.width).inches - 1.3, Emu(ans.top).inches + 0.06, 1.2, 0.42, "2E7D32", radius=0.5)
             fill(mark, ["✓ Đúng"], 15, WHITE, bold=True, align="center", anchor="middle")
@@ -396,7 +398,9 @@ class Deck:
         cw, chh = (w - 0.2) / 2, (1.2 if d.get("explain") else 1.45)
         for i, o in enumerate(opts):
             x = SAFE_L + (i % 2) * (cw + 0.2); y = 3.15 + (i // 2) * (chh + 0.15)
-            c = text_card(sl, x, y, cw, chh, [f"**{'ABCD'[i]}.** {o}"], WHITE, DARK, start=self.body_pt, minimum=14, line_hex=self.accent, anchor="middle")
+            c = text_card(sl, x, y, cw - 1.3, chh, [f"**{'ABCD'[i]}.** {o}"], WHITE, DARK, start=self.body_pt, minimum=14, line_hex=self.accent, anchor="middle")
+            c.width = Inches(cw)                          # khung đủ rộng, chữ đã được co theo bề rộng trừ 1.3in
+            c.text_frame.margin_right = Inches(1.4)       # chừa chỗ nhãn "✓ Đúng" ở mọi thẻ
             if i == d["answer"]:
                 ans = c
         if has_fig:
@@ -500,7 +504,16 @@ def render(spec_path, out=None):
     prs = deck.build()
     out = out or os.path.join(ROOT, s["output"])
     os.makedirs(os.path.dirname(out), exist_ok=True)
+    import time
+    for _ in range(5):   # Windows: file có thể đang bị khoá tạm thời (PowerPoint xem trước, quét virus)
+        try:
+            prs.save(out)
+            return out
+        except OSError:
+            time.sleep(2)
+    out = out.replace(".pptx", "_new.pptx")
     prs.save(out)
+    print("! file đích đang bị khoá, đã lưu sang", out)
     return out
 
 

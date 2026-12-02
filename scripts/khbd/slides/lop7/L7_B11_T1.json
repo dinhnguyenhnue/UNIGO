@@ -1,0 +1,204 @@
+{
+ "grade": 7,
+ "grade_label": "lớp 7",
+ "subject": "Tin học",
+ "topic": "Chủ đề 4: Ứng dụng tin học",
+ "lesson_no": "11",
+ "kind": "bai_hoc",
+ "khbd_spec": "scripts/khbd/specs/lop7/L7_B11_T1.json",
+ "figures_from": "KHBD_Tin_học/Lớp_7/_hinh_SGK/Bai_11/figures.json",
+ "output": "KHBD_Tin_học/Lớp_7/Tuần_26/Slide_Tin_hoc_Lớp_7_Tiet25_Bai_11_Tao_bai_trinh_chieu_Tiet_1.pptx",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Bài 11. Tạo bài trình chiếu",
+   "lines": [
+    "Tiết 1 – Chức năng, tiêu đề và cấu trúc phân cấp",
+    "SGK Tin học 7, trang 55–57"
+   ],
+   "fig": "11.3-11.4"
+  },
+  {
+   "type": "question",
+   "badge": "Khởi động",
+   "title": "Báo cáo dự án bằng phần mềm nào?",
+   "question": "An, Minh, Khoa cần làm bài báo cáo dự án **Trường học xanh** gồm văn bản, hình ảnh và nhiều đối tượng khác. Em chọn **phần mềm soạn thảo văn bản** hay **phần mềm trình chiếu**? Vì sao?",
+   "hints": [
+    "Em đã biết gì về phần mềm trình chiếu? (PowerPoint, trang chiếu, phím F5…)",
+    "Mỗi trang chiếu trình bày **ngắn gọn một ý**, kết hợp chữ, hình, âm thanh, video",
+    "Có **hiệu ứng**, chiếu lên **màn hình lớn** cho cả lớp cùng xem"
+   ]
+  },
+  {
+   "type": "question",
+   "badge": "1. Chức năng",
+   "title": "Phần mềm trình chiếu làm được gì?",
+   "question": "Em hãy đọc mục 1 (SGK tr.55–56) và tìm **hai chức năng cơ bản** của phần mềm trình chiếu.",
+   "hints": [
+    "**Tạo bài trình chiếu**: soạn thảo, chỉnh sửa, định dạng; lưu thành tệp gồm các trang chiếu đánh số",
+    "**Trình chiếu** lên màn hình hoặc máy chiếu",
+    "Dùng cho hội thảo, hội nghị, dạy học, quảng cáo…"
+   ]
+  },
+  {
+   "type": "truefalse",
+   "title": "Phát biểu nào đúng, phát biểu nào sai?",
+   "items": [
+    [
+     "a) Phần mềm trình chiếu thường dùng tạo bài trình chiếu phục vụ hội nghị, dạy học, quảng cáo…",
+     true,
+     ""
+    ],
+    [
+     "b) Phần mềm trình chiếu có chức năng tạo bài trình chiếu và lưu dưới dạng tệp.",
+     true,
+     ""
+    ],
+    [
+     "c) Có thể nhập và xử lí văn bản, hình ảnh trên các trang chiếu.",
+     true,
+     ""
+    ],
+    [
+     "d) Chức năng chính của phần mềm trình chiếu là tính toán tự động.",
+     false,
+     "Đó là phần mềm bảng tính"
+    ]
+   ]
+  },
+  {
+   "type": "explore",
+   "badge": "2. Tiêu đề",
+   "title": "Trang tiêu đề và trang nội dung",
+   "fig": "11.3-11.4",
+   "tasks": [
+    "**Trang tiêu đề** (trang đầu): chủ đề, người thực hiện, ngày trình bày",
+    "**Trang nội dung**: **tiêu đề trang** đặt trên cùng, làm nổi bật nội dung",
+    "Mẫu bố trí (layout): **Title Slide**, **Title and Content**"
+   ]
+  },
+  {
+   "type": "quiz",
+   "title": "Phát biểu nào không đúng?",
+   "question": "Phát biểu nào sau đây **không đúng**?",
+   "options": [
+    "Trang tiêu đề là trang đầu, cho biết chủ đề",
+    "Trang nội dung thường có tiêu đề trang",
+    "Tiêu đề trang làm nổi bật nội dung",
+    "Không có sẵn các mẫu bố trí"
+   ],
+   "answer": 3,
+   "explain": "Phần mềm trình chiếu có sẵn các mẫu bố trí nội dung trang chiếu."
+  },
+  {
+   "type": "explore",
+   "badge": "3. Phân cấp",
+   "title": "Cách trình bày nào dễ hiểu hơn?",
+   "fig": "HD3",
+   "tasks": [
+    "**Cách 1**: liệt kê liên tiếp, không phân cấp",
+    "**Cách 2**: ý lớn – ý nhỏ tách bậc: 2. Kế hoạch → 2.2. Thực hiện → Thời gian",
+    "Em chọn cách nào? Vì sao?"
+   ]
+  },
+  {
+   "type": "quiz",
+   "title": "Câu nào sai?",
+   "question": "Câu nào sau đây **sai** khi nói về cấu trúc phân cấp?",
+   "options": [
+    "Gồm danh sách nhiều cấp",
+    "Giúp bố cục mạch lạc, dễ hiểu",
+    "Gồm các ý ngang cấp nhau",
+    "Dùng trong soạn thảo, trình chiếu"
+   ],
+   "answer": 2,
+   "explain": "Cấu trúc phân cấp có nhiều cấp, không phải các ý ngang cấp nhau."
+  },
+  {
+   "type": "knowledge",
+   "title": "Em ghi nhớ",
+   "points": [
+    "Phần mềm trình chiếu có hai chức năng cơ bản: **tạo bài trình chiếu** và **trình chiếu** nó; có **hiệu ứng** làm bài sinh động",
+    "Trang đầu là **trang tiêu đề**, tiếp theo là các **trang nội dung** có **tiêu đề trang**",
+    "Có sẵn các **mẫu bố trí** nội dung trang chiếu",
+    "**Cấu trúc phân cấp** (danh sách đầu dòng nhiều cấp) giúp bố cục mạch lạc, dễ hiểu, dễ quản lí"
+   ]
+  },
+  {
+   "type": "question",
+   "badge": "Trò chơi",
+   "title": "Xếp thẻ thành dàn ý 3 cấp",
+   "question": "Xếp các thẻ: Câu lạc bộ Tin học khối 7 · Giới thiệu chung · Mục đích · Thời gian sinh hoạt: chiều thứ Năm · Hoạt động · Lập trình Scratch · Thiết kế bài trình chiếu · Thi tin học trẻ · Đăng kí tham gia · Hạn đăng kí: 15/02",
+   "hints": [
+    "Trang tiêu đề: **Câu lạc bộ Tin học khối 7**",
+    "Ý cấp 1: **Giới thiệu chung**, **Hoạt động**, **Đăng kí tham gia**",
+    "Ý cấp 2 đặt dưới đúng ý lớn, ví dụ: Hoạt động → Lập trình Scratch…"
+   ]
+  },
+  {
+   "type": "practice",
+   "title": "Luyện tập: dàn ý trên giấy A3",
+   "basic": [
+    "Xếp đúng **ý cấp 1** và **ý cấp 2**",
+    "Thụt lề các ý cấp 2",
+    "Dán thẻ lên giấy A3"
+   ],
+   "advanced": [
+    "Ghi cạnh mỗi trang tên mẫu bố trí: **Title Slide** hoặc **Title and Content**",
+    "Đặt **tiêu đề trang** cho từng trang nội dung"
+   ]
+  },
+  {
+   "type": "question",
+   "badge": "Luyện tập 1",
+   "title": "Ưu điểm của cấu trúc phân cấp",
+   "question": "Ưu điểm của việc sử dụng cấu trúc phân cấp trong bài trình chiếu là gì?",
+   "hints": [
+    "Bố cục **mạch lạc**",
+    "Người xem nhận ra ngay **ý chính** và **ý phụ**",
+    "Người trình bày dễ **quản lí, sắp xếp, mở rộng** nội dung"
+   ]
+  },
+  {
+   "type": "apply",
+   "title": "Dự án của em",
+   "situation": "Em hãy chọn một dự án thiết thực (làm sạch cảnh quan nhà em, trang trí thư viện trường, tái chế rác thải…) và lập **dàn ý phân cấp**: trang tiêu đề + 3 trang nội dung (mục tiêu, cách làm, tác dụng).",
+   "tip": "Ví dụ “Tái chế rác thải”: **Mục tiêu** → giảm rác nhựa, tạo đồ dùng học tập; **Cách làm** → phân loại rác, làm hộp bút từ chai nhựa; **Tác dụng** → môi trường sạch, tiết kiệm."
+  },
+  {
+   "type": "selfcheck",
+   "levels": [
+    [
+     "Nêu đúng hai chức năng; phân biệt trang tiêu đề – trang nội dung",
+     "Lập dàn ý 3 cấp hợp lí"
+    ],
+    [
+     "Nêu đúng chức năng; dàn ý còn vài ý đặt sai cấp"
+    ],
+    [
+     "Chưa phân biệt trang tiêu đề và trang nội dung",
+     "Dàn ý chưa có phân cấp"
+    ]
+   ]
+  },
+  {
+   "type": "summary",
+   "center": "Tạo bài trình chiếu",
+   "branches": [
+    "Tạo bài trình chiếu & trình chiếu",
+    "Hiệu ứng làm bài sinh động",
+    "Trang tiêu đề (Title Slide)",
+    "Trang nội dung có tiêu đề trang",
+    "Cấu trúc phân cấp nhiều cấp"
+   ]
+  },
+  {
+   "type": "thanks",
+   "title": "Các em đã làm rất tốt!",
+   "homework": [
+    "Hoàn chỉnh dàn ý dự án của em (ít nhất 2 cấp ở mỗi trang nội dung)",
+    "Đọc trước mục 4 Thực hành (SGK tr.58–60)"
+   ]
+  }
+ ]
+}

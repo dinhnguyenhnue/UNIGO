@@ -1,0 +1,199 @@
+{
+ "grade": 7,
+ "grade_label": "lớp 7",
+ "subject": "Tin học",
+ "topic": "Chủ đề 4: Ứng dụng tin học",
+ "lesson_no": "9",
+ "khbd_spec": "scripts/khbd/specs/lop7/L7_B09_T2.json",
+ "figures_from": "KHBD_Tin_học/Lớp_7/_hinh_SGK/Bai_09/figures.json",
+ "output": "KHBD_Tin_học/Lớp_7/Tuần_22/Slide_Tin_hoc_Lớp_7_Tiet22_Bai_9_Trinh_bay_bang_tinh_Tiet_2.pptx",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Bài 9. Trình bày bảng tính",
+   "lines": [
+    "Tiết 2 – Tính chất của các hàm và thực hành",
+    "SGK Tin học 7, trang 49–50"
+   ],
+   "fig": "9.12"
+  },
+  {
+   "type": "question",
+   "badge": "Khởi động",
+   "title": "Trò chơi: Đoán kết quả hàm",
+   "question": "Vùng **A1:A4** gồm: **5** | **Không** | **7** | (ô trống). Em hãy đoán kết quả của =SUM(A1:A4), =COUNT(A1:A4), =AVERAGE(A1:A4).",
+   "hints": [
+    "Ô chứa chữ “Không” có được cộng vào không?",
+    "Ô trống có được đếm không?",
+    "Giơ thẻ đáp án sau 10 giây!"
+   ]
+  },
+  {
+   "type": "quiz",
+   "badge": "Câu 1",
+   "title": "=SUM(A1:A4) bằng bao nhiêu?",
+   "question": "A1:A4 gồm 5 | Không | 7 | (trống). Kết quả của =SUM(A1:A4) là:",
+   "options": [
+    "12",
+    "0",
+    "Báo lỗi #VALUE!",
+    "13"
+   ],
+   "answer": 0,
+   "explain": "5 + 7 = 12: chữ “Không” và ô trống bị bỏ qua."
+  },
+  {
+   "type": "quiz",
+   "badge": "Câu 2",
+   "title": "=COUNT(A1:A4) bằng bao nhiêu?",
+   "question": "A1:A4 gồm 5 | Không | 7 | (trống). Kết quả của =COUNT(A1:A4) là:",
+   "options": [
+    "4",
+    "3",
+    "2",
+    "1"
+   ],
+   "answer": 2,
+   "explain": "COUNT chỉ đếm các ô chứa số: 5 và 7."
+  },
+  {
+   "type": "quiz",
+   "badge": "Câu 3",
+   "title": "=AVERAGE(A1:A4) bằng bao nhiêu?",
+   "question": "A1:A4 gồm 5 | Không | 7 | (trống). Kết quả của =AVERAGE(A1:A4) là:",
+   "options": [
+    "3",
+    "4",
+    "6",
+    "12"
+   ],
+   "answer": 2,
+   "explain": "(5 + 7) : 2 = 6 – chỉ tính trung bình trên 2 ô có số."
+  },
+  {
+   "type": "explore",
+   "badge": "3. Tính chất hàm",
+   "title": "Bảng tiến độ có cả ô chữ",
+   "fig": "9.12",
+   "tasks": [
+    "Em hãy tìm các ô ghi **Đang làm**, **???**, **Không** và ô trống",
+    "**J5 = SUM(C5:I5) = 35**: chỉ cộng 12 + 12 + 11",
+    "**H9 = COUNT(H4:H8) = 3**: chỉ đếm 14, 10, 12"
+   ]
+  },
+  {
+   "type": "truefalse",
+   "title": "Kiểm tra bốn công thức (SGK tr.49)",
+   "items": [
+    [
+     "a) =COUNT(C6:I6) cho kết quả 3",
+     true,
+     ""
+    ],
+    [
+     "b) =AVERAGE(C7:I7) cho kết quả 9",
+     false,
+     "(20+12+13):3 = 15"
+    ],
+    [
+     "c) =MAX(C4:I8) cho kết quả 20",
+     true,
+     ""
+    ],
+    [
+     "d) =SUM(C4:I8) cho kết quả 190",
+     true,
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "knowledge",
+   "title": "Em ghi nhớ: Tính chất của các hàm",
+   "points": [
+    "Các hàm **SUM, AVERAGE, COUNT, MIN, MAX** chỉ tính trên những ô chứa **dữ liệu số**",
+    "Ô chứa **văn bản** và ô **trống** được bỏ qua",
+    "Nhờ vậy bảng theo dõi tiến độ vẫn cho kết quả đúng khi có ô ghi chú bằng chữ"
+   ]
+  },
+  {
+   "type": "steps",
+   "badge": "4. Thực hành",
+   "title": "Hoàn thiện trang tính 5. Tổng kết",
+   "steps": [
+    "**a)** Tạo trang tính **5. Tổng kết**",
+    "**b)** Sao chép dữ liệu từ **4. Dự kiến kết quả**, sửa tên bảng ở ô A2",
+    "**c)** Chèn cột **Đơn giá**; cột N: **Chi phí = Đơn giá × Tổng số cây**",
+    "**d)** Định dạng bảng và **lưu tệp**"
+   ],
+   "fig": "9.13"
+  },
+  {
+   "type": "question",
+   "badge": "Luyện tập 1",
+   "title": "Sao chép công thức sang trang tính khác?",
+   "question": "Có sao chép được công thức từ trang tính này sang trang tính khác không? Em hãy thử sao chép công thức ở ô **E9** sang ô **N9**.",
+   "hints": [
+    "**Có.** Công thức vẫn hoạt động ở trang tính mới",
+    "Địa chỉ tương đối **tự thay đổi** theo vị trí mới, lấy dữ liệu của trang tính đích",
+    "Vì vậy cần **kiểm tra lại địa chỉ** sau khi sao chép"
+   ]
+  },
+  {
+   "type": "practice",
+   "title": "Thực hành trên tệp THXanh.xlsx",
+   "basic": [
+    "Làm bước **a), b), c)**",
+    "Công thức ô N4: **=D4*L4**, sao chép cho các hàng còn lại",
+    "Chú ý dán đơn giá đúng từng hàng"
+   ],
+   "advanced": [
+    "Làm thêm bước **d)** theo Hình 9.13",
+    "Cột Trung bình: 1 chữ số thập phân",
+    "Cột Chi phí: có dấu phân cách hàng nghìn",
+    "Đối chiếu: **N25 = 30 692 200**, L25 = 623"
+   ]
+  },
+  {
+   "type": "apply",
+   "title": "Cả khối 7 trồng bao nhiêu cây?",
+   "situation": "Dựa vào trang tính **5. Tổng kết**: a) Toàn khối 7 trồng tất cả bao nhiêu cây? b) Trung bình mỗi lớp trồng bao nhiêu cây? Em hãy lập công thức bằng hàm.",
+   "tip": "a) Dùng **SUM** các ô tổng theo lớp → **623 cây**. b) Dùng **AVERAGE** các ô tổng của 7 lớp → 623 : 7 = **89 cây**."
+  },
+  {
+   "type": "selfcheck",
+   "levels": [
+    [
+     "Hoàn thành đủ 4 bước, các ô N9, N17, N24, N25 đúng",
+     "Giải thích được vì sao hàm bỏ qua ô chữ"
+    ],
+    [
+     "Hoàn thành bước a) – c), còn sai vài ô"
+    ],
+    [
+     "Còn dán đơn giá lệch hàng",
+     "Công thức tham chiếu sai cột"
+    ]
+   ]
+  },
+  {
+   "type": "summary",
+   "center": "Hàm & hoàn thiện trang tính",
+   "branches": [
+    "Hàm chỉ tính trên ô có số",
+    "Bỏ qua ô văn bản, ô trống",
+    "Tạo trang tính 5. Tổng kết",
+    "Chi phí = Đơn giá × Tổng số cây",
+    "Sao chép công thức giữa các trang tính"
+   ]
+  },
+  {
+   "type": "thanks",
+   "title": "Các em đã làm rất tốt!",
+   "homework": [
+    "Vận dụng 2: tính tỉ lệ phần trăm số cây từng loại hoa so với chỉ tiêu 50 cây, định dạng kiểu **Percentage**",
+    "Lưu tệp vào thư mục cá nhân"
+   ]
+  }
+ ]
+}

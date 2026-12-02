@@ -1,0 +1,28 @@
+{
+ "grade": 6,
+ "grade_label": "lớp 6",
+ "subject": "Tin học",
+ "topic": "Chủ đề 4: Đạo đức, pháp luật và văn hoá trong môi trường số",
+ "lesson_no": "9",
+ "kind": "bai_hoc",
+ "khbd_spec": "scripts/khbd/specs/lop6/L6_B09_T1.json",
+ "figures_from": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_09/figures.json",
+ "output": "KHBD_Tin_học/Lớp_6/Tuần_22/Slide_Tin_hoc_Lớp_6_Tiet21_Bai_9_An_toan_thong_tin_tren_Internet_Tiet_1.pptx",
+ "slides": [
+  {"type": "cover", "title": "Bài 9. An toàn thông tin trên Internet", "lines": ["Tiết 1 – Tác hại, nguy cơ và quy tắc an toàn", "SGK Tin học 6, trang 42–44"], "fig": "9.a"},
+  {"type": "question", "badge": "Khởi động", "title": "Máy tính của Minh bị làm sao?", "fig": "9.a", "question": "Em hãy đọc đoạn hội thoại Minh – An (SGK tr.42). **Bạn Minh đã gặp rắc rối gì? Vì sao?**", "hints": ["Máy khởi động lại rồi **bị treo**", "Minh **bỏ qua cảnh báo** chống virus", "Báo bố mẹ, nhờ người kiểm tra máy"]},
+  {"type": "explore", "badge": "1. Tác hại, nguy cơ", "title": "Internet cũng có mặt trái", "fig": "9.b", "tasks": ["Em hãy đọc mục 1 – SGK trang 42–43", "Nhóm 4 bạn: xếp **8 thẻ tình huống** vào 5 nhóm tác hại", "Thẻ nào **không phải** là nguy cơ?"]},
+  {"type": "truefalse", "title": "Thẻ tình huống thuộc nhóm nào?", "items": [["(1) Lan đăng ảnh kèm địa chỉ nhà lên mạng xã hội → **lộ thông tin cá nhân**", true, ""], ["(2) Hùng tải bản “bẻ khoá” của một trò chơi → **không có nguy cơ gì**", false, "Nhiễm virus, mã độc"], ["(4) Tin “uống nước muối chữa khỏi mọi bệnh” → **thông tin không chính xác**", true, ""], ["(8) Mai tìm tài liệu học trên trang web của Bộ Giáo dục và Đào tạo → **nghiện Internet**", false, "Không phải nguy cơ"]]},
+  {"type": "quiz", "title": "Tìm phương án sai", "question": "Khi dùng Internet có thể… Em hãy tìm phương án **sai**.", "options": ["Bị lôi kéo vào việc không lành mạnh", "Máy nhiễm virus, mã độc", "Tin mọi nguồn tin trên mạng", "Bị lừa đảo, lợi dụng"], "answer": 2, "explain": "Thông tin trên mạng có nhiều nguồn chưa được kiểm duyệt."},
+  {"type": "quiz", "title": "Việc làm nào được khuyến khích?", "question": "Việc làm nào được khuyến khích khi sử dụng các dịch vụ trên Internet?", "options": ["Mở thư do người lạ gửi", "Tải phần mềm không kiểm duyệt", "Lướt mạng xã hội liên tục", "Tìm tư liệu làm bài tập"], "answer": 3},
+  {"type": "explore", "badge": "2. Quy tắc an toàn", "title": "Năm quy tắc an toàn khi dùng Internet", "fig": "9.c", "tasks": ["Ghép **tên quy tắc** với **nội dung** đúng", "Gắn mỗi quy tắc với một thẻ tình huống", "Em đã từng gặp nguy cơ nào? Em đã làm gì?"]},
+  {"type": "explore", "badge": "2. Quy tắc an toàn", "title": "Câu vè ghi nhớ năm quy tắc", "fig": "9.d", "tasks": ["Cả lớp cùng đọc to câu vè", "Mỗi dòng nhắc đến **quy tắc nào**?", "Về nhà chia sẻ **Góc cha mẹ** với bố mẹ"]},
+  {"type": "knowledge", "title": "Em ghi nhớ: Dùng Internet an toàn", "points": ["Dùng Internet thiếu cẩn trọng có thể bị **lộ thông tin cá nhân**, máy **nhiễm virus, mã độc**, bị **lừa đảo, đe doạ, bắt nạt**, gặp **tin không chính xác**, **nghiện mạng**", "Năm quy tắc: **Giữ an toàn – Không gặp gỡ – Đừng chấp nhận – Kiểm tra độ tin cậy – Hãy nói ra**", "Gặp tình huống khó trên mạng: luôn **nói ra** với người em tin cậy"]},
+  {"type": "practice", "title": "Ghép tình huống với quy tắc an toàn", "basic": ["(a) Bạn quen qua trò chơi hẹn gặp ở công viên", "(b) Tin nhắn số lạ: “nhận quà Tết miễn phí”", "(c) Tin “mai trường nghỉ học” từ trang lạ", "(d) Tài khoản lạ nhắn tin đe doạ em"], "advanced": ["Nêu ít nhất **3 giải pháp** giữ bí mật thông tin cá nhân", "Trong 5 quy tắc, quy tắc nào **quan trọng nhất** với em? Vì sao?"]},
+  {"type": "truefalse", "title": "Cách xử lí này đúng hay sai?", "items": [["(a) Bạn quen qua mạng hẹn gặp → từ chối; nếu cần gặp phải có bố mẹ đi cùng", true, "Không gặp gỡ"], ["(b) Tin nhắn “nhận quà Tết miễn phí” → nhấn vào liên kết xem thử", false, "Đừng chấp nhận: xoá tin"], ["(c) Tin “mai trường nghỉ học” → hỏi thầy cô chủ nhiệm, xem thông báo của trường", true, "Kiểm tra độ tin cậy"], ["(d) Bị tài khoản lạ đe doạ → giữ kín, không kể với ai", false, "Hãy nói ra, chặn tài khoản"]]},
+  {"type": "apply", "title": "Em dùng Internet bao lâu mỗi ngày?", "situation": "Kẻ bảng 3 cột vào vở: **Ngày – Thời gian dùng Internet – Việc đã làm trên mạng** (học tập, giải trí, trò chơi). Ghi thử số liệu của ngày hôm qua. Em có dùng nhiều giờ liền, thức khuya hay bỏ bê việc học không?", "tip": "Chọn một quy tắc làm **thẻ nhắc nhở**, ví dụ: “ĐỪNG CHẤP NHẬN – Không mở thư, tin nhắn của người lạ”, rồi dán cạnh máy tính ở nhà."},
+  {"type": "selfcheck", "levels": [["Kể đủ 5 nhóm tác hại, nguy cơ", "Chọn đúng quy tắc cho cả 4 tình huống"], ["Kể được 3–4 nhóm nguy cơ", "Xử lí đúng 2–3 tình huống"], ["Còn nhầm các nhóm nguy cơ", "Chưa nhớ tên các quy tắc"]]},
+  {"type": "summary", "center": "Dùng Internet an toàn", "branches": ["Lộ, mất thông tin cá nhân", "Virus, mã độc", "Lừa đảo, đe doạ, bắt nạt", "Tin không chính xác", "Nghiện Internet, trò chơi", "5 quy tắc an toàn"]},
+  {"type": "thanks", "title": "Các em đã học rất tốt!", "homework": ["Hoàn thành bảng theo dõi 7 ngày, nhờ bố mẹ kí xác nhận", "Dán thẻ nhắc nhở cạnh máy tính hoặc điện thoại ở nhà", "Đọc trước mục 3 “An toàn thông tin” – SGK trang 44–46"]}
+ ]
+}

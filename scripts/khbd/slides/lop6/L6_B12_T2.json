@@ -1,0 +1,29 @@
+{
+ "grade": 6,
+ "grade_label": "lớp 6",
+ "subject": "Tin học",
+ "topic": "Chủ đề 5: Ứng dụng tin học",
+ "lesson_no": "12",
+ "kind": "bai_hoc",
+ "khbd_spec": "scripts/khbd/specs/lop6/L6_B12_T2.json",
+ "figures_from": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_12/figures.json",
+ "output": "KHBD_Tin_học/Lớp_6/Tuần_30/Slide_Tin_hoc_Lớp_6_Tiet30_Bai_12_Trinh_bay_thong_tin_o_dang_bang_Tiet_2.pptx",
+ "slides": [
+  {"type": "cover", "title": "Bài 12. Trình bày thông tin ở dạng bảng", "lines": ["Tiết 2 – Chỉnh sửa bảng, thực hành tạo bảng", "SGK trang 61–63"], "fig": "5.16"},
+  {"type": "question", "badge": "Khởi động", "title": "Thêm cột, tạo ô to – làm sao?", "fig": "12.a", "question": "Không tạo lại bảng, làm sao **thêm cột Tổng số** vào bảng khảo sát? Làm sao có **ô to** cho ảnh thầy giáo như Hình 5.11?", "hints": ["Dùng lệnh **chèn cột** của bảng", "Dùng lệnh **gộp ô**", "Không cần xoá bảng tạo lại!"]},
+  {"type": "explore", "badge": "3. Chỉnh sửa bảng", "title": "Thẻ Layout của Table Tools", "fig": "5.16", "tasks": ["**Delete**: xoá · **Rows & Columns**: chèn hàng, cột", "**Merge**: gộp, tách ô, tách bảng", "**Cell Size**: kích thước ô · **Alignment**: căn lề trong ô"]},
+  {"type": "quiz", "title": "Xoá hàng bằng lệnh nào?", "question": "Muốn xoá một số hàng trong bảng, sau khi chọn các hàng cần xoá, em dùng lệnh nào?", "options": ["Delete Cells", "Delete Columns", "Delete Rows", "Delete Table"], "answer": 2},
+  {"type": "explore", "badge": "4. Thực hành", "title": "a) Tạo bảng 4 cột × 4 hàng", "fig": "5.17", "tasks": ["Xác định số cột, số hàng theo số thành viên", "Tạo bảng **4 × 4** như Hình 5.11", "Có thể tạo 2 bảng: giáo viên và học sinh"]},
+  {"type": "explore", "badge": "4. Thực hành", "title": "b) Gộp 4 ô thành ô to cho thầy cô", "figs": ["5.18", "5.19", "5.20"], "tasks": ["**Chọn** 4 ô cần gộp", "**Layout → Merge → Merge Cells**", "Được **một ô to** chứa ảnh, thông tin thầy cô chủ nhiệm"]},
+  {"type": "explore", "badge": "4. Thực hành", "title": "Thay đổi độ rộng cột, độ cao hàng", "fig": "5.21", "tasks": ["Đưa chuột vào **đường biên** cột (hàng)", "Con trỏ thành **mũi tên hai chiều**", "**Kéo thả** để điều chỉnh"]},
+  {"type": "quiz", "title": "Gộp nhầm rồi!", "question": "Minh lỡ gộp nhầm 2 ô theo hàng ngang. Minh sửa thế nào nhanh nhất?", "options": ["Xoá cả bảng, tạo lại", "Dùng Undo hoặc Split Cells", "Gõ phím cách để tách ô", "Lưu tệp rồi mở lại"], "answer": 1},
+  {"type": "knowledge", "title": "Em ghi nhớ: Chỉnh sửa bảng", "points": ["Con trỏ nằm trong bảng → **Table Tools → Layout**", "**Delete**: xoá; **Rows & Columns**: chèn hàng (Above, Below), cột (Left, Right)", "**Merge Cells**: gộp ô; **Split Cells**: tách ô", "Kéo **đường biên** để đổi độ rộng cột, độ cao hàng"]},
+  {"type": "explore", "badge": "4. Thực hành", "title": "c) Nhập thông tin thành viên", "fig": "12.b", "tasks": ["Mỗi ô: **ảnh, họ tên, ngày sinh**", "Ô gộp: thầy cô chủ nhiệm", "Chèn thêm hàng cho đủ các bạn"]},
+  {"type": "practice", "title": "Luyện tập", "basic": ["Nhập thông tin thầy cô và các bạn trong tổ", "Bảng khảo sát: chèn cột **Tổng số** và điền số liệu"], "advanced": ["Chèn thêm hàng cho đủ cả lớp", "Bảng đọc sách: chèn hàng **năm 2016** (175 em – 45%) đúng thứ tự"]},
+  {"type": "truefalse", "title": "Kiểm tra kết quả luyện tập", "items": [["Cột Tổng số chèn ở cuối bảng (Insert Right)", true, ""], ["Tổng số bạn thích Kéo co là 35", true, ""], ["Tổng số bạn thích Trao tín gậy là 27", false, "34 bạn"], ["Thêm năm 2016: chọn hàng 2017 → Insert Below", false, "Insert Above"]]},
+  {"type": "apply", "title": "Thời gian biểu tuần của em", "situation": "Em hãy lập **thời gian biểu** các ngày trong tuần bằng bảng. Trong sổ lưu niệm, nội dung nào nên trình bày lại bằng bảng?", "tip": "Cột Thời gian + các cột Thứ Hai … Chủ nhật; hàng là các khung giờ. Nên dùng bảng: danh sách thành viên, thầy cô, lịch hoạt động – sự kiện."},
+  {"type": "selfcheck", "levels": [["Gộp ô, chèn hàng cột, đổi kích thước thành thạo", "Bảng danh sách đầy đủ, đẹp"], ["Gộp được ô, chèn được cột", "Nhập đúng thông tin"], ["Còn gộp nhầm ô", "Chưa tìm được thẻ Layout"]]},
+  {"type": "summary", "center": "Chỉnh sửa bảng", "branches": ["Table Tools → Layout", "Delete: xoá", "Rows & Columns: chèn", "Merge Cells: gộp ô", "Kéo đường biên", "Nhập ảnh, họ tên, ngày sinh"]},
+  {"type": "thanks", "title": "Các em đã làm rất tốt!", "homework": ["Hoàn thành thời gian biểu tuần", "Lưu DanhSachLop.docx vào thư mục SoLuuNiem_6A1", "Chỉ nhập thông tin của các bạn đồng ý chia sẻ"]}
+ ]
+}

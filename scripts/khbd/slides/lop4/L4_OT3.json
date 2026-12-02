@@ -1,0 +1,193 @@
+{
+ "grade": 4,
+ "grade_label": "lớp 4",
+ "subject": "Tin học",
+ "topic": "Chủ đề 5: Ứng dụng tin học",
+ "lesson_no": "9–11",
+ "kind": "on_tap",
+ "khbd_spec": "scripts/khbd/specs/lop4/L4_OT3.json",
+ "figures_from": null,
+ "output": "KHBD_Tin_học/Lớp_4/Tuần_27/Slide_Tin_hoc_Lớp_4_Tiet26_On_tap_Danh_gia_dinh_ky_3.pptx",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Ôn tập Đánh giá định kỳ 3",
+   "lines": [
+    "Bài 9, 10, 11",
+    "SGK Tin học 4, trang 39–51"
+   ]
+  },
+  {
+   "type": "question",
+   "badge": "Khởi động",
+   "title": "Trò chơi: Ai nhanh hơn?",
+   "question": "Thầy cô đọc một việc cần làm. Em giơ thẻ **phím** hoặc **lệnh** đúng thật nhanh nhé!",
+   "hints": [
+    "Xoá bên trái: **Backspace**; bên phải: **Delete**",
+    "Sao chép: **Copy**; cắt: **Cut**; dán: **Paste**",
+    "Lưu tên mới: **Save As**; chèn ảnh: **Picture**"
+   ]
+  },
+  {
+   "type": "summary",
+   "title": "Sơ đồ kiến thức Bài 9–11",
+   "center": "Ôn tập Bài 9–11",
+   "branches": [
+    "Bài 9: Hiệu ứng chuyển trang – Transitions",
+    "Bài 10: Word – gõ chữ hoa, có dấu",
+    "Bài 11: Copy, Cut, Paste",
+    "Xoá: Delete, Backspace",
+    "Tệp: Save, Open, Save As",
+    "Chèn ảnh: Insert → Picture"
+   ]
+  },
+  {
+   "type": "knowledge",
+   "title": "Bài 9. Hiệu ứng chuyển trang",
+   "points": [
+    "Chọn trang chiếu → dải lệnh **Transitions** → chọn hiệu ứng",
+    "Mỗi trang chiếu chỉ có **một** kiểu hiệu ứng; chọn **None** để bỏ",
+    "**Effect Options**: đổi hướng chuyển động"
+   ]
+  },
+  {
+   "type": "knowledge",
+   "title": "Bài 10. Phần mềm soạn thảo văn bản",
+   "points": [
+    "Nháy đúp biểu tượng **W** để mở Word",
+    "**Enter**: xuống dòng; giữ **Shift**: gõ chữ hoa",
+    "**Delete** xoá bên phải, **Backspace** xoá bên trái con trỏ",
+    "**File → Save** để lưu tệp"
+   ]
+  },
+  {
+   "type": "knowledge",
+   "title": "Bài 11. Chỉnh sửa văn bản",
+   "points": [
+    "**File → Open**: mở tệp; **File → Save As**: lưu tên mới",
+    "**Copy – Paste**: sao chép; **Cut – Paste**: di chuyển",
+    "**Insert → Picture**: chèn ảnh; kéo nút tròn ở góc để đổi kích thước"
+   ]
+  },
+  {
+   "type": "quiz",
+   "title": "Câu 1",
+   "question": "Để xoá kí tự **bên trái** con trỏ soạn thảo, em nhấn phím:",
+   "options": [
+    "Delete",
+    "Backspace",
+    "Enter",
+    "Shift"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "quiz",
+   "title": "Câu 2",
+   "question": "Nút lệnh có hình **cây kéo** là:",
+   "options": [
+    "Copy",
+    "Paste",
+    "Cut",
+    "Save"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "quiz",
+   "title": "Câu 3",
+   "question": "Muốn **giữ nguyên** tệp Bai1 và có thêm tệp Bai2 đã sửa, em dùng lệnh:",
+   "options": [
+    "Save",
+    "Save As",
+    "Open",
+    "Picture"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "quiz",
+   "title": "Câu 4",
+   "question": "Nút lệnh **Picture** để chèn ảnh nằm trên dải lệnh:",
+   "options": [
+    "Home",
+    "Insert",
+    "Transitions",
+    "View"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "quiz",
+   "title": "Câu 5",
+   "question": "Một trang chiếu có thể có mấy kiểu **hiệu ứng chuyển trang**?",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "Bao nhiêu cũng được"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "truefalse",
+   "title": "Sao chép hay di chuyển?",
+   "items": [
+    [
+     "Sao chép: phần văn bản vẫn còn ở chỗ cũ.",
+     true,
+     ""
+    ],
+    [
+     "Di chuyển: phần văn bản vẫn còn ở chỗ cũ.",
+     false,
+     "Chỉ còn ở chỗ mới"
+    ],
+    [
+     "Phải chọn phần văn bản trước khi nháy Copy hoặc Cut.",
+     true,
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "practice",
+   "title": "Thực hành: Tệp Que em",
+   "basic": [
+    "(1) Sửa các chữ gõ sai",
+    "(4) Chèn một ảnh làng quê",
+    "(5) Lưu với tên **QueEm_tên em**"
+   ],
+   "advanced": [
+    "Làm đủ 5 yêu cầu: thêm (2) sao chép câu **Quê em đẹp lắm!** xuống cuối đoạn",
+    "(3) Di chuyển dòng **(Bài của bạn An)** xuống cuối",
+    "Đổi hiệu ứng trang 2 của tệp Ho Hoan Kiem bằng Effect Options"
+   ]
+  },
+  {
+   "type": "selfcheck",
+   "title": "Em tự đánh giá 6 kĩ năng",
+   "levels": [
+    [
+     "Thành thạo: hiệu ứng, gõ tiếng Việt, xoá",
+     "Thành thạo: mở và lưu tên mới, sao chép, di chuyển, chèn ảnh"
+    ],
+    [
+     "Làm được khi nhìn hướng dẫn",
+     "Còn nhầm Save và Save As"
+    ],
+    [
+     "Cần luyện thêm",
+     "Ghi một việc em sẽ luyện, ví dụ Cut – Paste với tệp Bai3"
+    ]
+   ]
+  },
+  {
+   "type": "thanks",
+   "title": "Các em ôn tập rất tốt!",
+   "homework": [
+    "Tiết sau: **Đánh giá định kỳ 3** – trắc nghiệm và thực hành trên máy với Word, PowerPoint"
+   ]
+  }
+ ]
+}

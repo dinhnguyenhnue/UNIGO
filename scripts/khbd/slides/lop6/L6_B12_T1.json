@@ -1,0 +1,28 @@
+{
+ "grade": 6,
+ "grade_label": "lớp 6",
+ "subject": "Tin học",
+ "topic": "Chủ đề 5: Ứng dụng tin học",
+ "lesson_no": "12",
+ "kind": "bai_hoc",
+ "khbd_spec": "scripts/khbd/specs/lop6/L6_B12_T1.json",
+ "figures_from": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_12/figures.json",
+ "output": "KHBD_Tin_học/Lớp_6/Tuần_30/Slide_Tin_hoc_Lớp_6_Tiet29_Bai_12_Trinh_bay_thong_tin_o_dang_bang_Tiet_1.pptx",
+ "slides": [
+  {"type": "cover", "title": "Bài 12. Trình bày thông tin ở dạng bảng", "lines": ["Tiết 1 – Ưu điểm của bảng, tạo bảng", "SGK Tin học 6, trang 59–61"], "fig": "5.11"},
+  {"type": "question", "badge": "Khởi động", "title": "Danh sách lớp: cách nào đẹp hơn?", "fig": "5.11", "question": "Trang trái dùng **bảng**, trang phải **liệt kê** lần lượt. Em nhận xét hai cách trình bày. Em chọn cách nào cho sổ của lớp? Vì sao?", "hints": ["Bảng: ảnh thẳng hàng, gọn, một trang chứa nhiều bạn", "Liệt kê: tốn nhiều trang, khó nhìn tổng thể", "Chọn **bảng**: cô đọng, dễ tìm, dễ bổ sung"]},
+  {"type": "explore", "badge": "1. Dạng bảng", "title": "Bảng khảo sát trò chơi tập thể", "fig": "12.a", "tasks": ["Bảng có mấy **cột**, mấy **hàng**?", "Trò chơi nào được bạn nam, bạn nữ, cả lớp thích nhất?", "Không dùng bảng thì so sánh, tìm kiếm có dễ không?"]},
+  {"type": "truefalse", "title": "Em đọc bảng khảo sát đúng chưa?", "items": [["Bảng có 4 cột, 5 hàng", true, ""], ["Bạn nam thích nhất trò Kéo co (19 bạn)", true, ""], ["Bạn nữ thích nhất trò Kéo co", false, "Trao tín gậy (18)"], ["Cả lớp thích nhất trò Trao tín gậy", false, "Kéo co (35 bạn)"]]},
+  {"type": "explore", "badge": "2. Tạo bảng", "title": "Tạo bảng: Insert → Table", "figs": ["5.12", "5.13"], "tasks": ["Thẻ **Insert** → nhóm **Tables** → **Table**", "**Kéo chuột** chọn số cột, số hàng → nháy chuột", "Bảng chèn vào vị trí **con trỏ soạn thảo**"]},
+  {"type": "explore", "badge": "2. Tạo bảng", "title": "Bảng lớn hơn 10 cột, 8 hàng?", "fig": "5.14", "tasks": ["Kéo chuột chỉ tạo tối đa **10 cột, 8 hàng**", "**Insert → Table → Insert Table**", "Nhập **Number of columns**, **Number of rows** → OK"]},
+  {"type": "steps", "badge": "Làm theo", "title": "Nhập dữ liệu vào bảng", "steps": ["Đặt **con trỏ** vào ô, nhập dữ liệu (chữ, hình ảnh)", "Di chuyển bằng phím **↑ ↓ → ←** hoặc nháy chuột", "**Căn lề** trong ô như căn lề văn bản"]},
+  {"type": "quiz", "title": "Sắp xếp các bước tạo bảng", "question": "a) Chọn mũi tên nhỏ bên dưới Table · b) Di chuyển chuột chọn số hàng, số cột · c) Chọn Insert. Thứ tự đúng là:", "options": ["a → b → c", "c → a → b", "c → b → a", "b → c → a"], "answer": 1},
+  {"type": "quiz", "title": "Bảng của An có mấy cột, mấy hàng?", "question": "An đã nhập số hàng, số cột như Hình 5.15. Bảng được tạo sẽ có:", "fig": "5.15", "options": ["4 cột, 35 hàng", "35 cột, 35 hàng", "35 cột, 4 hàng", "4 cột, 4 hàng"], "answer": 0},
+  {"type": "knowledge", "title": "Em ghi nhớ: Bảng và cách tạo bảng", "points": ["Bảng trình bày thông tin **cô đọng**; dễ **tìm kiếm, so sánh, tổng hợp**; dùng cho thống kê, điều tra, khảo sát", "Bảng gồm **hàng**, **cột** và **ô**", "Tạo bảng: **Insert → Table** (kéo chuột, tối đa 10 cột × 8 hàng) hoặc **Insert Table**", "Ô chứa chữ, hình ảnh; căn lề trong ô như căn lề văn bản"]},
+  {"type": "practice", "title": "Luyện tập", "basic": ["Tạo bảng khảo sát **4 cột × 5 hàng** như SGK tr.60", "Căn giữa hàng tiêu đề", "Lưu tệp **BangKhaoSat.docx**"], "advanced": ["Đọc bản tin “Phong trào đọc sách” (SGK tr.63)", "Tự xác định số cột, số hàng rồi tạo bảng", "Căn giữa các ô số liệu"]},
+  {"type": "apply", "title": "Khung thời khoá biểu lớp 6A1", "situation": "Thời khoá biểu từ **thứ Hai đến thứ Sáu**, mỗi buổi sáng **5 tiết**. Bảng cần mấy cột, mấy hàng? Em hãy tạo bảng và nhập hàng tiêu đề: Tiết | Thứ Hai | … | Thứ Sáu.", "tip": "**6 cột** (Tiết + 5 ngày) × **6 hàng** (tiêu đề + 5 tiết) – tạo được bằng kéo chuột vì chưa quá 10 cột, 8 hàng."},
+  {"type": "selfcheck", "levels": [["Tạo đúng bảng khảo sát và bảng bản tin", "Tự tính được số cột, số hàng"], ["Tạo được bảng bằng kéo chuột", "Nhập đúng dữ liệu vào ô"], ["Còn nhầm cột với hàng", "Chưa dùng được Insert Table"]]},
+  {"type": "summary", "center": "Trình bày ở dạng bảng", "branches": ["Cô đọng, dễ so sánh", "Hàng – cột – ô", "Insert → Table", "Insert Table: bảng lớn", "Phím mũi tên di chuyển", "Ô chứa chữ, hình ảnh"]},
+  {"type": "thanks", "title": "Các em đã học rất tốt!", "homework": ["Nhập đủ các môn vào thời khoá biểu", "Đọc trước mục 3 “Chỉnh sửa bảng” – SGK trang 61"]}
+ ]
+}
