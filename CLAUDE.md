@@ -14,6 +14,12 @@ Bộ quy tắc chung cho mọi agent (Claude, Antigravity, Codex/ChatGPT, Gemini
   (`.claude/skills/` được bỏ qua trong `.gitignore` để Git không chép trùng skill.)
 - **Vai trò điều phối:** Claude là agent điều phối. Codex và Antigravity CLI đọc cùng quy chuẩn qua `AGENTS.md` ở gốc repo (file này chỉ trỏ về `.agents/AGENTS.md`).
 
+## Tiết kiệm token
+
+Trước khi giao việc hàng loạt cho subagent/agent khác hoặc đọc tài liệu/ảnh dài: theo skill `tiet-kiem-token`
+(chọn model theo loại việc, tối đa 3 subagent song song, đọc qua script/lọc kết quả). Công cụ bổ sung:
+skill `codegraph` (tra code), `ponytail` (viết code tối thiểu), `freellmapi` (LLM miễn phí cho việc nháp).
+
 ## Giao việc cho agent khác
 
 Luôn giao qua `scripts/delegate.ps1`, không gọi `codex`/`agy` trực tiếp:
