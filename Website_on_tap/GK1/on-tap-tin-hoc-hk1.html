@@ -96,6 +96,28 @@ body{background:radial-gradient(900px 420px at 90% -8%,var(--g1),transparent 62%
 .mode:hover{border-color:var(--ac);transform:translateY(-2px)}.mode .ic{grid-row:span 2;width:52px;height:52px;border-radius:12px;background:var(--as);display:grid;place-items:center;font-size:1.6rem}
 .mode b{font-size:1.05rem;align-self:end}.mode .mu{align-self:start;font-size:.86rem}
 .hist-btn{justify-self:start}.end-actions{justify-content:flex-start}
+/* Phiêu lưu kho báu */
+.adv-map{--gr:#CFEFD6;--gr2:#C3E8CC;--tr:#15803D;--rk:#94A3B8;--wa:#7DD3FC;position:relative;display:grid;grid-template-columns:repeat(9,1fr);grid-template-rows:repeat(7,1fr);aspect-ratio:9/7;width:100%;max-width:600px;margin:0 auto;border-radius:16px;overflow:hidden;border:3px solid var(--ln);touch-action:none;user-select:none;-webkit-user-select:none;cursor:pointer}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .adv-map{--gr:#123A2A;--gr2:#0F3324;--tr:#22A05A;--rk:#64748B;--wa:#0E5A86}}
+:root[data-theme="dark"] .adv-map{--gr:#123A2A;--gr2:#0F3324;--tr:#22A05A;--rk:#64748B;--wa:#0E5A86}
+.adv-map:focus-visible{outline:3px solid var(--ac);outline-offset:3px}
+.t{position:relative;background:var(--gr);display:grid;place-items:center;font-weight:800;font-size:clamp(.9rem,3.4vw,1.25rem)}.t.alt{background:var(--gr2)}.t .lbl{position:relative}
+.t.tr::before{content:"";position:absolute;left:44%;right:44%;top:58%;bottom:10%;background:#92400E;border-radius:2px}
+.t.tr::after{content:"";position:absolute;inset:10% 16% 28%;border-radius:50%;background:var(--tr);box-shadow:inset -3px -4px 0 rgba(0,0,0,.18)}
+.t.rk::after{content:"";position:absolute;inset:30% 14% 16%;border-radius:45% 55% 40% 50%;background:var(--rk);box-shadow:inset -3px -4px 0 rgba(0,0,0,.2)}
+.t.wa{background:var(--wa) repeating-linear-gradient(170deg,transparent 0 7px,rgba(255,255,255,.35) 7px 9px)}
+.t.st{color:#3B2300}.t.st::before{content:"";position:absolute;inset:14%;border-radius:50%;background:#FBBF24;border:3px solid #D97706;animation:pul 1.8s infinite}
+.t.sd{color:#fff}.t.sd::before{content:"";position:absolute;inset:18%;border-radius:50%;background:#047857;border:3px solid #065F46}
+.t.ch svg{width:88%;height:88%}.t.ch.rd{animation:pul 1.2s infinite}.t.ch.rd svg,.t.ch.op svg{filter:drop-shadow(0 0 6px #FBBF24)}
+.adv-hero{position:absolute;left:0;top:0;width:calc(100% / 9);height:calc(100% / 7);display:grid;place-items:center;pointer-events:none;transition:transform .14s ease-out;z-index:1}
+.adv-hero .bot{width:80%;height:92%}.adv-hero .bot svg{width:100%;height:100%}.adv-hero.lf .bot{transform:scaleX(-1)}.adv-hero.bp .bot{animation:wob .3s}
+.adv-hud{justify-content:flex-start}.adv-ctl{display:flex;gap:16px;align-items:center;justify-content:center;flex-wrap:wrap}
+.adv-pad{display:grid;grid-template-columns:repeat(3,52px);grid-template-rows:repeat(3,52px);gap:4px}.adv-pad .btn{min-height:0;padding:0;font-size:1.1rem}
+.adv-pad .u{grid-area:1/2}.adv-pad .l{grid-area:2/1}.adv-pad .r{grid-area:2/3}.adv-pad .d{grid-area:3/2}
+.adv-dlg{position:fixed;inset:0;z-index:200;display:grid;place-items:center;padding:16px;background:rgba(15,23,42,.55);animation:in .2s ease}
+.adv-qc{width:100%;max-width:640px;max-height:calc(100dvh - 32px);overflow:auto}.adv-qc>.btn.sm{justify-self:start}
+.adv-pin{font-size:1.4rem}.adv-pin svg{width:72%;height:72%}
+.adv-win{justify-items:center;text-align:center}.adv-big{animation:pop .5s}.adv-big svg{width:132px;height:110px;display:block;filter:drop-shadow(0 0 12px #FBBF24)}
 @media (max-width:480px){.topbar{flex-direction:column;align-items:stretch}.tools{justify-content:flex-start;gap:6px}.tools .btn{flex:1 1 auto;padding:6px 10px;font-size:.84rem}.idgrid{grid-template-columns:1fr}.grades{gap:8px}.grade{min-height:56px;font-size:1.4rem}}
 </style>
 </head>
@@ -383,6 +405,8 @@ const isDue=q=>{const r=P().q[q.i];return !!(r&&r.n&&r.b<3&&r.d<=day())};
 const pri=q=>{const r=P().q[q.i];if(!r||!r.n)return 2;if(isDue(q))return 0;return r.b>=3?9:5};
 const take=(l,n,j=2)=>sh(l.map(q=>[pri(q)+Math.random()*j,q]).sort((a,b)=>a[0]-b[0]).slice(0,n).map(x=>x[1]));
 const say=t=>{live.textContent="";setTimeout(()=>live.textContent=t,30)};
+// Ghi tiến độ một câu (lặp lại ngắt quãng + chuỗi ngày học); clean = đúng mà không dùng gợi ý
+const mark=(q,ok,clean)=>{const p=P(),r=R(q);r.n=1;if(ok&&clean)r.b=Math.min(3,r.b+1);else if(!ok){r.b=0;r.w=(r.w||0)+1}r.d=day()+INT[r.b];p.q[q.i]=r;const t=day();if(p.ld!==t){p.sd=p.ld===t-1?p.sd+1:1;p.ld=t}};
 function view(w,focus){app.textContent="";app.append(w);const h=focus||w.querySelector("h1,h2");if(h){h.tabIndex=-1;h.focus({preventScroll:true})}window.scrollTo(0,0)}
 let snd=!!ST.snd,AC=null;
 const tone=(f,d,ty="sine",v=.05,s=0)=>{if(!snd)return;try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();const o=AC.createOscillator(),g=AC.createGain(),T=AC.currentTime+s;o.type=ty;o.frequency.value=f;g.gain.setValueAtTime(v,T);g.gain.exponentialRampToValueAtTime(.001,T+d);o.connect(g);g.connect(AC.destination);o.start(T);o.stop(T+d)}catch(e){}};
@@ -428,6 +452,7 @@ function home(keep){
     const d=D[lop],p=P(),n=Math.min(10,d.q.length),ns=stationList().length;
     const wrong=d.q.filter(q=>{const r=p.q[q.i];return r&&r.w>0&&r.b<3});
     const modes=[
+      ["🧭","Phiêu lưu kho báu",ns+" màn: đưa ROBO qua các trạm câu hỏi, mở kho báu",advLevels],
       ["🗺️","Ôn theo trạm",ns+" trạm kiến thức, làm lần lượt từng trạm",stations],
       ["⚡","Ôn nhanh",n+" câu trọng tâm hôm nay",()=>quiz(take(d.q,n),"Ôn nhanh hôm nay ("+n+" câu)")],
       ["🏆","Thi thử cuối kì",Math.min(20,d.q.length)+" câu, chấm điểm thang 10",()=>quiz(sh(d.q).slice(0,Math.min(20,d.q.length)),"Đề thi thử Cuối kì 1 (20 câu)")],
@@ -507,7 +532,7 @@ function showQ(){
     if(lock)return;lock=1;const ok=o[i].k;hh.disabled=h2.disabled=true;
     bt.forEach((b,j)=>{b.disabled=true;if(o[j].k){b.classList.add("ok");b.append(el("span","tag","Đáp án đúng"))}else if(j===i){b.classList.add("bad");b.append(el("span","tag","Em chọn"))}});
     const gain=ok?(q._re?3:Math.max(2,10-4*used)+(S.sk>=3?2:0)):0;S.xp+=gain;P().xp+=gain;S.dot[S.i]=ok?"y":"n";
-    if(!q._re){const p=P(),r=R(q);r.n=1;if(ok&&!used)r.b=Math.min(3,r.b+1);else if(!ok){r.b=0;r.w=(r.w||0)+1}r.d=day()+INT[r.b];p.q[q.i]=r;S.res.push({q,ok,used});const t=day();if(p.ld!==t){p.sd=p.ld===t-1?p.sd+1:1;p.ld=t}}
+    if(!q._re){mark(q,ok,!used);S.res.push({q,ok,used})}
     if(ok&&!used)S.sk++;else if(!ok)S.sk=0;if(!ok&&!q._re)S.q.push(Object.assign({},q,{_re:1}));save();
     ok?fx.ok():fx.bad();mood(ok?"happy":"sad",ok?(S.sk>=3?"Chuỗi "+S.sk+" câu đúng, giỏi quá!":"Chính xác! ROBO nạp thêm năng lượng."):"Không sao, đọc giải thích rồi mình làm lại nhé.");
     const f=el("div","fb "+(ok?"ok":"bad"));f.append(el("b",null,ok?"Đúng rồi! +"+gain+" XP"+(used?" (có dùng gợi ý)":""):"Chưa đúng, không sao cả."));
@@ -634,6 +659,143 @@ function eq(){
   };
   c.append(h,ta,sb,box);w.append(c);view(w,h);
   startQuizTimer(S.t0);
+}
+
+// ===== Phiêu lưu kho báu: mỗi màn là một bài; đi qua các trạm câu hỏi lấy chìa khoá rồi mở kho báu =====
+const AW=9,AH=7,N4=[[0,-1],[1,0],[0,1],[-1,0]],reduce=!!(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches);
+const LOOT=["Viên ngọc Thông tin","Chìa khoá Dữ liệu","Vương miện Bộ xử lí","La bàn Internet","Khiên Bảo mật","Cuộn giấy Thuật toán","Đá quý Bàn phím","Chiếc cúp Sáng tạo","Ngôi sao Tri thức","Bản đồ Thư mục"];
+const CHEST=o=>'<svg viewBox="0 0 48 40" aria-hidden="true">'+(o?'<path d="M7 17 11 3h26l4 14z" fill="#B45309"/><ellipse cx="24" cy="18" rx="17" ry="4.5" fill="#FDE68A"/><circle cx="17" cy="16" r="3" fill="#FBBF24"/><circle cx="27" cy="15" r="3.4" fill="#FBBF24"/><circle cx="33" cy="17" r="2.6" fill="#F59E0B"/>':'<path d="M4 18Q4 6 24 6t20 12z" fill="#D97706"/>')+'<rect x="4" y="18" width="40" height="18" rx="3" fill="#B45309"/><rect x="4" y="18" width="40" height="4" fill="#92400E"/><rect x="10" y="22" width="3" height="14" fill="#92400E"/><rect x="35" y="22" width="3" height="14" fill="#92400E"/>'+(o?'':'<rect x="20.5" y="16" width="7" height="9" rx="1.5" fill="#FCD34D" stroke="#92400E"/>')+'</svg>';
+const rng=a=>()=>{a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+const md=(a,b)=>Math.abs(a%AW-b%AW)+Math.abs((a/AW|0)-(b/AW|0));
+// Loang theo chiều rộng từ ô s; trả về Map ô → ô trước (thứ tự thêm vào = thứ tự gần → xa)
+function bfs(ok,s){const prev=new Map([[s,-1]]),Q=[s];while(Q.length){const c=Q.shift(),x=c%AW,y=c/AW|0;for(const[dx,dy]of N4){const nx=x+dx,ny=y+dy,k=ny*AW+nx;if(nx<0||ny<0||nx>=AW||ny>=AH||prev.has(k)||!ok(k))continue;prev.set(k,c);Q.push(k)}}return prev}
+// Sinh bản đồ cố định theo seed: 0 cỏ, 1 cây, 2 đá, 3 nước; bảo đảm mọi trạm và kho báu đều tới được
+function advGen(seed,n){
+  const r=rng(seed),S0=(AH-1)*AW,C0=AW-1;
+  for(let t=0;;t++){
+    const dens=t<200?.24:0,g=[];for(let i=0;i<AW*AH;i++)g.push(r()<dens?1+(r()*3|0):0);
+    g[S0]=g[C0]=g[S0+1]=g[S0-AW]=0;
+    const prev=bfs(k=>!g[k],S0);if(!prev.has(C0))continue;
+    const cand=[...prev.keys()].map(k=>[r(),k]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]).filter(k=>md(k,S0)>=2&&md(k,C0)>=2);
+    for(const sp of[3,2]){const st=[];for(const k of cand)if(st.length<n&&st.every(s=>md(s,k)>=sp))st.push(k);if(st.length===n)return{g,st,start:S0,chest:C0}}
+  }
+}
+let advT=0;
+function advLevels(){
+  stopQuizTimer();clearTimeout(advT);
+  const G=P().g||{},ents=stationList(),w=el("div","wrap stage");
+  const bk=el("button","btn sec sm","← Chọn phần khác");bk.type="button";bk.onclick=()=>home();
+  const mp=el("section","card");
+  mp.append(el("h1",null,"Phiêu lưu kho báu – Lớp "+lop),el("p","mu","Mỗi màn là một bài học. Đưa ROBO đi qua các trạm câu hỏi, trả lời đúng để nhận chìa khoá rồi mở kho báu. Qua màn trước sẽ mở màn sau."));
+  const pt=el("div","path");
+  ents.forEach(([c,ci,ql],i)=>{
+    const s=(G[ci]||{}).s||0,open=i===0||((G[ents[i-1][1]]||{}).s||0)>0,cur=open&&!s;
+    const nd=el("div","node"),pin=el("div","pin adv-pin"+(s?" st":cur?" go":""));pin.setAttribute("aria-hidden","true");
+    if(open)pin.innerHTML=CHEST(s>0);else pin.textContent="🔒";
+    const nc=el("div","nc"),sr=el("div","row");sr.append(el("span","stars","★".repeat(s)+"☆".repeat(3-s)),el("span","mu",s?"Báu vật: "+LOOT[i%LOOT.length]:Math.min(5,ql.length)+" trạm câu hỏi"));
+    const b=el("button","btn"+(cur?"":" sec")+" sm",!open?"Mở sau khi qua màn "+i:s?"Chơi lại":"Vào màn "+(i+1));b.type="button";b.disabled=!open;b.setAttribute("aria-label",b.textContent+": "+c.n);b.onclick=()=>advPlay(i);
+    nc.append(el("h3",null,"Màn "+(i+1)+": "+c.n),sr,b);nd.append(pin,nc);pt.append(nd);
+  });
+  mp.append(pt);w.append(topBar(bk),mp);view(w,mp.querySelector("h1"));
+}
+function advPlay(i){
+  stopQuizTimer();clearTimeout(advT);
+  const [c,ci,ql]=stationList()[i],old=(P().g||{})[ci]||{s:0,n:0},n=Math.min(5,ql.length),M=advGen(lop*1009+ci*31+old.n,n);
+  const done=new Set(),first=new Set(),tried=new Set(),pool=take(ql,ql.length);let pos=M.start,prevPos=pos,busy=0,xp=0;
+  const w=el("div","wrap stage"),bk=el("button","btn sec sm","← Các màn");bk.type="button";bk.onclick=advLevels;
+  const card=el("section","card"),h=el("h1",null,"Màn "+(i+1)+": "+c.n),hud=el("div","row adv-hud"),keys=el("span","chip"),xpc=el("span","chip");
+  const upd=()=>{keys.textContent="🔑 Chìa khoá "+done.size+"/"+n;xpc.textContent="+"+xp+" XP"};upd();hud.append(keys,xpc);
+  const map=el("div","adv-map");map.tabIndex=0;map.setAttribute("role","application");
+  map.setAttribute("aria-label","Bản đồ màn "+(i+1)+": "+n+" trạm câu hỏi, kho báu ở góc trên bên phải. Dùng phím mũi tên để đưa ROBO đi.");
+  const tiles=M.g.map((v,k)=>{const t=el("div","t "+["g","tr","rk","wa"][v]+((k%AW+(k/AW|0))%2?" alt":""));t.dataset.k=k;map.append(t);return t});
+  M.st.forEach(k=>{tiles[k].classList.add("st");tiles[k].append(el("span","lbl","?"))});
+  tiles[M.chest].classList.add("ch");tiles[M.chest].innerHTML=CHEST(0);
+  const hero=el("div","adv-hero");hero.append(BOT(""));map.append(hero);
+  const place=(dx)=>{hero.style.transform="translate("+(pos%AW*100)+"%,"+((pos/AW|0)*100)+"%)";if(dx)hero.classList.toggle("lf",dx<0)};place();
+  const bump=()=>{hero.classList.remove("bp");void hero.offsetWidth;hero.classList.add("bp");tone(180,.08,"square",.03)};
+  const walkable=k=>!M.g[k]&&(k!==M.chest||done.size===n);
+  const locked=()=>{bump();const m="Kho báu còn khoá: cần thêm "+(n-done.size)+" chìa khoá nữa.";showToast(m,"warn");say(m)};
+  // Bước sang ô kề k; trả về true nếu còn đi tiếp được
+  function step(k){
+    if(busy)return false;
+    if(M.g[k]){bump();return false}
+    if(k===M.chest&&done.size<n){locked();return false}
+    const dx=k%AW-pos%AW;prevPos=pos;pos=k;place(dx);tone(660,.04,"sine",.02);
+    if(M.st.includes(k)&&!done.has(k)){ask(k);return false}
+    if(k===M.chest){win();return false}
+    return true;
+  }
+  const move=(dx,dy)=>{if(busy)return;clearTimeout(advT);const x=pos%AW+dx,y=(pos/AW|0)+dy;if(x<0||y<0||x>=AW||y>=AH)return bump();step(y*AW+x)};
+  function walkTo(k){
+    if(busy||k===pos)return;clearTimeout(advT);
+    const prev=bfs(walkable,pos);
+    if(!prev.has(k)){k===M.chest&&done.size<n?locked():bump();return}
+    const path=[];for(let x=k;x!==pos;x=prev.get(x))path.push(x);path.reverse();
+    const go=()=>{if(map.isConnected&&path.length&&step(path.shift()))advT=setTimeout(go,reduce?0:150)};go();
+  }
+  const auto=el("button","btn sec","🧭 Đi tới trạm gần nhất");auto.type="button";
+  auto.onclick=()=>{const t=[...bfs(walkable,pos).keys()].find(k=>done.size===n?k===M.chest:M.st.includes(k)&&!done.has(k));if(t!=null)walkTo(t)};
+  const pad=el("div","adv-pad");
+  [["▲","Đi lên",0,-1,"u"],["◀","Sang trái",-1,0,"l"],["▶","Sang phải",1,0,"r"],["▼","Đi xuống",0,1,"d"]].forEach(([s,l,dx,dy,cl])=>{const b=el("button","btn sec "+cl,s);b.type="button";b.setAttribute("aria-label",l);b.onclick=()=>move(dx,dy);pad.append(b)});
+  let p0=null;map.onpointerdown=e=>{p0=[e.clientX,e.clientY]};
+  map.onpointerup=e=>{if(!p0)return;const dx=e.clientX-p0[0],dy=e.clientY-p0[1];p0=null;if(Math.max(Math.abs(dx),Math.abs(dy))>28)return Math.abs(dx)>Math.abs(dy)?move(Math.sign(dx),0):move(0,Math.sign(dy));const t=e.target.closest(".t");if(t)walkTo(+t.dataset.k)};
+  const ctl=el("div","adv-ctl");ctl.append(pad,auto);
+  card.append(h,hud,map,ctl,el("p","shortcut-hint","Dùng phím mũi tên (hoặc W A S D), bấm nút, chạm vào ô hay vuốt trên bản đồ để đưa ROBO đi."));
+  w.append(topBar(bk),card);view(w,h);
+  const KD={ArrowUp:[0,-1],ArrowDown:[0,1],ArrowLeft:[-1,0],ArrowRight:[1,0],w:[0,-1],s:[0,1],a:[-1,0],d:[1,0]};
+  w.onkeydown=e=>{const d=KD[e.key.length>1?e.key:e.key.toLowerCase()];if(!d||e.ctrlKey||e.metaKey||e.altKey)return;e.preventDefault();move(d[0],d[1])};
+
+  function ask(k){
+    busy=1;clearTimeout(advT);if(!pool.length)pool.push(...take(ql,ql.length));
+    const q=pool.shift(),ch=D[lop].cs[q.c]||{n:q.b,b:[]},fresh=!tried.has(k);
+    const dlg=el("div","adv-dlg"),box=el("section","card adv-qc"),hq=el("h2",null,q.s);hq.id="adv-q";
+    dlg.setAttribute("role","dialog");dlg.setAttribute("aria-modal","true");dlg.setAttribute("aria-labelledby","adv-q");
+    box.append(el("span","chip","🔑 Chìa khoá "+(done.size+1)+"/"+n+" · "+LV[q.l]),hq);
+    const o=sh([0,1,2,3]).map(x=>({t:q.o[x],k:x===q.a})),bx=el("div","opts"),bt=[],fb=el("div");let lock=0;
+    const close=()=>{dlg.remove();app.inert=false;busy=0;map.focus({preventScroll:true})};
+    const later=el("button","btn sec sm","Để sau, quay lại tìm đường");later.type="button";
+    later.onclick=()=>{pool.push(q);pos=prevPos;place();close()};
+    function pick(j){
+      if(lock)return;lock=1;later.remove();const ok=o[j].k,gain=ok?(fresh?10:5):0;
+      bt.forEach((b,x)=>{b.disabled=true;if(o[x].k){b.classList.add("ok");b.append(el("span","tag","Đáp án đúng"))}else if(x===j){b.classList.add("bad");b.append(el("span","tag","Em chọn"))}});
+      mark(q,ok,true);tried.add(k);
+      if(ok){done.add(k);if(fresh)first.add(k);xp+=gain;P().xp+=gain}else pool.push(q);
+      save();ok?fx.ok():fx.bad();
+      const f=el("div","fb "+(ok?"ok":"bad"));
+      f.append(el("b",null,ok?"Đúng rồi! Em nhận được 1 chìa khoá (+"+gain+" XP).":"Chưa đúng, không sao cả. Đáp án đúng: "+q.o[q.a]));
+      f.append(el("p",null,q.k>=0?"Vì sao: "+ch.b[q.k]:"Em xem lại phần “"+ch.n+"” nhé."));
+      const nx=el("button","btn",ok?(done.size===n?"Đủ chìa khoá, tới kho báu ▶":"Đi tiếp ▶"):"Quay lại, lần sau gặp câu khác");nx.type="button";
+      nx.onclick=()=>{
+        if(ok){tiles[k].classList.replace("st","sd");tiles[k].replaceChildren(el("span","lbl","✓"));hero.replaceChildren(BOT("happy"));
+          if(done.size===n){tiles[M.chest].classList.add("rd");auto.textContent="🧭 Đi tới kho báu";showToast("Đủ chìa khoá! Đưa ROBO tới kho báu nào.","ok")}}
+        else{pos=prevPos;place();hero.replaceChildren(BOT("sad"))}
+        upd();close();
+      };
+      f.append(nx);fb.append(f);nx.focus();say((ok?"Đúng rồi. ":"Chưa đúng. ")+"Đáp án đúng: "+q.o[q.a]);
+    }
+    o.forEach((v,j)=>{const b=el("button","opt");b.type="button";b.append(el("span","k","ABCD"[j]),el("span",null,v.t));b.onclick=()=>pick(j);bx.append(b);bt.push(b)});
+    box.append(bx,later,fb);dlg.append(box);
+    dlg.onkeydown=e=>{if(e.key==="Escape"&&!lock){e.preventDefault();later.click();return}const x="abcd".indexOf(e.key.toLowerCase()),j=x>=0?x:/^[1-4]$/.test(e.key)?+e.key-1:-1;if(j>=0&&!lock&&!e.ctrlKey&&!e.metaKey&&!e.altKey)pick(j)};
+    app.inert=true;document.body.append(dlg);bt[0].focus();say("Trạm câu hỏi: "+q.s);
+  }
+  function win(){
+    busy=1;tiles[M.chest].classList.remove("rd");tiles[M.chest].classList.add("op");tiles[M.chest].innerHTML=CHEST(1);fx.win();confetti();
+    const f=first.size,stars=f===n?3:f>=Math.ceil(n*.6)?2:1,bonus=10*stars,G=P().g=P().g||{};
+    xp+=bonus;P().xp+=bonus;G[ci]={s:Math.max(old.s,stars),n:old.n+1};save();
+    advT=setTimeout(()=>advWin(i,stars,xp,f,n),reduce?0:900);
+  }
+}
+function advWin(i,stars,xp,f,n){
+  const ents=stationList(),G=P().g||{},got=ents.filter(e=>(G[e[1]]||{}).s).length,nx=ents[i+1];
+  const w=el("div","wrap stage"),hero=el("section","hero adv-win"),big=el("div","adv-big");big.innerHTML=CHEST(1);big.setAttribute("aria-hidden","true");
+  const st=el("p","stars big","★".repeat(stars)+"☆".repeat(3-stars));st.setAttribute("aria-label",stars+" trên 3 sao");
+  hero.append(big,el("h1",null,"Mở kho báu thành công!"),st,el("p",null,"Em nhận được báu vật: "+LOOT[i%LOOT.length]+" · +"+xp+" XP"),el("p","mu","Trả lời đúng ngay lần đầu "+f+"/"+n+" trạm · Bộ sưu tập: "+got+"/"+ents.length+" báu vật"));
+  const row=el("div","row end-actions"),go=el("button","btn",nx?"Màn tiếp theo: "+nx[0].n+" ▶":"🏆 Xong mọi màn – Thi thử cuối kì");go.type="button";
+  go.onclick=nx?()=>advPlay(i+1):()=>quiz(sh(D[lop].q).slice(0,Math.min(20,D[lop].q.length)),"Đề thi thử Cuối kì 1 (20 câu)");
+  const again=el("button","btn sec","🔄 Chơi lại màn này");again.type="button";again.onclick=()=>advPlay(i);
+  const lv=el("button","btn sec","🗺️ Các màn");lv.type="button";lv.onclick=advLevels;
+  const bk=el("button","btn sec sm","← Chọn phần khác");bk.type="button";bk.onclick=()=>home();
+  row.append(go,again,lv);w.append(topBar(bk),hero,row);view(w);go.focus();
 }
 home();
 })();
