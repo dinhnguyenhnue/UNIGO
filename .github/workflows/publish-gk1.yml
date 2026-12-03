@@ -1,0 +1,91 @@
+name: Publish UNIGO GK1
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'Website_on_tap/GK1/**'
+      - '.agents/skills/website-on-tap-tin-hoc/scripts/audit_website.py'
+      - '.github/workflows/publish-gk1.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish-unigo-gk1
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.repository == 'dinhnguyenhnue/UNIGO' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout current source
+        uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
+        with:
+          ref: main
+          persist-credentials: false
+          sparse-checkout: |
+            Website_on_tap/GK1
+            .agents/skills/website-on-tap-tin-hoc/scripts
+
+      - name: Audit and stage public files
+        shell: bash
+        run: |
+          source_dir=Website_on_tap/GK1
+          audit_report="$RUNNER_TEMP/gk1-audit.json"
+          cmp "$source_dir/index.html" "$source_dir/trang_n_t_p_tin_h_c_unigo.html"
+          python3 .agents/skills/website-on-tap-tin-hoc/scripts/audit_website.py \
+            --dir "$source_dir" --json-out "$audit_report"
+          python3 - "$audit_report" <<'PY'
+          import json
+          import sys
+          from pathlib import Path
+
+          report = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
+          for page in report["results"]:
+              if (page["total_score"] < 95 or not page["metrics"]["js_syntax_ok"]
+                  or page["dimensions"]["D6"]["earned"] != 10):
+                  sys.exit("Không đạt kiểm định: " + page["filename"])
+          PY
+          mkdir -p "$RUNNER_TEMP/gk1-public"
+          # Chỉ xuất các file web chạy trên GitHub Pages. Khi thêm tài nguyên mới,
+          # thêm tên file vào đây để phát hành cùng HTML.
+          cp "$source_dir"/{index.html,on-tap-tin-hoc-hk1.html,adventure-games.css,matching-game.css} \
+            "$RUNNER_TEMP/gk1-public/"
+
+      - name: Update deployment repository
+        shell: bash
+        env:
+          GK1_DEPLOY_KEY: ${{ secrets.GK1_PAGES_DEPLOY_KEY }}
+        run: |
+          if [[ -z "$GK1_DEPLOY_KEY" ]]; then
+            echo "::error::Thiếu secret GK1_PAGES_DEPLOY_KEY."
+            exit 1
+          fi
+
+          ssh_dir=$(mktemp -d)
+          trap 'rm -f "$ssh_dir/key" "$ssh_dir/known_hosts"; rmdir "$ssh_dir"' EXIT
+          umask 077
+          printf '%s\n' "$GK1_DEPLOY_KEY" > "$ssh_dir/key"
+          unset GK1_DEPLOY_KEY
+          # https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/githubs-ssh-key-fingerprints
+          printf '%s\n' 'github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl' > "$ssh_dir/known_hosts"
+          export GIT_SSH_COMMAND="ssh -i \"$ssh_dir/key\" -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=\"$ssh_dir/known_hosts\""
+
+          target="$RUNNER_TEMP/gk1-deployment"
+          source_sha=$(git rev-parse --short HEAD)
+          git clone --depth 1 --branch main git@github.com:dinhnguyenhnue/OntapTinhoc_GK1.git "$target"
+          cp "$RUNNER_TEMP/gk1-public/"* "$target/"
+          git -C "$target" add -- index.html on-tap-tin-hoc-hk1.html adventure-games.css matching-game.css
+          if git -C "$target" diff --cached --quiet; then
+            echo "Kho triển khai đã có đầy đủ nội dung từ UNIGO@$source_sha."
+            exit 0
+          fi
+
+          git -C "$target" config user.name "dinhnguyenhnue"
+          git -C "$target" config user.email "dinhnguyenhnue@users.noreply.github.com"
+          git -C "$target" commit -m "Dong bo website GK1 tu UNIGO@$source_sha"
+          git -C "$target" push origin HEAD:main
