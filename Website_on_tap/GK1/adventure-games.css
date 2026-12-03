@@ -1,0 +1,39 @@
+/* Cảnh chơi dùng chung: mọi vị trí nhân vật và dây kéo cập nhật cùng một nhịp. */
+.game-choice{max-width:100%;font-weight:700}.game-rule{font-size:.82rem}
+.gm-scene{position:relative;isolation:isolate;border:2px solid var(--ln);border-radius:18px;overflow:hidden;background:#dff4fb}
+.gm-scene svg{display:block;width:100%;height:auto;aspect-ratio:720/340}
+.gm-scene-caption{position:relative;display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap;padding:10px 14px;background:var(--sf);color:var(--tx);border-top:1px solid var(--ln);font-size:.88rem}
+.gm-scene-caption strong{color:var(--ac);font-variant-numeric:tabular-nums}
+.gm-scene-status{min-height:2.6em;padding:10px 14px;background:var(--as);color:var(--tx);font-size:.9rem;font-weight:600}
+.gm-scene-status.success{background:var(--ob);color:var(--ok)}
+.gm-scene-status.retry{background:var(--wb);color:var(--wn)}
+.gm-scene .gm-cloud{animation:gm-cloud-drift 9s ease-in-out infinite alternate}
+.gm-scene .gm-water-ripple{animation:gm-water 3s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+.gm-scene .gm-fish-tail{transform-box:fill-box;transform-origin:left center;animation:gm-tail 1.1s ease-in-out infinite alternate}
+.gm-scene.is-moving .gm-fish-tail{animation-duration:.16s}
+.gm-scene.is-moving .gm-reel{transform-box:fill-box;transform-origin:center;animation:gm-reel .35s linear infinite}
+.gm-scene .gm-splash{opacity:0;transform-box:fill-box;transform-origin:center}
+.gm-scene.is-moving .gm-splash{animation:gm-splash .42s ease-out infinite}
+.gm-scene.is-moving .gm-pull-body{animation:gm-pull .42s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:bottom center}
+.gm-scene.is-moving .gm-cow-leg{animation:gm-step .3s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:top center}
+.gm-scene.is-moving .gm-cow-leg.back{animation-delay:-.3s}
+.gm-scene.is-moving .gm-dust{animation:gm-splash .5s ease-out infinite}
+.gm-scene .gm-dust{opacity:0;transform-box:fill-box;transform-origin:center}
+.gm-scene .gm-flag{transform-box:fill-box;transform-origin:left center;animation:gm-flag 1.5s ease-in-out infinite alternate}
+.gm-scene.is-moving .gm-climber-arm{animation:gm-climb-arm .32s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:bottom center}
+.gm-scene.is-moving .gm-climber-leg{animation:gm-step .3s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:top center}
+.gm-scene.is-retry .gm-animal{animation:gm-resist .45s ease-in-out}
+.gm-scene.is-complete{border-color:var(--ok)}
+.gm-scene.is-complete .gm-flag{fill:#fbbf24}
+@keyframes gm-cloud-drift{to{transform:translateX(24px)}}
+@keyframes gm-water{to{transform:translateX(7px) scaleX(.94);opacity:.45}}
+@keyframes gm-tail{to{transform:scaleX(.72)}}
+@keyframes gm-reel{to{transform:rotate(360deg)}}
+@keyframes gm-splash{0%{opacity:0;transform:scale(.7)}30%{opacity:.85}100%{opacity:0;transform:translateY(-9px) scale(1.25)}}
+@keyframes gm-pull{to{transform:rotate(-7deg) translateX(-3px)}}
+@keyframes gm-step{to{transform:rotate(16deg)}}
+@keyframes gm-climb-arm{to{transform:rotate(-15deg)}}
+@keyframes gm-flag{to{transform:scaleX(.88)}}
+@keyframes gm-resist{25%{rotate:-3deg}75%{rotate:3deg}}
+@media(max-width:480px){.gm-scene-caption{font-size:.78rem;padding:8px 10px}.gm-scene-status{font-size:.82rem;padding:8px 10px}.gm-scene svg{min-height:168px}.game-rule{font-size:.8rem}.nc{min-width:0}.node{grid-template-columns:42px minmax(0,1fr);gap:10px}.pin{width:42px;height:42px}.node:not(:last-child)::before{left:19px}}
+@media(prefers-reduced-motion:reduce){.gm-scene *{animation:none!important;transition:none!important}}

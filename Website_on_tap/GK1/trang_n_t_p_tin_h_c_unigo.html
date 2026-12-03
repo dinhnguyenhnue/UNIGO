@@ -1613,7 +1613,6 @@
     }
 
     /* ===== TRANG ĐẦU = ĐĂNG NHẬP: chỉ chọn lớp + tên; vào rồi mới hiện phần ôn ===== */
-    .app-container:not(.logged-in) #screen-start .hk1-banner,
     .app-container:not(.logged-in) #section-step-2,
     .app-container:not(.logged-in) #section-step-3,
     .app-container:not(.logged-in) #section-step-4,
@@ -1708,10 +1707,10 @@
       <div class="hk1-banner">
         <div class="hk1-banner-body">
           <div class="hk1-banner-title">🗺️ Ôn tập cuối học kì 1</div>
-          <div class="hk1-banner-desc">Đi qua từng trạm kiến thức, thi thử và tự luận.</div>
+          <div class="hk1-banner-desc">Lớp 1–8 · Trò chơi, câu hỏi cuối kì, thi thử và tự luận.</div>
         </div>
         <button type="button" class="btn-action btn-hk1-launch" id="btn-open-hk1-robo">
-          Vào ôn tập ▶
+          Vào ôn tập cuối kì ▶
         </button>
       </div>
 
@@ -2749,6 +2748,7 @@
     }
 
     function selectGrade(gradeId) {
+      if (Number(gradeId) !== state.currentGrade) resetStudentIdentity();
       state.currentGrade = parseInt(gradeId, 10);
       document.getElementById("display-grade-label").textContent = `Lớp ${state.currentGrade}`;
       const gCfg = DEFAULT_GRADES_CONFIG[String(state.currentGrade)];
@@ -2785,6 +2785,7 @@
     }
 
     document.getElementById("student-class-select").addEventListener("change", (e) => {
+      resetStudentIdentity();
       state.selectedClass = e.target.value;
       renderStudentRosterPool();
     });
@@ -2893,8 +2894,22 @@
       const val = e.target.value.trim();
       if (val) {
         pickStudentIdentity(val, false);
+      } else {
+        resetStudentIdentity();
+        renderStudentRosterPool();
       }
     });
+
+    function resetStudentIdentity() {
+      state.studentConfirmed = false;
+      state.playerName = "";
+      document.getElementById("player-name-input").value = "";
+      document.getElementById("input-class-passcode").value = "";
+      document.getElementById("display-player-name").textContent = "Chưa chọn học sinh";
+      document.getElementById("student-dropzone").classList.remove("confirmed");
+      document.getElementById("app-container").classList.remove("logged-in");
+      document.getElementById("resume-session-banner").classList.remove("show");
+    }
 
     function pickStudentIdentity(name, updateInput = true) {
       state.playerName = name;
@@ -2944,14 +2959,14 @@
     });
 
     document.getElementById("btn-change-student").addEventListener("click", () => {
-      document.getElementById("app-container").classList.remove("logged-in");
-      document.getElementById("resume-session-banner").classList.remove("show");
+      resetStudentIdentity();
+      renderStudentRosterPool();
     });
 
     document.getElementById("btn-top-student").addEventListener("click", () => {
       switchScreen(document.getElementById("screen-start"));
-      document.getElementById("app-container").classList.remove("logged-in");
-      document.getElementById("resume-session-banner").classList.remove("show");
+      resetStudentIdentity();
+      renderStudentRosterPool();
       updateStepperUI(1);
       document.getElementById("section-step-1").scrollIntoView({ behavior: "smooth", block: "start" });
     });
@@ -5511,10 +5526,24 @@
 
     function openHk1RoboPortal() {
       const params = new URLSearchParams();
-      params.set("lop", String(state.currentGrade || 6));
-      if (state.selectedClass) params.set("cls", state.selectedClass);
-      if (state.playerName) params.set("name", state.playerName);
-      if (state.selectedPc) params.set("pc", state.selectedPc);
+      params.set("period", "CK1");
+      const sessionKey = "UNIGO_CK1_STUDENT_V1";
+      const confirmed = state.studentConfirmed && document.getElementById("app-container").classList.contains("logged-in");
+      try {
+        if (confirmed && state.playerName?.trim()) {
+          params.set("lop", String(state.currentGrade));
+          sessionStorage.setItem(sessionKey, JSON.stringify({
+            grade: state.currentGrade,
+            className: state.selectedClass,
+            name: state.playerName,
+            pc: state.selectedPc
+          }));
+        } else {
+          sessionStorage.removeItem(sessionKey);
+        }
+      } catch (e) {
+        // Khi trình duyệt chặn lưu phiên, học sinh có thể xác nhận lại trên trang cuối kì.
+      }
       window.location.href = "on-tap-tin-hoc-hk1.html?" + params.toString();
     }
 

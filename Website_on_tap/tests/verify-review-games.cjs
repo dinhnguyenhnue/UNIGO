@@ -1,0 +1,289 @@
+// Run: node tests/verify-review-games.cjs
+// The browser is offline: local assets are fulfilled from disk and all external
+// requests (including Google Sheets) are intercepted. No test hook is shipped.
+const fs = require('node:fs');
+const path = require('node:path');
+const assert = require('node:assert/strict');
+const crypto = require('node:crypto');
+const { execFileSync } = require('node:child_process');
+let playwright;
+try { playwright = require('playwright'); } catch {
+  playwright = require(process.env.PLAYWRIGHT_MODULE || path.join(require('node:os').homedir(), '.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright'));
+}
+const root = path.resolve(__dirname, '..');
+const origin = 'https://unigo.test';
+const output = process.env.UNIGO_TEST_ARTIFACTS || fs.mkdtempSync(path.join(require('node:os').tmpdir(), 'unigo-review-'));
+fs.mkdirSync(output, { recursive: true });
+const results = [];
+const check = (name, data = {}) => { results.push({ name, ...data }); console.log('PASS', name, JSON.stringify(data)); };
+const digest = s => crypto.createHash('sha256').update(s).digest('hex');
+const constant = (source, name) => {
+  const line = source.split(/\r?\n/).find(l => new RegExp('\\bconst\\s+' + name + '\\s*=').test(l));
+  assert.ok(line, 'Missing protected constant: ' + name);
+  return line.trim();
+};
+function verifyProtectedData() {
+  const protectedNames = {
+    'on-tap-tin-hoc-hk1.html': ['D', 'DEFAULT_ROSTERS', 'WEBHOOK_KEY', 'DEFAULT_WEBHOOK_URL', 'HK1_HIST_KEY'],
+    'index.html': ['DEFAULT_STUDENT_ROSTERS', 'OFFICIAL_EXAM_BANK_BY_GRADE', 'QUESTION_BANK_BY_GRADE', 'SGK_ALIGNMENT_ROWS', 'WEBHOOK_KEY', 'DEFAULT_WEBHOOK_URL']
+  };
+  for (const [file, names] of Object.entries(protectedNames)) {
+    const baseline = execFileSync('git', ['show', 'HEAD:Website_on_tap/GK1/' + file], { cwd: root, encoding: 'utf8', maxBuffer: 8 * 1024 * 1024 });
+    const current = fs.readFileSync(path.join(root, 'GK1', file), 'utf8');
+    for (const name of names) {
+      const hash = digest(constant(baseline, name));
+      assert.equal(digest(constant(current, name)), hash, name + ' changed');
+      check(file + ': preserved ' + name, { sha256: hash });
+    }
+  }
+  assert.deepEqual(fs.readFileSync(path.join(root, 'GK1/index.html')), fs.readFileSync(path.join(root, 'GK1/trang_n_t_p_tin_h_c_unigo.html')));
+  check('Main page mirror is byte-identical');
+}
+function instrument(html) {
+  const hook = `window.__reviewTest={D,GT,home,advLevels,advPlay,P,stationList,save,getHk1History,
+    identity:()=>({lop,curClass,curStudent,idLocked}),progress:()=>P()};\n`;
+  assert.ok(html.includes('home();\n})();') || html.includes('home();\r\n})();'), 'Expected module closure');
+  html = html.replace(/home\(\);\r?\n\}\)\(\);/, hook + 'home();\n})();');
+  html = html.replace('s.ans=(q,ok,stay)=>', 'window.__activeGame=s;s.ans=(q,ok,stay)=>');
+  return html;
+}
+async function makeContext(browser, options = {}) {
+  const context = await browser.newContext({ viewport: { width: 1280, height: 900 }, serviceWorkers: 'block', ...options });
+  const blocked = [];
+  await context.route('**/*', async route => {
+    const request = route.request();
+    const url = new URL(request.url());
+    if (url.origin !== origin) {
+      blocked.push({ url: url.origin + url.pathname, method: request.method() });
+      // A successful mocked reply keeps test submissions local without network.
+      return route.fulfill({ status: 200, contentType: 'application/json', body: '{"ok":true}', headers: { 'access-control-allow-origin': '*' } });
+    }
+    const filename = path.resolve(root, '.' + decodeURIComponent(url.pathname));
+    if (!filename.startsWith(root + path.sep) || !fs.existsSync(filename)) return route.fulfill({ status: 404, body: 'Not found' });
+    let body = fs.readFileSync(filename);
+    const ext = path.extname(filename);
+    if (filename.endsWith('on-tap-tin-hoc-hk1.html')) body = instrument(body.toString());
+    return route.fulfill({ body, contentType: ({ '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript', '.svg': 'image/svg+xml', '.png': 'image/png' })[ext] || 'application/octet-stream' });
+  });
+  const page = await context.newPage();
+  const errors = [];
+  page.on('pageerror', e => errors.push(e.message));
+  return { context, page, errors, blocked };
+}
+async function openStudent(page, grade = 3) {
+  await page.goto(origin + '/GK1/on-tap-tin-hoc-hk1.html?lop=' + grade + '&cls=' + grade + 'A1&name=Ki%E1%BB%83m%20th%E1%BB%AD%20UNIGO');
+  await page.waitForFunction(() => !!window.__reviewTest);
+  await page.getByRole('button', {name: 'Xác nhận và vào ôn tập cuối kì'}).click();
+}
+async function verifyInitialRendering(browser) {
+  const { context, page, errors } = await makeContext(browser);
+  await openStudent(page);
+  assert.ok(await page.locator('main').innerText());
+  const counts = await page.evaluate(() => Object.fromEntries(Object.entries(window.__reviewTest.D).map(([g, d]) => [g, [d.q.length, d.e.length]])));
+  for (let g = 1; g <= 8; g++) assert.deepEqual(counts[g], [g < 3 ? 54 : 56, 24]);
+  const duplicateIds = await page.evaluate(() => [...new Set([...document.querySelectorAll('[id]')].map(e => e.id))].filter(id => document.querySelectorAll('[id="' + id + '"]').length > 1));
+  assert.deepEqual(duplicateIds, []);
+  assert.deepEqual(errors, []);
+  check('Eight question banks, initial DOM and JavaScript', { counts });
+  await page.screenshot({ path: path.join(output, 'review-home-desktop.png'), fullPage: true });
+  await context.close();
+}
+async function gameSnapshot(page) {
+  return page.evaluate(() => {
+    const s = window.__activeGame;
+    return { ok: s.ok.size, wrong: s.w, xp: s.xp, remaining: s.pool.length, n: s.n, won: !!s.won };
+  });
+}
+async function answerInline(page, correct, duplicate = false) {
+  const data = await page.evaluate(correct => {
+    const h = document.querySelector('.gm-q h2');
+    const t = window.__reviewTest;
+    const q = t.D[t.identity().lop].q.find(q => q.s === h.textContent);
+    if (!q) throw new Error('Rendered question not in protected bank');
+    return { questionId: q.i, answer: q.o[correct ? q.a : (q.a + 1) % q.o.length] };
+  }, correct);
+  const button = page.locator('.gm-q .opt').filter({ has: page.getByText(data.answer, { exact: true }) });
+  if (duplicate) await button.evaluate(b => { b.click(); b.click(); });
+  else await button.click();
+  return data;
+}
+async function nextInline(page) {
+  await page.waitForFunction(() => {
+    const b = document.querySelector('.gm-q .fb button');
+    return b && !b.disabled;
+  });
+  await page.locator('.gm-q .fb button').click();
+}
+async function verifyInlineGame(browser, game, label) {
+  const { context, page, errors, blocked } = await makeContext(browser, { reducedMotion: 'reduce' });
+  await openStudent(page);
+  await page.evaluate(game => window.__reviewTest.advPlay(0, game), game);
+  const initial = await gameSnapshot(page);
+  assert.equal(initial.ok, 0);
+  const position = () => page.locator('.gm-actor').getAttribute('transform');
+  const startPosition = await position();
+  const wrong = await answerInline(page, false, true);
+  const wrongState = await gameSnapshot(page);
+  assert.equal(wrongState.ok, 0, 'Wrong answer must not progress');
+  assert.equal(wrongState.wrong, 1, 'Double click must count wrong answer only once');
+  assert.equal(wrongState.xp, 0);
+  assert.equal(await position(), startPosition, 'Wrong answer must keep the same position');
+  await nextInline(page);
+  const visited = [];
+  for (let i = 0; i < initial.n + 2; i++) {
+    const before = await gameSnapshot(page);
+    if (before.won) break;
+    const beforePosition = await position();
+    const q = await answerInline(page, true, true);
+    visited.push(q.questionId);
+    const after = await gameSnapshot(page);
+    assert.equal(after.ok, before.ok + 1, 'Correct answer progresses exactly once');
+    assert.equal(after.xp - before.xp, q.questionId === wrong.questionId ? 5 : 10, 'Retry XP policy stays intact');
+    assert.notEqual(await position(), beforePosition, 'Correct answer must move the game actor');
+    await nextInline(page);
+    if (after.ok === after.n) break;
+  }
+  await page.waitForFunction(() => window.__activeGame.won);
+  const final = await gameSnapshot(page);
+  assert.equal(final.ok, initial.n);
+  assert.ok(visited.includes(wrong.questionId), 'Wrong question must return');
+  assert.equal(new Set(visited).size, initial.n);
+  await page.waitForFunction(() => !!document.querySelector('.adv-win'));
+  const history = await page.evaluate(() => window.__reviewTest.getHk1History());
+  assert.equal(history.length, 1, 'One completed game records one attempt');
+  assert.equal(history[0].correctCount, initial.n - 1);
+  assert.equal(history[0].totalQuestions, initial.n);
+  assert.deepEqual(errors, []);
+  await page.screenshot({ path: path.join(output, 'game-' + game + '-complete.png'), fullPage: true });
+  check(label + ': wrong/retry, duplicate click, XP and completion', { questions: initial.n, xp: final.xp, mockedExternalRequests: blocked.length });
+  await context.close();
+}
+async function verifyEntryAndMotion(browser) {
+  const {context,page,errors} = await makeContext(browser);
+  await page.goto(origin + '/GK1/index.html');
+  await page.locator('#btn-open-hk1-robo').click();
+  await page.waitForURL('**/on-tap-tin-hoc-hk1.html?period=CK1');
+  await page.getByRole('button', {name:'Lớp 1',exact:true}).click();
+  await page.locator('#hk1-student-custom').fill('Học sinh kiểm thử');
+  await page.getByRole('button', {name:'Xác nhận và vào ôn tập cuối kì'}).click();
+  assert.equal(new URL(page.url()).searchParams.get('name'),null);
+  await page.reload();
+  await page.getByRole('button', {name:'Phiêu lưu qua màn',exact:false}).click();
+  await page.getByRole('combobox', {name:'Chọn trò chơi cho màn 1',exact:true}).selectOption('6');
+  await page.getByRole('button', {name:/^Vào màn 1:/}).click();
+  assert.match(await page.locator('h1').innerText(),/Kéo bò/);
+  const actor=page.locator('.gm-actor'),line=page.locator('.gm-line');
+  const before=await actor.getAttribute('transform'),rope=await line.getAttribute('d');
+  await answerInline(page,true);
+  assert.equal(await page.locator('.gm-q .fb button').isDisabled(),true);
+  await page.waitForFunction(initial=>document.querySelector('.gm-actor').getAttribute('transform')!==initial,before);
+  assert.notEqual(await line.getAttribute('d'),rope);
+  await page.locator('.gm-scene').screenshot({path:path.join(output,'keo-bo.png')});
+  await nextInline(page);
+  await page.getByRole('button',{name:'← Các màn'}).click();
+  await page.getByRole('button',{name:'← Chọn phần khác'}).click();
+  await page.getByRole('button',{name:'Đổi học sinh'}).click();
+  assert.equal(await page.locator('#hk1-student-custom').inputValue(),'');
+  await page.locator('#hk1-student-custom').fill('Học sinh kiểm thử khác');
+  await page.getByRole('button', {name:'Xác nhận và vào ôn tập cuối kì'}).click();
+  assert.equal(await page.evaluate(()=>window.__reviewTest.P().xp),0);
+  await page.getByRole('link',{name:/Ôn tập giữa học kì 1/}).click();
+  await page.waitForURL('**/index.html?period=GK1');
+  await page.waitForSelector('.period-card[data-period="GK1"].active',{state:'attached'});
+  await page.locator('#player-name-input').fill('Học sinh từ cổng chính');
+  await page.locator('#btn-confirm-student').click();
+  assert.equal(await page.locator('.period-card[data-period="GK1"].active').isVisible(),true);
+  await page.locator('#btn-open-hk1-robo').click();
+  await page.waitForURL('**/on-tap-tin-hoc-hk1.html?**');
+  assert.equal(await page.evaluate(()=>window.__reviewTest.identity().idLocked),true);
+  assert.deepEqual(errors,[]);
+  check('Separate GK1 and CK1, identity transfer, refresh, profile separation, cow motion');
+  await context.close();
+}
+async function verifyMatch(browser,mobile) {
+  const {page,context,errors}=await makeContext(browser,mobile?{viewport:{width:390,height:844},isMobile:true,hasTouch:true,reducedMotion:'reduce'}:{});
+  await openStudent(page);
+  await page.evaluate(()=>window.__reviewTest.advPlay(0,5));
+  const question=page.locator('.match-question').first();
+  const qText=(await question.locator('span').nth(1).innerText()).trim();
+  const answerText=await page.evaluate(text=>{const q=window.__reviewTest.D[3].q.find(q=>q.s===text);return q.o[q.a]},qText);
+  const answer=page.locator('.match-answer').filter({has:page.getByText(answerText,{exact:true})});
+  const wrong=page.locator('.match-answer').filter({hasNot:page.getByText(answerText,{exact:true})}).first();
+  await question.click();
+  await wrong.click();
+  assert.match(await page.locator('.match-status').innerText(),/Chưa khớp/);
+  assert.equal((await gameSnapshot(page)).ok,0);
+  await question.scrollIntoViewIfNeeded();
+  const from=await question.locator('.match-port').boundingBox(),to=await answer.boundingBox();
+  if(mobile){
+    const client=await context.newCDPSession(page);
+    const x=from.x+from.width/2,y=from.y+from.height/2;
+    await client.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{x,y}]});
+    for(let i=1;i<=12;i++){
+      await client.send('Input.dispatchTouchEvent',{type:'touchMove',touchPoints:[{x:x+(to.x+to.width/2-x)*i/12,y:y+(to.y+to.height/2-y)*i/12}]});
+    }
+    assert.equal(await page.locator('.match-wire.preview').count(),1);
+    await client.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
+  }else{
+    await page.mouse.move(from.x+from.width/2,from.y+from.height/2);
+    await page.mouse.down();
+    await page.mouse.move(to.x+to.width/2,to.y+Math.min(26,to.height/2),{steps:13});
+    assert.equal(await page.locator('.match-wire.preview').count(),1);
+    await page.mouse.up();
+  }
+  assert.equal((await gameSnapshot(page)).ok,1);
+  assert.equal(await page.locator('.match-wire').count(),1);
+  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
+  assert.deepEqual(errors,[]);
+  await page.screenshot({path:path.join(output,mobile?'ghep-cot-mobile.png':'ghep-cot.png')});
+  check(mobile?'Touch drag matching, reduced motion, no horizontal overflow':'Desktop drag matching and wrong feedback');
+  await context.close();
+}
+async function verifyStudyModes(browser) {
+  const {page,context,errors}=await makeContext(browser,{reducedMotion:'reduce'});
+  await context.addInitScript(()=>{
+    localStorage.setItem('UNIGO_CLASS_CODE_CFG_V2',JSON.stringify({enabled:true,code:'TESTCK'}));
+  });
+  await page.goto(origin+'/GK1/on-tap-tin-hoc-hk1.html?lop=3');
+  await page.locator('#hk1-student-custom').fill('Học sinh kiểm thử');
+  const submit=page.getByRole('button',{name:'Xác nhận và vào ôn tập cuối kì'});
+  await submit.click();
+  assert.equal(await page.locator('#hk1-id-error').isVisible(),true);
+  await page.getByLabel('Mã xác nhận lớp').fill('testck');
+  await submit.click();
+  await page.getByRole('button',{name:'Giao diện: Sáng'}).click();
+  assert.equal(await page.locator('html').getAttribute('data-theme'),'dark');
+  await page.getByRole('button',{name:/Thi thử cuối kì/}).click();
+  assert.match(await page.locator('#hk1-timer').innerText(),/00:/);
+  await page.locator('.opts .opt').first().click();
+  assert.equal(await page.locator('.fb').isVisible(),true);
+  await page.getByRole('button',{name:'Thoát',exact:true}).click();
+  await page.getByRole('button',{name:/Tự luận/}).click();
+  await page.getByRole('button',{name:'Xem đáp án mẫu'}).click();
+  await page.getByRole('button',{name:'Em làm đúng hoàn toàn'}).click();
+  await page.goto(origin+'/GK1/index.html');
+  await page.locator('#btn-teacher-view').click();
+  await page.locator('#input-teacher-pin').fill('2026');
+  await page.locator('#btn-submit-teacher-pin').click();
+  assert.equal(await page.locator('#dashboard-modal').isVisible(),true);
+  assert.deepEqual(errors,[]);
+  check('Class code, dark theme, quiz, essay and teacher dashboard');
+  await context.close();
+}
+async function main() {
+  verifyProtectedData();
+  const browser = await playwright.chromium.launch({ headless: true, channel: 'chrome' });
+  try {
+    await verifyInitialRendering(browser);
+    await verifyEntryAndMotion(browser);
+    for(const [game,label] of [[1,'Câu cá'],[2,'Leo núi'],[6,'Kéo bò']])await verifyInlineGame(browser,game,label);
+    await verifyMatch(browser,false);
+    await verifyMatch(browser,true);
+    await verifyStudyModes(browser);
+  } finally {
+    await browser.close();
+    fs.writeFileSync(path.join(output, 'review-games-results.json'), JSON.stringify(results, null, 2));
+    console.log('Test artifacts:', output);
+  }
+}
+main().catch(e => { console.error(e); process.exitCode = 1; });

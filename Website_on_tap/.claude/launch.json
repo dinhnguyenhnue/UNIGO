@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "website-on-tap", "runtimeExecutable": "python", "runtimeArgs": ["-m", "http.server", "8765", "--directory", "GK1"], "port": 8765 }
+  ]
+}
