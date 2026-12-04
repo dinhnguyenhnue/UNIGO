@@ -112,7 +112,108 @@ async function nextInline(page) {
     const b = document.querySelector('.gm-q .fb button');
     return b && !b.disabled;
   });
-  await page.locator('.gm-q .fb button').click();
+  await page.locator('.gm-q .fb button').first().click();
+}
+async function verifyAnimalGame(browser, label, animal, mobile) {
+  const viewport=mobile?{width:390,height:844}:{width:1280,height:900};
+  const {context,page,errors,blocked}=await makeContext(browser,{viewport,isMobile:mobile,hasTouch:mobile});
+  await openStudent(page);
+  const homeButton=page.locator('.mode').filter({has:page.getByText(label,{exact:true})});
+  await (mobile?homeButton.tap():homeButton.click());
+  const levels=page.getByRole('button',{name:/^Vào màn \d+:/});
+  const total=(await levels.count());
+  assert.ok(total>1);
+  assert.equal(await page.locator('.path .btn:disabled').count(),0,'Every level is playable before earning stars');
+  await levels.last().click();
+  assert.equal(await page.evaluate(()=>window.__activeGame.i),total-1);
+  const stage=page.locator('.gm-animal-stage');
+  const target=n=>page.getByRole('button',{name:animal+' số '+n,exact:true});
+  const lastAnimal=(await gameSnapshot(page)).n;
+  const marker=target(1),start=await marker.getAttribute('style');
+  await page.waitForFunction(st=>document.querySelector('.gm-target[data-animal="1"]').getAttribute('style')!==st,start);
+  if(process.env.UNIGO_TEST_ARTIFACTS)await stage.screenshot({path:path.join(output,mobile?'animal-cow-board.png':'animal-fish-board.png')});
+  await stage.scrollIntoViewIfNeeded();
+  const movingBox=await marker.boundingBox();
+  assert.ok(movingBox);
+  const touchX=movingBox.x+movingBox.width/2,touchY=movingBox.y+movingBox.height/2;
+  await (mobile?page.touchscreen.tap(touchX,touchY):page.mouse.click(touchX,touchY));
+  assert.equal(await page.locator('.gm-q .chip').innerText(),animal+' số 1');
+  await page.getByRole('button',{name:'Chọn con khác',exact:true}).click();
+  const pause=page.getByRole('button',{name:'Dừng chuyển động',exact:true});
+  await pause.click();
+  const frozen=await marker.getAttribute('style');
+  await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
+  assert.equal(await marker.getAttribute('style'),frozen);
+  const selectZone=page.getByRole('combobox',{name:/Chọn khu/});
+  if(lastAnimal>4)await selectZone.selectOption(String(Math.floor((lastAnimal-1)/4)));
+  const last=target(lastAnimal);
+  const lastBox=await last.boundingBox();
+  assert.ok(lastBox.width>=44&&lastBox.height>=44,'Animal remains a full size tap target');
+  await (mobile?last.tap():last.click());
+  assert.match(await page.locator('.gm-q .chip').innerText(),new RegExp(String(lastAnimal)+'$'));
+  const original=await page.locator('.gm-q h2').innerText();
+  await page.getByRole('button',{name:'Bật chuyển động',exact:true}).click();
+  const wrong=await answerInline(page,false,true);
+  assert.equal((await gameSnapshot(page)).wrong,1);
+  assert.equal((await gameSnapshot(page)).ok,0);
+  const actor=page.locator('.gm-actor'),rope=page.locator('.gm-line');
+  assert.equal(await actor.getAttribute('visibility'),'visible');
+  const firstLine=await rope.getAttribute('d');
+  const bubble=page.locator('.gm-escape-bubble');
+  await bubble.waitFor();
+  assert.equal(await bubble.innerText(),'Hehe, hụt rồi!');
+  assert.notEqual(await rope.getAttribute('d'),firstLine,'The line recoils when the animal escapes');
+  if(process.env.UNIGO_TEST_ARTIFACTS)await stage.screenshot({path:path.join(output,mobile?'animal-cow-escape.png':'animal-fish-escape.png')});
+  await page.waitForFunction(()=>document.querySelector('.gm-actor').getAttribute('visibility')==='hidden');
+  assert.equal(await page.locator('.gm-actor').getAttribute('visibility'),'hidden');
+  assert.equal(await last.isVisible(),true,'A wrong answer leaves the same animal in the field');
+  assert.match(await page.locator('.gm-scene-caption strong').innerText(),/^0\//);
+  await page.getByRole('button',{name:/^Thử lại/}).click();
+  assert.equal(await page.locator('.gm-q h2').innerText(),original);
+  await actor.evaluate(node=>{
+    window.__pullPositions=[];
+    new MutationObserver(()=>{
+      if(node.getAttribute('visibility')==='visible'){
+        const x=node.getAttribute('transform')?.match(/translate\(([-.\d]+)/)?.[1];
+        if(x!==undefined)window.__pullPositions.push(Number(x));
+      }
+    }).observe(node,{attributes:true,attributeFilter:['transform']});
+  });
+  const right=await answerInline(page,true,true);
+  assert.equal(right.questionId,wrong.questionId);
+  assert.equal((await gameSnapshot(page)).xp,5);
+  assert.equal(await actor.getAttribute('visibility'),'visible','Correct answer shows the chosen animal being pulled');
+  const pulledFrom=await actor.getAttribute('transform'),line=await rope.getAttribute('d');
+  await page.waitForFunction(({a,d})=>document.querySelector('.gm-actor').getAttribute('transform')!==a&&document.querySelector('.gm-line').getAttribute('d')!==d,
+    {a:pulledFrom,d:line});
+  await nextInline(page);
+  const positions=await page.evaluate(()=>window.__pullPositions);
+  assert.ok(positions.some((x,i)=>i>0&&x>positions[i-1]+.15),'The animal resists before being reeled in');
+  assert.ok(positions.some((x,i)=>i>0&&x<positions[i-1]-.15),'The player pulls the animal back');
+  assert.equal(await last.count(),0,'Captured animal is no longer offered');
+  assert.match(await page.locator('.gm-scene-caption strong').innerText(),/^1\//);
+  await page.getByRole('button',{name:'Dừng chuyển động',exact:true}).click();
+  const visited=new Set([right.questionId]);
+  for(let n=1;n<lastAnimal;n++){
+    if(lastAnimal>4)await selectZone.selectOption(String(Math.floor((n-1)/4)));
+    const button=target(n);
+    await (mobile?button.tap():button.click());
+    const {questionId}=await answerInline(page,true,true);
+    assert.ok(!visited.has(questionId),'Each animal has its own question');
+    visited.add(questionId);
+    await nextInline(page);
+  }
+  await page.waitForSelector('.adv-win');
+  const history=await page.evaluate(()=>window.__reviewTest.getHk1History());
+  assert.equal(history.length,1);
+  assert.equal(history[0].correctCount,lastAnimal-1);
+  assert.equal(history[0].totalQuestions,lastAnimal);
+  assert.equal(blocked.filter(request=>request.method==='POST').length,1);
+  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
+  assert.deepEqual(errors,[]);
+  check(label+': direct entry, highest level first, fixed questions, struggle, escape, retry and capture',
+    {levels:total,questions:visited.size,viewport:viewport.width,mockedExternalRequests:blocked.length});
+  await context.close();
 }
 async function verifyInlineGame(browser, game, label) {
   const { context, page, errors, blocked } = await makeContext(browser, { reducedMotion: 'reduce' });
@@ -172,16 +273,12 @@ async function verifyEntryAndMotion(browser) {
   assert.equal(new URL(page.url()).searchParams.get('name'),null);
   await page.reload();
   await page.getByRole('button', {name:'Phiêu lưu qua màn',exact:false}).click();
-  await page.getByRole('combobox', {name:'Chọn trò chơi cho màn 1',exact:true}).selectOption('6');
+  assert.equal(await page.locator('.path .btn:disabled').count(),0);
+  await page.getByRole('combobox', {name:'Chọn trò chơi cho màn 1',exact:true}).selectOption('2');
   await page.getByRole('button', {name:/^Vào màn 1:/}).click();
-  assert.match(await page.locator('h1').innerText(),/Kéo bò/);
-  const actor=page.locator('.gm-actor'),line=page.locator('.gm-line');
-  const before=await actor.getAttribute('transform'),rope=await line.getAttribute('d');
+  assert.match(await page.locator('h1').innerText(),/Leo núi/);
   await answerInline(page,true);
   assert.equal(await page.locator('.gm-q .fb button').isDisabled(),true);
-  await page.waitForFunction(initial=>document.querySelector('.gm-actor').getAttribute('transform')!==initial,before);
-  assert.notEqual(await line.getAttribute('d'),rope);
-  await page.locator('.gm-scene').screenshot({path:path.join(output,'keo-bo.png')});
   await nextInline(page);
   await page.getByRole('button',{name:'← Các màn'}).click();
   await page.getByRole('button',{name:'← Chọn phần khác'}).click();
@@ -194,7 +291,7 @@ async function verifyEntryAndMotion(browser) {
   await page.waitForURL('**/index.html?grade=1');
   assert.match(await page.locator('#student-class-select').inputValue(),/^1/);
   assert.deepEqual(errors,[]);
-  check('Separate GK1 and CK1, identity transfer, refresh, profile separation, cow motion');
+  check('Separate GK1 and CK1, identity transfer, refresh, profile separation, all adventure levels open');
   await context.close();
 }
 async function verifyMidtermEntry(browser,mobile) {
@@ -313,7 +410,9 @@ async function main() {
     await verifyEntryAndMotion(browser);
     await verifyMidtermEntry(browser,false);
     await verifyMidtermEntry(browser,true);
-    for(const [game,label] of [[1,'Câu cá'],[2,'Leo núi'],[6,'Kéo bò']])await verifyInlineGame(browser,game,label);
+    await verifyInlineGame(browser,2,'Leo núi');
+    await verifyAnimalGame(browser,'Câu cá','Cá',false);
+    await verifyAnimalGame(browser,'Kéo bò','Bò',true);
     await verifyMatch(browser,false);
     await verifyMatch(browser,true);
     await verifyStudyModes(browser);

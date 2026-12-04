@@ -1,7 +1,21 @@
 /* Cảnh chơi dùng chung: mọi vị trí nhân vật và dây kéo cập nhật cùng một nhịp. */
-.game-choice{max-width:100%;font-weight:700}.game-rule{font-size:.82rem}
+.game-choice{max-width:100%;font-weight:700}
 .gm-scene{position:relative;isolation:isolate;border:2px solid var(--ln);border-radius:18px;overflow:hidden;background:#dff4fb}
-.gm-scene svg{display:block;width:100%;height:auto;aspect-ratio:720/340}
+.gm-scene>svg,.gm-landscape{display:block;width:100%;height:auto;aspect-ratio:720/340}
+.gm-animal-stage{position:relative}
+.gm-animal-controls{justify-content:flex-start}
+.gm-animal-controls .inp{width:auto;max-width:100%}
+.gm-target{position:absolute;display:grid;place-items:center;min-width:44px;min-height:44px;padding:0;border:0;border-radius:14px;background:transparent;transform:translate(-50%,-50%);touch-action:manipulation}
+.gm-target[hidden]{display:none}
+.gm-target-sprite{display:block;width:100%;height:100%;overflow:visible;pointer-events:none;transform-origin:center}
+.gm-target-sprite.faces-right{transform:scaleX(-1)}
+.gm-target-tag{position:absolute;top:0;left:50%;transform:translate(-50%,-25%);display:grid;place-items:center;min-width:1.65em;height:1.65em;background:#0f3d7a;color:#fff;border:1px solid #fff;border-radius:99px;font:700 .82rem/1 'Be Vietnam Pro',system-ui,sans-serif;pointer-events:none}
+.gm-target:hover:not(:disabled),.gm-target.is-selected{background:#dbeafe77;outline:2px solid #0f3d7a}
+.gm-target:focus-visible{outline:3px solid #0f3d7a;outline-offset:3px;box-shadow:0 0 0 3px #fff}
+.gm-escape-bubble{position:absolute;top:10px;right:12px;z-index:1;padding:6px 12px;border:2px solid #0f3d7a;border-radius:14px;background:#fff;color:#0f3d7a;font-size:clamp(.76rem,2.7vw,1rem);font-weight:800;box-shadow:0 3px 0 #0f3d7a44;pointer-events:none;animation:gm-laugh-in .3s ease-out}
+.gm-escape-bubble[hidden]{display:none}
+.gm-escape-bubble::after{content:"";position:absolute;right:24px;bottom:-7px;width:10px;height:10px;background:#fff;border-right:2px solid #0f3d7a;border-bottom:2px solid #0f3d7a;transform:rotate(45deg)}
+.gm-fish-skin{fill:var(--animal-color,#fbbf24)}
 .gm-scene-caption{position:relative;display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap;padding:10px 14px;background:var(--sf);color:var(--tx);border-top:1px solid var(--ln);font-size:.88rem}
 .gm-scene-caption strong{color:var(--ac);font-variant-numeric:tabular-nums}
 .gm-scene-status{min-height:2.6em;padding:10px 14px;background:var(--as);color:var(--tx);font-size:.9rem;font-weight:600}
@@ -10,14 +24,19 @@
 .gm-scene .gm-cloud{animation:gm-cloud-drift 9s ease-in-out infinite alternate}
 .gm-scene .gm-water-ripple{animation:gm-water 3s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
 .gm-scene .gm-fish-tail{transform-box:fill-box;transform-origin:left center;animation:gm-tail 1.1s ease-in-out infinite alternate}
-.gm-scene.is-moving .gm-fish-tail{animation-duration:.16s}
+.gm-scene.is-moving .gm-actor .gm-fish-tail{animation-duration:.16s}
+.gm-scene.is-escape .gm-actor .gm-fish-tail{animation-duration:.1s}
 .gm-scene.is-moving .gm-reel{transform-box:fill-box;transform-origin:center;animation:gm-reel .35s linear infinite}
 .gm-scene .gm-splash{opacity:0;transform-box:fill-box;transform-origin:center}
-.gm-scene.is-moving .gm-splash{animation:gm-splash .42s ease-out infinite}
+.gm-scene.is-moving .gm-actor .gm-splash{animation:gm-splash .42s ease-out infinite}
 .gm-scene.is-moving .gm-pull-body{animation:gm-pull .42s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:bottom center}
 .gm-scene.is-moving .gm-cow-leg{animation:gm-step .3s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:top center}
 .gm-scene.is-moving .gm-cow-leg.back{animation-delay:-.3s}
-.gm-scene.is-moving .gm-dust{animation:gm-splash .5s ease-out infinite}
+.gm-target .gm-cow-leg{animation:gm-step .34s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:top center}
+.gm-target .gm-cow-leg.back{animation-delay:-.34s}
+.gm-scene.is-escape .gm-actor .gm-cow-leg{animation-duration:.16s}
+.gm-animal-stage.is-paused .gm-target *,.gm-target:disabled *{animation-play-state:paused}
+.gm-scene.is-moving .gm-actor .gm-dust{animation:gm-splash .5s ease-out infinite}
 .gm-scene .gm-dust{opacity:0;transform-box:fill-box;transform-origin:center}
 .gm-scene .gm-flag{transform-box:fill-box;transform-origin:left center;animation:gm-flag 1.5s ease-in-out infinite alternate}
 .gm-scene.is-moving .gm-climber-arm{animation:gm-climb-arm .32s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:bottom center}
@@ -35,5 +54,6 @@
 @keyframes gm-climb-arm{to{transform:rotate(-15deg)}}
 @keyframes gm-flag{to{transform:scaleX(.88)}}
 @keyframes gm-resist{25%{rotate:-3deg}75%{rotate:3deg}}
-@media(max-width:480px){.gm-scene-caption{font-size:.78rem;padding:8px 10px}.gm-scene-status{font-size:.82rem;padding:8px 10px}.gm-scene svg{min-height:168px}.game-rule{font-size:.8rem}.nc{min-width:0}.node{grid-template-columns:42px minmax(0,1fr);gap:10px}.pin{width:42px;height:42px}.node:not(:last-child)::before{left:19px}}
+@keyframes gm-laugh-in{from{opacity:0;transform:translateY(5px) scale(.9)}to{opacity:1;transform:none}}
+@media(max-width:480px){.gm-scene-caption{font-size:.78rem;padding:8px 10px}.gm-scene-status{font-size:.82rem;padding:8px 10px}.gm-scene>svg{min-height:168px}.gm-target-tag{top:2px}.nc{min-width:0}.node{grid-template-columns:42px minmax(0,1fr);gap:10px}.pin{width:42px;height:42px}.node:not(:last-child)::before{left:19px}}
 @media(prefers-reduced-motion:reduce){.gm-scene *{animation:none!important;transition:none!important}}
