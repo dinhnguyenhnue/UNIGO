@@ -1589,41 +1589,45 @@
       }
     }
 
-    /* ===== TRANG CHỦ GỌN (giống trang HK1): chỉ chọn lớp, tên, phần ôn ===== */
+
     .stepper-bar { display: none; }
-    .app-container:has(#screen-start.active) .top-bar-left > span.badge-pill { display: none !important; }
+    .app-container:has(#screen-start.active) :is(.top-bar-left, #btn-sound, #btn-fullscreen) { display: none; }
+    .app-container:has(#screen-start.active) .top-bar { justify-content: flex-end; }
     #screen-start .byte-avatar, #screen-start .game-subtitle { display: none; }
-    #screen-start .hero-header { margin-bottom: 12px; }
-    #screen-start .hk1-banner { padding: 12px 16px; border-width: 1.5px; }
-    #screen-start .setup-section-header { border-bottom: 0; padding-bottom: 0; margin-bottom: 10px; }
-    #screen-start .setup-section-title { font-size: 1.1rem; }
-    /* Bước 1: chỉ còn ô chọn lớp, chọn tên, tự nhập tên, số máy */
-    #screen-start .student-dropzone, #student-search-input, #student-chips-pool, .roster-box > .header-sub-note { display: none; }
-    #screen-start .identity-grid { grid-template-columns: 1fr; }
-    #screen-start .roster-box > .flex-row-gap { border-top: 0 !important; padding-top: 0 !important; }
-    #screen-start .roster-box select, #screen-start .roster-box input { min-height: 44px; }
-    /* Bước 2 & 4: bỏ mô tả dài, chỉ giữ tên lựa chọn */
-    #screen-start .period-card-desc, #screen-start .act-desc { display: none; }
-    @media (max-width: 480px) {
+    #screen-start .hero-header { margin-bottom: 16px; }
+    .review-entry, .review-menu { max-width: 600px; margin: 0 auto; }
+    .review-entry { display: grid; gap: 14px; }
+    .app-container.logged-in .review-entry,
+    .app-container:not(.logged-in) .review-menu { display: none; }
+    .review-fields { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 12px; }
+    .review-control { min-width: 0; display: grid; gap: 5px; font-weight: 700; }
+    .review-control :is(input, select) { min-height: 46px; width: 100%; }
+    .review-more summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; color: #334155; }
+    .review-more summary::before { content: '▸'; margin-right: 8px; }
+    .review-more[open] summary::before { content: '▾'; }
+    .review-more label + label { margin-top: 10px; }
+    .review-term { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; border: 0; margin: 0; padding: 0; min-inline-size: 0; }
+    .review-term legend { font-weight: 700; padding: 0; margin-bottom: 6px; }
+    .review-term label { display: flex; align-items: center; gap: 9px; min-height: 48px; padding: 8px 12px; border: 1px solid #9aabc2; border-radius: 12px; background: #f8fafc; cursor: pointer; }
+    .review-term label:has(input:checked) { background: #eff6ff; border-color: #1d4ed8; color: #0f3d7a; font-weight: 800; }
+    .review-term label:has(input:disabled) { opacity: .55; cursor: default; }
+    .review-term input { accent-color: #1d4ed8; flex-shrink: 0; }
+    .review-muted { color: #475569; font-size: .9rem; }
+    .review-error { color: #991b1b; background: #fef2f2; padding: 8px 12px; border-radius: 8px; }
+    .review-entry [hidden] { display: none; }
+    #btn-confirm-student { width: 100%; min-height: 50px; font-size: 1.08rem; }
+    .review-menu-header { display: flex; justify-content: space-between; align-items: center; gap: 8px 16px; flex-wrap: wrap; margin-bottom: 12px; }
+    .review-menu-header h2 { margin: 0; font-size: 1.25rem; }
+    .review-menu .activity-mode-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .review-menu .activity-card { min-height: 60px; }
+    .review-menu .resume-banner { margin-bottom: 12px; }
+    @media (max-width: 520px) {
       .top-bar { padding: 10px 12px; gap: 6px; }
       .top-bar-left, .top-bar-right { gap: 6px; }
-      .top-bar .icon-btn, .top-bar .badge-pill { padding: 6px 10px; font-size: 0.84rem; }
-      #screen-start .grade-selector-container { grid-template-columns: repeat(3, 1fr); gap: 8px; }
-      #screen-start .btn-grade-tab { padding: 8px 4px; }
+      .top-bar .icon-btn, .top-bar .badge-pill { padding: 6px 10px; font-size: .84rem; }
+      .review-fields, .review-menu .activity-mode-grid { grid-template-columns: 1fr; }
+      .review-term label { padding-inline: 8px; }
     }
-
-    /* ===== TRANG ĐẦU = ĐĂNG NHẬP: chỉ chọn lớp + tên; vào rồi mới hiện phần ôn ===== */
-    .app-container:not(.logged-in) #section-step-2,
-    .app-container:not(.logged-in) #section-step-3,
-    .app-container:not(.logged-in) #section-step-4,
-    .app-container:not(.logged-in) #login-hello,
-    .app-container.logged-in #section-step-1 { display: none; }
-    .app-container:not(.logged-in) #section-step-1 { max-width: 560px; margin: 8px auto 24px; }
-    #screen-start .student-dropzone { display: flex; border: 0; padding: 0; min-height: 0; background: none; box-shadow: none; }
-    #dropzone-icon, #dropzone-title, #dropzone-subtitle, #selected-student-display { display: none !important; }
-    #btn-confirm-student { width: 100%; min-height: 50px; font-size: 1.05rem; }
-    .login-hello { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 0 0 14px; color: #334155; }
-    .login-hello button { border: 1px solid #cbd5e1; background: #fff; border-radius: 999px; padding: 4px 12px; cursor: pointer; font: inherit; font-size: 0.9rem; }
   </style>
 </head>
 <body>
@@ -1635,7 +1639,7 @@
     <!-- THANH TRẠNG THÁI TRÊN CÙNG -->
     <header class="top-bar">
       <div class="top-bar-left">
-        <button type="button" class="badge-pill" id="btn-top-home" title="Quay về màn hình chọn bài">
+        <button type="button" class="badge-pill" id="btn-top-home" title="Quay về màn hình chọn phần chơi">
           <span aria-hidden="true">🏫</span>
           <span id="display-grade-label">Lớp 6</span>
         </button>
@@ -1703,221 +1707,63 @@
         <p class="game-subtitle" id="grade-hero-subtitle">Chuẩn Chương trình GDPT 2018 & SGK Kết nối tri thức với cuộc sống • Năm học 2026 – 2027</p>
       </div>
 
-      <!-- BANNER TÍCH HỢP CHUYÊN TRANG HÀNH TRÌNH ÔN TẬP CUỐI HỌC KÌ 1 (LỚP 1 - LỚP 8) -->
-      <div class="hk1-banner">
-        <div class="hk1-banner-body">
-          <div class="hk1-banner-title">🗺️ Ôn tập cuối học kì 1</div>
-          <div class="hk1-banner-desc">Lớp 1–8 · Trò chơi, câu hỏi cuối kì, thi thử và tự luận.</div>
-        </div>
-        <button type="button" class="btn-action btn-hk1-launch" id="btn-open-hk1-robo">
-          Vào ôn tập cuối kì ▶
-        </button>
-      </div>
 
-      <!-- BANNER KHÔI PHỤC BÀI ĐANG LÀM DỞ (NẾU HỌC SINH TẢI LẠI TRANG) -->
-      <div class="resume-banner" id="resume-session-banner">
-        <div>
-          <strong class="resume-banner-title">🔄 Phát hiện phiên làm bài chưa hoàn thành!</strong>
-          <div id="resume-session-desc" class="resume-banner-desc">...</div>
-        </div>
-        <div class="flex-row-gap">
-          <button type="button" class="btn-action btn-emerald btn-sm" id="btn-resume-session">▶️ Tiếp tục làm bài</button>
-          <button type="button" class="btn-action btn-secondary btn-sm" id="btn-discard-session">🗑️ Xóa phiên cũ</button>
-        </div>
-      </div>
-
-      <!-- BƯỚC 1: CHỌN KHỐI LỚP & CHỌN HỌC SINH BẰNG TÊN -->
-      <div class="setup-section" id="section-step-1">
-        <div class="setup-section-header">
-          <div class="setup-section-title">
-            <span>Chọn lớp và tên của em</span>
-          </div>
-        </div>
-
-        <div class="grade-selector-container" id="grade-tabs-container">
-          <!-- Render động các khối lớp 3..8 -->
-        </div>
-
-        <div class="identity-grid">
-          <!-- Cột trái: Danh sách thẻ tên theo lớp + Tìm kiếm + Dự phòng bàn phím -->
-          <div class="roster-box">
-            <div class="roster-controls">
-              <select id="student-class-select" class="form-select" aria-label="Chọn lớp học"></select>
-              <input type="text" id="student-search-input" class="form-input" placeholder="🔍 Tìm tên của em..." style="flex-grow:1;" aria-label="Tìm kiếm tên học sinh">
-              <select id="student-pc-select" class="form-select" aria-label="Chọn số máy tính" title="Chọn số máy tính phòng Tin">
-                <option value="Máy tự do">💻 Máy tự do</option>
-              </select>
-            </div>
-
-            <div class="header-sub-note">
-              📋 Danh sách học sinh lớp <span id="roster-class-label">6A1</span> (<span id="roster-count-label">0</span> HS) — <em>Kéo thẻ tên sang ô bên phải hoặc nhấp chọn:</em>
-            </div>
-
-            <div class="student-chips-pool" id="student-chips-pool" role="listbox" aria-label="Danh sách thẻ tên học sinh">
-              <!-- Render thẻ tên học sinh -->
-            </div>
-
-            <!-- Phương án dự phòng cho học sinh không kéo thả được -->
-            <div class="flex-row-gap" style="padding-top:4px; border-top:1px dashed #cbd5e1;">
-              <label for="student-fallback-select" class="header-sub-note">Tên của em:</label>
-              <select id="student-fallback-select" class="form-select" style="flex-grow:1;">
-                <option value="">-- Chọn tên từ menu --</option>
-              </select>
-              <input type="text" id="player-name-input" class="form-input" placeholder="Hoặc tự nhập tên nếu chưa có..." style="flex-grow:1;" maxlength="35" aria-label="Tự nhập họ tên học sinh">
-            </div>
-          </div>
-
-          <!-- Cột phải: Vùng thả "Chọn tên của em" + Nút xác nhận -->
-          <div class="student-dropzone" id="student-dropzone" tabindex="0" aria-label="Vùng thả thẻ tên của em">
-            <div style="font-size:2.1rem;" id="dropzone-icon" aria-hidden="true">🎯</div>
-            <div class="setup-section-title" id="dropzone-title">
-              CHỌN TÊN CỦA EM
-            </div>
-            <div class="header-sub-note" id="dropzone-subtitle">
-              Kéo thẻ tên của em thả vào đây hoặc nhấp vào tên bên trái
-            </div>
-
-            <div id="selected-student-display" style="display:none;">
-              <div class="selected-student-card">
-                <span>🧑‍🎓</span>
-                <span id="confirmed-name-text">...</span>
-                <span class="confirmed-class-pill" id="confirmed-class-text">6A1</span>
-              </div>
-            </div>
-
-            <div id="passcode-verify-box" style="display:none;" class="w-full">
-              <input type="password" id="input-class-passcode" class="form-input w-full" placeholder="🔑 Nhập mã xác nhận lớp..." style="text-align:center;" aria-label="Mã xác nhận lớp">
-            </div>
-
-            <button type="button" class="btn-action btn-emerald btn-sm" id="btn-confirm-student">
-              Vào ôn tập ▶
-            </button>
-          </div>
-        </div>
-      </div>
-
-      <div class="login-hello" id="login-hello">
-        <span>Chào <b id="login-hello-name"></b></span>
-        <button type="button" id="btn-change-student">Đổi tên</button>
-      </div>
-
-      <!-- BƯỚC 2: CHỌN HÌNH THỨC / ĐỢT ÔN TẬP (THEO BÀI, GK1, CUỐI KÌ 1, GK2, CUỐI KÌ 2) -->
-      <div class="setup-section" id="section-step-2">
-        <div class="setup-section-header">
-          <div class="setup-section-title">
-            <span>1. Chọn đợt ôn tập</span>
-          </div>
-        </div>
-
-        <div class="period-grid" id="period-cards-container">
-          <button type="button" class="period-card active" data-period="BY_LESSON">
-            <div class="period-card-title"><span>📘</span> <span>Ôn tập theo từng bài</span></div>
-            <div class="period-card-desc">Chọn từng bài học SGK để rèn luyện chuyên sâu</div>
-          </button>
-          <button type="button" class="period-card" data-period="GK1">
-            <div class="period-card-title"><span>🏅</span> <span>Giữa học kì 1 (GK1)</span></div>
-            <div class="period-card-desc">Đánh giá định kỳ 1 • Tuần 1 – Tuần 10</div>
-          </button>
-          <button type="button" class="period-card" data-period="CK1">
-            <div class="period-card-title"><span>🏆</span> <span>Cuối học kì 1 (Cuối kì 1)</span></div>
-            <div class="period-card-desc">Đánh giá định kỳ 2 • Tuần 11 – Tuần 20</div>
-          </button>
-          <button type="button" class="period-card" data-period="GK2">
-            <div class="period-card-title"><span>🌟</span> <span>Giữa học kì 2 (GK2)</span></div>
-            <div class="period-card-desc">Đánh giá định kỳ 3 • Tuần 21 – Tuần 28</div>
-          </button>
-          <button type="button" class="period-card" data-period="CK2">
-            <div class="period-card-title"><span>👑</span> <span>Cuối học kì 2 (Cuối kì 2)</span></div>
-            <div class="period-card-desc">Đánh giá định kỳ 4 • Tuần 29 – Tuần 35</div>
-          </button>
-        </div>
-      </div>
-
-      <!-- BƯỚC 3: CHỌN BÀI HỌC HOẶC BỘ ĐỀ TƯƠNG ỨNG -->
-      <div class="setup-section" id="section-step-3">
-        <div class="setup-section-header">
-          <div class="setup-section-title">
-            <span id="step3-heading-text">2. Chọn bài hoặc bộ đề</span>
-          </div>
-          <div class="lesson-filter-pills" id="lesson-subfilter-bar">
-            <button type="button" class="filter-pill-btn active" data-subfilter="ALL">Tất cả cả năm</button>
-            <button type="button" class="filter-pill-btn" data-subfilter="GK1">Đợt GK1</button>
-            <button type="button" class="filter-pill-btn" data-subfilter="CK1">Đợt Cuối kì 1</button>
-            <button type="button" class="filter-pill-btn" data-subfilter="GK2">Đợt GK2</button>
-            <button type="button" class="filter-pill-btn" data-subfilter="CK2">Đợt Cuối kì 2</button>
-          </div>
-        </div>
-
-        <div class="stage-selector" id="stage-cards-container">
-          <!-- Render tự động theo Khối & Đợt qua JS -->
-        </div>
-
-        <div id="teacher-shortage-notice" class="notice-warn-box">
-          ⚠️ <strong>Thông báo cho Giáo viên:</strong> Bài học đang chọn hiện có <span id="shortage-count-num">0</span> câu hỏi đã xác minh (khuyến nghị tối thiểu 10 câu). Hệ thống giữ nguyên số câu thực tế, không nhân bản câu hỏi giả tạo. Giáo viên có thể bổ sung thêm câu hỏi tại mục <strong>👨‍🏫 Quản trị GV → Ngân hàng câu hỏi</strong>.
-        </div>
-      </div>
-
-      <!-- BƯỚC 4: CHỌN TRÒ CHƠI TƯƠNG TÁC HOẶC CHẾ ĐỘ KIỂM TRA -->
-      <div class="setup-section" id="section-step-4">
-        <div class="setup-section-header">
-          <div class="setup-section-title">
-            <span>3. Chọn cách ôn</span>
-          </div>
-          <span class="header-sub-note" id="selected-lesson-summary-tag">Đang chọn: ...</span>
-        </div>
-
-        <div class="activity-mode-grid" id="activity-mode-grid">
-          <button type="button" class="activity-card active" data-game-mode="game_all">
-            <div class="act-title act-ocean">🎮 Trò chơi Chinh Phục Toàn Diện</div>
-            <div class="act-desc">Kết hợp cả 6 dạng tương tác: Trắc nghiệm, Đúng/Sai, Ghép cặp, Phân loại, Sắp xếp, Tình huống. Có giải thích & trợ giúp BYTE sau mỗi câu.</div>
-          </button>
-          <button type="button" class="activity-card" data-game-mode="game_interactive">
-            <div class="act-title act-teal">🧩 Thử Thách Kéo Thả & Tình Huống</div>
-            <div class="act-desc">Ưu tiên các câu hỏi Kéo thả ghép cặp, Kéo thả phân loại, Sắp xếp trình tự và Xử lí tình huống thực tế.</div>
-          </button>
-          <button type="button" class="activity-card" data-game-mode="exam_practice">
-            <div class="act-title act-emerald">📝 Luyện Đề Tổng Hợp (ĐGĐK)</div>
-            <div class="act-desc">Làm đề theo cấu trúc ma trận đợt kiểm tra, tự do chuyển câu qua bảng Palette và xem đối chiếu chi tiết khi nộp bài.</div>
-          </button>
-          <button type="button" class="activity-card" data-game-mode="exam_timed">
-            <div class="act-title act-danger">⏱️ Kiểm Tra Tính Giờ Chính Thức</div>
-            <div class="act-desc">Đếm ngược thời gian, ẩn đáp án trước khi nộp, tự động lưu chống mất bài khi tải lại trang và ghi nhận vào Bảng điểm GV.</div>
-          </button>
-        </div>
-
-        <!-- Thanh tùy chỉnh nhanh thông số khi chọn Luyện đề / Kiểm tra -->
-        <div id="exam-quick-options" class="quick-opts-bar">
-          <label class="quick-opt-label">
-            ⏱️ Thời gian:
-            <select id="exam-duration" class="form-select">
-              <option value="15">15 phút</option>
-              <option value="20" selected>20 phút</option>
-              <option value="30">30 phút</option>
-              <option value="45">45 phút</option>
-            </select>
+      <form class="setup-section review-entry" id="section-step-1" novalidate>
+        <div class="review-fields">
+          <label class="review-control">Lớp
+            <select id="student-class-select" class="form-select"></select>
           </label>
-          <label class="quick-opt-label">
-            📊 Số câu hỏi:
-            <select id="exam-q-count" class="form-select">
-              <option value="10">10 câu</option>
-              <option value="15">15 câu</option>
-              <option value="20" selected>20 câu</option>
-              <option value="30">Tối đa theo ngân hàng</option>
-            </select>
-          </label>
-          <label class="quick-opt-label">
-            <input type="checkbox" id="exam-shuffle-opt" checked> 🔀 Trộn câu hỏi & phương án
+          <label class="review-control">Họ và tên
+            <select id="student-fallback-select" class="form-select"></select>
           </label>
         </div>
+        <details class="review-more" id="student-entry-more">
+          <summary>Nhập tên hoặc chọn số máy</summary>
+          <label class="review-control">Họ và tên của em
+            <input id="player-name-input" type="text" class="form-input" autocomplete="name" maxlength="70">
+          </label>
+          <label class="review-control">Số máy tính (không bắt buộc)
+            <select id="student-pc-select" class="form-select"><option value="Máy tự do">Máy tự do</option></select>
+          </label>
+        </details>
+        <fieldset class="review-term" id="student-review-term">
+          <legend>Đợt ôn tập</legend>
+          <label><input type="radio" name="review-period" value="GK1"> Giữa kì 1</label>
+          <label><input type="radio" name="review-period" value="CK1" checked> Cuối kì 1</label>
+        </fieldset>
+        <p id="student-entry-route" class="review-muted" hidden></p>
+        <p id="student-entry-term-note" class="review-muted" hidden>Ôn tập giữa kì 1 hiện có cho lớp 3–8.</p>
+        <label id="passcode-verify-box" class="review-control" hidden>Mã xác nhận lớp
+          <input id="input-class-passcode" type="password" class="form-input" autocomplete="off">
+        </label>
+        <p id="student-entry-error" class="review-error" role="status" hidden></p>
+        <button type="submit" class="btn-action btn-emerald" id="btn-confirm-student">Bắt đầu</button>
+      </form>
 
-        <div class="actions-center">
-          <button type="button" class="btn-action btn-lg" id="btn-launch-selected-mode">
-            🚀 BẮT ĐẦU ÔN TẬP NGAY
-          </button>
-          <button type="button" class="btn-action" id="btn-start-game" style="display:none;">Bắt đầu trò chơi</button>
-          <button type="button" class="btn-action" id="btn-start-exam" style="display:none;">Bắt đầu kiểm tra</button>
+      <section class="setup-section review-menu" id="section-step-4" aria-labelledby="review-menu-title">
+        <div class="review-menu-header">
+          <div>
+            <h2 id="review-menu-title" tabindex="-1">Ôn tập giữa học kì 1</h2>
+            <p class="review-muted" id="login-hello-name"></p>
+          </div>
+          <button type="button" class="btn-action btn-secondary btn-sm" id="btn-change-student">Đổi thông tin</button>
         </div>
-      </div>
+        <div class="resume-banner" id="resume-session-banner">
+          <p id="resume-session-desc"></p>
+          <div class="flex-row-gap">
+            <button type="button" class="btn-action btn-emerald btn-sm" id="btn-resume-session">Tiếp tục làm bài</button>
+            <button type="button" class="btn-action btn-secondary btn-sm" id="btn-discard-session">Bỏ bài dở</button>
+          </div>
+        </div>
+        <div class="activity-mode-grid" id="activity-mode-grid" aria-label="Chọn phần chơi">
+          <button type="button" class="activity-card" data-game-mode="game_all">🎮 Ôn bằng trò chơi</button>
+          <button type="button" class="activity-card" data-game-mode="game_interactive">🧩 Thử thách kéo thả</button>
+          <button type="button" class="activity-card" data-game-mode="exam_practice">📝 Luyện đề</button>
+          <button type="button" class="activity-card" data-game-mode="exam_timed">⏱️ Kiểm tra tính giờ</button>
+        </div>
+        <button type="button" id="btn-start-game" hidden>Bắt đầu trò chơi</button>
+        <button type="button" id="btn-start-exam" hidden>Bắt đầu kiểm tra</button>
+      </section>
     </section>
 
     <!-- ==================== MÀN HÌNH 2: TRÒ CHƠI HỌC TẬP TƯƠNG TÁC ==================== -->
@@ -1931,7 +1777,7 @@
           <button type="button" class="btn-lifeline" id="btn-life-5050" title="Loại 2 phương án sai">💡 50/50 (<span id="count-5050">2</span>)</button>
           <button type="button" class="btn-lifeline" id="btn-life-robot" title="Hỏi gợi ý từ Robot BYTE">🤖 Hỏi BYTE (<span id="count-robot">2</span>)</button>
           <button type="button" class="btn-lifeline" id="btn-life-skip" title="Chuyển sang câu tiếp theo">⏭️ Bỏ qua (<span id="count-skip">1</span>)</button>
-          <button type="button" class="btn-lifeline danger-text" id="btn-quit-quiz" title="Quay về màn hình chọn bài">🏠 Chọn bài khác</button>
+          <button type="button" class="btn-lifeline danger-text" id="btn-quit-quiz">🏠 Chọn phần chơi</button>
         </div>
       </div>
 
@@ -2658,9 +2504,8 @@
       selectedPc: "Máy tự do",
       playerName: "",
       studentConfirmed: false,
-      selectedPeriod: "BY_LESSON", // BY_LESSON | GK1 | CK1 | GK2 | CK2
-      lessonSubFilter: "ALL",      // ALL | GK1 | CK1 | GK2 | CK2
-      selectedStage: "b5",         // topicKey hoặc PERIOD_ALL
+      selectedPeriod: "CK1",
+      selectedStage: "PERIOD_CK1",  // Dùng mã bài nếu mở đường dẫn giáo viên giao
       selectedActivityMode: "game_all", // game_all | game_interactive | exam_practice | exam_timed
       questions: [],
       currentIndex: 0,
@@ -2728,466 +2573,160 @@
       });
     });
 
-    function renderGradeTabs() {
-      const container = document.getElementById("grade-tabs-container");
-      container.innerHTML = "";
-      Object.values(DEFAULT_GRADES_CONFIG).forEach(gCfg => {
-        const btn = document.createElement("button");
-        btn.className = `btn-grade-tab ${state.currentGrade === gCfg.id ? "active" : ""}`;
-        btn.dataset.grade = gCfg.id;
-        btn.innerHTML = `
-          <span style="font-size:1.45rem;">${gCfg.icon}</span>
-          <span>LỚP ${gCfg.id}</span>
-        `;
-        btn.addEventListener("click", () => {
-          sound.playClick();
-          selectGrade(gCfg.id);
-        });
-        container.appendChild(btn);
-      });
-    }
 
-    function selectGrade(gradeId) {
-      if (Number(gradeId) !== state.currentGrade) resetStudentIdentity();
-      state.currentGrade = parseInt(gradeId, 10);
-      document.getElementById("display-grade-label").textContent = `Lớp ${state.currentGrade}`;
-      const gCfg = DEFAULT_GRADES_CONFIG[String(state.currentGrade)];
-      if (gCfg) {
-        document.getElementById("grade-hero-subtitle").textContent = `${gCfg.title} • Chuẩn SGK Kết nối tri thức với cuộc sống`;
-      }
-      renderGradeTabs();
-      populateClassSelectForGrade(state.currentGrade);
-      renderStagesForCurrentSelection();
-    }
-
-    function populateClassSelectForGrade(gradeId) {
-      const rosters = loadRosters();
-      const classSelect = document.getElementById("student-class-select");
-      classSelect.innerHTML = "";
-
-      // Tìm tất cả các lớp bắt đầu bằng số khối (VD: 3A1, 3C1 cho khối 3)
-      const prefix = String(gradeId);
-      let matchingClasses = Object.keys(rosters).filter(c => c.startsWith(prefix));
-      if (matchingClasses.length === 0) {
-        matchingClasses = [`${gradeId}A1`];
-      }
-
-      matchingClasses.forEach(cls => {
-        const opt = document.createElement("option");
-        opt.value = cls;
-        opt.textContent = `🏫 Lớp ${cls}`;
-        classSelect.appendChild(opt);
-      });
-
-      state.selectedClass = matchingClasses[0];
-      classSelect.value = state.selectedClass;
-      renderStudentRosterPool();
-    }
-
-    document.getElementById("student-class-select").addEventListener("change", (e) => {
-      resetStudentIdentity();
-      state.selectedClass = e.target.value;
-      renderStudentRosterPool();
-    });
-
-    document.getElementById("student-search-input").addEventListener("input", () => {
-      renderStudentRosterPool();
-    });
-
-    function renderStudentRosterPool() {
-      const rosters = loadRosters();
-      const students = rosters[state.selectedClass] || [];
-      const searchVal = removeVietnameseTones(document.getElementById("student-search-input").value.trim());
-
-      document.getElementById("roster-class-label").textContent = state.selectedClass;
-      document.getElementById("roster-count-label").textContent = students.length;
-
-      const poolEl = document.getElementById("student-chips-pool");
-      const fallbackSelect = document.getElementById("student-fallback-select");
-      poolEl.innerHTML = "";
-      fallbackSelect.innerHTML = `<option value="">-- Chọn tên (${students.length} HS) --</option>`;
-
-      const filtered = students.filter(name => !searchVal || removeVietnameseTones(name).includes(searchVal));
-
-      if (filtered.length === 0) {
-        poolEl.innerHTML = `<div style="padding:10px; color:#64748b; font-size:0.86rem;">Không tìm thấy tên phù hợp. Em có thể tự nhập tên ở ô bên dưới nhé!</div>`;
-      }
-
-      filtered.forEach(name => {
-        const chip = document.createElement("div");
-        chip.className = `student-name-chip ${state.playerName === name ? "selected" : ""}`;
-        chip.draggable = true;
-        chip.tabIndex = 0;
-        chip.setAttribute("role", "option");
-        chip.innerHTML = `<span>🧑‍🎓</span> <span>${name}</span>`;
-
-        // Drag start
-        chip.addEventListener("dragstart", (ev) => {
-          ev.dataTransfer.setData("text/plain", name);
-        });
-
-        // Click hoặc nhấn phím Enter/Space để chọn tên
-        chip.addEventListener("click", () => {
-          sound.playClick();
-          pickStudentIdentity(name);
-        });
-        chip.addEventListener("keydown", (ev) => {
-          if (ev.key === "Enter" || ev.key === " ") {
-            ev.preventDefault();
-            sound.playClick();
-            pickStudentIdentity(name);
-          }
-        });
-
-        poolEl.appendChild(chip);
-      });
-
-      students.forEach(name => {
-        const opt = document.createElement("option");
-        opt.value = name;
-        opt.textContent = name;
-        if (state.playerName === name) opt.selected = true;
-        fallbackSelect.appendChild(opt);
-      });
-
-      // Kiểm tra cấu hình mã xác nhận lớp
-      const codeCfg = getClassCodeConfig();
-      const passBox = document.getElementById("passcode-verify-box");
-      passBox.style.display = codeCfg.enabled ? "block" : "none";
-    }
+    const studentEntry = document.getElementById("section-step-1");
+    const studentClassField = document.getElementById("student-class-select");
+    const studentNameField = document.getElementById("student-fallback-select");
+    const customStudentField = document.getElementById("player-name-input");
+    const studentPcField = document.getElementById("student-pc-select");
+    const studentCodeField = document.getElementById("input-class-passcode");
+    const midTermField = studentEntry.elements["review-period"][0];
+    const finalTermField = studentEntry.elements["review-period"][1];
+    let linkedReview = null;
 
     function getClassCodeConfig() {
       try {
         const raw = localStorage.getItem(CLASS_CODE_CFG_KEY);
-        if (raw) return JSON.parse(raw);
+        if (raw) return JSON.parse(raw) || { enabled: false };
       } catch (e) {}
       return { enabled: false, code: "UNIGO" };
     }
 
-    // Xử lý kéo thả vào vùng Dropzone
-    const dropzoneEl = document.getElementById("student-dropzone");
-    dropzoneEl.addEventListener("dragover", (ev) => {
-      ev.preventDefault();
-      dropzoneEl.classList.add("drag-over");
-    });
-    dropzoneEl.addEventListener("dragleave", () => {
-      dropzoneEl.classList.remove("drag-over");
-    });
-    dropzoneEl.addEventListener("drop", (ev) => {
-      ev.preventDefault();
-      dropzoneEl.classList.remove("drag-over");
-      const droppedName = ev.dataTransfer.getData("text/plain");
-      if (droppedName) {
-        sound.playCorrect();
-        pickStudentIdentity(droppedName);
-      }
-    });
+    function selectGrade(gradeId) {
+      state.currentGrade = Number(gradeId);
+      document.getElementById("display-grade-label").textContent = `Lớp ${state.currentGrade}`;
+      populateClassSelectForGrade(state.currentGrade);
+    }
 
-    document.getElementById("student-fallback-select").addEventListener("change", (e) => {
-      if (e.target.value) {
-        sound.playClick();
-        pickStudentIdentity(e.target.value);
-      }
-    });
+    function populateClassSelectForGrade(preferredGrade) {
+      const classes = Object.keys(loadRosters()).filter(name => /^[1-8][A-Z]/i.test(name)).sort((a,b) => a.localeCompare(b, "vi", { numeric: true }));
+      studentClassField.replaceChildren(new Option("Chọn lớp của em", ""), ...classes.map(name => new Option(name, name)));
+      const selected = state.selectedClass && Number(state.selectedClass[0]) === preferredGrade && classes.includes(state.selectedClass)
+        ? state.selectedClass : classes.find(name => preferredGrade && Number(name[0]) === preferredGrade);
+      studentClassField.value = selected || "";
+      renderStudentRosterPool();
+    }
 
-    document.getElementById("player-name-input").addEventListener("input", (e) => {
-      const val = e.target.value.trim();
-      if (val) {
-        pickStudentIdentity(val, false);
-      } else {
-        resetStudentIdentity();
-        renderStudentRosterPool();
-      }
+    function renderStudentRosterPool() {
+      const previous = studentNameField.value;
+      const roster = loadRosters()[studentClassField.value];
+      const names = Array.isArray(roster) ? roster : [];
+      studentNameField.replaceChildren(new Option(studentClassField.value ? "Chọn tên của em" : "Em chọn lớp trước nhé", ""),
+        ...names.map(name => new Option(name, name)));
+      studentNameField.value = names.includes(previous) ? previous : "";
+      studentNameField.disabled = !studentClassField.value;
+      const canDoMidterm = !studentClassField.value || Boolean(DEFAULT_GRADES_CONFIG[studentClassField.value[0]]);
+      midTermField.disabled = !canDoMidterm;
+      if (!canDoMidterm) finalTermField.checked = true;
+      document.getElementById("student-entry-term-note").hidden = canDoMidterm;
+      document.getElementById("passcode-verify-box").hidden = !getClassCodeConfig().enabled;
+    }
+
+    function entryError(message, field) {
+      const error = document.getElementById("student-entry-error");
+      error.textContent = message;
+      error.hidden = !message;
+      if (field) field.focus();
+    }
+
+    function clearLinkedReview() {
+      linkedReview = null;
+      document.getElementById("student-entry-route").hidden = true;
+      if (!studentEntry.elements["review-period"].value) finalTermField.checked = true;
+    }
+
+    studentClassField.addEventListener("change", () => {
+      studentNameField.value = "";
+      customStudentField.value = "";
+      studentCodeField.value = "";
+      entryError("");
+      const grade = Number(studentClassField.value[0]);
+      if (linkedReview && (grade < 3 || (linkedReview.grade && linkedReview.grade !== grade))) clearLinkedReview();
+      renderStudentRosterPool();
     });
+    studentNameField.addEventListener("change", () => { customStudentField.value = ""; entryError(""); });
+    customStudentField.addEventListener("input", () => { if (customStudentField.value.trim()) studentNameField.value = ""; entryError(""); });
+    studentEntry.querySelectorAll('[name="review-period"]').forEach(field => field.addEventListener("change", clearLinkedReview));
+
+    function pickStudentIdentity(name) {
+      state.playerName = name;
+      document.getElementById("display-player-name").textContent = `${name} (${state.selectedClass})`;
+    }
 
     function resetStudentIdentity() {
       state.studentConfirmed = false;
       state.playerName = "";
-      document.getElementById("player-name-input").value = "";
-      document.getElementById("input-class-passcode").value = "";
+      studentNameField.value = "";
+      customStudentField.value = "";
+      studentCodeField.value = "";
       document.getElementById("display-player-name").textContent = "Chưa chọn học sinh";
-      document.getElementById("student-dropzone").classList.remove("confirmed");
       document.getElementById("app-container").classList.remove("logged-in");
       document.getElementById("resume-session-banner").classList.remove("show");
+      entryError("");
     }
 
-    function pickStudentIdentity(name, updateInput = true) {
-      state.playerName = name;
-      state.selectedPc = document.getElementById("student-pc-select").value || "Máy tự do";
-      if (updateInput) {
-        document.getElementById("player-name-input").value = name;
-      }
-      document.getElementById("confirmed-name-text").textContent = name;
-      document.getElementById("confirmed-class-text").textContent = state.selectedClass;
-      document.getElementById("selected-student-display").style.display = "block";
-      document.getElementById("dropzone-title").textContent = "ĐÃ CHỌN TÊN HỌC SINH:";
-      document.getElementById("dropzone-subtitle").textContent = "Nhấn nút Xác nhận bên dưới để bắt đầu chọn bài ôn tập";
-      document.getElementById("display-player-name").textContent = `${name} (${state.selectedClass})`;
-      renderStudentRosterPool();
-    }
-
-    document.getElementById("btn-confirm-student").addEventListener("click", () => {
+    studentEntry.addEventListener("submit", event => {
+      event.preventDefault();
       sound.playClick();
-      const manualName = document.getElementById("player-name-input").value.trim();
-      if (!state.playerName && manualName) {
-        pickStudentIdentity(manualName);
+      const className = studentClassField.value;
+      if (!className) return entryError("Em chọn lớp của mình nhé.", studentClassField);
+      const name = studentNameField.value || customStudentField.value.trim();
+      if (!name) return entryError("Em chọn họ và tên trước khi bắt đầu nhé.", studentNameField);
+      const codeCfg = getClassCodeConfig();
+      if (codeCfg.enabled && studentCodeField.value.trim().toUpperCase() !== String(codeCfg.code || "UNIGO").toUpperCase()) {
+        return entryError("Em nhập đúng mã xác nhận lớp do thầy cô cung cấp.", studentCodeField);
       }
-      if (!state.playerName) {
-        showModal("Chưa chọn tên học sinh", "Em hãy kéo thẻ tên của mình vào ô 'Chọn tên của em' (hoặc nhấp chọn tên trong danh sách) trước khi xác nhận nhé!", "🧑‍🎓");
+      entryError("");
+      state.selectedClass = className;
+      state.currentGrade = Number(className[0]);
+      state.selectedPc = studentPcField.value || "Máy tự do";
+      state.studentConfirmed = true;
+      pickStudentIdentity(name);
+      document.getElementById("display-grade-label").textContent = `Lớp ${state.currentGrade}`;
+      const period = studentEntry.elements["review-period"].value;
+      state.selectedPeriod = linkedReview?.period || period;
+      state.selectedStage = linkedReview?.stage || `PERIOD_${state.selectedPeriod}`;
+      state.selectedActivityMode = "game_all";
+      if (!linkedReview && period === "CK1") {
+        openHk1RoboPortal();
         return;
       }
-
-      const codeCfg = getClassCodeConfig();
-      if (codeCfg.enabled) {
-        const enteredCode = document.getElementById("input-class-passcode").value.trim();
-        if (enteredCode.toUpperCase() !== (codeCfg.code || "UNIGO").toUpperCase()) {
-          showModal("Mã xác nhận lớp chưa đúng", "Em vui lòng nhập đúng Mã xác nhận lớp do thầy/cô cung cấp để xác nhận tên nhé!", "🔑");
-          return;
-        }
-      }
-
-      state.studentConfirmed = true;
-      state.selectedPc = document.getElementById("student-pc-select").value || "Máy tự do";
-      dropzoneEl.classList.add("confirmed");
-      document.getElementById("dropzone-icon").textContent = "✅";
-      document.getElementById("display-player-name").textContent = `${state.playerName} (${state.selectedClass})`;
-      updateStepperUI(2);
-      document.getElementById("login-hello-name").textContent = `${state.playerName} (${state.selectedClass})`;
+      document.getElementById("review-menu-title").textContent = linkedReview?.title || "Ôn tập giữa học kì 1";
+      document.getElementById("login-hello-name").textContent = `${name} · ${className}`;
       document.getElementById("app-container").classList.add("logged-in");
-      window.scrollTo({ top: 0, behavior: "smooth" });
+      document.getElementById("review-menu-title").focus();
+      updateStepperUI(4);
       checkSavedActiveSession();
     });
 
-    document.getElementById("btn-change-student").addEventListener("click", () => {
-      resetStudentIdentity();
-      renderStudentRosterPool();
-    });
-
-    document.getElementById("btn-top-student").addEventListener("click", () => {
+    function changeStudent() {
       switchScreen(document.getElementById("screen-start"));
       resetStudentIdentity();
       renderStudentRosterPool();
       updateStepperUI(1);
-      document.getElementById("section-step-1").scrollIntoView({ behavior: "smooth", block: "start" });
-    });
+      studentClassField.focus();
+    }
 
-    document.getElementById("btn-top-home").addEventListener("click", () => {
+    document.getElementById("btn-change-student").addEventListener("click", changeStudent);
+    document.getElementById("btn-top-student").addEventListener("click", changeStudent);
+    function showReviewMenu() {
       switchScreen(document.getElementById("screen-start"));
-      updateStepperUI(3);
-    });
-
-    // =========================================================================
-    // MODULE 5: BỘ LỌC ĐỢT ÔN TẬP (GK1, CK1, GK2, CK2) & BÀI HỌC
-    // =========================================================================
-    document.querySelectorAll(".period-card").forEach(card => {
-      card.addEventListener("click", () => {
-        sound.playClick();
-        document.querySelectorAll(".period-card").forEach(c => c.classList.remove("active"));
-        card.classList.add("active");
-        state.selectedPeriod = card.dataset.period;
-
-        // Nếu chọn đợt định kỳ (GK1, CK1, GK2, CK2), ẩn thanh subfilter và mặc định chọn Bộ đề Tổng hợp của đợt
-        const subBar = document.getElementById("lesson-subfilter-bar");
-        if (state.selectedPeriod === "BY_LESSON") {
-          subBar.style.display = "flex";
-          document.getElementById("step3-heading-text").textContent = "2. Chọn bài cần ôn";
-        } else {
-          subBar.style.display = "none";
-          const pCfg = loadPeriodConfigs()[state.selectedPeriod];
-          document.getElementById("step3-heading-text").textContent = `2. Chọn bộ đề – ${pCfg ? pCfg.name : state.selectedPeriod}`;
-        }
-
-        renderStagesForCurrentSelection();
-        updateStepperUI(3);
-      });
-    });
-
-    document.querySelectorAll(".filter-pill-btn").forEach(btn => {
-      btn.addEventListener("click", () => {
-        sound.playClick();
-        document.querySelectorAll(".filter-pill-btn").forEach(b => b.classList.remove("active"));
-        btn.classList.add("active");
-        state.lessonSubFilter = btn.dataset.subfilter;
-        renderStagesForCurrentSelection();
-      });
-    });
-
-    function renderStagesForCurrentSelection() {
-      const container = document.getElementById("stage-cards-container");
-      container.innerHTML = "";
-
-      const catalog = getMergedCatalogForGrade(state.currentGrade);
-      const allGradeQs = getAllQuestionsForGrade(state.currentGrade);
-      const cardsData = [];
-
-      if (state.selectedPeriod !== "BY_LESSON") {
-        // Thẻ đầu tiên: Bộ đề tổng hợp toàn bộ đợt (GK1 / CK1 / GK2 / CK2)
-        const pId = state.selectedPeriod;
-        const pCfg = loadPeriodConfigs()[pId] || { name: pId, icon: "🏅", weeks: "" };
-        const periodQs = allGradeQs.filter(q => q.periodId === pId);
-        const officialExamQs = (pId === "GK1" && OFFICIAL_EXAM_BANK_BY_GRADE[String(state.currentGrade)]) ? OFFICIAL_EXAM_BANK_BY_GRADE[String(state.currentGrade)] : [];
-        cardsData.push({
-          key: `PERIOD_${pId}`,
-          title: `${pCfg.icon} Bộ Đề Tổng Hợp ${pCfg.name}`,
-          desc: `${pCfg.weeks} • Tổng hợp tất cả các bài học thuộc đợt ${pCfg.shortName || pId}`,
-          qCount: periodQs.length,
-          examPoolCount: officialExamQs.length || periodQs.length,
-          periodId: pId,
-          isPeriodBundle: true
-        });
-        if (pId === "CK1") {
-          cardsData.push({
-            key: "OPEN_HK1_ROBO_PAGE",
-            title: "🤖 Chuyên Trang Hành Trình Ôn Tập Cuối Kì 1 (Đủ 80 câu 4 mức độ + Tự luận)",
-            desc: "Bản đồ trạm kiến thức SGK, Thi thử 20 câu & Tự luận • Ghi nhận Số lần làm & Điểm số sang Trang tính 2 (OnTap_HK1)",
-            qCount: 80,
-            periodId: "CK1",
-            isExternalHk1: true
-          });
-        }
-
-        // Các bài học thành phần trong đợt đó
-        Object.entries(catalog).forEach(([tk, info]) => {
-          if (info.period === pId) {
-            const lessonQs = allGradeQs.filter(q => q.topicKey === tk);
-            cardsData.push({
-              key: tk,
-              title: `📘 ${info.title}`,
-              desc: `${info.theme} • ${info.pages}`,
-              qCount: lessonQs.length,
-              periodId: info.period,
-              isPeriodBundle: false
-            });
-          }
-        });
-      } else {
-        // Chế độ Ôn tập theo từng bài
-        if (state.lessonSubFilter === "ALL") {
-          cardsData.push({
-            key: "all",
-            title: `🌟 Toàn Bộ Kiến Thức Tin Học ${state.currentGrade}`,
-            desc: `Tổng hợp toàn bộ câu hỏi các chủ đề cả năm học Lớp ${state.currentGrade}`,
-            qCount: allGradeQs.length,
-            periodId: "ALL",
-            isPeriodBundle: true
-          });
-        }
-
-        Object.entries(catalog).forEach(([tk, info]) => {
-          if (state.lessonSubFilter === "ALL" || info.period === state.lessonSubFilter) {
-            const lessonQs = allGradeQs.filter(q => q.topicKey === tk);
-            cardsData.push({
-              key: tk,
-              title: `${info.period === "GK1" ? "🟢" : (info.period === "CK1" ? "🌐" : (info.period === "GK2" ? "🟣" : "👑"))} ${info.title}`,
-              desc: `[${info.sem} - ${info.period}] ${info.theme}`,
-              qCount: lessonQs.length,
-              periodId: info.period,
-              isPeriodBundle: false
-            });
-          }
-        });
+      updateStepperUI(state.studentConfirmed ? 4 : 1);
+      if (state.studentConfirmed) {
+        checkSavedActiveSession();
+        document.getElementById("review-menu-title").focus();
       }
-
-      // Đảm bảo selectedStage hợp lệ
-      if (!cardsData.some(c => c.key === state.selectedStage) && cardsData.length > 0) {
-        state.selectedStage = cardsData[0].key;
-      }
-
-      cardsData.forEach(item => {
-        const div = document.createElement("div");
-        div.className = `stage-card ${state.selectedStage === item.key ? "selected" : ""}`;
-        div.dataset.stage = item.key;
-        div.tabIndex = 0;
-
-        const isEnough = item.qCount >= 10;
-        const badgeClass = isEnough ? "q-count-ok" : "q-count-warn";
-        const badgeText = isEnough
-          ? `✅ ${item.qCount} câu chuẩn SGK`
-          : `⚠️ Hiện có ${item.qCount} câu (Cần bổ sung thêm)`;
-
-        div.innerHTML = `
-          <div>
-            <h4>${item.title}</h4>
-            <p>${item.desc}</p>
-          </div>
-          <div class="stage-meta-row">
-            <span class="q-count-badge ${badgeClass}">${badgeText}</span>
-            <span class="act-ocean" style="font-size:0.75rem; font-weight:800;">Đợt: ${item.periodId}</span>
-          </div>
-        `;
-
-        const selectThisCard = () => {
-          sound.playClick();
-          if (item.isExternalHk1) {
-            openHk1RoboPortal();
-            return;
-          }
-          container.querySelectorAll(".stage-card").forEach(c => c.classList.remove("selected"));
-          div.classList.add("selected");
-          state.selectedStage = item.key;
-          updateShortageNoticeAndSummary(item);
-          updateStepperUI(4);
-        };
-
-        div.addEventListener("click", selectThisCard);
-        div.addEventListener("keydown", (ev) => {
-          if (ev.key === "Enter" || ev.key === " ") {
-            ev.preventDefault();
-            selectThisCard();
-          }
-        });
-
-        container.appendChild(div);
-        if (state.selectedStage === item.key) {
-          updateShortageNoticeAndSummary(item);
-        }
-      });
+      window.scrollTo(0, 0);
     }
+    document.getElementById("btn-top-home").addEventListener("click", showReviewMenu);
 
-    function updateShortageNoticeAndSummary(item) {
-      const noticeEl = document.getElementById("teacher-shortage-notice");
-      const summaryEl = document.getElementById("selected-lesson-summary-tag");
-      if (summaryEl) {
-        summaryEl.textContent = `Đang chọn: ${item.title} (${item.qCount} câu hiện có)`;
-      }
-      if (item.qCount < 10) {
-        noticeEl.style.display = "block";
-        document.getElementById("shortage-count-num").textContent = item.qCount;
-      } else {
-        noticeEl.style.display = "none";
-      }
-    }
-
-    // Chọn chế độ Trò chơi / Kiểm tra ở Bước 4
-    document.querySelectorAll(".activity-card").forEach(card => {
+    document.querySelectorAll("#activity-mode-grid .activity-card").forEach(card => {
       card.addEventListener("click", () => {
-        sound.playClick();
-        document.querySelectorAll(".activity-card").forEach(c => c.classList.remove("active"));
-        card.classList.add("active");
+        if (!state.studentConfirmed) return;
         state.selectedActivityMode = card.dataset.gameMode;
-
-        const quickOpts = document.getElementById("exam-quick-options");
-        if (state.selectedActivityMode === "exam_practice" || state.selectedActivityMode === "exam_timed") {
-          quickOpts.style.display = "flex";
-          // Nạp cấu hình thời gian mặc định của đợt
-          const pKey = state.selectedPeriod !== "BY_LESSON" ? state.selectedPeriod : "GK1";
-          const pCfg = loadPeriodConfigs()[pKey];
-          if (pCfg) {
-            document.getElementById("exam-duration").value = String(pCfg.durationMinutes || 20);
-            document.getElementById("exam-q-count").value = String(pCfg.questionCount || 20);
-          }
-        } else {
-          quickOpts.style.display = "none";
-        }
+        const exam = state.selectedActivityMode.startsWith("exam_");
+        document.getElementById(exam ? "btn-start-exam" : "btn-start-game").click();
       });
-    });
-
-    document.getElementById("btn-launch-selected-mode").addEventListener("click", () => {
-      if (state.selectedActivityMode === "exam_practice" || state.selectedActivityMode === "exam_timed") {
-        document.getElementById("btn-start-exam").click();
-      } else {
-        document.getElementById("btn-start-game").click();
-      }
     });
 
     // =========================================================================
@@ -3278,6 +2817,11 @@
     }
 
     function switchScreen(targetScreenEl) {
+      if (targetScreenEl.id === "screen-start" && document.getElementById("screen-exam").classList.contains("active")) {
+        clearInterval(state.examTimerId);
+        state.examTimerId = null;
+        saveActiveSession("EXAM");
+      }
       document.querySelectorAll(".screen").forEach(s => s.classList.remove("active"));
       targetScreenEl.classList.add("active");
     }
@@ -3327,6 +2871,8 @@
     }
 
     function checkSavedActiveSession() {
+      const banner = document.getElementById("resume-session-banner");
+      banner.classList.remove("show");
       try {
         const raw = localStorage.getItem(ACTIVE_SESSION_KEY);
         if (!raw) return;
@@ -3337,8 +2883,8 @@
           return;
         }
         // Máy dùng chung: chỉ mời làm tiếp khi đúng học sinh, đúng lớp đã đăng nhập
-        if (saved.playerName !== state.playerName || saved.selectedClass !== state.selectedClass) return;
-        const banner = document.getElementById("resume-session-banner");
+        if (saved.playerName !== state.playerName || saved.selectedClass !== state.selectedClass ||
+          saved.selectedPeriod !== state.selectedPeriod || saved.selectedStage !== state.selectedStage) return;
         const desc = document.getElementById("resume-session-desc");
         if (saved.sessionType === "EXAM" && saved.examQuestions && saved.examQuestions.length > 0) {
           const answeredCount = Object.keys(saved.examAnswers || {}).length;
@@ -3356,6 +2902,9 @@
         const raw = localStorage.getItem(ACTIVE_SESSION_KEY);
         if (!raw) return;
         const saved = JSON.parse(raw);
+        if (!state.studentConfirmed || saved.playerName !== state.playerName ||
+          saved.selectedClass !== state.selectedClass || saved.selectedPeriod !== state.selectedPeriod ||
+          saved.selectedStage !== state.selectedStage) return;
         Object.assign(state, saved);
         document.getElementById("display-grade-label").textContent = `Lớp ${state.currentGrade}`;
         document.getElementById("display-player-name").textContent = `${state.playerName} (${state.selectedClass})`;
@@ -3387,14 +2936,7 @@
     // Bắt đầu Trò chơi học tập tương tác
     document.getElementById("btn-start-game").addEventListener("click", () => {
       sound.playClick();
-      const enteredName = document.getElementById("player-name-input").value.trim();
-      if (!state.playerName && enteredName) {
-        pickStudentIdentity(enteredName);
-      }
-      if (!state.playerName) {
-        state.playerName = `Học sinh Lớp ${state.selectedClass}`;
-      }
-      document.getElementById("display-player-name").textContent = `${state.playerName} (${state.selectedClass})`;
+      if (!state.studentConfirmed) return;
 
       const rawPool = getFilteredQuestionPoolForSelection();
       if (rawPool.length === 0) {
@@ -4055,8 +3597,7 @@
 
     document.getElementById("btn-quit-quiz").addEventListener("click", () => {
       sound.playClick();
-      switchScreen(document.getElementById("screen-start"));
-      updateStepperUI(3);
+      showReviewMenu();
     });
 
     document.getElementById("btn-life-5050").addEventListener("click", () => {
@@ -4227,24 +3768,14 @@
     // =========================================================================
     document.getElementById("btn-start-exam").addEventListener("click", () => {
       sound.playClick();
-      const manualName = document.getElementById("player-name-input").value.trim();
-      if (!state.playerName && manualName) {
-        pickStudentIdentity(manualName);
-      }
-      if (!state.playerName) {
-        showModal("Vui lòng chọn tên trước khi làm đề", "Em hãy chọn tên của mình ở Bước 1 trước khi bắt đầu làm bài kiểm tra định kỳ nhé!", "🧑‍🎓");
-        updateStepperUI(1);
-        document.getElementById("section-step-1").scrollIntoView({ behavior: "smooth", block: "start" });
-        return;
-      }
-
-      const durationMins = parseInt(document.getElementById("exam-duration").value, 10) || 20;
-      const desiredCount = parseInt(document.getElementById("exam-q-count").value, 10) || 20;
-      const doShuffle = document.getElementById("exam-shuffle-opt").checked;
+      if (!state.studentConfirmed) return;
 
       // Xác định nguồn câu hỏi cho đề kiểm tra
       let pool = [];
       const pKey = state.selectedPeriod !== "BY_LESSON" ? state.selectedPeriod : "GK1";
+      const periodConfig = loadPeriodConfigs()[pKey];
+      const durationMins = Number(periodConfig?.durationMinutes) || 20;
+      const desiredCount = Number(periodConfig?.questionCount) || 20;
       if (pKey === "GK1" && state.selectedStage === "PERIOD_GK1" && OFFICIAL_EXAM_BANK_BY_GRADE[String(state.currentGrade)]) {
         // Kết hợp đề chính thức GK1 và ngân hàng GK1 của khối
         const officialPool = OFFICIAL_EXAM_BANK_BY_GRADE[String(state.currentGrade)];
@@ -4258,15 +3789,7 @@
         return;
       }
 
-      let selectedQs = doShuffle ? shuffleArray(pool) : [...pool];
-      selectedQs = selectedQs.slice(0, Math.min(desiredCount, selectedQs.length));
-      if (doShuffle) {
-        selectedQs = selectedQs.map(cloneAndPrepareQuestion);
-      } else {
-        selectedQs = selectedQs.map(q => JSON.parse(JSON.stringify(q)));
-      }
-
-      state.examQuestions = selectedQs;
+      state.examQuestions = shuffleArray(pool).slice(0, desiredCount).map(cloneAndPrepareQuestion);
       state.examIndex = 0;
       state.examAnswers = {};
       state.examFlags = {};
@@ -5045,7 +4568,6 @@
       if (idx >= 0) list[idx] = qObj;
       else list.push(qObj);
       saveCustomQuestions(list);
-      renderStagesForCurrentSelection();
     }
 
     function openQuestionEditor(q = null) {
@@ -5206,7 +4728,6 @@
         quote: pages || "Kiến thức bổ sung."
       };
       localStorage.setItem(CUSTOM_LESSONS_KEY, JSON.stringify(custom));
-      renderStagesForCurrentSelection();
       showToast(`Đã thêm "${title}" vào Khối ${g} (${p})!`, "success");
     });
 
@@ -5464,11 +4985,9 @@
       sound.playClick();
       showModal(
         "📜 Hướng Dẫn Ôn Tập & Kiểm Tra Tin Học UNIGO",
-        `1. <strong>Bước 1 (Chọn Lớp & Tên):</strong> Chọn khối lớp (Lớp 3 – Lớp 8), kéo thẻ tên của em thả vào ô <em>"Chọn tên của em"</em> (hoặc nhấp chọn tên / chọn từ menu bàn phím) rồi nhấn <strong>Xác nhận danh tính</strong>.<br><br>
-         2. <strong>Bước 2 (Chọn Đợt ôn tập):</strong> Chọn <em>Ôn tập theo từng bài</em> hoặc một trong 4 đợt định kỳ: <strong>GK1, Cuối kì 1, GK2, Cuối kì 2</strong>.<br><br>
-         3. <strong>Bước 3 (Chọn Bài học / Bộ đề):</strong> Nhấp chọn bài học SGK hoặc Bộ đề tổng hợp của đợt.<br><br>
-         4. <strong>Bước 4 (Chọn Trò chơi / Kiểm tra):</strong> Tham gia 6 dạng trò chơi tương tác (Trắc nghiệm, Đúng/Sai, Ghép cặp, Phân loại, Sắp xếp, Tình huống) hoặc làm bài kiểm tra tính giờ.<br><br>
-         5. <strong>Bước 5 (Xem kết quả & Ôn lại):</strong> Xem điểm thang 10, bấm <em>"Xem lại câu sai"</em> và đọc hướng dẫn trang SGK cần ôn lại.`,
+        `1. Chọn lớp, họ và tên và đợt ôn tập rồi bấm <strong>Bắt đầu</strong>.<br><br>
+         2. Chọn phần em muốn chơi hoặc bài em muốn làm trong đợt đó.<br><br>
+         3. Xem kết quả và ôn lại các câu chưa đúng.`,
         "📘"
       );
     });
@@ -5482,43 +5001,34 @@
     });
 
     function checkDirectLessonLink() {
-      try {
-        const hash = (window.location.hash || "").toLowerCase();
-        const params = (typeof URLSearchParams !== "undefined" && window.location && window.location.search)
-          ? new URLSearchParams(window.location.search)
-          : { get: () => null };
-        const gParam = params.get("grade");
-        const stageParam = params.get("stage");
-        const periodParam = params.get("period");
-        const baiParam = params.get("bai");
-
-        if (gParam && DEFAULT_GRADES_CONFIG[gParam]) {
-          selectGrade(parseInt(gParam, 10));
-        }
-        if (periodParam && ["BY_LESSON", "GK1", "CK1", "GK2", "CK2"].includes(periodParam.toUpperCase())) {
-          const pCard = document.querySelector(`.period-card[data-period="${periodParam.toUpperCase()}"]`);
-          if (pCard) pCard.click();
-        }
-
-        if (hash === "#bai5" || hash === "#internet" || baiParam === "5" || stageParam === "b5") {
-          selectGrade(6);
-          state.selectedStage = "b5";
-          renderStagesForCurrentSelection();
-        } else if (hash === "#bai6" || hash === "#www" || hash === "#web" || baiParam === "6" || stageParam === "b6") {
-          selectGrade(6);
-          state.selectedStage = "b6";
-          renderStagesForCurrentSelection();
-        } else if (stageParam) {
-          state.selectedStage = stageParam;
-          renderStagesForCurrentSelection();
-        }
-      } catch (e) {}
+      if (state.studentConfirmed) return;
+      clearLinkedReview();
+      const params = new URLSearchParams(location.search);
+      const hash = location.hash.toLowerCase(), period = params.get("period")?.toUpperCase();
+      let grade = Number(params.get("grade")), stage = params.get("stage");
+      if (["#bai5","#internet"].includes(hash) || params.get("bai") === "5") { grade = 6; stage = "b5"; }
+      if (["#bai6","#www","#web"].includes(hash) || params.get("bai") === "6") { grade = 6; stage = "b6"; }
+      if (Number.isInteger(grade) && grade >= 1 && grade <= 8) selectGrade(grade);
+      if (period === "GK1" && !midTermField.disabled) midTermField.checked = true;
+      if (period === "CK1") finalTermField.checked = true;
+      const lesson = stage && Object.hasOwn(getMergedCatalogForGrade(state.currentGrade), stage)
+        ? getMergedCatalogForGrade(state.currentGrade)[stage] : null;
+      if (lesson) {
+        if (!studentClassField.value) selectGrade(state.currentGrade);
+        linkedReview = { grade: state.currentGrade, period: lesson.period, stage, title: lesson.title };
+      } else if (["GK2","CK2"].includes(period)) {
+        linkedReview = { period, title: loadPeriodConfigs()[period]?.name || period };
+      }
+      if (linkedReview) {
+        const note = document.getElementById("student-entry-route");
+        note.textContent = "Đường dẫn ôn tập đã chọn: " + linkedReview.title;
+        note.hidden = false;
+        studentEntry.querySelectorAll('[name="review-period"]').forEach(field => { field.checked = false; });
+      }
     }
 
-    // Khởi chạy ứng dụng mặc định ở Lớp 6 (hoặc theo URL)
-    selectGrade(6);
+    populateClassSelectForGrade();
     populateAdminLessonSelect();
-    checkSavedActiveSession();
     window.addEventListener("DOMContentLoaded", checkDirectLessonLink);
     window.addEventListener("hashchange", checkDirectLessonLink);
 
@@ -5528,9 +5038,8 @@
       const params = new URLSearchParams();
       params.set("period", "CK1");
       const sessionKey = "UNIGO_CK1_STUDENT_V1";
-      const confirmed = state.studentConfirmed && document.getElementById("app-container").classList.contains("logged-in");
       try {
-        if (confirmed && state.playerName?.trim()) {
+        if (state.studentConfirmed && state.playerName?.trim()) {
           params.set("lop", String(state.currentGrade));
           sessionStorage.setItem(sessionKey, JSON.stringify({
             grade: state.currentGrade,
@@ -5547,13 +5056,6 @@
       window.location.href = "on-tap-tin-hoc-hk1.html?" + params.toString();
     }
 
-    const btnOpenHk1Robo = document.getElementById("btn-open-hk1-robo");
-    if (btnOpenHk1Robo) {
-      btnOpenHk1Robo.addEventListener("click", () => {
-        sound.playClick();
-        openHk1RoboPortal();
-      });
-    }
 
     const btnCopyGsSheet2 = document.getElementById("btn-copy-gs-sheet2");
     if (btnCopyGsSheet2) {
@@ -5594,7 +5096,6 @@
       });
     }
 
-    setTimeout(checkDirectLessonLink, 200);
   </script>
 </body>
 </html>

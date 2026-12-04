@@ -96,6 +96,7 @@ body{background:radial-gradient(900px 420px at 90% -8%,var(--g1),transparent 62%
 .mode:hover{border-color:var(--ac);transform:translateY(-2px)}.mode .ic{grid-row:span 2;width:52px;height:52px;border-radius:12px;background:var(--as);display:grid;place-items:center;font-size:1.6rem}
 .mode b{font-size:1.05rem;align-self:end}.mode .mu{align-self:start;font-size:.86rem}
 .hist-btn{justify-self:start}.end-actions{justify-content:flex-start}
+.review-identity{gap:6px 12px}.review-identity .btn{flex:none}
 /* Phiêu lưu kho báu */
 .adv-map{--gr:#CFEFD6;--gr2:#C3E8CC;--tr:#15803D;--rk:#94A3B8;--wa:#7DD3FC;position:relative;display:grid;grid-template-columns:repeat(9,1fr);grid-template-rows:repeat(7,1fr);aspect-ratio:9/7;width:100%;max-width:600px;margin:0 auto;border-radius:16px;overflow:hidden;border:3px solid var(--ln);touch-action:none;user-select:none;-webkit-user-select:none;cursor:pointer}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .adv-map{--gr:#123A2A;--gr2:#0F3324;--tr:#22A05A;--rk:#64748B;--wa:#0E5A86}}
@@ -488,9 +489,9 @@ const stationList=()=>{const d=D[lop],ents=[];d.cs.forEach((c,ci)=>{const ql=d.q
 function startStation(i){const [c,ci,ql]=stationList()[i];quiz(take(ql,Math.min(10,ql.length)),"Trạm "+(i+1)+": "+c.n,ci)}
 const leave=()=>{stopQuizTimer();S&&S.ci!=null?stations():home()};
 
-function topBar(left){
-  const r=el("div","row topbar"),t=el("div","row tools"),b=el("a","btn sec sm back-link","Trang chủ UNIGO");
-  b.href="index.html"+(lop>=3?"?grade="+lop:"");
+function topBar(left,homeLabel="Trang chủ UNIGO"){
+  const r=el("div","row topbar"),t=el("div","row tools"),b=el("a","btn sec sm back-link",homeLabel);
+  b.href="index.html"+(lop?"?grade="+lop:"");
   t.append(tbtn(),sbtn(),b);r.append(left,t);return r;
 }
 
@@ -498,7 +499,8 @@ function home(keep){
   stopQuizTimer();
   const w=el("div","wrap stage home");
   const brand=el("div","brand"),bt=el("div");
-  bt.append(el("h1",null,"Ôn tập Tin học cuối học kì 1"),el("p","mu",idLocked?"Chọn phần ôn tập để bắt đầu.":"Chọn lớp và xác nhận họ tên để mở câu hỏi cuối kì."));
+  bt.append(el("h1",null,"Ôn tập Tin học cuối học kì 1"));
+  if(!idLocked)bt.append(el("p","mu","Chọn lớp và họ tên để bắt đầu."));
   brand.append(BOT("happy"),bt);
 
   const c1=el("section","card");c1.append(el("h2",null,"1. Em học lớp mấy?"));
@@ -511,9 +513,9 @@ function home(keep){
   }
   c1.append(gg);
 
-  const c3=el("section","card");c3.append(el("h2",null,idLocked?"Chọn phần ôn tập":"3. Chọn phần ôn tập"));
-  if(!idLocked)c3.append(el("p","mu","Các phần ôn tập sẽ mở khi em xác nhận họ tên."));
-  else{
+  const c3=el("section","card");
+  if(idLocked){
+    c3.append(el("h2",null,"Chọn phần chơi"));
     const d=D[lop],p=P(),n=Math.min(10,d.q.length),ns=stationList().length;
     const wrong=d.q.filter(q=>{const r=p.q[q.i];return r&&r.w>0&&r.b<3});
     const modes=[
@@ -521,7 +523,7 @@ function home(keep){
       ["🗺️","Ôn theo trạm",ns+" trạm kiến thức, làm lần lượt từng trạm",stations],
       ["⚡","Ôn nhanh",n+" câu trọng tâm hôm nay",()=>quiz(take(d.q,n),"Ôn nhanh hôm nay ("+n+" câu)")],
       ["🏆","Thi thử cuối kì",Math.min(20,d.q.length)+" câu, chấm điểm thang 10",()=>quiz(sh(d.q).slice(0,Math.min(20,d.q.length)),"Đề thi thử Cuối kì 1 (20 câu)")],
-      ["✍️","Tự luận",d.e.length+" câu, tự đối chiếu đáp án mẫu",essay]
+      ["✍️","Tự luận",Math.min(6,d.e.length)+" câu mỗi lượt, có đáp án mẫu",essay]
     ];
     if(wrong.length)modes.push(["🔁","Ôn câu hay sai",wrong.length+" câu em từng làm sai",()=>quiz(take(wrong,10,1),"Ôn câu hay sai")]);
     const g=el("div","modes");
@@ -536,19 +538,16 @@ function home(keep){
     c3.append(g,hb);
   }
   if(idLocked){
-    const hi=el("section","card idbar row");
+    const hi=el("div","row review-identity");
     const chg=el("button","btn sec sm","Đổi học sinh");chg.type="button";
     chg.onclick=()=>{
       idLocked=false;curStudent="";
       try{sessionStorage.removeItem(REVIEW_SESSION)}catch(e){}
       home();document.getElementById("hk1-student-select")?.focus();
     };
-    hi.append(el("span",null,"Chào "+curStudent+" ("+curClass+")"),chg);
-    w.append(topBar(brand),hi,c3);
-  }else w.append(topBar(brand),c1,buildIdentityBar(),c3);
-  const mid=el("a","btn sec back-link","Ôn tập giữa học kì 1 ↗");
-  mid.href="index.html?period=GK1"+(lop>=3?"&grade="+lop:"");
-  w.append(mid);
+    hi.append(el("p","mu",curStudent+" · "+curClass),chg);
+    w.append(topBar(brand,"Đổi đợt ôn tập"),hi,c3);
+  }else w.append(topBar(brand,"Đổi đợt ôn tập"),c1,buildIdentityBar());
   if(keep){const y=window.scrollY;app.replaceChildren(w);window.scrollTo(0,y)}else view(w);
   save();
 }

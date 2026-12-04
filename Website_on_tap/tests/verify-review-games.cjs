@@ -161,11 +161,14 @@ async function verifyInlineGame(browser, game, label) {
 async function verifyEntryAndMotion(browser) {
   const {context,page,errors} = await makeContext(browser);
   await page.goto(origin + '/GK1/index.html');
-  await page.locator('#btn-open-hk1-robo').click();
-  await page.waitForURL('**/on-tap-tin-hoc-hk1.html?period=CK1');
-  await page.getByRole('button', {name:'Lớp 1',exact:true}).click();
-  await page.locator('#hk1-student-custom').fill('Học sinh kiểm thử');
-  await page.getByRole('button', {name:'Xác nhận và vào ôn tập cuối kì'}).click();
+  await page.locator('#student-class-select').selectOption('1A1');
+  assert.equal(await page.getByRole('radio',{name:'Giữa kì 1'}).isDisabled(),true);
+  await page.locator('#student-entry-more summary').click();
+  await page.locator('#player-name-input').fill('Học sinh kiểm thử');
+  await page.getByRole('button',{name:'Bắt đầu',exact:true}).click();
+  await page.waitForURL('**/on-tap-tin-hoc-hk1.html?period=CK1&lop=1');
+  await page.getByRole('heading',{name:'Chọn phần chơi'}).waitFor();
+  assert.equal(await page.locator('#hk1-student-select').count(),0);
   assert.equal(new URL(page.url()).searchParams.get('name'),null);
   await page.reload();
   await page.getByRole('button', {name:'Phiêu lưu qua màn',exact:false}).click();
@@ -187,17 +190,49 @@ async function verifyEntryAndMotion(browser) {
   await page.locator('#hk1-student-custom').fill('Học sinh kiểm thử khác');
   await page.getByRole('button', {name:'Xác nhận và vào ôn tập cuối kì'}).click();
   assert.equal(await page.evaluate(()=>window.__reviewTest.P().xp),0);
-  await page.getByRole('link',{name:/Ôn tập giữa học kì 1/}).click();
-  await page.waitForURL('**/index.html?period=GK1');
-  await page.waitForSelector('.period-card[data-period="GK1"].active',{state:'attached'});
-  await page.locator('#player-name-input').fill('Học sinh từ cổng chính');
-  await page.locator('#btn-confirm-student').click();
-  assert.equal(await page.locator('.period-card[data-period="GK1"].active').isVisible(),true);
-  await page.locator('#btn-open-hk1-robo').click();
-  await page.waitForURL('**/on-tap-tin-hoc-hk1.html?**');
-  assert.equal(await page.evaluate(()=>window.__reviewTest.identity().idLocked),true);
+  await page.getByRole('link',{name:'Đổi đợt ôn tập'}).click();
+  await page.waitForURL('**/index.html?grade=1');
+  assert.match(await page.locator('#student-class-select').inputValue(),/^1/);
   assert.deepEqual(errors,[]);
   check('Separate GK1 and CK1, identity transfer, refresh, profile separation, cow motion');
+  await context.close();
+}
+async function verifyMidtermEntry(browser,mobile) {
+  const width=mobile?390:1280,height=mobile?844:900;
+  const {context,page,errors}=await makeContext(browser,{viewport:{width,height},hasTouch:mobile,isMobile:mobile});
+  if(!mobile)await context.addInitScript(()=>{
+    localStorage.setItem('UNIGO_CLASS_CODE_CFG_V2',JSON.stringify({enabled:true,code:'GK1TEST'}));
+  });
+  await page.goto(origin+'/GK1/index.html');
+  const start=page.getByRole('button',{name:'Bắt đầu',exact:true});
+  const box=await start.boundingBox();
+  assert.ok(box && box.y+box.height<=height,'Start button fits without scrolling');
+  if(process.env.UNIGO_TEST_ARTIFACTS)await page.screenshot({path:path.join(output,mobile?'entry-mobile.png':'entry-desktop.png')});
+  assert.equal(await page.locator('#section-step-4').isVisible(),false);
+  await start.click();
+  assert.equal(await page.locator('#student-entry-error').isVisible(),true);
+  await page.locator('#student-class-select').selectOption('6A1');
+  await page.locator('#student-fallback-select').selectOption({index:1});
+  await page.getByRole('radio',{name:'Giữa kì 1'}).check();
+  if(!mobile){
+    await start.click();
+    assert.match(await page.locator('#student-entry-error').innerText(),/mã xác nhận lớp/);
+    await page.locator('#section-step-1').getByLabel('Mã xác nhận lớp').fill('gk1test');
+  }
+  await start.click();
+  await page.getByRole('heading',{name:'Ôn tập giữa học kì 1'}).waitFor();
+  assert.equal(await page.locator('#section-step-1').isVisible(),false);
+  assert.equal(await page.locator('#stage-cards-container, #lesson-subfilter-bar, #exam-quick-options').count(),0);
+  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
+  await page.getByRole('button',{name:/Ôn bằng trò chơi/}).click();
+  await page.locator('#screen-quiz.active').waitFor();
+  assert.match(await page.locator('#quiz-period-badge').innerText(),/GK1/);
+  await page.locator('#btn-top-home').click();
+  await page.getByRole('button',{name:/Luyện đề/}).click();
+  await page.locator('#screen-exam.active').waitFor();
+  assert.match(await page.locator('#exam-cur-student-info').innerText(),/GK1/);
+  assert.deepEqual(errors,[]);
+  check(mobile?'Mobile entry fits the viewport, opens GK1 menu and starts play/exam':'Desktop entry opens GK1 menu and starts play/exam');
   await context.close();
 }
 async function verifyMatch(browser,mobile) {
@@ -276,6 +311,8 @@ async function main() {
   try {
     await verifyInitialRendering(browser);
     await verifyEntryAndMotion(browser);
+    await verifyMidtermEntry(browser,false);
+    await verifyMidtermEntry(browser,true);
     for(const [game,label] of [[1,'Câu cá'],[2,'Leo núi'],[6,'Kéo bò']])await verifyInlineGame(browser,game,label);
     await verifyMatch(browser,false);
     await verifyMatch(browser,true);
