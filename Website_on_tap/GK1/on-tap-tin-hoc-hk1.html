@@ -122,12 +122,12 @@ body{background:radial-gradient(900px 420px at 90% -8%,var(--g1),transparent 62%
 /* Phiêu lưu qua màn: các trò chơi khác */
 .gm-q{display:grid;gap:12px;margin-top:8px}.gm-q h2:focus{outline:none}
 .gm-pz{position:relative;width:100%;max-width:480px;aspect-ratio:4/3;margin:0 auto;border-radius:16px;overflow:hidden}
-.gm-pic{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:4px;background:var(--hero);font-weight:800;text-align:center}.gm-pic .bot{width:70px;height:82px}.gm-pic svg{width:96px;height:80px}
+
 .gm-tiles{position:absolute;inset:0;display:grid;grid-auto-rows:1fr;gap:3px}
 .pt{min-height:44px;border:0;border-radius:6px;background:linear-gradient(135deg,var(--ac),var(--ac-deep));color:#fff;font:800 1.3rem/1 inherit;cursor:pointer;transition:opacity .5s,transform .5s}.pt:focus-visible{outline:3px solid #FBBF24;outline-offset:-3px}.pt.rv{opacity:0;transform:rotateY(90deg);cursor:default}.pt.sk{animation:shk .3s}
 @media (max-width:480px){.topbar{flex-direction:column;align-items:stretch}.tools{justify-content:flex-start;gap:6px}.tools .btn{flex:1 1 auto;padding:6px 10px;font-size:.84rem}.idgrid{grid-template-columns:1fr}.grades{gap:8px}.grade{min-height:56px;font-size:1.4rem}}
 </style>
-<link rel="stylesheet" href="adventure-games.css?v=checkpoint-1">
+<link rel="stylesheet" href="adventure-games.css?v=virus-1">
 <link rel="stylesheet" href="matching-game.css">
 </head>
 <body>
@@ -519,6 +519,7 @@ function home(keep){
       ["🎮","Phiêu lưu qua màn",ns+" màn, em có thể chơi theo bất kỳ thứ tự nào",()=>advLevels()],
       ["🎣","Câu cá","Chọn một con cá đang bơi để mở câu hỏi",()=>advLevels(1)],
       ["🐄","Kéo bò","Chọn một con bò trên đồng cỏ để mở câu hỏi",()=>advLevels(6)],
+      ["🛡️","Thủ thành chống virus","Trả lời đúng để tường lửa bắn tan virus",()=>advLevels(7)],
       ["🗺️","Ôn theo trạm",ns+" trạm kiến thức, làm lần lượt từng trạm",stations],
       ["⚡","Ôn nhanh",n+" câu trọng tâm hôm nay",()=>quiz(take(d.q,n),"Ôn nhanh hôm nay ("+n+" câu)")],
       ["🏆","Thi thử cuối kì",Math.min(20,d.q.length)+" câu, chấm điểm thang 10",()=>quiz(sh(d.q).slice(0,Math.min(20,d.q.length)),"Đề thi thử Cuối kì 1 (20 câu)")],
@@ -732,10 +733,10 @@ function eq(){
   startQuizTimer(S.t0);
 }
 
-// ===== Phiêu lưu qua màn: mỗi màn là một bài, mỗi màn một trò chơi; đúng hết câu của bài mới qua màn =====
+// ===== Phiêu lưu qua màn: mỗi màn là một bài, mỗi màn một trò chơi; mỗi lượt rút tối đa 10 câu của bài (ưu tiên câu hay sai), đúng hết mới qua màn =====
 const AW=9,AH=7,N4=[[0,-1],[1,0],[0,1],[-1,0]],reduce=!!(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches);
 const LOOT=["Viên ngọc Thông tin","Chìa khoá Dữ liệu","Vương miện Bộ xử lí","La bàn Internet","Khiên Bảo mật","Cuộn giấy Thuật toán","Đá quý Bàn phím","Chiếc cúp Sáng tạo","Ngôi sao Tri thức","Bản đồ Thư mục"];
-const GT=[["🧭","Kho báu","Đưa ROBO tới các trạm để lấy chìa khóa. Nếu bị quái vật chặn, trả lời đúng 2 câu liên tiếp để đi tiếp."],["🎣","Câu cá","Chạm vào một con cá để mở câu hỏi của nó. Trả lời đúng để kéo chính con cá đó vào giỏ."],["🧗","Leo núi","Chạm vào mỏm đá kế tiếp để mở câu hỏi. Trả lời đúng để leo lên và chạm cờ trên đỉnh."],["🚤","Đua thuyền","Chạm vào phao kế tiếp để mở câu hỏi. Trả lời đúng để chèo qua phao và về đích."],["🧩","Mảnh ghép bí mật","Chọn một mảnh ghép, trả lời đúng để lật mở bức tranh bí mật."],["🃏","Ghép cột","Kéo từ câu hỏi sang đáp án để nối một cặp. Em cũng có thể chạm hoặc dùng Tab và Enter để chọn hai thẻ."],["🐄","Kéo bò","Chạm vào một con bò để mở câu hỏi của nó. Trả lời đúng để kéo chính con bò đó về chuồng."]];
+const GT=[["🧭","Kho báu","Đưa ROBO tới các trạm để lấy chìa khóa. Nếu bị quái vật chặn, trả lời đúng 2 câu liên tiếp để đi tiếp."],["🎣","Câu cá","Chạm vào một con cá để mở câu hỏi của nó. Trả lời đúng để kéo chính con cá đó vào giỏ."],["🧗","Leo núi","Chạm vào mỏm đá kế tiếp để mở câu hỏi. Trả lời đúng để leo lên và chạm cờ trên đỉnh."],["🚤","Đua thuyền","Chạm vào phao kế tiếp để mở câu hỏi. Trả lời đúng để chèo qua phao và về đích."],["🧩","Mảnh ghép bí mật","Chọn một mảnh ghép, trả lời đúng để lật mở bức tranh bí mật."],["🃏","Ghép cột","Kéo từ câu hỏi sang đáp án để nối một cặp. Em cũng có thể chạm hoặc dùng Tab và Enter để chọn hai thẻ."],["🐄","Kéo bò","Chạm vào một con bò để mở câu hỏi của nó. Trả lời đúng để kéo chính con bò đó về chuồng."],["🛡️","Thủ thành chống virus","Chạm vào một con virus để mở câu hỏi. Trả lời đúng để tường lửa bắn tan virus. Trả lời sai thì cả đàn virus bò lại gần máy tính."]];
 const CHEST=o=>'<svg viewBox="0 0 48 40" aria-hidden="true">'+(o?'<path d="M7 17 11 3h26l4 14z" fill="#B45309"/><ellipse cx="24" cy="18" rx="17" ry="4.5" fill="#FDE68A"/><circle cx="17" cy="16" r="3" fill="#FBBF24"/><circle cx="27" cy="15" r="3.4" fill="#FBBF24"/><circle cx="33" cy="17" r="2.6" fill="#F59E0B"/>':'<path d="M4 18Q4 6 24 6t20 12z" fill="#D97706"/>')+'<rect x="4" y="18" width="40" height="18" rx="3" fill="#B45309"/><rect x="4" y="18" width="40" height="4" fill="#92400E"/><rect x="10" y="22" width="3" height="14" fill="#92400E"/><rect x="35" y="22" width="3" height="14" fill="#92400E"/>'+(o?'':'<rect x="20.5" y="16" width="7" height="9" rx="1.5" fill="#FCD34D" stroke="#92400E"/>')+'</svg>';
 const rng=a=>()=>{a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
 const md=(a,b)=>Math.abs(a%AW-b%AW)+Math.abs((a/AW|0)-(b/AW|0));
@@ -765,10 +766,10 @@ function advLevels(game=null){
   mp.append(el("h1",null,name+" – Lớp "+lop),el("p","mu","Em có thể chơi bất kỳ màn nào trước."));
   const pt=el("div","path");
   ents.forEach(([c,ci,ql],i)=>{
-    const s=(G[ci]||{}).s||0,defaultGame=fixed?game:i%6;
+    const s=(G[ci]||{}).s||0,defaultGame=fixed?game:i%GT.length;
     const nd=el("div","node"),pin=el("div","pin adv-pin"+(s?" st":""));pin.setAttribute("aria-hidden","true");
     if(s)pin.innerHTML=CHEST(1);else pin.textContent=GT[defaultGame][0];
-    const nc=el("div","nc"),sr=el("div","row");sr.append(el("span","stars","★".repeat(s)+"☆".repeat(3-s)),el("span","mu",ql.length+" câu"+(s?" · Báu vật: "+LOOT[i%LOOT.length]:"")));
+    const nc=el("div","nc"),sr=el("div","row");sr.append(el("span","stars","★".repeat(s)+"☆".repeat(3-s)),el("span","mu",Math.min(10,ql.length)+" câu"+(s?" · Báu vật: "+LOOT[i%LOOT.length]:"")));
     nc.append(el("h3",null,"Màn "+(i+1)+": "+c.n),sr);
     let pickedGame=defaultGame;
     if(!fixed){
@@ -784,17 +785,17 @@ function advLevels(game=null){
   mp.append(pt);w.append(topBar(bk),mp);view(w,mp.querySelector("h1"));
 }
 // Trạng thái một màn: hàng đợi gồm mọi câu của bài; câu sai quay lại cuối hàng
-function advPlay(i,game=i%6,fixed=false){
+function advPlay(i,game=i%GT.length,fixed=false,redo=null){
   stopQuizTimer();clearTimeout(advT);
-  if(!Number.isInteger(game)||!GT[game])game=i%6;
-  const [c,ci,ql]=stationList()[i],s={i,game,fixed,c,ci,ql,n:ql.length,pool:take(ql,ql.length),ok:new Set(),bad:new Set(),w:0,xp:0,t0:Date.now()};
+  if(!Number.isInteger(game)||!GT[game])game=i%GT.length;
+  const [c,ci,ql]=stationList()[i],qs=redo?sh(redo.qs):take(ql,Math.min(10,ql.length)),s={i,game,fixed,c,ci,ql,redo,n:qs.length,pool:qs,ok:new Set(),bad:new Set(),w:0,xp:0,t0:Date.now()};
   s.ans=(q,ok,stay)=>{const re=s.bad.has(q.i);mark(q,ok,!re);let g=0;if(ok){s.ok.add(q.i);g=re?5:10;s.xp+=g;P().xp+=g}else{s.bad.add(q.i);s.w++;if(!stay)s.pool.push(q)}save();ok?fx.ok():fx.bad();s.paint();return g};
-  [gMaze,gFish,gClimb,gRace,gPuzzle,gMatch,gCow][game](s);
+  [gMaze,gFish,gClimb,gRace,gPuzzle,gMatch,gCow,gVirus][game](s);
 }
 // Khung chung: tiêu đề, luật chơi, thanh tiến độ
 function lvShell(s){
   const g=GT[s.game],w=el("div","wrap stage"),bk=el("button","btn sec sm","← Các màn");bk.type="button";bk.onclick=()=>advLevels(s.fixed?s.game:null);
-  const card=el("section","card"),h=el("h1",null,"Màn "+(s.i+1)+" · "+g[0]+" "+g[1]+": "+s.c.n),hud=el("div","row adv-hud"),pc=el("span","chip"),xc=el("span","chip");
+  const card=el("section","card"),h=el("h1",null,"Màn "+(s.i+1)+" · "+g[0]+" "+g[1]+": "+s.c.n+(s.redo?" · Làm lại câu sai":"")),hud=el("div","row adv-hud"),pc=el("span","chip"),xc=el("span","chip");
   s.paint=()=>{pc.textContent="✅ Đúng "+s.ok.size+"/"+s.n+" câu";xc.textContent="+"+s.xp+" XP"};s.paint();
   hud.append(pc,xc);card.append(h,el("p","mu",g[2]),hud);w.append(topBar(bk),card);return{w,card,h};
 }
@@ -1456,9 +1457,22 @@ function gRace(s){
     };
   });
 }
+// Tranh bí mật phủ kín khung: tia sáng xoay, rương báu nhún, ROBO vẫy tay, tên báu vật trên dải băng
+function pzArt(i){
+  const h=(i*47+195)%360,rays=Array.from({length:12},(_,k)=>`<path d="M240 185 L${240+420*Math.cos(k*Math.PI/6)} ${185+420*Math.sin(k*Math.PI/6)} L${240+420*Math.cos(k*Math.PI/6+.26)} ${185+420*Math.sin(k*Math.PI/6+.26)}Z"/>`).join("");
+  const dots=Array.from({length:26},(_,k)=>`<circle cx="${(k*97)%480}" cy="${(k*61)%330}" r="${3+k%4}" fill="${["#fde68a","#6ee7b7","#7dd3fc","#fdba74"][k%4]}"/>`).join("");
+  const name=LOOT[i%LOOT.length].replace(/[<&]/g,"");
+  return`<svg viewBox="0 0 480 360" preserveAspectRatio="xMidYMid slice"><defs><radialGradient id="pz-sky${i}"><stop offset="0" stop-color="hsl(${h} 85% 72%)"/><stop offset="1" stop-color="hsl(${h} 70% 32%)"/></radialGradient></defs>
+  <rect width="480" height="360" fill="url(#pz-sky${i})"/><g class="pz-rays" fill="#fff" opacity=".16">${rays}</g><g class="pz-dots">${dots}</g>
+  <path d="M0 290Q120 245 240 270T480 262V360H0Z" fill="#047857"/><path d="M0 312Q140 282 270 300T480 296V360H0Z" fill="#065f46"/>
+  <g class="pz-chest"><ellipse cx="240" cy="292" rx="88" ry="12" fill="#022c22" opacity=".35"/>${CHEST(1).replace("<svg ",'<svg x="160" y="160" width="160" height="133" ')}</g>
+  <g class="pz-bot">${BOT("happy").innerHTML.replace('width="72" height="84"','x="40" y="180" width="96" height="112"')}</g>
+  <g fill="#fde68a"><path class="pz-star" d="M392 120l8 18 19 2-14 13 4 19-17-10-17 10 4-19-14-13 19-2z"/><path class="pz-star b" d="M80 70l6 13 14 2-10 9 3 14-13-7-12 7 2-14-10-9 14-2z"/></g>
+  <path d="M110 22h260l-16 22 16 22H110l16-22Z" fill="#b45309"/><text x="240" y="51" text-anchor="middle" font-size="22" font-weight="800" fill="#fff" font-family="'Be Vietnam Pro',system-ui,sans-serif">${name}</text></svg>`;
+}
 function gPuzzle(s){
-  const L=lvShell(s),cols=s.n>9?4:3,pz=el("div","gm-pz"),pic=el("div","gm-pic"),grid=el("div","gm-tiles");
-  pic.setAttribute("aria-hidden","true");pic.innerHTML=CHEST(1);pic.prepend(BOT("happy"));pic.append(el("b",null,LOOT[s.i%LOOT.length]));
+  const L=lvShell(s),cols=s.n>9?4:3,pz=el("div","gm-pz"),pic=el("div","pz-pic"),grid=el("div","gm-tiles");
+  pic.setAttribute("aria-hidden","true");pic.innerHTML=pzArt(s.i);
   grid.style.gridTemplateColumns="repeat("+cols+",1fr)";
   for(let j=0;j<s.n;j++){
     const t=el("button","pt",String(j+1));t.type="button";t.setAttribute("aria-label","Mảnh ghép "+(j+1));
@@ -1536,12 +1550,73 @@ function gMatch(s){
 }
 function lvWin(s){
   if(s.won)return;s.won=1;
-  const f=[...s.ok].filter(x=>!s.bad.has(x)).length,n=s.n,stars=f===n?3:f>=Math.ceil(n*.7)?2:1,bonus=10*stars,G=P().g=P().g||{},old=G[s.ci]||{s:0,n:0};
+  if(!s.redo){
+    const f0=[...s.ok].filter(x=>!s.bad.has(x)).length;
+    if(f0<Math.ceil(s.n*.7)){
+      recordAndSyncAttempt("Trò chơi màn "+(s.i+1)+": "+s.c.n,f0,s.n,s.xp,s.t0);
+      clearTimeout(advT);advT=setTimeout(()=>advRedo(s,f0),reduce?0:600);return;
+    }
+  }
+  const f=s.redo?s.redo.f:[...s.ok].filter(x=>!s.bad.has(x)).length,n=s.redo?s.redo.n:s.n,stars=f===n?3:f>=Math.ceil(n*.7)?2:1,bonus=10*stars,G=P().g=P().g||{},old=G[s.ci]||{s:0,n:0};
   s.xp+=bonus;P().xp+=bonus;G[s.ci]={s:Math.max(old.s,stars),n:old.n+1};save();
-  recordAndSyncAttempt("Trò chơi màn "+(s.i+1)+": "+s.c.n,f,n,s.xp,s.t0);
+  if(!s.redo)recordAndSyncAttempt("Trò chơi màn "+(s.i+1)+": "+s.c.n,f,n,s.xp,s.t0);
   fx.win();confetti();clearTimeout(advT);advT=setTimeout(()=>advWin(s.i,stars,s.xp,f,n,s.game,s.fixed),reduce?0:900);
 }
-function advWin(i,stars,xp,f,n,game=i%6,fixed=false){
+// Dưới 70% đúng ngay lần đầu: chưa mở báu vật, em làm lại đúng những câu đã sai rồi mới qua màn
+function advRedo(s,f){
+  const qs=s.ql.filter(q=>s.bad.has(q.i)),w=el("div","wrap stage"),hero=el("section","hero adv-win");
+  hero.append(BOT("sad"),el("h1",null,"Gần qua màn rồi!"),el("p",null,"Em đúng ngay lần đầu "+f+"/"+s.n+" câu, chưa đạt 70%."),el("p","mu","Làm lại "+qs.length+" câu em đã sai để mở báu vật nhé."));
+  const row=el("div","row end-actions"),go=el("button","btn","🔁 Làm lại "+qs.length+" câu sai");go.type="button";
+  go.onclick=()=>advPlay(s.i,s.game,s.fixed,{qs,f,n:s.n});
+  const pick=el("button","btn sec","🗺️ Chọn màn khác");pick.type="button";pick.onclick=()=>advLevels(s.fixed?s.game:null);
+  const bk=el("button","btn sec sm","← Chọn phần khác");bk.type="button";bk.onclick=()=>home();
+  row.append(go,pick);w.append(topBar(bk),hero,row);view(w);go.focus();fx.bad();
+}
+// ===== Thủ thành chống virus: mỗi câu đúng, tường lửa bắn tan một virus; câu sai, cả đàn virus bò lại gần =====
+const VIRUS_C=["#84cc16","#f97316","#ef4444","#14b8a6"];
+const VIRUS=c=>`<svg viewBox="-34 -34 68 68" class="vr-body"><g stroke="#1f2937" stroke-width="4" stroke-linecap="round">${[0,1,2,3,4,5,6,7].map(k=>{const a=k*Math.PI/4,x=Math.cos(a),y=Math.sin(a);return`<path d="M${17*x} ${17*y}L${27*x} ${27*y}"/><circle cx="${29*x}" cy="${29*y}" r="4" fill="${c}"/>`}).join("")}</g>
+<circle r="19" fill="${c}" stroke="#1f2937" stroke-width="3"/><circle cx="-7" cy="-3" r="6" fill="#fff"/><circle cx="7" cy="-3" r="6" fill="#fff"/><circle cx="-6" cy="-2" r="3" fill="#111827"/><circle cx="8" cy="-2" r="3" fill="#111827"/>
+<path d="M-13-12l9 4M13-12l-9 4M-8 9l4-3 4 3 4-3 4 3" fill="none" stroke="#1f2937" stroke-width="2.6" stroke-linecap="round"/></svg>`;
+function gVirus(s){
+  const L=lvShell(s),sc=el("div","gm-scene vr-scene"),laser=el("div","vr-laser"),st=el("p","vr-status","Chạm vào một con virus để mở câu hỏi.");
+  const lanes=Math.min(4,s.n),cols=Math.ceil(s.n/lanes),bugs=[];
+  st.setAttribute("role","status");laser.setAttribute("aria-hidden","true");
+  sc.innerHTML=`<svg class="vr-bg" viewBox="0 0 720 340" preserveAspectRatio="xMinYMid slice" aria-hidden="true"><rect width="720" height="340" fill="#0b2545"/>
+  <g fill="none" stroke="#1e4976" stroke-width="3"><path d="M0 60h220v70h500M0 280h300v-60h420M240 0v130M520 340V220M380 0v60h340"/></g>
+  <g class="vr-trace" fill="none" stroke="#22d3ee" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 60"><path d="M720 130H220V60H0M720 220H300v60H0"/></g>
+  <g fill="#1e4976"><circle cx="220" cy="130" r="6"/><circle cx="300" cy="220" r="6"/><circle cx="380" cy="60" r="6"/><circle cx="520" cy="220" r="6"/></g>
+  <g transform="translate(30 105)"><rect width="120" height="88" rx="10" fill="#cbd5e1" stroke="#0f172a" stroke-width="4"/><rect x="10" y="10" width="100" height="64" rx="6" fill="#0f3d7a"/>
+  <g transform="translate(60 48) scale(.9)">${GAME_ROBO}</g><path d="M48 88h24l6 22H42Z" fill="#94a3b8"/><rect x="26" y="108" width="68" height="10" rx="5" fill="#64748b"/></g>
+  <path class="vr-shield" d="M175 70q38 100 0 200" fill="none" stroke="#38bdf8" stroke-width="10" stroke-linecap="round"/></svg>`;
+  // Cả đàn tiến cùng nhau và dừng khi hàng đầu chạm tường lửa, nên các virus không bao giờ đè lên nhau
+  // Đo tường lửa thật (cảnh co giãn theo màn hình) để virus luôn đứng trước nó
+  let gap=0,lim=40;
+  const fit=()=>{const R=sc.getBoundingClientRect(),W=sc.querySelector(".vr-shield").getBoundingClientRect();if(R.width)lim=(W.right-R.left)/R.width*100+7;gap=cols>1?Math.min(16,(90-lim)/(cols-1)):0};
+  const pos=j=>{const col=j/lanes|0,row=j%lanes;return{x:90-col*gap-Math.max(0,Math.min(s.w*6,90-(cols-1)*gap-lim)),y:lanes>1?17+row*66/(lanes-1):50}};
+  const paint=()=>{fit();bugs.forEach((b,j)=>{if(b.disabled)return;const p=pos(j);b.style.left=p.x+"%";b.style.top=p.y+"%";b.classList.toggle("near",p.x<lim+8)})};
+  const zap=b=>{
+    const R=sc.getBoundingClientRect(),r=b.getBoundingClientRect(),W=sc.querySelector(".vr-shield").getBoundingClientRect(),x0=W.right-R.left,y0=W.top+W.height/2-R.top,dx=r.left+r.width/2-R.left-x0,dy=r.top+r.height/2-R.top-y0;
+    laser.style.left=x0+"px";laser.style.top=y0+"px";laser.style.width=Math.hypot(dx,dy)+"px";laser.style.transform="rotate("+Math.atan2(dy,dx)+"rad)";
+    laser.classList.remove("fire");void laser.offsetWidth;laser.classList.add("fire");b.classList.add("boom");
+  };
+  for(let j=0;j<s.n;j++){
+    const b=el("button","vr-bug");b.type="button";b.setAttribute("aria-label","Virus số "+(j+1));
+    b.innerHTML=VIRUS(VIRUS_C[j%VIRUS_C.length]);b.append(el("span","gm-target-tag",String(j+1)));
+    b.style.setProperty("--d",(j%5)*.23+"s");
+    b.onclick=()=>{
+      if(!s.pool.length)return;
+      qDlg(s,s.pool.shift(),"🛡️ Virus "+(j+1),r=>{
+        if(r){zap(b);b.disabled=true;st.textContent="Tường lửa đã bắn tan virus số "+(j+1)+"!"}
+        else if(r===false){paint();replay(sc);st.textContent="Ối! Đàn virus bò lại gần máy tính. Em bình tĩnh trả lời câu tiếp nhé!"}
+        if(s.ok.size===s.n){st.textContent="Máy tính an toàn rồi! Em đã diệt sạch virus.";return lvWin(s)}
+        (r?sc.querySelector(".vr-bug:not(:disabled)"):b)?.focus();
+      });
+    };
+    bugs.push(b);sc.append(b);
+  }
+  sc.append(laser);L.card.append(sc,st);view(L.w,L.h);paint();
+}
+function advWin(i,stars,xp,f,n,game=i%GT.length,fixed=false){
   const ents=stationList(),G=P().g||{},got=ents.filter(e=>(G[e[1]]||{}).s).length,nx=ents[i+1];
   const w=el("div","wrap stage"),hero=el("section","hero adv-win"),big=el("div","adv-big");big.innerHTML=CHEST(1);big.setAttribute("aria-hidden","true");
   const st=el("p","stars big","★".repeat(stars)+"☆".repeat(3-stars));st.setAttribute("aria-label",stars+" trên 3 sao");
