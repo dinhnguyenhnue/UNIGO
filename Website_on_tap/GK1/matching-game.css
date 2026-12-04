@@ -1,0 +1,50 @@
+/* Ghép cột: dây nối, kéo thả và các trạng thái đều dùng chung màu UNIGO. */
+.match-game{display:grid;gap:12px;min-width:0}
+.match-toolbar{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.match-combo{font-size:.88rem;font-weight:800;color:var(--wn);background:var(--wb);padding:5px 10px;border-radius:99px}
+.match-help{font-size:.86rem;color:var(--mu);line-height:1.55}
+.match-status{min-height:52px;padding:10px 12px;border:1px solid var(--ln);border-radius:12px;background:var(--sb);font-size:.92rem;font-weight:600}
+.match-status.is-ok{color:var(--ok);background:var(--ob);border-color:var(--od)}
+.match-status.is-bad{color:var(--er);background:var(--eb);border-color:var(--ed)}
+.match-board{position:relative;isolation:isolate;min-width:0;padding:4px 0}
+.match-board .gm-match{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:68px;position:relative;align-items:start}
+.match-board .gm-col{display:grid;gap:14px;align-content:start;min-width:0}
+.match-board .gm-col h2{font-size:.94rem;color:var(--mu);min-height:24px}
+.match-board .match-card{position:relative;display:flex;gap:8px;align-items:flex-start;min-height:84px;height:100%;padding:12px 10px;line-height:1.5;font-size:.94rem;user-select:none;-webkit-user-select:none;touch-action:pan-y;overflow:visible;border-radius:14px;box-shadow:0 3px 0 var(--ln)}
+.match-card>span:not(.match-port):not(.match-label){min-width:0;overflow-wrap:anywhere}
+.match-label{flex:none;display:grid;place-items:center;width:24px;height:26px;background:var(--sb);border-radius:7px;font-size:.78rem;font-weight:800}
+.match-port{position:absolute;top:calc(50% - 22px);width:44px;height:44px;display:grid;place-items:center;touch-action:none;cursor:grab}
+.match-port::before{content:"";width:16px;height:16px;border:3px solid var(--ac);border-radius:50%;background:var(--sf);box-shadow:0 0 0 4px var(--sf)}
+.match-question .match-port{right:-24px}
+.match-answer .match-port{left:-24px;cursor:default}
+.match-answer .match-port::before{border-color:var(--ok)}
+.match-board .match-card.sel{box-shadow:0 0 0 3px var(--as),0 3px 0 var(--ac);border-color:var(--ac);background:var(--as)}
+.match-card.sel .match-port::before{background:var(--ac)}
+.match-board .match-card.drop-hover{border-color:var(--ac);box-shadow:0 0 0 3px var(--as);transform:translateY(-2px)}
+.match-board.is-dragging,.match-board.is-dragging .match-port{cursor:grabbing}
+.match-board .match-card.ok{opacity:1;color:var(--tx);border-color:var(--match-color,var(--ok));background:var(--ob);box-shadow:0 3px 0 var(--match-color,var(--ok));animation:match-lock .36s ease}
+.match-card.ok .match-label{background:var(--match-color,var(--ok));color:#fff}
+.match-card.ok .match-port::before{border-color:var(--match-color,var(--ok));background:var(--match-color,var(--ok))}
+.match-board .match-card.is-wrong{border-color:var(--er);background:var(--eb);animation:match-shake .3s ease}
+.match-wires{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible;z-index:-1}
+.match-wire{fill:none;stroke-width:4;stroke-linecap:round;stroke:var(--ok);vector-effect:non-scaling-stroke}
+.match-wire.preview{stroke:var(--ac);stroke-dasharray:7 6;animation:match-flow .6s linear infinite}
+.match-wire.rejected{stroke:var(--er);stroke-dasharray:5 6}
+.match-round-dots{display:flex;gap:5px;align-items:center}
+.match-round-dots i{width:16px;height:16px;border-radius:50%;border:2px solid var(--bd);background:var(--sf)}
+.match-round-dots i.on{background:var(--ok);border-color:var(--ok)}
+@keyframes match-lock{50%{transform:scale(1.025)}}
+@keyframes match-shake{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+@keyframes match-flow{to{stroke-dashoffset:-26}}
+@media(max-width:560px){
+  .match-board .gm-match{gap:42px}
+  .match-board .gm-col{gap:12px}
+  .match-board .match-card{font-size:.82rem;min-height:96px;padding:10px 8px;flex-direction:column;gap:5px}
+  .match-board .gm-col h2{font-size:.85rem}
+  .match-help{font-size:.8rem}
+  .match-status{font-size:.85rem}
+  .match-wire{stroke-width:3}
+}
+@media(prefers-reduced-motion:reduce){
+  .match-game *,.match-game *::before{animation:none!important;transition:none!important}
+}

@@ -1,0 +1,268 @@
+{
+ "1": {
+  "title": "Em có thể làm gì với máy tính?",
+  "objectives": [
+   "Nêu được ví dụ máy tính hỗ trợ học tập, giải trí, tìm kiếm, trao đổi thông tin, hợp tác và tạo ra sản phẩm số.",
+   "Hình thành ý thức và thói quen sử dụng máy tính thành thạo, đúng cách trong các hoạt động hằng ngày."
+  ],
+  "notes": [
+   "- Máy tính có thể giúp em học tập, giải trí, tìm kiếm, trao đổi thông tin, hợp tác với bạn bè và tạo ra sản phẩm số theo ý tưởng của mình.\n- Sử dụng máy tính thành thạo, em sẽ làm được nhiều việc hơn.",
+   "- Em sử dụng ngón trỏ, ngón giữa và ngón áp út của bàn tay phải để nhấn các phím mũi tên (Hình 2).\n- Thời gian chơi, tính bằng giây, được tính từ lúc bắt đầu chơi đến khi chú chuột đến được Lối ra."
+  ],
+  "core": [
+   "Máy tính là thiết bị đa năng hỗ trợ con người trong nhiều lĩnh vực: học tập (học trực tuyến, làm bài tập), giải trí (nghe nhạc, xem phim, chơi trò chơi trí tuệ), giao tiếp trao đổi thông tin (gửi email, trò chuyện video) và sáng tạo sản phẩm số (soạn thảo văn bản, vẽ tranh, tạo bài trình chiếu).",
+   "Sản phẩm số là các tác phẩm hoặc tài liệu được tạo ra và lưu trữ bằng máy tính hoặc thiết bị số, ví dụ như tệp văn bản, tệp âm thanh, video clip hoặc hình vẽ số hóa."
+  ]
+ },
+ "2": {
+  "title": "Tìm kiếm thông tin trên website",
+  "objectives": [
+   "Tìm được trên một website cho trước các thông tin phù hợp và có ích phục vụ nhiệm vụ học tập.",
+   "Biết hợp tác và chia sẻ thông tin thu nhận được với các thành viên trong nhóm."
+  ],
+  "notes": [
+   "- Nút về trang chủ thường có hình ngôi nhà.\n- Nút tìm kiếm thường có hình kính lúp.\n- Các chủ đề thường được đặt ở phần đầu trang.",
+   "Để tìm kiếm thông tin trên một website em có thể:\n- Duyệt theo các chủ đề của website.\n- Sử dụng công cụ tìm kiếm của website.",
+   "- Các em cần hợp tác và chia sẻ thông tin để hoàn thành công việc chung.\n- Có nhiều cách để chia sẻ thông tin, ví dụ gửi qua mạng hay sử dụng các thiết bị lưu trữ di động."
+  ],
+  "core": [
+   "Để tìm kiếm thông tin trong một website xác định, người dùng có thể duyệt theo cây chủ đề hoặc thanh chuyên mục ở phần đầu trang, hoặc nhập từ khóa tìm kiếm vào ô tìm kiếm chuyên dụng (biểu tượng kính lúp) của website đó.",
+   "Giao diện website thường chứa các thành phần dẫn hướng cơ bản: nút về trang chủ (thường biểu tượng ngôi nhà hoặc logo), menu chuyên mục chủ đề và công cụ tìm kiếm nội bộ."
+  ]
+ },
+ "3": {
+  "title": "Tìm kiếm thông tin trong giải quyết vấn đề",
+  "objectives": [
+   "Xác định được mục tiêu và thông tin cần tìm khi giải quyết một vấn đề cụ thể.",
+   "Chọn được từ khóa tìm kiếm phù hợp và đánh giá được tính xác thực, hữu ích của thông tin tìm thấy."
+  ],
+  "notes": [
+   "- Thu thập và tìm kiếm thông tin là cần thiết và quan trọng trong giải quyết vấn đề.\n- Có đầy đủ thông tin sẽ giúp em giải quyết vấn đề tốt hơn.",
+   "- Khi làm việc nhóm, cần thảo luận, phân công công việc dựa vào điểm mạnh của mỗi người.\n- Khi được phân công, cần có ý thức, tinh thần trách nhiệm; hợp tác và giúp đỡ nhau."
+  ],
+  "core": [
+   "Khi đối diện với một vấn đề cần giải quyết, bước đầu tiên là xác định rõ mình cần biết những thông tin gì, cần tìm dữ liệu ở đâu và cách thức chọn từ khóa ngắn gọn, đúng trọng tâm.",
+   "Thông tin tìm kiếm trên Internet cần được chọn lọc, kiểm chứng từ các nguồn tin cậy, chính thống trước khi sử dụng để giải quyết vấn đề học tập hoặc thực tiễn."
+  ]
+ },
+ "4": {
+  "title": "Cây thư mục",
+  "objectives": [
+   "Hiểu được cấu trúc cây thư mục trong máy tính.",
+   "Biết cách tổ chức, tạo mới và quản lí thư mục, tệp hợp lí theo cấu trúc phân cấp để phục vụ tìm kiếm nhanh chóng."
+  ],
+  "notes": [
+   "Thường xuyên dọn dẹp và sắp xếp lại các thư mục và tệp trong máy tính.",
+   "- Sắp xếp các thư mục và tệp bằng cấu trúc cây hợp lí sẽ giúp tìm kiếm dễ dàng và tiết kiệm thời gian.\n- Để có được cấu trúc cây hợp lí em cần phân loại các tệp theo các tiêu chí như thời gian, nội dung, loại tệp, người sở hữu,...",
+   "- Công cụ tìm kiếm trên máy tính được cung cấp trong cửa sổ phần mềm File Explorer.\n- Sử dụng công cụ tìm kiếm trên máy tính em sẽ nhanh chóng tìm thấy thư mục và tệp muốn tìm."
+  ],
+  "core": [
+   "Cây thư mục là cách tổ chức lưu trữ tệp và thư mục theo cấu trúc phân cấp (hình nhánh cây), trong đó thư mục gốc chứa các thư mục con và các tệp, mỗi thư mục con lại có thể chứa tiếp các thư mục con và tệp khác.",
+   "Nên đặt tên thư mục và tệp rõ ràng, gợi nhớ nội dung và sắp xếp theo môn học hoặc chủ đề khoa học để dễ dàng quản lí, sao lưu và tìm kiếm khi cần."
+  ]
+ },
+ "5": {
+  "title": "Bản quyền nội dung thông tin",
+  "objectives": [
+   "Nhận biết được ý nghĩa của quyền tác giả và bản quyền nội dung thông tin.",
+   "Biết tôn trọng bản quyền bằng cách xin phép hoặc trích dẫn nguồn khi sử dụng thông tin, hình ảnh của người khác."
+  ],
+  "notes": [
+   "- Bản quyền nội dung thông tin là quyền của tác giả cho phép hoặc không cho phép người khác sử dụng nội dung thông tin.\n- Chỉ được sử dụng nội dung thông tin khi được phép.",
+   "- Khi sử dụng nội dung thông tin cần được cho phép và ghi rõ nguồn.\n- Trong quá trình tạo ra nội dung thông tin, cần có ý thức giữ gìn, bảo mật thông tin.\n- Tác giả có thể ghi tên hoặc đăng kí bản quyền để bảo vệ quyền tác giả đối với nội dung thông tin.",
+   "- Chỉ sử dụng khi được phép\n- Ghi rõ nguồn thông tin\n- Diễn đạt lại và ghi \"phỏng theo\"\n- Tôn trọng bản quyền nội dung thông tin"
+  ],
+  "core": [
+   "Bản quyền (quyền tác giả) là quyền pháp lí của cá nhân hoặc tổ chức đối với sản phẩm trí tuệ do họ sáng tạo ra hoặc sở hữu, gồm văn bản, bài hát, tranh vẽ, ảnh chụp, video và phần mềm.",
+   "Khi sử dụng tài liệu, văn bản, tranh ảnh từ Internet trong sản phẩm của mình, học sinh cần trích dẫn rõ tên tác giả và nguồn lấy tài liệu, không được tự nhận là sản phẩm của mình."
+  ]
+ },
+ "6": {
+  "title": "Định dạng kí tự và bố trí hình ảnh trong văn bản",
+  "objectives": [
+   "Thực hiện được các thao tác định dạng kí tự (phông chữ, cỡ chữ, màu sắc, kiểu chữ) trong phần mềm soạn thảo.",
+   "Chèn được hình ảnh vào văn bản và bố trí vị trí hình ảnh phù hợp so với nội dung chữ xung quanh."
+  ],
+  "notes": [
+   "- Định dạng kí tự (phông chữ, kiểu chữ, cỡ chữ, màu chữ,...) giúp em trình bày văn bản đẹp hơn, dễ đọc và dễ ghi nhớ.\n- Có thể thay đổi cách bố trí hình ảnh trong văn bản để văn bản được trình bày đẹp hơn."
+  ],
+  "core": [
+   "Định dạng kí tự bao gồm việc thay đổi phông chữ (Font), cỡ chữ (Font Size), kiểu chữ (đậm B, nghiêng I, gạch chân U) và màu chữ (Font Color) nhằm làm nổi bật tiêu đề và nội dung quan trọng.",
+   "Hình ảnh chèn vào văn bản cần có kích thước cân đối, nội dung phù hợp minh họa cho bài viết và được chọn cách bố trí vị trí (Wrap Text: trên cùng dòng văn bản, văn bản bao quanh hình ảnh) hài hòa, đẹp mắt."
+  ]
+ },
+ "7": {
+  "title": "Thực hành soạn thảo văn bản",
+  "objectives": [
+   "Vận dụng tổng hợp các kĩ năng soạn thảo, định dạng kí tự, căn lề đoạn văn bản, sao chép/di chuyển và chèn hình ảnh minh họa.",
+   "Tạo ra một văn bản hoàn chỉnh và lưu tệp an toàn vào thư mục cá nhân."
+  ],
+  "notes": [],
+  "core": [
+   "Quy trình thực hiện gồm: gõ nội dung thô chính xác chính tả -> áp dụng định dạng kí tự và căn lề đoạn văn -> chèn và điều chỉnh vị trí kích thước hình ảnh minh họa -> ghi chú nguồn gốc ảnh -> kiểm tra tổng thể và lưu tệp với tên gợi nhớ.",
+   "Sử dụng lệnh Sao chép (Copy) và Dán (Paste) để nhân bản phần văn bản giống nhau; sử dụng lệnh Cắt (Cut) và Dán (Paste) để thay đổi thứ tự các đoạn trong văn bản."
+  ]
+ },
+ "8A": {
+  "title": "Làm quen với phần mềm đồ hoạ",
+  "objectives": [
+   "Nhận biết được mục đích của phần mềm đồ họa và các thành phần chính trong giao diện phần mềm (hộp công cụ, hộp màu, vùng trang vẽ).",
+   "Sử dụng được một số công cụ cơ bản: vẽ hình có sẵn, tô màu, chọn hình (Select), sao chép (Copy/Paste), thay đổi kích thước và lật hình (Flip)."
+  ],
+  "notes": [
+   "Phần mềm đồ hoạ cung cấp các công cụ giúp em vẽ hình, chỉnh sửa hình,... để có thể tạo các sản phẩm đồ hoạ.",
+   "Phần mềm đồ hoạ có các công cụ chọn, vẽ hình, viết chữ, tô màu,... giúp em vẽ hình hiệu quả, dễ dàng chỉnh sửa."
+  ],
+  "core": [
+   "Phần mềm đồ họa (như MS Paint) cung cấp công cụ vẽ, tô màu và chỉnh sửa hình ảnh kỹ thuật số trên máy tính.",
+   "Công cụ Chọn (Select) dùng để bao quanh một vùng hình vẽ; sau khi chọn có thể sao chép (Copy/Paste), lật (Rotate/Flip), hoặc co giãn kích thước bằng các điểm điều khiển ở góc khung."
+  ]
+ },
+ "8B": {
+  "title": "Làm sản phẩm thủ công theo video hướng dẫn",
+  "objectives": [
+   "Tìm kiếm và mở được video hướng dẫn làm sản phẩm thủ công (gấp giấy origami) trên Internet.",
+   "Biết sử dụng các nút điều khiển xem video (phát, tạm dừng, tua lại tiến trình) để làm theo từng bước."
+  ],
+  "notes": [
+   "- Em có thể tìm thấy trên Internet những video hướng dẫn tạo sản phẩm thủ công đơn giản.\n- Thực hiện theo hướng dẫn của video, em có thể tạo ra những sản phẩm thủ công hữu ích."
+  ],
+  "core": [
+   "Các nền tảng video (như YouTube) cung cấp kho hướng dẫn trực quan; người dùng sử dụng từ khóa tìm kiếm rõ ràng để tìm đúng nội dung thực hành cần học.",
+   "Khi làm theo hướng dẫn trong video, cần kết hợp xem tổng thể một lượt trước, sau đó dùng nút Tạm dừng (Pause) tại từng thao tác khó và kéo thanh tiến trình (Progress bar) để xem lại khi chưa rõ."
+  ]
+ },
+ "9A": {
+  "title": "Sử dụng phần mềm đồ hoạ tạo sản phẩm số",
+  "objectives": [
+   "Xác định được các thành phần cần có trong một sản phẩm đồ họa (thiệp chúc mừng: khung, họa tiết, chữ lời chúc).",
+   "Sử dụng phối hợp các công cụ vẽ hình, tô màu, chèn chữ (Text) để hoàn thiện tấm thiệp mừng theo chủ đề."
+  ],
+  "notes": [
+   "- Thiệp chúc mừng thường được tặng vào những dịp vui vẻ, thể hiện tình cảm của người tặng.\n- Để tạo được thiệp chúc mừng phù hợp cần xác định chủ đề và những thành phần xuất hiện trong tấm thiệp."
+  ],
+  "core": [
+   "Quy trình thiết kế sản phẩm gồm: xác định chủ đề và các thành phần cần vẽ -> tạo khung nền viền -> vẽ và trang trí các họa tiết minh họa -> thêm văn bản lời chúc mừng bằng công cụ Text và định dạng màu chữ -> lưu tệp sản phẩm.",
+   "Khi sử dụng công cụ Text để chèn chữ vào trang vẽ, cần thiết lập phông chữ, kích thước và màu chữ phù hợp trước khi kết thúc vùng nhập chữ."
+  ]
+ },
+ "9B": {
+  "title": "Thực hành tạo đồ dùng gia đình theo video hướng dẫn",
+  "objectives": [
+   "Tìm kiếm được video hướng dẫn làm đồ dùng hữu ích từ vật liệu tái chế (hộp bút, thùng rác nhỏ mini).",
+   "Tạo được sản phẩm thủ công gia đình hoàn chỉnh bằng cách kết hợp thông tin đa phương tiện và thực hành khéo léo."
+  ],
+  "notes": [],
+  "core": [
+   "Video hướng dẫn kết hợp hình ảnh chuyển động và âm thanh là phương tiện hỗ trợ trực quan giúp người học tự học các kĩ năng thực hành đời sống và tái chế vật liệu bảo vệ môi trường.",
+   "Gồm 3 bước: Tìm kiếm và mở video phù hợp -> Xem tổng thể để nắm danh sách vật liệu cần chuẩn bị -> Xem chi tiết từng bước, dừng lại để thực hiện và kiểm tra sản phẩm."
+  ]
+ },
+ "10": {
+  "title": "Cấu trúc tuần tự",
+  "objectives": [
+   "Nhận biết được cấu trúc tuần tự trong thuật toán và chương trình Scratch.",
+   "Tạo và chạy thử được chương trình gồm chuỗi các lệnh thực hiện nối tiếp nhau theo thứ tự từ trên xuống dưới."
+  ],
+  "notes": [
+   "Cấu trúc tuần tự mô tả các công việc được thực hiện lần lượt theo thứ tự, việc này xong rồi mới đến việc khác.",
+   "Trong chương trình, các lệnh ghép nối tiếp nhau tạo thành cấu trúc tuần tự. Khi chạy chương trình, các lệnh được thực hiện lần lượt từ trên xuống dưới."
+  ],
+  "core": [
+   "Cấu trúc tuần tự là cấu trúc điều khiển trong đó các câu lệnh được máy tính thực hiện lần lượt từng lệnh một, nối tiếp nhau theo đúng thứ tự xuất hiện từ trên xuống dưới.",
+   "Trong cấu trúc tuần tự, việc thay đổi trật tự giữa các lệnh có thể làm thay đổi hoàn toàn hành vi hoặc kết quả hoạt động của nhân vật trong chương trình."
+  ]
+ },
+ "11": {
+  "title": "Cấu trúc lặp",
+  "objectives": [
+   "Nhận biết được cấu trúc lặp trong cuộc sống và trong chương trình máy tính.",
+   "Phân biệt được cấu trúc lặp với số lần biết trước và lặp liên tục (vô tận) trong môi trường lập trình trực quan Scratch."
+  ],
+  "notes": [
+   "Cấu trúc lặp mô tả một công việc hay một nhóm công việc được lặp đi lặp lại nhiều lần.",
+   "Trong chương trình có cấu trúc lặp, một lệnh hoặc một khối lệnh được thực hiện lặp lại nhiều lần.\n- Lệnh `lặp lại (số lần)` thực hiện lặp lại một khối lệnh theo số lần xác định.\n- Lệnh `liên tục` thực hiện lặp lại một khối lệnh liên tục không dừng."
+  ],
+  "core": [
+   "Cấu trúc lặp mô tả công việc hoặc khối lệnh được thực hiện lặp đi lặp lại nhiều lần.",
+   "Khối lệnh 'lặp lại (n)' dùng để lặp lại một nhóm lệnh với số lần cố định n; khối lệnh 'liên tục' dùng để lặp lại các lệnh bên trong vô hạn lần cho đến khi nhấn nút dừng chương trình."
+  ]
+ },
+ "12": {
+  "title": "Thực hành sử dụng lệnh lặp",
+  "objectives": [
+   "Sử dụng thành thạo khối lệnh lặp để điều khiển hành động và chuyển động của nhân vật trong Scratch.",
+   "Tạo được chương trình hoạt hình chú cá bơi qua lại liên tục trên sân khấu bể cá."
+  ],
+  "notes": [],
+  "core": [
+   "Để tạo cảm giác hoạt hình chuyển động liên tục, đặt các lệnh thay đổi trang phục (Next costume), di chuyển một khoảng bước nhỏ và lệnh bật lại nếu chạm cạnh sân khấu (if on edge, bounce) vào bên trong khối lệnh 'liên tục'.",
+   "Cần chèn thêm lệnh 'đợi ... giây' giữa các lần đổi hình dạng trang phục để mắt người kịp quan sát chuyển động mượt mà, không bị đổi hình dạng quá nhanh."
+  ]
+ },
+ "13": {
+  "title": "Cấu trúc rẽ nhánh",
+  "objectives": [
+   "Nhận biết được cấu trúc rẽ nhánh dạng thiếu và dạng đủ trong thực tế và trong lập trình Scratch.",
+   "Sử dụng được khối lệnh 'nếu ... thì' và 'nếu ... thì ... nếu không thì' cùng với biểu thức điều kiện cảm biến."
+  ],
+  "notes": [
+   "Cấu trúc rẽ nhánh có hai dạng:\n- **Cấu trúc rẽ nhánh dạng thiếu:**\n  `nếu <điều kiện> thì <công việc>`\n- **Cấu trúc rẽ nhánh dạng đủ:**\n  `nếu <điều kiện> thì <công việc 1> nếu không thì <công việc 2>`",
+   "**Lưu ý:**\n- Điều kiện chạm con trỏ chuột `đang chạm [con trỏ chuột v] ?` (trong nhóm lệnh Cảm biến) thoả mãn khi con trỏ chuột chạm vào nhân vật.\n- Lệnh `thay đổi hiệu ứng [màu v] một lượng (2)` (trong nhóm lệnh Hiển thị) được sử dụng để thay đổi màu của nhân vật.\n- Lệnh `bỏ các hiệu ứng đồ hoạ` (trong nhóm lệnh Hiển thị) huỷ bỏ các hiệu ứng đồ hoạ (trong đó có đổi màu) được sử dụng để trả nhân vật về màu ban đầu của nó.",
+   "Trong chương trình có cấu trúc rẽ nhánh, một lệnh hoặc khối lệnh được thực hiện hay không được thực hiện tuỳ thuộc vào điều kiện đúng hay sai."
+  ],
+  "core": [
+   "Cấu trúc 'nếu <điều kiện> thì <khối lệnh>': khối lệnh bên trong chỉ được thực hiện nếu điều kiện kiểm tra có giá trị Đúng; nếu điều kiện Sai thì bỏ qua khối lệnh này.",
+   "Cấu trúc 'nếu <điều kiện> thì <khối lệnh 1> nếu không thì <khối lệnh 2>': nếu điều kiện Đúng thì thực hiện khối lệnh 1; ngược lại nếu điều kiện Sai thì thực hiện khối lệnh 2."
+  ]
+ },
+ "14": {
+  "title": "Sử dụng biến trong chương trình",
+  "objectives": [
+   "Hiểu được khái niệm biến trong chương trình là nơi lưu trữ giá trị có thể thay đổi.",
+   "Biết cách tạo biến mới, gán giá trị cho biến qua lệnh 'đặt ... thành', tăng giảm giá trị bằng lệnh 'thay đổi ... một lượng' và nhận giá trị nhập từ bàn phím bằng biến 'trả lời'."
+  ],
+  "notes": [
+   "**Lưu ý:** Nháy chuột chọn hộp kiểm ngay trước tên biến `trả lời` (Hình 87) để hiển thị giá trị của biến này trên sân khấu.",
+   "- Sử dụng lệnh `hỏi [...] và đợi` để nhập thông tin từ bàn phím.\n- Thông tin nhập vào từ bàn phím được lưu trong biến `trả lời`.",
+   "**Lưu ý:** Nháy chuột chọn hộp kiểm ngay trước tên biến như minh hoạ ở Hình 90 để hiển thị giá trị của biến trên sân khấu.",
+   "- Em có thể tạo biến để sử dụng khi tạo chương trình.\n- Trong Scratch, các lệnh về biến thuộc nhóm lệnh **Các biến số**."
+  ],
+  "core": [
+   "Biến là vùng nhớ trong máy tính có tên gọi xác định, được dùng để lưu trữ dữ liệu (số hoặc chữ) và giá trị của biến có thể thay đổi trong quá trình chạy chương trình.",
+   "Bao gồm: tạo biến trong nhóm 'Các biến số', thiết lập giá trị khởi tạo bằng lệnh 'đặt [tên biến] thành [giá trị]', và cập nhật biến bằng lệnh 'thay đổi [tên biến] một lượng [giá trị]'.",
+   "Khi thực hiện lệnh 'hỏi [...] và đợi' trong nhóm Cảm biến, nội dung người dùng gõ vào từ bàn phím sẽ tự động được lưu vào biến đặc biệt có tên là 'trả lời'."
+  ]
+ },
+ "15": {
+  "title": "Sử dụng biểu thức trong chương trình",
+  "objectives": [
+   "Sử dụng được biểu thức toán học số học (+, -, *, /) và biểu thức điều kiện so sánh trong Scratch.",
+   "Tạo và chạy thử được chương trình tính toán đơn giản (tính chu vi, diện tích hình học) với dữ liệu nhập từ bàn phím."
+  ],
+  "notes": [
+   "**Lưu ý:** Scratch không có dấu ngoặc để quy định thứ tự thực hiện phép toán. Với biểu thức có nhiều phép toán, khi chạy chương trình, các phép toán được thực hiện theo thứ tự từ trong ra ngoài. Ví dụ minh hoạ như Hình 97.\n\nKhối bên trong thực hiện trước: `7 - 5 = 2`.\nKhối bên ngoài thực hiện sau: `2 + 8 = 10`.\nBiểu thức: `((7 - 5) + 8)`.",
+   "- Scratch cung cấp các phép toán để em tạo biểu thức số, biểu thức điều kiện.\n- Các phép toán tạo biểu thức thuộc nhóm lệnh **Các phép toán**."
+  ],
+  "core": [
+   "Biểu thức trong Scratch được ghép từ các số, biến và các khối lệnh phép toán thuộc nhóm 'Các phép toán' (cộng, trừ, nhân, chia, so sánh lớn hơn, bằng, bé hơn).",
+   "Scratch không dùng cặp dấu ngoặc tròn để ghi biểu thức như môn Toán; thứ tự tính toán được xác định theo cấu trúc lồng nhau: khối phép toán nằm ở lớp bên trong được tính trước, kết quả đó mới truyền cho khối phép toán bên ngoài tính sau."
+  ]
+ },
+ "16": {
+  "title": "Từ kịch bản đến chương trình",
+  "objectives": [
+   "Biết hợp tác theo nhóm để viết kịch bản mô tả hành động của các nhân vật và bối cảnh trước khi lập trình.",
+   "Chuyển đổi được kịch bản thành chương trình hoàn chỉnh trong Scratch và chạy thử, gỡ lỗi đáp ứng yêu cầu kịch bản."
+  ],
+  "notes": [
+   "Kịch bản giúp em xác định cụ thể các công việc mà chương trình cần thực hiện. Từ kịch bản, em dễ dàng tạo ra chương trình để thực hiện ý tưởng.",
+   "Sau khi tạo chương trình, em cần chạy thử, quan sát kết quả và chỉnh sửa để chương trình thực hiện đúng yêu cầu.",
+   "**Lưu ý:**\nEm có thể tạo chương trình thực hiện kịch bản \"Mèo bắt bóng\", trong đó chương trình cho nhân vật mèo ở Hình 103, theo cách sau:\n1. Mở tệp `MeoBatBong`.\n2. Chọn lệnh Lưu về máy tính trong bảng chọn Tệp tin để lưu tệp với tên khác, ví dụ: `MeoBatBong1`.\n3. Chọn nhân vật mèo, chỉnh sửa để được chương trình như Hình 103."
+  ],
+  "core": [
+   "Kịch bản chương trình là bản mô tả chi tiết bằng ngôn ngữ tự nhiên về các thành phần của trò chơi/dự án gồm: danh sách nhân vật, bối cảnh sân khấu và hành vi, tương tác cụ thể của từng nhân vật.",
+   "Gồm các bước: Xây dựng ý tưởng và viết kịch bản chi tiết -> Lựa chọn nhân vật, bối cảnh và tạo biến số -> Viết mã lệnh Scratch cho từng nhân vật theo kịch bản -> Chạy thử nghiệm, đối chiếu kết quả với kịch bản và tinh chỉnh sửa lỗi."
+  ]
+ }
+}

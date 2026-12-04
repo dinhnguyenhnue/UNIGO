@@ -1,0 +1,84 @@
+/* Cảnh chơi dùng chung: mọi vị trí nhân vật và dây kéo cập nhật cùng một nhịp. */
+.game-choice{max-width:100%;font-weight:700}
+.gm-scene{position:relative;isolation:isolate;border:2px solid var(--ln);border-radius:18px;overflow:hidden;background:#dff4fb}
+.gm-scene>svg,.gm-landscape{display:block;width:100%;height:auto;aspect-ratio:720/340}
+.gm-animal-stage{position:relative}
+.gm-animal-controls{justify-content:flex-start}
+.gm-animal-controls .inp{width:auto;max-width:100%}
+.gm-target{position:absolute;display:grid;place-items:center;min-width:44px;min-height:44px;padding:0;border:0;border-radius:14px;background:transparent;transform:translate(-50%,-50%);touch-action:manipulation}
+.gm-target[hidden]{display:none}
+.gm-target-sprite{display:block;width:100%;height:100%;overflow:visible;pointer-events:none;transform-origin:center}
+.gm-target-sprite.faces-right{transform:scaleX(-1)}
+.gm-target-tag{position:absolute;top:0;left:50%;transform:translate(-50%,-25%);display:grid;place-items:center;min-width:1.65em;height:1.65em;background:#0f3d7a;color:#fff;border:1px solid #fff;border-radius:99px;font:700 .82rem/1 'Be Vietnam Pro',system-ui,sans-serif;pointer-events:none}
+.gm-target:hover:not(:disabled),.gm-target.is-selected{background:#dbeafe77;outline:2px solid #0f3d7a}
+.gm-target:focus-visible{outline:3px solid #0f3d7a;outline-offset:3px;box-shadow:0 0 0 3px #fff}
+.gm-escape-bubble{position:absolute;top:10px;right:12px;z-index:1;padding:6px 12px;border:2px solid #0f3d7a;border-radius:14px;background:#fff;color:#0f3d7a;font-size:clamp(.76rem,2.7vw,1rem);font-weight:800;box-shadow:0 3px 0 #0f3d7a44;pointer-events:none;animation:gm-laugh-in .3s ease-out}
+.gm-escape-bubble[hidden]{display:none}
+.gm-escape-bubble::after{content:"";position:absolute;right:24px;bottom:-7px;width:10px;height:10px;background:#fff;border-right:2px solid #0f3d7a;border-bottom:2px solid #0f3d7a;transform:rotate(45deg)}
+.gm-fish-skin{fill:var(--animal-color,#fbbf24)}
+.gm-scene-caption{position:relative;display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap;padding:10px 14px;background:var(--sf);color:var(--tx);border-top:1px solid var(--ln);font-size:.88rem}
+.gm-scene-caption strong{color:var(--ac);font-variant-numeric:tabular-nums}
+.gm-scene-status{min-height:2.6em;padding:10px 14px;background:var(--as);color:var(--tx);font-size:.9rem;font-weight:600}
+.gm-scene-status.success{background:var(--ob);color:var(--ok)}
+.gm-scene-status.retry{background:var(--wb);color:var(--wn)}
+.gm-scene .gm-cloud{animation:gm-cloud-drift 9s ease-in-out infinite alternate}
+.gm-scene .gm-water-ripple{animation:gm-water 3s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+.gm-scene .gm-fish-tail{transform-box:fill-box;transform-origin:left center;animation:gm-tail 1.1s ease-in-out infinite alternate}
+.gm-scene.is-moving .gm-actor .gm-fish-tail{animation-duration:.16s}
+.gm-scene.is-escape .gm-actor .gm-fish-tail{animation-duration:.1s}
+.gm-scene.is-moving .gm-reel{transform-box:fill-box;transform-origin:center;animation:gm-reel .35s linear infinite}
+.gm-scene .gm-splash{opacity:0;transform-box:fill-box;transform-origin:center}
+.gm-scene.is-moving .gm-actor .gm-splash{animation:gm-splash .42s ease-out infinite}
+.gm-scene.is-moving .gm-pull-body{animation:gm-pull .42s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:bottom center}
+.gm-scene.is-moving .gm-cow-leg{animation:gm-step .3s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:top center}
+.gm-scene.is-moving .gm-cow-leg.back{animation-delay:-.3s}
+.gm-target .gm-cow-leg{animation:gm-step .34s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:top center}
+.gm-target .gm-cow-leg.back{animation-delay:-.34s}
+.gm-scene.is-escape .gm-actor .gm-cow-leg{animation-duration:.16s}
+.gm-animal-stage.is-paused .gm-target *,.gm-target:disabled *{animation-play-state:paused}
+.gm-scene.is-moving .gm-actor .gm-dust{animation:gm-splash .5s ease-out infinite}
+.gm-scene .gm-dust{opacity:0;transform-box:fill-box;transform-origin:center}
+.gm-scene .gm-flag{transform-box:fill-box;transform-origin:left center;animation:gm-flag 1.5s ease-in-out infinite alternate}
+.gm-scene.is-moving .gm-climber-arm{animation:gm-climb-arm .32s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:bottom center}
+.gm-scene.is-moving .gm-climber-leg{animation:gm-step .3s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:top center}
+.gm-scene.is-retry .gm-animal{animation:gm-resist .45s ease-in-out}
+.gm-scene.is-complete{border-color:var(--ok)}
+.gm-scene.is-complete .gm-flag{fill:#fbbf24}
+.gm-route-stage{position:relative}
+.gm-waypoint{position:absolute;display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:transparent;transform:translate(-50%,-50%);touch-action:manipulation}
+.gm-waypoint[hidden],.gm-obstacle[hidden],.gm-route-result[hidden]{display:none}
+.gm-waypoint span{display:grid;place-items:center;min-width:29px;height:29px;padding:0 3px;border:2px solid #fff;border-radius:50%;background:#0f3d7a;color:#fff;font-weight:800;font-size:.83rem;box-shadow:0 0 0 2px #0f3d7a,0 3px 0 2px #0f172a55}
+.gm-waypoint:hover:not(:disabled) span,.gm-waypoint:focus-visible span{background:#047857}
+.gm-waypoint:focus-visible{outline:3px solid #fff;outline-offset:-3px}
+.gm-scene.is-blocked,.adv-map.is-blocked{border-color:var(--wn)}
+.gm-obstacle{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 16px;align-items:center;padding:14px;border:2px solid var(--wn);border-radius:14px;background:var(--wb)}
+.gm-obstacle p{grid-column:1;font-size:.88rem}
+.gm-obstacle .btn{grid-column:2;grid-row:1 / span 3;justify-self:end;white-space:normal;text-align:center}
+.gm-streak{grid-column:1;color:var(--wn);font-variant-numeric:tabular-nums}
+.gm-streak-detail{font-weight:800}
+.adv-foe{position:absolute;left:0;top:0;width:calc(100% / 9);height:calc(100% / 7);display:grid;place-items:center;pointer-events:none;z-index:2}
+.adv-foe[hidden]{display:none}
+.adv-foe svg{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 3px 3px #78350f77);animation:gm-block-in .58s cubic-bezier(.2,.75,.34,1)}
+.gm-route-foe[visibility="visible"] .gm-foe-entrance{transform-box:fill-box;transform-origin:bottom center;animation:gm-block-in .58s cubic-bezier(.2,.75,.34,1)}
+.gm-boat-wake{opacity:.42}
+.gm-scene.is-moving .gm-boat-wake{opacity:1}
+.gm-scene.is-moving .gm-oar{transform-box:fill-box;transform-origin:top left;animation:gm-oar .36s ease-in-out infinite alternate}
+.gm-scene.is-retry .gm-animal{animation:gm-slide-back .46s ease-out}
+.gm-checkpoint-dialog .adv-qc>.btn.sm{min-height:44px}
+@keyframes gm-cloud-drift{to{transform:translateX(24px)}}
+@keyframes gm-water{to{transform:translateX(7px) scaleX(.94);opacity:.45}}
+@keyframes gm-tail{to{transform:scaleX(.72)}}
+@keyframes gm-reel{to{transform:rotate(360deg)}}
+@keyframes gm-splash{0%{opacity:0;transform:scale(.7)}30%{opacity:.85}100%{opacity:0;transform:translateY(-9px) scale(1.25)}}
+@keyframes gm-pull{to{transform:rotate(-7deg) translateX(-3px)}}
+@keyframes gm-step{to{transform:rotate(16deg)}}
+@keyframes gm-climb-arm{to{transform:rotate(-15deg)}}
+@keyframes gm-flag{to{transform:scaleX(.88)}}
+@keyframes gm-resist{25%{rotate:-3deg}75%{rotate:3deg}}
+@keyframes gm-laugh-in{from{opacity:0;transform:translateY(5px) scale(.9)}to{opacity:1;transform:none}}
+@keyframes gm-block-in{0%{opacity:0;transform:translate(28px,-20px) scale(.65)}62%{opacity:1;transform:translate(-5px,2px) scale(1.1)}100%{transform:none}}
+@keyframes gm-slide-back{35%{transform:translate(-13px,7px) rotate(-5deg)}100%{transform:none}}
+@keyframes gm-oar{to{transform:rotate(28deg)}}
+@media(max-width:480px){.gm-scene-caption{font-size:.78rem;padding:8px 10px}.gm-scene-status{font-size:.82rem;padding:8px 10px}.gm-scene>svg{min-height:168px}.gm-target-tag{top:2px}.nc{min-width:0}.node{grid-template-columns:42px minmax(0,1fr);gap:10px}.pin{width:42px;height:42px}.node:not(:last-child)::before{left:19px}}
+@media(max-width:560px){.gm-checkpoint-dialog{place-items:end center;padding:12px}.gm-checkpoint-dialog .adv-qc{max-height:76dvh}.gm-obstacle{grid-template-columns:minmax(0,1fr)}.gm-obstacle .btn{grid-column:1;grid-row:auto;justify-self:start}}
+@media(prefers-reduced-motion:reduce){.gm-scene *,.adv-foe svg{animation:none!important;transition:none!important}}

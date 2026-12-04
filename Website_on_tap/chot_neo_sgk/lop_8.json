@@ -1,0 +1,282 @@
+{
+ "1": {
+  "title": "Lược sử công cụ tính toán",
+  "objectives": [
+   "Trình bày được sơ lược lịch sử phát triển của công cụ tính toán từ thủ công, cơ học đến máy tính điện tử.",
+   "Nêu được ví dụ cho thấy sự phát triển của máy tính đã đem đến những thay đổi to lớn cho xã hội loài người."
+  ],
+  "notes": [
+   "- Ý tưởng cơ giới hoá việc tính toán đóng vai trò quan trọng trong lịch sử phát triển của máy tính. Năm 1642, nhà bác học Blaise Pascal đã sáng chế ra chiếc máy tính cơ học Pascaline.\n- Năm 1833, nhà Toán học Charles Babbage đã thiết kế máy tính đa năng, tính toán tự động tương tự như máy tính ngày nay.",
+   "Máy tính điện tử ra đời vào những năm 1940. Năm thế hệ của máy tính điện tử được đánh dấu bởi những tiến bộ công nghệ nhằm thu nhỏ các linh kiện điện tử, tích hợp chúng vào những thiết bị nhỏ, có tốc độ xử lí lớn, độ tin cậy cao, có khả năng kết nối toàn cầu, tiêu thụ ít năng lượng và được trang bị nhiều ứng dụng thân thiện với con người.",
+   "Thế giới đang biến đổi nhanh chóng và sâu sắc nhờ sự phát triển của công nghệ máy tính."
+  ],
+  "core": [
+   "Công cụ tính toán của nhân loại tiến hóa từ bàn tính cổ đại, máy tính cơ học dùng bánh răng (Pascaline của Pascal, Leibniz, máy tính của Babbage) đến máy tính điện tử hiện đại.",
+   "Kiến trúc nền tảng của máy tính điện tử gồm bộ xử lí trung tâm (CPU), bộ nhớ (Memory), các thiết bị vào/ra (I/O) và nguyên lí lưu trữ chương trình.",
+   "Sự phát triển của máy tính và Internet giúp tự động hoá sản xuất, rút ngắn thời gian xử lí dữ liệu, mở rộng kết nối toàn cầu và thúc đẩy kinh tế tri thức."
+  ]
+ },
+ "2": {
+  "title": "Thông tin trong môi trường số",
+  "objectives": [
+   "Nêu được các đặc điểm cơ bản của thông tin số: đa dạng, thu thập nhanh, lưu trữ khổng lồ, có tính bản quyền, độ tin cậy khác nhau, xử lí hiệu quả.",
+   "Trình bày được tầm quan trọng của việc biết khai thác các nguồn thông tin đáng tin cậy."
+  ],
+  "notes": [
+   "Thông tin số có những đặc điểm chính sau:\n- Thông tin số dễ dàng được nhân bản và lan truyền nhưng khó bị xoá bỏ hoàn toàn.\n- Thông tin số có thể được truy cập từ xa nếu người quản lí thông tin đó cho phép.",
+   "- Thông tin số đa dạng, được thu thập nhanh, được lưu trữ với dung lượng rất lớn bởi nhiều tổ chức và cá nhân.\n- Có nhiều công cụ hỗ trợ tìm kiếm, truy cập, lưu trữ, xử lí và chia sẻ thông tin số.\n- Quyền tác giả của thông tin số được pháp luật bảo hộ.\n- Thông tin số có mức độ tin cậy khác nhau.\n- Thông tin số cần được quản lí, khai thác an toàn và có trách nhiệm.",
+   "- Thông tin đáng tin cậy giúp em đưa ra kết luận đúng, quyết định hành động đúng và giải quyết được các vấn đề đặt ra.\n- Một số cách xác định thông tin có đáng tin cậy hay không: kiểm tra nguồn thông tin; phân biệt ý kiến với sự kiện; kiểm tra chứng cứ của kết luận; đánh giá tính thời sự của thông tin."
+  ],
+  "core": [
+   "Thông tin số dễ dàng sao chép, lan truyền nhanh chóng, có dung lượng lưu trữ lớn, nguồn phát hành đa dạng và có độ tin cậy không đồng đều.",
+   "Đánh giá độ tin cậy của nguồn tin dựa trên tác giả, cơ quan phát hành chính thống, tính cập nhật, bằng chứng kiểm chứng và mục đích xuất bản."
+  ]
+ },
+ "3": {
+  "title": "Thực hành: Khai thác thông tin số",
+  "objectives": [
+   "Sử dụng thành thạo công cụ tìm kiếm, xử lí và trao đổi thông tin trong môi trường số.",
+   "Chủ động tìm kiếm thông tin phục vụ nhiệm vụ học tập và đánh giá lợi ích của thông tin thu được."
+  ],
+  "notes": [],
+  "core": [
+   "Sử dụng từ khóa chính xác, toán tử tìm kiếm logic và các bộ lọc tìm kiếm (thời gian, định dạng file, trang web nguồn) để thu hẹp kết quả.",
+   "Chọn lọc, trích dẫn nguồn hợp pháp, tổng hợp thông tin từ nhiều nguồn tin cậy để giải quyết vấn đề học tập và đời sống."
+  ]
+ },
+ "4": {
+  "title": "Đạo đức và văn hoá trong sử dụng công nghệ kĩ thuật số",
+  "objectives": [
+   "Nhận biết và giải thích được một số hành vi vi phạm đạo đức, pháp luật hoặc thiếu văn hóa trong môi trường mạng.",
+   "Có ý thức trách nhiệm, bảo đảm các sản phẩm số do bản thân tạo ra tuân thủ bản quyền, văn hóa và pháp luật."
+  ],
+  "notes": [
+   "Ba điều lưu ý để tránh các vi phạm khi sử dụng công nghệ kĩ thuật số:\n- Tìm hiểu thông tin, trang bị cho mình những kiến thức cần thiết.\n- Chỉ sử dụng những sản phẩm số khi có sự cho phép của tác giả hoặc có bản quyền sử dụng.\n- Hầu hết thông tin trên Internet là có bản quyền.",
+   "Cần bảo đảm tính văn hoá, thể hiện được đạo đức và tuân thủ pháp luật khi tạo ra các sản phẩm số, giúp tránh được việc lan truyền thông tin sai trái, đồng thời góp phần tạo ra một xã hội số lành mạnh và hợp pháp."
+  ],
+  "core": [
+   "Mọi sản phẩm số (bài viết, hình ảnh, âm thanh, phần mềm) đều thuộc quyền sở hữu của tác giả; việc sao chép, chia sẻ không xin phép hoặc không ghi nguồn là vi phạm bản quyền.",
+   "Giao tiếp lịch sự, tôn trọng người khác, không chia sẻ tin giả, không tham gia các hành vi bạo lực mạng hoặc xúc phạm nhân phẩm người khác."
+  ]
+ },
+ "5": {
+  "title": "Sử dụng bảng tính giải quyết bài toán thực tế",
+  "objectives": [
+   "Giải thích được sự thay đổi địa chỉ tương đối trong công thức khi sao chép.",
+   "Phân biệt rõ địa chỉ tương đối và địa chỉ tuyệt đối của một ô tính.",
+   "Sử dụng bảng tính để giải quyết bài toán tính toán thực tế."
+  ],
+  "notes": [
+   "- Địa chỉ tương đối tự động thay đổi khi sao chép công thức nhưng vẫn giữ nguyên vị trí tương đối giữa ô chứa công thức và ô có địa chỉ trong công thức.",
+   "- Địa chỉ tuyệt đối không thay đổi khi sao chép công thức.\n- Địa chỉ tuyệt đối có kí hiệu `$` trước tên cột và trước tên hàng."
+  ],
+  "core": [
+   "Địa chỉ ô tự động thay đổi tương ứng theo vị trí hàng/cột khi sao chép công thức sang ô khác (ví dụ: A1, C4).",
+   "Địa chỉ ô được cố định và không thay đổi khi sao chép công thức, có kí hiệu $ trước tên cột và trước tên hàng (ví dụ: $F$2).",
+   "Nhấn phím F4 sau khi chọn địa chỉ ô để chuyển đổi luân phiên giữa địa chỉ tương đối, tuyệt đối và hỗn hợp."
+  ]
+ },
+ "6": {
+  "title": "Sắp xếp và lọc dữ liệu",
+  "objectives": [
+   "Thực hiện được thao tác sắp xếp dữ liệu theo thứ tự tăng dần hoặc giảm dần.",
+   "Thực hiện được thao tác lọc dữ liệu theo các tiêu chí xác định trong bảng tính."
+  ],
+  "notes": [],
+  "core": [
+   "Sắp xếp là hoán đổi vị trí các hàng trong bảng để dữ liệu tại cột chỉ định được hiển thị theo thứ tự tăng dần (A-Z, từ nhỏ đến lớn) hoặc giảm dần (Z-A, từ lớn đến nhỏ).",
+   "Lọc là chọn và chỉ hiển thị các hàng thỏa mãn tiêu chí nhất định, tạm thời ẩn đi các hàng không thỏa mãn tiêu chí đó."
+  ]
+ },
+ "7": {
+  "title": "Trình bày dữ liệu bằng biểu đồ",
+  "objectives": [
+   "Nhận biết các dạng biểu đồ phổ biến (biểu đồ cột, biểu đồ đường gấp khúc, biểu đồ tròn).",
+   "Lựa chọn dạng biểu đồ thích hợp và tạo biểu đồ minh họa dữ liệu trong bảng tính."
+  ],
+  "notes": [
+   "- Biểu đồ là cách minh hoạ dữ liệu trực quan. Nhờ biểu đồ, em dễ dàng so sánh, nhận định xu hướng thay đổi của dữ liệu.\n- Cần sử dụng loại biểu đồ phù hợp với mục đích của việc biểu diễn và thể hiện dữ liệu."
+  ],
+  "core": [
+   "Biểu đồ cột dùng so sánh dữ liệu giữa các đối tượng; biểu đồ đường dùng quan sát xu hướng thay đổi theo thời gian; biểu đồ tròn mô tả tỉ lệ cơ cấu các phần trong tổng thể.",
+   "Chọn vùng dữ liệu cần vẽ biểu đồ, vào thẻ Insert, chọn nhóm biểu đồ thích hợp (Column, Line, Pie) và tùy chỉnh tiêu đề, chú giải."
+  ]
+ },
+ "8A": {
+  "title": "Làm việc với danh sách dạng liệt kê và hình ảnh trong văn bản",
+  "objectives": [
+   "Tạo được danh sách dạng liệt kê có thứ tự (Numbered) và không có thứ tự (Bulleted).",
+   "Chèn và định dạng vị trí, kích thước của hình ảnh minh họa trong văn bản."
+  ],
+  "notes": [
+   "- Danh sách liệt kê giúp văn bản rõ ràng, mạch lạc, người đọc dễ theo dõi.\n- Có hai dạng danh sách liệt kê: danh sách dấu đầu dòng và danh sách có thứ tự.",
+   "- Chèn hình ảnh: Insert -> Pictures.\n- Vẽ hình đồ hoạ: Insert -> Shapes.\n- Sử dụng Wrap Text để điều chỉnh cách hiển thị tương tác giữa chữ và hình ảnh."
+  ],
+  "core": [
+   "Danh sách liệt kê gồm định dạng đánh dấu đầu dòng (Bullets) khi thứ tự không quan trọng và định dạng đánh số thứ tự (Numbering) khi thứ tự mang tính tuần tự.",
+   "Sử dụng tính năng Wrap Text (In Line with Text, Square, Tight, Behind Text, In Front of Text) để điều chỉnh cách văn bản bao quanh hình ảnh."
+  ]
+ },
+ "8B": {
+  "title": "Làm quen với phần mềm chỉnh sửa ảnh",
+  "objectives": [
+   "Nhận biết giao diện và các công cụ cơ bản của phần mềm chỉnh sửa ảnh (GIMP/Paint.NET/Photoshop).",
+   "Mở, lưu và xuất ảnh với các định dạng tệp ảnh thông dụng."
+  ],
+  "notes": [
+   "- Lớp ảnh (Layer) là các lớp hình ảnh độc lập xếp chồng lên nhau để tạo nên bức ảnh hoàn chỉnh.\n- Sử dụng lớp ảnh giúp việc chỉnh sửa từng thành phần trở nên linh hoạt, không ảnh hưởng đến các thành phần khác."
+  ],
+  "core": [
+   "Phần mềm đồ họa cho phép thao tác với các điểm ảnh (pixel), hỗ trợ làm việc với các lớp ảnh (layer) để biên tập hình ảnh số.",
+   "JPEG/JPG nén dữ liệu tốt cho ảnh chụp; PNG hỗ trợ nền trong suốt; GIF hỗ trợ ảnh động; tệp dự án (như XCF của GIMP) lưu trữ đầy đủ các lớp ảnh để chỉnh sửa tiếp."
+  ]
+ },
+ "9A": {
+  "title": "Tạo đầu trang, chân trang cho văn bản",
+  "objectives": [
+   "Thực hiện được thao tác tạo và chỉnh sửa đầu trang (Header), chân trang (Footer).",
+   "Đánh số trang tự động cho tài liệu văn bản."
+  ],
+  "notes": [
+   "- Đầu trang (Header) nằm ở lề trên, chân trang (Footer) nằm ở lề dưới của trang văn bản.\n- Đầu trang và chân trang chứa những thông tin ngắn gọn lặp lại ở mọi trang, giúp tài liệu chuyên nghiệp và dễ tra cứu."
+  ],
+  "core": [
+   "Đầu trang (Header) và chân trang (Footer) là phần nội dung cố định xuất hiện ở lề trên hoặc lề dưới của các trang văn bản (chứa tiêu đề tài liệu, tên tác giả, ngày tháng).",
+   "Vào thẻ Insert -> Page Number để chọn vị trí và kiểu định dạng hiển thị số trang cho văn bản."
+  ]
+ },
+ "9B": {
+  "title": "Thay đổi khung hình, kích thước ảnh",
+  "objectives": [
+   "Thực hiện được thao tác cắt ảnh (Crop) để lấy vùng ảnh mong muốn.",
+   "Thay đổi kích thước (Resize/Scale) và độ phân giải của bức ảnh số."
+  ],
+  "notes": [
+   "- Công cụ Crop dùng để cắt ảnh, loại bỏ chi tiết thừa và thay đổi tỉ lệ khung hình.\n- Công cụ Rotate và Flip dùng để xoay và lật ảnh.\n- Lệnh Scale Image dùng để thay đổi độ phân giải và kích thước toàn bức ảnh."
+  ],
+  "core": [
+   "Loại bỏ các phần thừa ngoài vùng chọn để tập trung vào đối tượng chính và tối ưu bố cục bức ảnh.",
+   "Thay đổi số lượng điểm ảnh theo chiều rộng và chiều cao; cần duy trì tỉ lệ khung hình (Aspect Ratio) để ảnh không bị méo mó."
+  ]
+ },
+ "10A": {
+  "title": "Định dạng nâng cao cho bài trình chiếu",
+  "objectives": [
+   "Sử dụng được các mẫu định dạng (Themes) chuyên nghiệp cho bài trình chiếu.",
+   "Thiết lập hiệu ứng chuyển trang (Transitions) và hiệu ứng xuất hiện đối tượng (Animations) phù hợp."
+  ],
+  "notes": [
+   "- Phối màu hợp lí giúp bài trình chiếu hài hoà, tăng tính biểu cảm và tập trung sự chú ý của người xem.\n- Đảm bảo độ tương phản cao giữa màu chữ và màu nền để khán giả dễ đọc nội dung."
+  ],
+  "core": [
+   "Theme là bộ thiết kế đồng bộ gồm bảng màu, kiểu phông chữ và hiệu ứng nền áp dụng cho toàn bộ các trang trong bài trình chiếu.",
+   "Phân biệt Transition (hiệu ứng chuyển cảnh giữa các trang chiếu) và Animation (hiệu ứng chuyển động của từng đối tượng văn bản, hình ảnh trên trang chiếu)."
+  ]
+ },
+ "10B": {
+  "title": "Thêm văn bản, tạo hiệu ứng cho ảnh",
+  "objectives": [
+   "Chèn văn bản (Text) vào ảnh với màu sắc, phông chữ và kích thước phù hợp.",
+   "Áp dụng một số hiệu ứng cơ bản (bộ lọc Filters, điều chỉnh độ sáng, độ tương phản) cho bức ảnh."
+  ],
+  "notes": [],
+  "core": [
+   "Khi chèn chữ vào ảnh, phần mềm tạo ra một lớp văn bản (text layer) độc lập, cho phép tùy chỉnh nội dung và hiệu ứng chữ mà không làm hỏng bức ảnh gốc.",
+   "Áp dụng các bộ lọc màu, làm mờ (Blur), làm sắc nét (Sharpen) hoặc hiệu ứng nghệ thuật để nâng cao giá trị thẩm mỹ của tác phẩm."
+  ]
+ },
+ "11A": {
+  "title": "Sử dụng bản mẫu tạo bài trình chiếu",
+  "objectives": [
+   "Hiểu và sử dụng được bản mẫu (Template) và trang chiếu cái (Slide Master) để tạo bài trình chiếu nhất quán, thẩm mỹ."
+  ],
+  "notes": [
+   "- Bản mẫu (Template) là bài trình chiếu được thiết kế sẵn cả về phong cách hình thức và bố cục gợi ý nội dung.\n- Sử dụng bản mẫu giúp tạo bài trình chiếu chuyên nghiệp một cách nhanh chóng và dễ dàng."
+  ],
+  "core": [
+   "Slide Master là trang chiếu cái điều khiển bố cục, định dạng phông chữ, biểu tượng và đồ họa nền chung cho toàn bộ các trang chiếu trong bài thuyết trình.",
+   "Giúp tiết kiệm thời gian định dạng, đảm bảo tính nhất quán chuyên nghiệp và dễ dàng cập nhật phong cách toàn bộ bài trình chiếu bằng một thao tác."
+  ]
+ },
+ "11B": {
+  "title": "Thực hành tổng hợp",
+  "objectives": [
+   "Vận dụng kết hợp các kĩ năng cắt ảnh, ghép ảnh, chèn chữ và hiệu ứng để tạo ra sản phẩm đồ họa hoàn chỉnh (thiệp, poster, banner)."
+  ],
+  "notes": [],
+  "core": [
+   "Lên ý tưởng thiết kế -> Thu thập tư liệu ảnh -> Xử lí và cắt ghép các lớp ảnh -> Thêm chữ và thông điệp -> Tinh chỉnh hiệu ứng -> Xuất file sản phẩm."
+  ]
+ },
+ "12": {
+  "title": "Từ thuật toán đến chương trình",
+  "objectives": [
+   "Hiểu rõ mối quan hệ giữa thuật toán và chương trình máy tính.",
+   "Mô tả được thuật toán bằng sơ đồ khối hoặc ngôn ngữ tự nhiên và chuyển hóa thành chương trình."
+  ],
+  "notes": [
+   "- Chương trình là dãy các lệnh điều khiển máy tính thực hiện một thuật toán."
+  ],
+  "core": [
+   "Thuật toán là dãy các chỉ dẫn từng bước để giải quyết một bài toán; chương trình là sự diễn đạt thuật toán đó bằng một ngôn ngữ lập trình cụ thể.",
+   "Sử dụng ngôn ngữ tự nhiên (liệt kê từng bước) hoặc sơ đồ khối (hình oval cho bắt đầu/kết thúc, hình bình hành cho vào/ra, hình chữ nhật cho tính toán, hình thoi cho rẽ nhánh)."
+  ]
+ },
+ "13": {
+  "title": "Biểu diễn dữ liệu",
+  "objectives": [
+   "Hiểu khái niệm biến (Variable) và hằng (Constant) trong chương trình.",
+   "Biết cách tạo và sử dụng biến để lưu trữ và cập nhật dữ liệu khi lập trình."
+  ],
+  "notes": [
+   "- Mỗi kiểu dữ liệu là một tập hợp các giá trị mà một biến hay một biểu thức thuộc kiểu đó có thể nhận và một tập hợp các phép toán có thể thực hiện trên các giá trị đó.\n- Trong Scratch có ba kiểu dữ liệu cơ bản: số, xâu kí tự và lôgic.",
+   "- Hằng là đại lượng có giá trị không thay đổi trong quá trình thực hiện chương trình.\n- Biến là đại lượng dùng để lưu trữ dữ liệu, có giá trị có thể thay đổi trong quá trình thực hiện chương trình.\n- Biểu thức là sự kết hợp giữa các biến, hằng và phép toán để tính toán ra một giá trị."
+  ],
+  "core": [
+   "Biến là một vùng nhớ được đặt tên dùng để lưu trữ dữ liệu; giá trị của biến có thể thay đổi trong quá trình thực hiện chương trình.",
+   "Các kiểu dữ liệu thông dụng gồm số nguyên, số thực, chuỗi kí tự (xâu văn bản) và kiểu logic (đúng/sai)."
+  ]
+ },
+ "14": {
+  "title": "Cấu trúc điều khiển",
+  "objectives": [
+   "Nhận biết và sử dụng được ba cấu trúc điều khiển cơ bản: cấu trúc tuần tự, cấu trúc rẽ nhánh và cấu trúc lặp."
+  ],
+  "notes": [
+   "- Ba cấu trúc điều khiển cơ bản trong lập trình: cấu trúc tuần tự, cấu trúc rẽ nhánh và cấu trúc lặp.\n- Scratch cung cấp đầy đủ các khối lệnh để thể hiện ba cấu trúc điều khiển này."
+  ],
+  "core": [
+   "Mọi thuật toán phức tạp đều có thể xây dựng từ ba cấu trúc: Tuần tự (thực hiện theo thứ tự), Rẽ nhánh (kiểm tra điều kiện để chọn hướng đi), và Lặp (lặp lại một khối lệnh khi điều kiện thỏa mãn).",
+   "Sử dụng câu lệnh điều kiện (Nếu ... thì ...) và các dạng vòng lặp (lặp với số lần biết trước, lặp với điều kiện) để điều khiển luồng thực thi của chương trình."
+  ]
+ },
+ "15": {
+  "title": "Gỡ lỗi chương trình",
+  "objectives": [
+   "Phân biệt được lỗi cú pháp và lỗi logic (lỗi ngữ nghĩa) trong chương trình.",
+   "Biết sử dụng các bộ dữ liệu thử (test cases) và công cụ gỡ lỗi để tìm và sửa lỗi chương trình."
+  ],
+  "notes": [
+   "- Lỗi cú pháp là lỗi do vi phạm quy tắc viết lệnh của ngôn ngữ lập trình.\n- Lỗi lôgic là lỗi khiến chương trình chạy được nhưng trả lại kết quả không đúng mục đích."
+  ],
+  "core": [
+   "Lỗi cú pháp (Syntax Error) vi phạm ngữ pháp của ngôn ngữ lập trình; lỗi logic (Semantic/Logic Error) làm cho chương trình chạy được nhưng cho kết quả sai.",
+   "Chạy thử với các bộ dữ liệu kiểm thử biên, theo dõi giá trị biến tại từng bước và định vị dòng lệnh gây ra kết quả sai lệch để điều chỉnh."
+  ]
+ },
+ "16": {
+  "title": "Tin học với nghề nghiệp",
+  "objectives": [
+   "Nêu được vai trò quan trọng của Tin học trong các ngành nghề hiện đại.",
+   "Kể tên một số ngành nghề liên quan trực tiếp đến công nghệ thông tin và kĩ năng cần chuẩn bị."
+  ],
+  "notes": [
+   "- Tin học làm tăng năng suất và hiệu quả lao động trong mọi ngành nghề.\n- Có các nhóm nghề chuyên sâu về tin học và các nhóm nghề ứng dụng tin học.\n- Nam giới và phụ nữ đều có năng lực và cơ hội bình đẳng để thành công trong lĩnh vực công nghệ thông tin."
+  ],
+  "core": [
+   "Tin học được ứng dụng sâu rộng trong y tế, giáo dục, tài chính, nông nghiệp, sản xuất thông minh và quản lí hành chính.",
+   "Các ngành nghề cốt lõi gồm lập trình viên, kĩ sư mạng và bảo mật, chuyên viên phân tích dữ liệu, thiết kế đa phương tiện và chuyên viên hỗ trợ kĩ thuật.",
+   "Kĩ năng sử dụng máy tính thành thạo, tư duy máy tính, khả năng học tập liên tục và đạo đức số là những năng lực thiết yếu cho mọi công dân trong kỉ nguyên số."
+  ]
+ }
+}
