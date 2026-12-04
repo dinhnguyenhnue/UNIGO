@@ -44,6 +44,27 @@
 .gm-scene.is-retry .gm-animal{animation:gm-resist .45s ease-in-out}
 .gm-scene.is-complete{border-color:var(--ok)}
 .gm-scene.is-complete .gm-flag{fill:#fbbf24}
+.gm-route-stage{position:relative}
+.gm-waypoint{position:absolute;display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:transparent;transform:translate(-50%,-50%);touch-action:manipulation}
+.gm-waypoint[hidden],.gm-obstacle[hidden],.gm-route-result[hidden]{display:none}
+.gm-waypoint span{display:grid;place-items:center;min-width:29px;height:29px;padding:0 3px;border:2px solid #fff;border-radius:50%;background:#0f3d7a;color:#fff;font-weight:800;font-size:.83rem;box-shadow:0 0 0 2px #0f3d7a,0 3px 0 2px #0f172a55}
+.gm-waypoint:hover:not(:disabled) span,.gm-waypoint:focus-visible span{background:#047857}
+.gm-waypoint:focus-visible{outline:3px solid #fff;outline-offset:-3px}
+.gm-scene.is-blocked,.adv-map.is-blocked{border-color:var(--wn)}
+.gm-obstacle{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 16px;align-items:center;padding:14px;border:2px solid var(--wn);border-radius:14px;background:var(--wb)}
+.gm-obstacle p{grid-column:1;font-size:.88rem}
+.gm-obstacle .btn{grid-column:2;grid-row:1 / span 3;justify-self:end;white-space:normal;text-align:center}
+.gm-streak{grid-column:1;color:var(--wn);font-variant-numeric:tabular-nums}
+.gm-streak-detail{font-weight:800}
+.adv-foe{position:absolute;left:0;top:0;width:calc(100% / 9);height:calc(100% / 7);display:grid;place-items:center;pointer-events:none;z-index:2}
+.adv-foe[hidden]{display:none}
+.adv-foe svg{width:100%;height:100%;overflow:visible;filter:drop-shadow(0 3px 3px #78350f77);animation:gm-block-in .58s cubic-bezier(.2,.75,.34,1)}
+.gm-route-foe[visibility="visible"] .gm-foe-entrance{transform-box:fill-box;transform-origin:bottom center;animation:gm-block-in .58s cubic-bezier(.2,.75,.34,1)}
+.gm-boat-wake{opacity:.42}
+.gm-scene.is-moving .gm-boat-wake{opacity:1}
+.gm-scene.is-moving .gm-oar{transform-box:fill-box;transform-origin:top left;animation:gm-oar .36s ease-in-out infinite alternate}
+.gm-scene.is-retry .gm-animal{animation:gm-slide-back .46s ease-out}
+.gm-checkpoint-dialog .adv-qc>.btn.sm{min-height:44px}
 @keyframes gm-cloud-drift{to{transform:translateX(24px)}}
 @keyframes gm-water{to{transform:translateX(7px) scaleX(.94);opacity:.45}}
 @keyframes gm-tail{to{transform:scaleX(.72)}}
@@ -55,5 +76,9 @@
 @keyframes gm-flag{to{transform:scaleX(.88)}}
 @keyframes gm-resist{25%{rotate:-3deg}75%{rotate:3deg}}
 @keyframes gm-laugh-in{from{opacity:0;transform:translateY(5px) scale(.9)}to{opacity:1;transform:none}}
+@keyframes gm-block-in{0%{opacity:0;transform:translate(28px,-20px) scale(.65)}62%{opacity:1;transform:translate(-5px,2px) scale(1.1)}100%{transform:none}}
+@keyframes gm-slide-back{35%{transform:translate(-13px,7px) rotate(-5deg)}100%{transform:none}}
+@keyframes gm-oar{to{transform:rotate(28deg)}}
 @media(max-width:480px){.gm-scene-caption{font-size:.78rem;padding:8px 10px}.gm-scene-status{font-size:.82rem;padding:8px 10px}.gm-scene>svg{min-height:168px}.gm-target-tag{top:2px}.nc{min-width:0}.node{grid-template-columns:42px minmax(0,1fr);gap:10px}.pin{width:42px;height:42px}.node:not(:last-child)::before{left:19px}}
-@media(prefers-reduced-motion:reduce){.gm-scene *{animation:none!important;transition:none!important}}
+@media(max-width:560px){.gm-checkpoint-dialog{place-items:end center;padding:12px}.gm-checkpoint-dialog .adv-qc{max-height:76dvh}.gm-obstacle{grid-template-columns:minmax(0,1fr)}.gm-obstacle .btn{grid-column:1;grid-row:auto;justify-self:start}}
+@media(prefers-reduced-motion:reduce){.gm-scene *,.adv-foe svg{animation:none!important;transition:none!important}}

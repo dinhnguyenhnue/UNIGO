@@ -215,49 +215,107 @@ async function verifyAnimalGame(browser, label, animal, mobile) {
     {levels:total,questions:visited.size,viewport:viewport.width,mockedExternalRequests:blocked.length});
   await context.close();
 }
-async function verifyInlineGame(browser, game, label) {
-  const { context, page, errors, blocked } = await makeContext(browser, { reducedMotion: 'reduce' });
+async function answerPopup(page, correct, double=false){
+  const q=await page.evaluate(()=>{
+    const question=document.querySelector('.adv-dlg h2').textContent;
+    const t=window.__reviewTest;
+    return t.D[t.identity().lop].q.find(q=>q.s===question);
+  });
+  assert.ok(q,'The popup uses a question from the correct grade');
+  const option=page.getByRole('dialog').locator('.opt').filter({
+    has:page.getByText(q.o[correct?q.a:(q.a+1)%q.o.length],{exact:true})
+  });
+  if(double)await option.evaluate(button=>{button.click();button.click()});
+  else await option.click();
+  return q.i;
+}
+async function verifyCheckpointGame(browser, game, label, mobile) {
+  const viewport=mobile?{width:390,height:844}:{width:1280,height:900};
+  const { context, page, errors, blocked } = await makeContext(browser, { viewport,isMobile:mobile,hasTouch:mobile,reducedMotion:'reduce' });
   await openStudent(page);
-  await page.evaluate(game => window.__reviewTest.advPlay(0, game), game);
+  await page.getByRole('button',{name:/Phiêu lưu qua màn/}).click();
+  await page.getByRole('combobox',{name:'Chọn trò chơi cho màn 1',exact:true}).selectOption(String(game));
+  await page.getByRole('button',{name:/^Vào màn 1:/}).click();
+  const trigger=game===0?page.getByRole('button',{name:/Đi tới trạm gần nhất/}):page.locator('.gm-waypoint');
+  const actor=game===0?page.locator('.adv-hero'):page.locator('.gm-actor');
+  const position=()=>actor.getAttribute(game===0?'style':'transform');
+  const modal=page.getByRole('dialog'),confirm=()=>modal.locator('.fb button').click();
+  const start=async()=>{await (mobile?trigger.tap():trigger.click());await modal.waitFor()};
   const initial = await gameSnapshot(page);
-  assert.equal(initial.ok, 0);
-  const position = () => page.locator('.gm-actor').getAttribute('transform');
-  const startPosition = await position();
-  const wrong = await answerInline(page, false, true);
-  const wrongState = await gameSnapshot(page);
-  assert.equal(wrongState.ok, 0, 'Wrong answer must not progress');
-  assert.equal(wrongState.wrong, 1, 'Double click must count wrong answer only once');
-  assert.equal(wrongState.xp, 0);
-  assert.equal(await position(), startPosition, 'Wrong answer must keep the same position');
-  await nextInline(page);
-  const visited = [];
-  for (let i = 0; i < initial.n + 2; i++) {
-    const before = await gameSnapshot(page);
-    if (before.won) break;
-    const beforePosition = await position();
-    const q = await answerInline(page, true, true);
-    visited.push(q.questionId);
-    const after = await gameSnapshot(page);
-    assert.equal(after.ok, before.ok + 1, 'Correct answer progresses exactly once');
-    assert.equal(after.xp - before.xp, q.questionId === wrong.questionId ? 5 : 10, 'Retry XP policy stays intact');
-    assert.notEqual(await position(), beforePosition, 'Correct answer must move the game actor');
-    await nextInline(page);
-    if (after.ok === after.n) break;
+  const startPosition=await position();
+  await start();
+  assert.equal(await page.evaluate(()=>document.querySelector('main').inert),true);
+  assert.equal(await modal.getAttribute('aria-modal'),'true');
+  const first=await answerPopup(page,true,true);await confirm();
+  assert.equal((await gameSnapshot(page)).ok,1);
+  const checkpoint=await position();assert.notEqual(checkpoint,startPosition);
+
+  await start();
+  const atQuestion=await position();
+  const wrong=await answerPopup(page,false,true);await confirm();
+  const scoreboard=await gameSnapshot(page);
+  assert.equal(scoreboard.ok,1);assert.equal(scoreboard.wrong,1);assert.equal(scoreboard.xp,10);
+  if(game===0)assert.notEqual(await position(),atQuestion,'ROBO retreats from the blocked station');
+  else assert.equal(await position(),checkpoint);
+  const stopped=await position();
+  const panel=page.locator('.gm-obstacle'),streak=panel.locator('.gm-streak');
+  assert.equal(await panel.isVisible(),true);
+  assert.equal(await streak.getAttribute('data-streak'),'0');
+  if(game===0){
+    assert.equal(await page.locator('.adv-foe').isVisible(),true);
+    assert.equal(await page.locator('.t.sd').count(),1);
+    assert.equal(await trigger.isDisabled(),true);
+  }else{
+    assert.equal(await stageObstacle().getAttribute('visibility'),'visible');
+    assert.equal(await trigger.isVisible(),false);
+    const premature=page.locator('.gm-route-result');
+    assert.equal(await premature.isVisible(),false);
+    await premature.evaluate(button=>button.click());
+    assert.deepEqual(await gameSnapshot(page),scoreboard,'Results cannot bypass the challenge');
   }
-  await page.waitForFunction(() => window.__activeGame.won);
-  const final = await gameSnapshot(page);
-  assert.equal(final.ok, initial.n);
-  assert.ok(visited.includes(wrong.questionId), 'Wrong question must return');
-  assert.equal(new Set(visited).size, initial.n);
-  await page.waitForFunction(() => !!document.querySelector('.adv-win'));
-  const history = await page.evaluate(() => window.__reviewTest.getHk1History());
-  assert.equal(history.length, 1, 'One completed game records one attempt');
-  assert.equal(history[0].correctCount, initial.n - 1);
-  assert.equal(history[0].totalQuestions, initial.n);
-  assert.deepEqual(errors, []);
-  await page.screenshot({ path: path.join(output, 'game-' + game + '-complete.png'), fullPage: true });
-  check(label + ': wrong/retry, duplicate click, XP and completion', { questions: initial.n, xp: final.xp, mockedExternalRequests: blocked.length });
+  if(process.env.UNIGO_TEST_ARTIFACTS)await page.screenshot({path:path.join(output,'checkpoint-'+game+'-blocked.png')});
+  const challenge=()=>page.getByRole('button',{name:'Trả lời thử thách',exact:true}).click();
+  const answerChallenge=async(correct,expected)=>{
+    await answerPopup(page,correct,true);
+    assert.equal(await streak.getAttribute('data-streak'),String(expected));
+    assert.deepEqual(await gameSnapshot(page),scoreboard,'Challenge answers never alter the main round');
+    assert.equal(await position(),stopped,'ROBO stays put until the challenge is cleared');
+    await confirm();
+  };
+  await challenge();
+  if(process.env.UNIGO_TEST_ARTIFACTS)await page.screenshot({path:path.join(output,'checkpoint-'+game+'-popup.png')});
+  assert.notEqual(await modal.locator('h2').innerText(),await page.evaluate(id=>window.__reviewTest.D[3].q.find(q=>q.i===id).s,wrong));
+  await answerChallenge(true,1);
+  assert.equal(await panel.isVisible(),true,'One correct answer does not unlock the path');
+  await page.keyboard.press('Escape');
+  assert.equal(await modal.count(),0);
+  assert.equal(await streak.getAttribute('data-streak'),'1');
+  await challenge();
+  await answerChallenge(false,0);
+  await answerChallenge(true,1);
+  assert.equal(await panel.isVisible(),true);
+  await answerChallenge(true,2);
+  assert.equal(await panel.isVisible(),false);
+  assert.equal(await page.evaluate(()=>document.querySelector('main').inert),false);
+  if(game===0)assert.equal(await page.locator('.adv-foe').isVisible(),false);
+  else assert.equal(await stageObstacle().getAttribute('visibility'),'hidden');
+  const visited=new Set([first]);
+  for(let i=1;i<initial.n;i++){
+    await start();const id=await answerPopup(page,true);visited.add(id);await confirm();
+  }
+  assert.ok(visited.has(wrong),'The missed checkpoint question remains in the round');
+  assert.equal(visited.size,initial.n);
+  const finish=game===0?page.getByRole('button',{name:/Đi tới kho báu/}):page.getByRole('button',{name:'Xem kết quả',exact:true});
+  await finish.click();await page.locator('.adv-win').waitFor();
+  const history=await page.evaluate(()=>window.__reviewTest.getHk1History());
+  assert.equal(history.length,1);assert.equal(history[0].correctCount,initial.n-1);
+  assert.equal(history[0].totalQuestions,initial.n);
+  assert.equal(blocked.filter(req=>req.method==='POST').length,1);
+  assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
+  assert.deepEqual(errors,[]);
+  check(label+': popups, obstacle, two consecutive correct answers and completion',{viewport:viewport.width,questions:initial.n});
   await context.close();
+  function stageObstacle(){return page.locator('.gm-route-foe')}
 }
 async function verifyEntryAndMotion(browser) {
   const {context,page,errors} = await makeContext(browser);
@@ -277,9 +335,13 @@ async function verifyEntryAndMotion(browser) {
   await page.getByRole('combobox', {name:'Chọn trò chơi cho màn 1',exact:true}).selectOption('2');
   await page.getByRole('button', {name:/^Vào màn 1:/}).click();
   assert.match(await page.locator('h1').innerText(),/Leo núi/);
-  await answerInline(page,true);
-  assert.equal(await page.locator('.gm-q .fb button').isDisabled(),true);
-  await nextInline(page);
+  const before=await page.locator('.gm-actor').getAttribute('transform');
+  await page.getByRole('button',{name:'Mỏm đá 1',exact:true}).click();
+  await answerPopup(page,true);
+  await page.getByRole('button',{name:'Bám mỏm đá',exact:true}).click();
+  assert.equal(await page.locator('.gm-waypoint').isDisabled(),true);
+  await page.waitForFunction(initial=>document.querySelector('.gm-actor').getAttribute('transform')!==initial,before);
+  await page.getByRole('button',{name:'Mỏm đá 2',exact:true}).waitFor();
   await page.getByRole('button',{name:'← Các màn'}).click();
   await page.getByRole('button',{name:'← Chọn phần khác'}).click();
   await page.getByRole('button',{name:'Đổi học sinh'}).click();
@@ -410,7 +472,9 @@ async function main() {
     await verifyEntryAndMotion(browser);
     await verifyMidtermEntry(browser,false);
     await verifyMidtermEntry(browser,true);
-    await verifyInlineGame(browser,2,'Leo núi');
+    await verifyCheckpointGame(browser,0,'Kho báu',false);
+    await verifyCheckpointGame(browser,2,'Leo núi',false);
+    await verifyCheckpointGame(browser,3,'Đua thuyền',true);
     await verifyAnimalGame(browser,'Câu cá','Cá',false);
     await verifyAnimalGame(browser,'Kéo bò','Bò',true);
     await verifyMatch(browser,false);

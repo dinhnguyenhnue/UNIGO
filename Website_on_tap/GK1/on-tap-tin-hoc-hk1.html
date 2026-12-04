@@ -121,16 +121,13 @@ body{background:radial-gradient(900px 420px at 90% -8%,var(--g1),transparent 62%
 .adv-win{justify-items:center;text-align:center}.adv-big{animation:pop .5s}.adv-big svg{width:132px;height:110px;display:block;filter:drop-shadow(0 0 12px #FBBF24)}
 /* Phiêu lưu qua màn: các trò chơi khác */
 .gm-q{display:grid;gap:12px;margin-top:8px}.gm-q h2:focus{outline:none}
-.gm-race{display:grid;gap:8px;max-width:560px;width:100%;margin:0 auto}
-.gm-lane{position:relative;height:52px;border-radius:12px;background:#7DD3FC repeating-linear-gradient(90deg,transparent 0 22px,rgba(255,255,255,.35) 22px 24px);border-right:6px dashed #0F172A}
-.gm-lane .lb{position:absolute;left:8px;top:2px;font-size:.75rem;font-weight:800;color:#0C4A6E}.gm-lane .boat{position:absolute;left:0;bottom:4px;font-size:1.9rem;transition:left .6s ease}.gm-lane .boat.sk{animation:hop .4s}
 .gm-pz{position:relative;width:100%;max-width:480px;aspect-ratio:4/3;margin:0 auto;border-radius:16px;overflow:hidden}
 .gm-pic{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:4px;background:var(--hero);font-weight:800;text-align:center}.gm-pic .bot{width:70px;height:82px}.gm-pic svg{width:96px;height:80px}
 .gm-tiles{position:absolute;inset:0;display:grid;grid-auto-rows:1fr;gap:3px}
 .pt{min-height:44px;border:0;border-radius:6px;background:linear-gradient(135deg,var(--ac),var(--ac-deep));color:#fff;font:800 1.3rem/1 inherit;cursor:pointer;transition:opacity .5s,transform .5s}.pt:focus-visible{outline:3px solid #FBBF24;outline-offset:-3px}.pt.rv{opacity:0;transform:rotateY(90deg);cursor:default}.pt.sk{animation:shk .3s}
 @media (max-width:480px){.topbar{flex-direction:column;align-items:stretch}.tools{justify-content:flex-start;gap:6px}.tools .btn{flex:1 1 auto;padding:6px 10px;font-size:.84rem}.idgrid{grid-template-columns:1fr}.grades{gap:8px}.grade{min-height:56px;font-size:1.4rem}}
 </style>
-<link rel="stylesheet" href="adventure-games.css?v=animal-pull-1">
+<link rel="stylesheet" href="adventure-games.css?v=checkpoint-1">
 <link rel="stylesheet" href="matching-game.css">
 </head>
 <body>
@@ -738,7 +735,7 @@ function eq(){
 // ===== Phiêu lưu qua màn: mỗi màn là một bài, mỗi màn một trò chơi; đúng hết câu của bài mới qua màn =====
 const AW=9,AH=7,N4=[[0,-1],[1,0],[0,1],[-1,0]],reduce=!!(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches);
 const LOOT=["Viên ngọc Thông tin","Chìa khoá Dữ liệu","Vương miện Bộ xử lí","La bàn Internet","Khiên Bảo mật","Cuộn giấy Thuật toán","Đá quý Bàn phím","Chiếc cúp Sáng tạo","Ngôi sao Tri thức","Bản đồ Thư mục"];
-const GT=[["🧭","Kho báu","Đưa ROBO qua các trạm câu hỏi để lấy chìa khoá, đủ chìa khoá thì mở kho báu."],["🎣","Câu cá","Chạm vào một con cá để mở câu hỏi của nó. Trả lời đúng để kéo chính con cá đó vào giỏ."],["🧗","Leo núi","Mỗi câu đúng, ROBO bám dây leo lên một chặng. Vượt các trạm nghỉ và chinh phục lá cờ trên đỉnh núi!"],["🚤","Đua thuyền","Mỗi câu đúng, thuyền ROBO tiến một chặng. Trả lời sai thì thuyền Cá Mập tiến lên!"],["🧩","Mảnh ghép bí mật","Chọn một mảnh ghép, trả lời đúng để lật mở bức tranh bí mật."],["🃏","Ghép cột","Kéo từ câu hỏi sang đáp án để nối một cặp. Em cũng có thể chạm hoặc dùng Tab và Enter để chọn hai thẻ."],["🐄","Kéo bò","Chạm vào một con bò để mở câu hỏi của nó. Trả lời đúng để kéo chính con bò đó về chuồng."]];
+const GT=[["🧭","Kho báu","Đưa ROBO tới các trạm để lấy chìa khóa. Nếu bị quái vật chặn, trả lời đúng 2 câu liên tiếp để đi tiếp."],["🎣","Câu cá","Chạm vào một con cá để mở câu hỏi của nó. Trả lời đúng để kéo chính con cá đó vào giỏ."],["🧗","Leo núi","Chạm vào mỏm đá kế tiếp để mở câu hỏi. Trả lời đúng để leo lên và chạm cờ trên đỉnh."],["🚤","Đua thuyền","Chạm vào phao kế tiếp để mở câu hỏi. Trả lời đúng để chèo qua phao và về đích."],["🧩","Mảnh ghép bí mật","Chọn một mảnh ghép, trả lời đúng để lật mở bức tranh bí mật."],["🃏","Ghép cột","Kéo từ câu hỏi sang đáp án để nối một cặp. Em cũng có thể chạm hoặc dùng Tab và Enter để chọn hai thẻ."],["🐄","Kéo bò","Chạm vào một con bò để mở câu hỏi của nó. Trả lời đúng để kéo chính con bò đó về chuồng."]];
 const CHEST=o=>'<svg viewBox="0 0 48 40" aria-hidden="true">'+(o?'<path d="M7 17 11 3h26l4 14z" fill="#B45309"/><ellipse cx="24" cy="18" rx="17" ry="4.5" fill="#FDE68A"/><circle cx="17" cy="16" r="3" fill="#FBBF24"/><circle cx="27" cy="15" r="3.4" fill="#FBBF24"/><circle cx="33" cy="17" r="2.6" fill="#F59E0B"/>':'<path d="M4 18Q4 6 24 6t20 12z" fill="#D97706"/>')+'<rect x="4" y="18" width="40" height="18" rx="3" fill="#B45309"/><rect x="4" y="18" width="40" height="4" fill="#92400E"/><rect x="10" y="22" width="3" height="14" fill="#92400E"/><rect x="35" y="22" width="3" height="14" fill="#92400E"/>'+(o?'':'<rect x="20.5" y="16" width="7" height="9" rx="1.5" fill="#FCD34D" stroke="#92400E"/>')+'</svg>';
 const rng=a=>()=>{a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
 const md=(a,b)=>Math.abs(a%AW-b%AW)+Math.abs((a/AW|0)-(b/AW|0));
@@ -809,49 +806,103 @@ function qOpts(q,cb){
 }
 function fbk(q,ok,g,lab,go,retryText=" Câu này sẽ quay lại để em làm lại."){
   const ch=D[lop].cs[q.c]||{n:q.b,b:[]},f=el("div","fb "+(ok?"ok":"bad")),b=el("button","btn",lab);b.type="button";b.onclick=go;
-  f.append(el("b",null,ok?"Đúng rồi! +"+g+" XP":"Chưa đúng, không sao cả. Đáp án đúng: "+q.o[q.a]),el("p",null,(q.k>=0?"Vì sao: "+ch.b[q.k]:"Em xem lại phần “"+ch.n+"” nhé.")+(ok?"":retryText)),b);
+  f.append(el("b",null,ok?"Đúng rồi!"+(g==null?"":" +"+g+" XP"):"Chưa đúng, không sao cả. Đáp án đúng: "+q.o[q.a]),el("p",null,(q.k>=0?"Vì sao: "+ch.b[q.k]:"Em xem lại phần “"+ch.n+"” nhé.")+(ok?"":retryText)),b);
   say((ok?"Đúng rồi. ":"Chưa đúng. ")+"Đáp án đúng: "+q.o[q.a]);return[f,b];
 }
-// Hộp thoại câu hỏi (dùng cho Kho báu, Mảnh ghép); done(true|false|null) — null là "Để sau"
-function qDlg(s,q,lab,done){
-  const dlg=el("div","adv-dlg"),box=el("section","card adv-qc"),hq=el("h2",null,q.s),fb=el("div");hq.id="adv-q";
+// Hộp thoại câu hỏi. Khi đóng, null nghĩa là em chưa trả lời.
+function qDlg(s,q,lab,done,settings={}){
+  const dlg=el("div","adv-dlg"+(settings.scene?" gm-checkpoint-dialog":"")),box=el("section","card adv-qc");
+  const hq=el("h2",null,q.s),lead=el("span","chip",lab+" · "+LV[q.l]),fb=el("div");
+  hq.id="adv-q";hq.tabIndex=-1;
   dlg.setAttribute("role","dialog");dlg.setAttribute("aria-modal","true");dlg.setAttribute("aria-labelledby","adv-q");
   const close=r=>{dlg.remove();app.inert=false;done(r)};
   const later=el("button","btn sec sm","Để sau");later.type="button";later.onclick=()=>{s.pool.push(q);close(null)};
-  const O=qOpts(q,ok=>{later.remove();const g=s.ans(q,ok),[f,b]=fbk(q,ok,g,ok?"Tiếp tục ▶":"Quay lại, lần sau gặp câu khác",()=>close(ok));fb.append(f);b.focus()});
-  box.append(el("span","chip",lab+" · "+LV[q.l]),hq,O.box,later,fb);dlg.append(box);
-  dlg.onkeydown=e=>{if(e.key==="Escape"&&!O.locked()){e.preventDefault();later.click();return}if(!O.locked())keyPick(e,O.pick)};
-  app.inert=true;document.body.append(dlg);O.bt[0].focus();say(q.s);
-}
-// Câu hỏi hiện dưới cảnh chơi. Nếu cảnh đang chuyển động, nút tiếp theo chờ chuyển động hoàn tất.
-function gInline(s,scene,upd){
-  const L=lvShell(s),panel=el("div","gm-q");L.card.append(scene,panel);view(L.w,L.h);
-  const next=()=>{
-    upd();if(s.ok.size===s.n)return lvWin(s);
-    const q=s.pool.shift(),h=el("h2",null,q.s),fb=el("div");h.tabIndex=-1;
-    const O=qOpts(q,ok=>{const g=s.ans(q,ok),motion=upd(ok),[f,b]=fbk(q,ok,g,s.ok.size===s.n?"Về đích ▶":"Câu tiếp theo ▶",next);fb.append(f);
-      if(motion&&typeof motion.then==="function"){b.disabled=true;Promise.resolve(motion).finally(()=>{if(b.isConnected){b.disabled=false;b.focus({preventScroll:true})}})}else b.focus({preventScroll:true});
-    });
-    panel.replaceChildren(el("span","chip","Câu "+(s.ok.size+1)+"/"+s.n+" · "+LV[q.l]),h,O.box,fb);
-    panel.onkeydown=e=>{if(!O.locked())keyPick(e,O.pick)};h.focus({preventScroll:true});say(q.s);
+  if(settings.onDefer)later.onclick=()=>{settings.onDefer();close(null)};
+  const O=qOpts(q,ok=>{
+    later.remove();
+    const gain=settings.evaluate?settings.evaluate(ok):s.ans(q,ok);
+    const label=settings.action?settings.action(ok):ok?"Tiếp tục ▶":"Quay lại, lần sau gặp câu khác";
+    const [f,b]=fbk(q,ok,gain,label,()=>close(ok),settings.retryText);
+    if(settings.detail)f.insertBefore(el("p","gm-streak-detail",settings.detail()),b);
+    fb.append(f);b.focus();
+  });
+  box.append(lead,hq,O.box,later,fb);dlg.append(box);
+  dlg.onkeydown=e=>{
+    if(e.key==="Escape"&&!O.locked()){e.preventDefault();later.click();return}
+    if(e.key==="Tab"){
+      const buttons=[...dlg.querySelectorAll("button:not(:disabled)")],first=buttons[0],last=buttons.at(-1);
+      if(e.shiftKey&&(document.activeElement===first||document.activeElement===hq)){e.preventDefault();last?.focus()}
+      else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first?.focus()}
+    }else if(!O.locked())keyPick(e,O.pick);
   };
-  next();
+  app.inert=true;document.body.append(dlg);hq.focus();say(q.s);
+}
+// Câu vượt chướng ngại dùng lại kiến thức của màn và giữ riêng với điểm, chìa khóa hoặc chặng chính.
+function obstacleChallenge(s,{title,intro,toggle,restore}){
+  const panel=el("section","gm-obstacle");
+  const heading=el("h2",null,title),desc=el("p","mu",intro);
+  const counter=el("strong","gm-streak"),button=el("button","btn","Trả lời thử thách");
+  button.type="button";
+  counter.setAttribute("role","status");
+  panel.append(heading,desc,counter,button);panel.hidden=true;
+  let blocked=false,streak=0,cards=[],at=0;
+  const paint=()=>{counter.textContent="Đúng liên tiếp "+streak+"/2";counter.dataset.streak=streak};
+  function ask(){
+    if(!blocked||button.disabled)return;
+    button.disabled=true;
+    const q=cards[at%cards.length];
+    qDlg(s,q,title+" · "+streak+"/2",answer=>{
+      button.disabled=false;
+      if(answer!==null)at++;
+      if(streak===2){
+        blocked=false;panel.hidden=true;toggle(false);restore();
+      }else if(answer===null)button.focus();
+      else ask();
+    },{
+      scene:true,onDefer:()=>{},
+      evaluate:ok=>{streak=ok?streak+1:0;paint();return null},
+      detail:()=>streak===2?"Đủ 2 câu đúng liên tiếp. Đường đã mở!":"Đúng liên tiếp "+streak+"/2",
+      action:ok=>streak===2?"Vượt chướng ngại":ok?"Câu thử thách tiếp theo":"Thử lại",
+      retryText:" Chuỗi trở về 0. Em thử lại nhé."
+    });
+  }
+  button.onclick=ask;
+  return{
+    panel,blocked:()=>blocked,
+    begin(q){
+      if(blocked)return;
+      blocked=true;streak=0;at=0;
+      cards=sh(s.ql.filter(candidate=>candidate.i!==q.i));
+      if(!cards.length)cards=[q];
+      panel.hidden=false;paint();toggle(true);button.focus({preventScroll:true});
+      panel.scrollIntoView({block:"nearest"});
+    }
+  };
 }
 function gMaze(s){
-  const old=(P().g||{})[s.ci]||{n:0},n=s.n,M=advGen(lop*1009+s.ci*31+old.n,n),done=new Set();let pos=M.start,prevPos=pos,busy=0;
+  const old=(P().g||{})[s.ci]||{n:0},n=s.n,M=advGen(lop*1009+s.ci*31+old.n,n),done=new Set();let pos=M.start,prevPos=pos,busy=0,blockedCell=M.start;
   const L=lvShell(s),map=el("div","adv-map");map.tabIndex=0;map.setAttribute("role","application");
   map.setAttribute("aria-label","Bản đồ: "+n+" trạm câu hỏi, kho báu ở góc trên bên phải. Dùng phím mũi tên để đưa ROBO đi.");
   const tiles=M.g.map((v,k)=>{const t=el("div","t "+["g","tr","rk","wa"][v]+((k%AW+(k/AW|0))%2?" alt":""));t.dataset.k=k;map.append(t);return t});
   M.st.forEach(k=>{tiles[k].classList.add("st");tiles[k].append(el("span","lbl","?"))});
   tiles[M.chest].classList.add("ch");tiles[M.chest].innerHTML=CHEST(0);
   const hero=el("div","adv-hero");hero.append(BOT(""));map.append(hero);
+  const monster=el("div","adv-foe");monster.hidden=true;monster.setAttribute("aria-hidden","true");
+  monster.innerHTML=`<svg viewBox="0 0 80 76">
+    <ellipse cx="40" cy="68" rx="28" ry="5" fill="#0f172a" opacity=".3"/>
+    <path d="M16 28 12 7l18 12c6-3 14-3 20 0L68 7l-3 25q10 6 9 18l-13-3q3 16-11 18l-12-1-12 1q-13-2-11-18L3 51q-2-13 13-23Z" fill="#f59e0b" stroke="#78350f" stroke-width="3"/>
+    <path d="M22 31l13 5m23-5-13 5" stroke="#78350f" stroke-width="4" stroke-linecap="round"/>
+    <path d="M22 46q18-9 36 0-2 15-18 15T22 46Z" fill="#78350f"/>
+    <path d="m29 46 6 7 3-8m4 0 4 8 6-7" fill="#fff7ed"/>
+    <circle cx="28" cy="36" r="3" fill="#fff"/><circle cx="52" cy="36" r="3" fill="#fff"/>
+  </svg>`;map.append(monster);
   const place=dx=>{hero.style.transform="translate("+(pos%AW*100)+"%,"+((pos/AW|0)*100)+"%)";if(dx)hero.classList.toggle("lf",dx<0)};place();
   const bump=()=>{hero.classList.remove("bp");void hero.offsetWidth;hero.classList.add("bp");tone(180,.08,"square",.03)};
   const walkable=k=>!M.g[k]&&(k!==M.chest||done.size===n);
   const locked=()=>{bump();const m="Kho báu còn khoá: cần thêm "+(n-done.size)+" chìa khoá nữa.";showToast(m,"warn");say(m)};
   // Bước sang ô kề k; trả về true nếu còn đi tiếp được
   function step(k){
-    if(busy)return false;
+    if(busy||hazard.blocked())return false;
     if(M.g[k]){bump();return false}
     if(k===M.chest&&done.size<n){locked();return false}
     const dx=k%AW-pos%AW;prevPos=pos;pos=k;place(dx);tone(660,.04,"sine",.02);
@@ -859,9 +910,9 @@ function gMaze(s){
     if(k===M.chest){win();return false}
     return true;
   }
-  const move=(dx,dy)=>{if(busy)return;clearTimeout(advT);const x=pos%AW+dx,y=(pos/AW|0)+dy;if(x<0||y<0||x>=AW||y>=AH)return bump();step(y*AW+x)};
+  const move=(dx,dy)=>{if(busy||hazard.blocked())return;clearTimeout(advT);const x=pos%AW+dx,y=(pos/AW|0)+dy;if(x<0||y<0||x>=AW||y>=AH)return bump();step(y*AW+x)};
   function walkTo(k){
-    if(busy||k===pos)return;clearTimeout(advT);
+    if(busy||hazard.blocked()||k===pos)return;clearTimeout(advT);
     const prev=bfs(walkable,pos);
     if(!prev.has(k)){k===M.chest&&done.size<n?locked():bump();return}
     const path=[];for(let x=k;x!==pos;x=prev.get(x))path.push(x);path.reverse();
@@ -874,18 +925,33 @@ function gMaze(s){
   let p0=null;map.onpointerdown=e=>{p0=[e.clientX,e.clientY]};
   map.onpointerup=e=>{if(!p0)return;const dx=e.clientX-p0[0],dy=e.clientY-p0[1];p0=null;if(Math.max(Math.abs(dx),Math.abs(dy))>28)return Math.abs(dx)>Math.abs(dy)?move(Math.sign(dx),0):move(0,Math.sign(dy));const t=e.target.closest(".t");if(t)walkTo(+t.dataset.k)};
   const ctl=el("div","adv-ctl");ctl.append(pad,auto);
-  L.card.append(map,ctl,el("p","shortcut-hint","Dùng phím mũi tên (hoặc W A S D), bấm nút, chạm vào ô hay vuốt trên bản đồ để đưa ROBO đi."));
+  const hazard=obstacleChallenge(s,{
+    title:"Quái vật canh kho",intro:"Quái lao ra chặn đường. Trả lời đúng 2 câu liên tiếp để đuổi quái. Em giữ các chìa khóa đã nhặt.",
+    toggle(blocked){
+      map.classList.toggle("is-blocked",blocked);monster.hidden=!blocked;
+      auto.disabled=blocked;for(const b of pad.children)b.disabled=blocked;
+      if(blocked){
+        monster.style.transform="translate("+(blockedCell%AW*100)+"%, "+((blockedCell/AW|0)*100)+"%)";
+        bump();
+      }
+    },
+    restore(){hero.replaceChildren(BOT("happy"));showToast("Quái đã lui. Em có thể đi tiếp.","ok");map.focus()}
+  });
+  L.card.append(map,hazard.panel,ctl,el("p","shortcut-hint","Dùng phím mũi tên (hoặc W A S D), bấm nút, chạm vào ô hay vuốt trên bản đồ để đưa ROBO đi."));
   view(L.w,L.h);
   const KD={ArrowUp:[0,-1],ArrowDown:[0,1],ArrowLeft:[-1,0],ArrowRight:[1,0],w:[0,-1],s:[0,1],a:[-1,0],d:[1,0]};
   L.w.onkeydown=e=>{const d=KD[e.key.length>1?e.key:e.key.toLowerCase()];if(!d||e.ctrlKey||e.metaKey||e.altKey)return;e.preventDefault();move(d[0],d[1])};
   function ask(k){
     busy=1;clearTimeout(advT);
-    qDlg(s,s.pool.shift(),"🔑 Chìa khoá "+(done.size+1)+"/"+n,r=>{
+    const q=s.pool.shift();
+    qDlg(s,q,"🔑 Chìa khoá "+(done.size+1)+"/"+n,r=>{
       if(r){done.add(k);tiles[k].classList.replace("st","sd");tiles[k].replaceChildren(el("span","lbl","✓"));hero.replaceChildren(BOT("happy"));
         if(done.size===n){tiles[M.chest].classList.add("rd");auto.textContent="🧭 Đi tới kho báu";showToast("Đủ chìa khoá! Đưa ROBO tới kho báu nào.","ok")}}
-      else{pos=prevPos;place();if(r===false)hero.replaceChildren(BOT("sad"))}
-      busy=0;map.focus({preventScroll:true});
-    });
+      else{pos=prevPos;place();if(r===false){
+        hero.replaceChildren(BOT("sad"));blockedCell=k;hazard.begin(q);
+      }}
+      busy=0;if(r!==false)map.focus({preventScroll:true});
+    },{scene:true,action:ok=>ok?"Nhặt chìa khóa":"Đối mặt với quái vật",retryText:" Trả lời đúng 2 câu liên tiếp để đuổi quái."});
   }
   function win(){busy=1;tiles[M.chest].classList.remove("rd");tiles[M.chest].classList.add("op");tiles[M.chest].innerHTML=CHEST(1);lvWin(s)}
 }
@@ -897,47 +963,79 @@ const GAME_ROBO=`<path d="M-20-22 8-20 16 1-24 1Z" fill="#0284c7" stroke="#0f3d7
 <rect x="-23" y="-48" width="39" height="20" rx="8" fill="#0f3d7a"/><path d="M-17-36q4-7 8 0m11 0q4-7 8 0" fill="none" stroke="#67e8f9" stroke-width="3" stroke-linecap="round"/>
 <path d="M-5-55v-9" stroke="#0f3d7a" stroke-width="3"/><circle cx="-5" cy="-65" r="4" fill="#0d9488"/>`;
 const gameMix=(a,b,t)=>a+(b-a)*t;
-function playScene(s,kind,art,labels,setup){
-  const scene=el("div","gm-scene gm-scene-"+kind);
-  scene.innerHTML='<svg viewBox="0 0 720 340" aria-hidden="true">'+GAME_SKY+art+'</svg>';
-  const svg=scene.firstElementChild,draw=setup(svg),caption=el("div","gm-scene-caption");
-  const value=el("strong",null,"0/"+s.n+" "+labels.unit),status=el("p","gm-scene-status",labels.start);
-  status.setAttribute("role","status");status.setAttribute("aria-live","polite");
-  caption.append(el("span",null,labels.route),value);scene.append(caption,status);
-  let progress=0;
-  draw(0,0);
-  gInline(s,scene,ok=>{
-    if(ok===undefined)return;
-    const target=s.ok.size/s.n;
-    const finish=()=>{
-      progress=target;draw(progress,0);scene.classList.remove("is-moving");
+function checkpointRoute(s,kind,art,labels,setup){
+  const L=lvShell(s),scene=el("div","gm-scene gm-scene-"+kind);
+  const stage=el("div","gm-route-stage"),caption=el("div","gm-scene-caption");
+  stage.innerHTML='<svg class="gm-landscape" viewBox="0 0 720 340" aria-hidden="true">'+GAME_SKY+art+'</svg>';
+  const {draw,point,block}=setup(stage.firstElementChild);
+  const value=el("strong"),status=el("p","gm-scene-status",labels.start);
+  status.setAttribute("role","status");
+  const next=el("button","gm-waypoint"),number=el("span");
+  next.type="button";next.append(number);stage.append(next);
+  const result=el("button","btn gm-route-result","Xem kết quả");result.type="button";result.hidden=true;
+  result.onclick=()=>{if(s.ok.size===s.n&&!busy)lvWin(s)};
+  let progress=0,busy=false;
+  const hazard=obstacleChallenge(s,{
+    title:labels.obstacle,intro:labels.intro,
+    toggle(blocked){
+      scene.classList.toggle("is-blocked",blocked);block(blocked,progress);
+      if(blocked){
+        scene.classList.remove("is-retry");void scene.offsetWidth;scene.classList.add("is-retry");
+        status.className="gm-scene-status retry";status.textContent=labels.retry;
+      }else{
+        scene.classList.remove("is-retry");
+        status.className="gm-scene-status success";status.textContent=labels.cleared;
+      }
+      paint();
+    },
+    restore(){next.focus()}
+  });
+  function paint(){
+    const index=s.ok.size+1,complete=s.ok.size===s.n;
+    value.textContent=s.ok.size+"/"+s.n+" "+labels.unit;
+    next.hidden=complete||hazard.blocked();next.disabled=busy;
+    result.hidden=!complete||busy;
+    if(!complete){
+      const {x,y}=point(index/s.n);
+      number.textContent=index;
+      next.style.left=x/7.2+"%";next.style.top=y/3.4+"%";
+      next.setAttribute("aria-label",labels.checkpoint+" "+index);
+    }
+  }
+  function arrive(){
+    const target=s.ok.size/s.n,finish=()=>{
+      progress=target;draw(progress,0);busy=false;
+      scene.classList.remove("is-moving");
       const complete=s.ok.size===s.n;
       scene.classList.toggle("is-complete",complete);
-      value.textContent=s.ok.size+"/"+s.n+" "+labels.unit;
       status.className="gm-scene-status success";status.textContent=complete?labels.end:labels.success;
+      paint();(complete?result:next).focus();
     };
-    scene.classList.remove("is-retry");
-    if(!ok){
-      status.className="gm-scene-status retry";status.textContent=labels.retry;
-      replayScene();return;
-    }
     if(reduce){finish();return}
-    status.className="gm-scene-status";status.textContent=labels.moving;
-    scene.classList.add("is-moving");
-    scene.scrollIntoView({block:"nearest"});
+    scene.classList.add("is-moving");status.className="gm-scene-status";status.textContent=labels.moving;
     const start=performance.now();
-    return new Promise(resolve=>{
-      const frame=now=>{
-        if(!scene.isConnected){resolve();return}
-        const t=Math.min(1,(now-start)/860),pull=t*t*(3-2*t);
-        draw(gameMix(progress,target,pull),Math.sin(Math.PI*t));
-        if(t<1)requestAnimationFrame(frame);
-        else{finish();resolve()}
-      };
-      requestAnimationFrame(frame);
-    });
-  });
-  function replayScene(){void scene.offsetWidth;scene.classList.add("is-retry")}
+    const frame=now=>{
+      if(!scene.isConnected)return;
+      const t=Math.min(1,(now-start)/760),eased=t*t*(3-2*t);
+      draw(gameMix(progress,target,eased),Math.sin(Math.PI*t));
+      if(t<1)requestAnimationFrame(frame);else finish();
+    };
+    requestAnimationFrame(frame);
+  }
+  next.onclick=()=>{
+    if(busy||hazard.blocked()||s.ok.size===s.n)return;
+    busy=true;next.disabled=true;
+    const q=s.pool.shift();
+    qDlg(s,q,next.getAttribute("aria-label"),answer=>{
+      if(answer===true){arrive();return}
+      busy=false;
+      if(answer===false){hazard.begin(q);return}
+      paint();next.focus();
+    },{scene:true,action:ok=>ok?labels.advance:"Xem chướng ngại",retryText:" Cần 2 câu đúng liên tiếp để mở lại đường."});
+  };
+  caption.append(el("span",null,labels.route),value);
+  scene.append(stage,caption,status);L.card.append(scene,hazard.panel,result);view(L.w,L.h);
+  draw(0,0);paint();
 }
 // Mỗi con giữ một câu hỏi cố định. Chia khu để hình và nút chạm đủ lớn trên điện thoại.
 function playAnimalScene(s,kind,art,config,setup){
@@ -1241,7 +1339,7 @@ function gCow(s){
   });
 }
 function gClimb(s){
-  playScene(s,"climb",`
+  checkpointRoute(s,"climb",`
   <path d="M0 297 97 174l59 65 106-139 118 153 146-127 194 154v60H0Z" fill="#9acbd0"/>
   <path d="M45 340 151 259 239 204 300 125 405 66 475 135 533 190 667 340Z" fill="#657d93"/>
   <path d="m405 66 70 69 58 55 134 150H428l-48-94 60-46-42-66Z" fill="#405b74"/>
@@ -1256,28 +1354,107 @@ function gClimb(s){
   <rect x="-35" y="-31" width="21" height="30" rx="8" fill="#d97706"/>
   ${GAME_ROBO}<path class="gm-climber-arm" d="m10-16 23-12 8-16" fill="none" stroke="#0f3d7a" stroke-width="8" stroke-linecap="round"/></g>
   </g></g>
-  `,{unit:"chặng leo",route:"Chân núi → Đỉnh núi",start:"ROBO sẵn sàng. Trả lời đúng để leo lên!",moving:"ROBO bám dây và leo lên…",success:"ROBO đã bám được mỏm đá tiếp theo!",retry:"ROBO giữ vững chỗ bám. Em sẽ gặp lại câu này.",end:"ROBO đã chạm cờ trên đỉnh núi!"},svg=>{
+  <g class="gm-route-foe" visibility="hidden"><g class="gm-foe-entrance">
+  <path d="M-37 21-31-13-10-29 20-24 37-4 38 20 14 28-17 28Z" fill="#a07858" stroke="#573f37" stroke-width="4"/>
+  <path d="m-32-11 17 6 11-20m26 3L9-4l12 12m-24 12 6 7" fill="none" stroke="#d6b587" stroke-width="5" stroke-linecap="round"/>
+  <path d="M-17 3l9 3m18 0 8-3M-5 16q7-5 12 0" fill="none" stroke="#573f37" stroke-width="3" stroke-linecap="round"/>
+  </g></g>
+  `,{unit:"chặng leo",route:"Chân núi → Đỉnh núi",checkpoint:"Mỏm đá",
+    start:"Chạm vào mỏm đá có số để mở câu hỏi.",advance:"Bám mỏm đá",moving:"ROBO bám dây và leo lên…",
+    success:"ROBO đã bám được mỏm đá mới!",end:"ROBO đã chạm cờ trên đỉnh núi!",
+    obstacle:"Đá chắn đường",intro:"ROBO trượt về mỏm vừa bám. Trả lời đúng 2 câu liên tiếp để dọn đá.",
+    retry:"Đá lăn xuống. ROBO đang bám mỏm cũ.",cleared:"Đã dọn đá. Chạm vào mỏm kế tiếp để leo."},svg=>{
     const trail=svg.querySelector(".gm-trail"),actor=svg.querySelector(".gm-actor"),stops=svg.querySelector(".gm-stops");
+    const foe=svg.querySelector(".gm-route-foe");
     const length=trail.getTotalLength();
+    const point=p=>trail.getPointAtLength(length*p);
     const markers=Array.from({length:s.n+1},(_,i)=>{
-      const point=trail.getPointAtLength(length*i/s.n);
+      const at=point(i/s.n);
       const circle=document.createElementNS(svg.namespaceURI,"circle");
-      circle.setAttribute("cx",point.x);circle.setAttribute("cy",point.y);circle.setAttribute("r",i%3===0?6:3.5);
+      circle.setAttribute("cx",at.x);circle.setAttribute("cy",at.y);circle.setAttribute("r",i%3===0?6:3.5);
       circle.setAttribute("stroke","#233c52");circle.setAttribute("stroke-width","2");
       stops.append(circle);return circle;
     });
-    return(p,t)=>{
-      const point=trail.getPointAtLength(length*p);
-      actor.setAttribute("transform",`translate(${point.x-15} ${point.y+22-6*t}) rotate(${-9*t})`);
-      markers.forEach((dot,i)=>dot.setAttribute("fill",i<=p*s.n+.01?"#fbbf24":"#e0f2fe"));
+    return{
+      point(p){const at=point(p);return{x:at.x+12,y:at.y-5}},
+      draw(p,t){
+        const at=point(p);
+        actor.setAttribute("transform",`translate(${at.x-15} ${at.y+22-6*t}) rotate(${-9*t})`);
+        markers.forEach((dot,i)=>dot.setAttribute("fill",i<=p*s.n+.01?"#fbbf24":"#e0f2fe"));
+      },
+      block(show,p){
+        const at=point(Math.min(1,p+1/s.n));
+        foe.setAttribute("transform",`translate(${at.x+24} ${at.y-12})`);
+        foe.setAttribute("visibility",show?"visible":"hidden");
+      }
     };
   });
 }
 function gRace(s){
-  const sc=el("div","gm-race");sc.setAttribute("aria-hidden","true");
-  const lane=(ic,lab)=>{const ln=el("div","gm-lane"),b=el("span","boat",ic);ln.append(el("span","lb",lab),b);sc.append(ln);return b};
-  const me=lane("🚤","ROBO"),rv=lane("🦈","Cá Mập");
-  gInline(s,sc,ok=>{me.style.left=s.ok.size/s.n*84+"%";rv.style.left=Math.min(s.n,s.w)/s.n*84+"%";if(ok===false)replay(rv)});
+  checkpointRoute(s,"race",`
+  <defs>
+    <linearGradient id="gm-river" x2="0" y2="1"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#075985"/></linearGradient>
+    <pattern id="gm-finish" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="14" height="14" fill="#f8fafc"/><path d="M0 0h7v7H0Zm7 7h7v7H7Z" fill="#0f172a"/></pattern>
+  </defs>
+  <path d="M0 134Q144 63 259 123T489 126Q585 78 720 123V222H0Z" fill="#79b692"/>
+  <path d="M0 163Q132 108 264 149T513 145Q614 110 720 144V340H0Z" fill="url(#gm-river)"/>
+  <path d="M0 290Q166 319 304 293t236 5q95 16 180-5v47H0Z" fill="#287e63"/>
+  <path d="M0 291q171 31 306 3t236 5q95 15 178-4" fill="none" stroke="#b4df9c" stroke-width="12"/>
+  <g class="gm-water-ripple" fill="none" stroke="#bae6fd" stroke-width="3" stroke-linecap="round" opacity=".8">
+    <path d="M15 179h69m115-11h59m129 8h90m58-17h63m-503 89h51m107 18h69m110-19h78m115 13h41"/>
+  </g>
+  <path d="M72 236q148-20 284 0t289 0" fill="none" stroke="#bae6fd" stroke-width="2" stroke-dasharray="8 10" opacity=".75"/>
+  <path d="M661 168v106" stroke="#0f3d7a" stroke-width="5" stroke-linecap="round"/><path d="M665 172h40v33h-40z" fill="url(#gm-finish)"/>
+  <g class="gm-buoys"></g>
+  <g class="gm-rival-fin"><path d="M-24 11q19 4 46 0" fill="none" stroke="#e0f2fe" stroke-width="3" stroke-linecap="round"/>
+    <path d="M-11 10 6-11q3 12 12 21Z" fill="#47657d" stroke="#233c52" stroke-width="2"/>
+  </g>
+  <g class="gm-actor"><g class="gm-animal">
+    <path class="gm-boat-wake" d="M-63 9q15 2 26-1m-39 8q18 5 38-1" fill="none" stroke="#e0f2fe" stroke-width="4" stroke-linecap="round"/>
+    <g transform="translate(-5 0) scale(.62)">${GAME_ROBO}</g>
+    <path d="M-40 0h81L25 19h-43q-13 0-22-19Z" fill="#fbbf24" stroke="#78350f" stroke-width="3"/>
+    <path d="M-34 6h65l-7 9h-42Z" fill="#ea580c"/>
+    <g class="gm-oar"><path d="M-4-10 27 19" stroke="#78350f" stroke-width="4" stroke-linecap="round"/><path d="m21 14 13 6-3 8-9-7Z" fill="#fde68a" stroke="#78350f" stroke-width="2"/></g>
+  </g></g>
+  <g class="gm-route-foe" visibility="hidden"><g class="gm-foe-entrance">
+    <path d="M-43 16q12-20 31-23L1-31l14 22q21 0 32 15-4 17-34 20-34 6-56-10Z" fill="#647d94" stroke="#233c52" stroke-width="4"/>
+    <path d="M-27 20q28-5 70-13-8 22-43 21Z" fill="#e2e8f0"/>
+    <circle cx="26" cy="4" r="4" fill="#172554"/>
+    <path d="M21 17h17m-13 0 3 5 3-5" fill="#fff" stroke="#233c52" stroke-width="2"/>
+    <path d="M-48 31q17 6 30 1m41 1 20-3" fill="none" stroke="#e0f2fe" stroke-width="4" stroke-linecap="round"/>
+  </g></g>
+  `,{unit:"phao",route:"Vạch xuất phát → Vạch đích",checkpoint:"Phao",
+    start:"Chạm vào phao có số để mở câu hỏi.",advance:"Chèo qua phao",moving:"ROBO đang chèo qua phao…",
+    success:"Thuyền đã qua phao!",end:"Thuyền ROBO đã về đích!",
+    obstacle:"Cá mập chắn đường",intro:"Cá mập bơi sát thuyền. Trả lời đúng 2 câu liên tiếp để cá mập bơi đi.",
+    retry:"Cá mập áp sát. Thuyền dừng trước phao.",cleared:"Cá mập đã bơi đi. Chạm vào phao để chèo tiếp."},svg=>{
+    const boat=svg.querySelector(".gm-actor"),shark=svg.querySelector(".gm-route-foe"),buoys=svg.querySelector(".gm-buoys");
+    const fin=svg.querySelector(".gm-rival-fin");
+    const point=p=>({x:gameMix(76,629,p),y:232+Math.sin(Math.PI*p*2)*10});
+    const markers=[];
+    for(let i=1;i<=s.n;i++){
+      const at=point(i/s.n),dot=document.createElementNS(svg.namespaceURI,"circle");
+      dot.setAttribute("cx",at.x);dot.setAttribute("cy",at.y);dot.setAttribute("r","7");
+      dot.setAttribute("stroke","#0f3d7a");dot.setAttribute("stroke-width","2");
+      buoys.append(dot);markers.push(dot);
+    }
+    return{
+      point,
+      draw(p,t){
+        const at=point(p);
+        boat.setAttribute("transform",`translate(${at.x-9} ${at.y-13-5*t}) rotate(${-5*t})`);
+        const rival=point(Math.min(.98,p*.86+.11+s.w/s.n*.12));
+        fin.setAttribute("transform",`translate(${rival.x} ${rival.y-63})`);
+        markers.forEach((dot,i)=>dot.setAttribute("fill",i+1<=p*s.n+.01?"#6ee7b7":"#fbbf24"));
+      },
+      block(show,p){
+        const at=point(Math.min(1,p+1/s.n));
+        shark.setAttribute("transform",`translate(${at.x} ${at.y+3})`);
+        shark.setAttribute("visibility",show?"visible":"hidden");
+        fin.setAttribute("visibility",show?"hidden":"visible");
+      }
+    };
+  });
 }
 function gPuzzle(s){
   const L=lvShell(s),cols=s.n>9?4:3,pz=el("div","gm-pz"),pic=el("div","gm-pic"),grid=el("div","gm-tiles");
