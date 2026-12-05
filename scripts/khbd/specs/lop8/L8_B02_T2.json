@@ -1,0 +1,254 @@
+{
+  "grade": 8,
+  "kind": "bai_hoc",
+  "classes": [
+    "8A1"
+  ],
+  "teach_dates": {
+    "8A1": "28/08/2026"
+  },
+  "teach_date": "28/08/2026",
+  "prep_date": "22/08/2026",
+  "subject": "Tin học",
+  "topic": "Thông tin trong môi trường số",
+  "lesson_no": "2",
+  "lesson_title": "Thông tin trong môi trường số",
+  "tiet_in_lesson": 2,
+  "tiet_total": 2,
+  "ppct": 4,
+  "week": 4,
+  "duration": 45,
+  "sgk_pages": "12–13",
+  "output": "KHBD_Tin_học/Lớp_8/Tuần_04/KHBD_Tin_hoc_Lớp_8_Tiet04_Bai_2_Thong_tin_trong_moi_truong_so_Tiet_2.docx",
+  "knowledge": [
+    "Các căn cứ đánh giá độ tin cậy của thông tin số gồm nguồn cung cấp, khả năng kiểm chứng và dấu hiệu sai lệch (SGK tr. 12–13)."
+  ],
+  "yccd": [
+    "Đánh giá độ tin cậy của một thông báo bằng nguồn và thời điểm ban hành."
+  ],
+  "figures": {
+    "9035e3204bd917ec7769aeecd13ec65985c8177dc8d56929a0e3ea22db13b4c5": {
+      "file": "KHBD_Tin_học/Lớp_8/_hinh_SGK/Bai_02/t2_9035e3204bd9.png",
+      "caption": "Tình huống kiểm chứng thông tin từ nguồn số (SGK Tin học 8, tr. 12–13)."
+    }
+  },
+  "batch_version": 1,
+  "sources": {
+    "sgk": "SGK/SGK_json/thcs-full/08-sgk-tin-hoc-8_full.json",
+    "lesson_id": "VN_GDPT2018_G08_TINHOC_BAI02",
+    "exercise": "Tình huống và đáp án do giáo viên thiết kế theo nội dung bài."
+  },
+  "nl_dac_thu": [
+    {
+      "code": "NLc",
+      "text": "Đánh giá độ tin cậy của một thông báo bằng nguồn và thời điểm ban hành",
+      "acts": [
+        3,
+        4
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "1.2",
+      "desc": 0,
+      "text": "Đánh giá độ tin cậy của một thông báo bằng nguồn và thời điểm ban hành; minh chứng là phiếu kiểm chứng có ghi dữ kiện còn thiếu",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Tự hoàn thiện và kiểm tra sản phẩm: Phiếu kiểm chứng có ghi dữ kiện còn thiếu",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Giao tiếp và hợp tác",
+      "text": "Trao đổi với bạn về tình huống “Nếu bản có tên đơn vị ban hành nhưng nằm trên một tài khoản lạ, em xác minh bằng kênh nào” và bảo vệ kết luận bằng dữ kiện",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trung thực",
+      "text": "Ghi kết quả quan sát của bản thân khi thực hiện nhiệm vụ “Đánh giá độ tin cậy của một thông báo bằng nguồn và thời điểm ban hành”, đánh dấu chỗ đã sửa sau khi đối chiếu",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Trách nhiệm",
+      "text": "Kiểm tra đủ các chi tiết trước khi nộp sản phẩm: Phiếu kiểm chứng có ghi dữ kiện còn thiếu",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Máy tính giáo viên, máy chiếu và máy tính cho học sinh thực hành theo cặp."
+    ],
+    "hs": [
+      "SGK Tin học 8, tr. 12–13. Hình trích theo bài, phiếu ghi kết quả và vở học sinh."
+    ]
+  },
+  "activities": [
+    {
+      "minutes": 5,
+      "muc_tieu": "Nêu được nhận xét ban đầu về các căn cứ đánh giá độ tin cậy của thông tin số gồm nguồn cung cấp, khả năng kiểm chứng và dấu hiệu sai lệch (SGK tr. 12–13).",
+      "noi_dung": "Phân tích tình huống Hình 2.3; xác định nguồn, dấu hiệu thiếu kiểm chứng và tác hại có thể có. (SGK Tin học 8, tr. 12–13).",
+      "san_pham": "Bảng ghi dấu hiệu cần kiểm tra và kết luận có căn cứ.",
+      "danh_gia": "GV nghe lí do và ghi lại điểm HS còn phân vân.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Phân tích tình huống Hình 2.3; xác định nguồn, dấu hiệu thiếu kiểm chứng và tác hại có thể có."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS ghi dự đoán trước khi trao đổi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai HS so sánh căn cứ đã dùng."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV liên hệ dự đoán với nội dung cần khám phá: Các căn cứ đánh giá độ tin cậy của thông tin số gồm nguồn cung cấp, khả năng kiểm chứng và dấu hiệu sai lệch (SGK tr. 12–13)."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Bảng ghi dấu hiệu cần kiểm tra và kết luận có căn cứ.",
+        "Căn cứ thảo luận: Các căn cứ đánh giá độ tin cậy của thông tin số gồm nguồn cung cấp, khả năng kiểm chứng và dấu hiệu sai lệch (SGK tr. 12–13)."
+      ]
+    },
+    {
+      "minutes": 17,
+      "muc_tieu": "Giải thích được các căn cứ đánh giá độ tin cậy của thông tin số gồm nguồn cung cấp, khả năng kiểm chứng và dấu hiệu sai lệch (SGK tr. 12–13).",
+      "noi_dung": "Đối chiếu nội dung, nguồn/tác giả và bằng chứng; phân biệt thông tin đáng tin với nội dung sai lệch theo gợi ý SGK tr.12–13. (SGK Tin học 8, tr. 12–13).",
+      "san_pham": "Phiếu kiểm chứng tin giả có nguồn đối chiếu và lí do kết luận.",
+      "danh_gia": "GV đối chiếu câu trả lời với kiến thức cần chốt và yêu cầu HS giải thích bằng ví dụ của tiết học.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "GV giao nhiệm vụ. Đối chiếu nội dung, nguồn/tác giả và bằng chứng; phân biệt thông tin đáng tin với nội dung sai lệch theo gợi ý SGK tr.12–13."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            {
+              "fig": "9035e3204bd917ec7769aeecd13ec65985c8177dc8d56929a0e3ea22db13b4c5",
+              "width_cm": 7.4
+            },
+            "HS đối chiếu hình với nội dung đang học; ghi lại một chi tiết giúp giải thích kết quả."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Một ảnh chụp thông báo bị mất tên đơn vị và ngày ban hành. Cần tìm thêm bằng chứng nào?",
+            "HS chỉ vào chi tiết của hình hoặc kết quả thao tác làm căn cứ cho câu trả lời."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV đối chiếu câu trả lời với SGK và chốt ý chính."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Câu hỏi đối chiếu: Một ảnh chụp thông báo bị mất tên đơn vị và ngày ban hành. Cần tìm thêm bằng chứng nào?",
+        "Chốt kiến thức: Tìm bản gốc trên kênh của đơn vị có thẩm quyền, kiểm tra thời điểm và đối chiếu nội dung. Nếu chưa đủ căn cứ, tạm dừng chia sẻ."
+      ]
+    },
+    {
+      "minutes": 15,
+      "muc_tieu": "Đánh giá độ tin cậy của một thông báo bằng nguồn và thời điểm ban hành.",
+      "noi_dung": "So sánh ảnh chụp thông báo đã cắt mất ngày với bản thông báo có ngày và đơn vị ban hành. Ghi dữ kiện nào cần kiểm tra trước khi chia sẻ. (Vận dụng nội dung SGK Tin học 8, tr. 12–13).",
+      "san_pham": "Phiếu kiểm chứng có ghi dữ kiện còn thiếu.",
+      "danh_gia": "Đối chiếu bài làm với đáp án và yêu cầu HS giải thích một quyết định.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "So sánh ảnh chụp thông báo đã cắt mất ngày với bản thông báo có ngày và đơn vị ban hành. Ghi dữ kiện nào cần kiểm tra trước khi chia sẻ."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "Mức cơ bản: HS thực hiện nhiệm vụ, ghi kết quả và căn cứ."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Các cặp kiểm tra chéo sản phẩm. Mức nâng cao: dự đoán kết quả trong tình huống tiếp theo. Nếu bản có tên đơn vị ban hành nhưng nằm trên một tài khoản lạ, em xác minh bằng kênh nào?"
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV đối chiếu kết quả; HS chỉ rõ điểm đã sửa nếu có."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Đối chiếu nguồn ban đầu, ngày áp dụng, phạm vi và nội dung đầy đủ. Nếu thiếu căn cứ thì ghi rõ chưa xác minh và hoãn chia sẻ."
+      ]
+    },
+    {
+      "minutes": 8,
+      "muc_tieu": "Vận dụng quy tắc đã học để giải thích một trường hợp mới.",
+      "noi_dung": "Nếu bản có tên đơn vị ban hành nhưng nằm trên một tài khoản lạ, em xác minh bằng kênh nào? (Liên hệ SGK Tin học 8, tr. 12–13).",
+      "san_pham": "Câu trả lời cá nhân có căn cứ cho trường hợp thay đổi.",
+      "danh_gia": "Đạt khi kết luận phù hợp với tình huống và có căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Nếu bản có tên đơn vị ban hành nhưng nằm trên một tài khoản lạ, em xác minh bằng kênh nào?"
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS suy nghĩ độc lập, đánh dấu dữ kiện thay đổi so với bài luyện tập."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Một HS trình bày; bạn khác kiểm tra bằng ví dụ hoặc thao tác."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV xác nhận đáp án, yêu cầu HS ghi điều kiện để kết luận đúng."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Tìm văn bản trên kênh chính thức hoặc xác nhận trực tiếp với đơn vị ban hành."
+      ]
+    }
+  ]
+}

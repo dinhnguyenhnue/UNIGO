@@ -1,0 +1,259 @@
+{
+  "grade": 1,
+  "classes": [
+    "1A1",
+    "1C1"
+  ],
+  "subject": "Tin học",
+  "kind": "bai_hoc",
+  "topic": "",
+  "lesson_no": "18",
+  "lesson_title": "Làm quen lập trình trực quan",
+  "tiet_in_lesson": 1,
+  "tiet_total": 1,
+  "ppct": 20,
+  "week": 21,
+  "prep_date": "19/12/2026",
+  "teach_dates": {
+    "1A1": "21/12/2026",
+    "1C1": "22/12/2026"
+  },
+  "duration": 35,
+  "output": "KHBD_Tin_học/Lớp_1/Tuần_21/KHBD_Tin_hoc_Lớp_1_Tiet20_Lam_quen_lap_trinh_truc_quan.docx",
+  "yccd": [
+    "Nhận biết khối lệnh và ghép lệnh"
+  ],
+  "knowledge": [
+    "Ý nghĩa của hai khối mũi tên: sang phải một ô, lên trên một ô.",
+    "Thứ tự thực hiện các khối đã ghép, từ trái sang phải."
+  ],
+  "nl_dac_thu": [
+    {
+      "code": "NLa",
+      "text": "Dùng chuột kéo từng khối mũi tên vào vùng ghép lệnh của nhân vật mèo",
+      "acts": [
+        2,
+        3
+      ]
+    },
+    {
+      "code": "NLc",
+      "text": "Chọn và ghép hai khối để mèo đi qua ô cá rồi đến ô nhà",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "3.4",
+      "text": "Chỉ lần lượt từng khối và đọc lệnh cho mèo đi qua cá rồi về nhà trước khi chạy thử",
+      "acts": [
+        3
+      ],
+      "desc": 0
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Giao tiếp và hợp tác",
+      "text": "Một em đọc từng thẻ, bạn đóng vai rô-bốt làm theo rồi hai em đổi vai",
+      "acts": [
+        1
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trách nhiệm",
+      "text": "Đưa chuột cho bạn ở lượt thứ hai và theo dõi đường đi để cùng kiểm tra ô ghé trước khi về nhà",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Máy chiếu và máy tính mở sẵn ScratchJr. Chuẩn bị sân khấu bật lưới, mèo ở một ô giữa sân khấu, cá ở ô bên phải mèo, nhà ở ô ngay trên cá. Đánh dấu ô xuất phát để đặt lại mèo sau mỗi lượt.",
+      "Hai thẻ mũi tên phải, lên và các thẻ hình hạt giống, giọt nước, cây non."
+    ],
+    "hs": [
+      "Mỗi cặp có một máy mở sẵn cảnh mèo, một bộ thẻ như của GV và bảng ô vuông để di chuyển quân rô-bốt."
+    ]
+  },
+  "methods": [
+    "Nhập vai rô-bốt để nối ý nghĩa của cử chỉ với biểu tượng trên khối lệnh.",
+    "Dự đoán đường đi, ghép khối, chạy thử và đối chiếu từng bước theo cặp."
+  ],
+  "activities": [
+    {
+      "minutes": 5,
+      "muc_tieu": "Ý nghĩa của hai thẻ mũi tên.",
+      "noi_dung": "Trò chơi rô-bốt trên bảng ô vuông.",
+      "san_pham": "Hai lượt di chuyển quân theo thẻ của bạn.",
+      "danh_gia": "GV giơ ngẫu nhiên một thẻ để từng em chỉ hướng trước khi bạn di chuyển.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV đặt quân ở giữa bảng và giơ thẻ →. Hỏi: “Rô-bốt bước sang ô nào?”"
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện",
+          "lines": [
+            "- *Mức cơ bản:* một em giơ và đọc một thẻ, bạn dịch quân một ô rồi đổi vai.",
+            "- *Mức nâng cao:* bạn giơ lần lượt → và ↑, rô-bốt đi hai bước."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- Một cặp diễn lại. Cả lớp chỉ ô quân dừng sau thẻ thứ nhất."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận",
+          "lines": [
+            "- GV đặt thẻ cạnh khối mũi tên cùng hướng trên màn hình để chuyển sang thao tác trên máy."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "→: sang ô bên phải. ↑: lên ô ngay phía trên. Với → rồi ↑, quân dừng ở ô phía trên bên phải so với chỗ bắt đầu."
+      ]
+    },
+    {
+      "minutes": 11,
+      "muc_tieu": "Biểu tượng, tác dụng và thứ tự của hai khối di chuyển.",
+      "noi_dung": "Khám phá hai khối màu xanh trong ScratchJr qua một lần chạy từng khối và một lần chạy chuỗi.",
+      "san_pham": "Lời dự đoán và chuỗi hai khối nối liền trên máy.",
+      "danh_gia": "GV mời HS chỉ mối nối, đọc từng khối và chỉ vị trí mèo sau mỗi bước.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV chọn mèo, mở nhóm chuyển động, giữ số 1 dưới mỗi mũi tên. Kéo khối → xuống vùng lập trình, nháy vào khối. Hỏi: “Mèo vừa đến chỗ nào?”"
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện",
+          "lines": [
+            "- *Mức cơ bản:* đặt mèo lại chỗ cũ. HS kéo khối ↑ sát bên phải khối → đến khi hai khối khớp nhau. Chỉ và đọc từ khối bên trái.",
+            "- *Mức nâng cao:* dự đoán nơi mèo ghé đầu tiên nếu đổi chỗ hai khối."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- HS nháy khối đầu chuỗi → ↑. Một em chỉ ô cá, một em chỉ ô nhà theo đường mèo vừa đi."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận",
+          "lines": [
+            "- GV tách hai khối, nháy riêng khối → từ ô xuất phát. Hỏi: “Muốn mèo đi tiếp lên nhà trong cùng một lượt, em cần làm gì?”"
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Khối → đưa mèo sang ô cá. Khi hai khối nối theo thứ tự → ↑, mèo ghé cá rồi lên nhà. Nếu ↑ đứng đầu, mèo đi lên ô trống trước.",
+        "**Chốt kiến thức:** Mỗi khối mũi tên cho mèo đi theo một hướng. Ghép các khối liền nhau rồi nháy khối đầu, mèo làm lần lượt từ trái sang phải."
+      ]
+    },
+    {
+      "minutes": 13,
+      "muc_tieu": "Chuỗi khối đúng với cả điểm ghé và đích đến.",
+      "noi_dung": "Thử thách “Ghé lấy cá rồi về nhà” theo hai lượt đổi vai.",
+      "san_pham": "Chuỗi khối trên máy và lời giải thích về ô mèo ghé đầu tiên.",
+      "danh_gia": "GV quan sát từng em chọn khối, ghép khít và chạy từ vị trí xuất phát. Hỏi mèo có đi qua cá trước khi tới nhà hay không.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV yêu cầu tháo các khối, đặt mèo về dấu xuất phát. “Em hãy cho mèo ghé cá trước, rồi về nhà trong một lần nháy.”"
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện",
+          "lines": [
+            "- *Mức cơ bản:* bạn A xếp hai thẻ, đọc đường đi. Bạn B ghép trên máy và chạy thử. Đặt lại mèo, tháo chuỗi rồi đổi vai.",
+            "- *Mức nâng cao:* thử chuỗi ↑ → từ cùng ô xuất phát. So sánh ô đầu tiên với lượt vừa chạy."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- Một cặp chỉ vào cá khi đọc lệnh đầu. GV hỏi: “Mèo đã về đến nhà, làm sao em biết mèo có ghé cá?”"
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận",
+          "lines": [
+            "- GV cho chạy chậm bằng cách dùng ngón tay lần theo hai thẻ khi bạn chỉ từng ô. Nếu bỏ qua cá, HS đổi thứ tự khối và thử lại từ dấu xuất phát."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Chuỗi → ↑: bước 1 đến cá, bước 2 đến nhà. Chuỗi ↑ →: bước 1 lên ô trống, bước 2 vẫn đến nhà nhưng bỏ qua cá."
+      ]
+    },
+    {
+      "minutes": 6,
+      "muc_tieu": "Thứ tự lệnh trong một tình huống kể chuyện ngắn.",
+      "noi_dung": "Dùng hai khối mũi tên để kể đường đi tưới hạt của rô-bốt.",
+      "san_pham": "Cặp thẻ lệnh và câu kể theo đường đi.",
+      "danh_gia": "Mỗi em đặt hai thẻ trước mặt và chỉ ô lấy nước. GV kiểm tra thẻ đầu và thẻ sau.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV đặt quân ở giữa bảng, giọt nước ngay phía trên quân và hạt giống ở ô bên phải giọt nước. “Rô-bốt đi thế nào để lấy nước rồi mới tới hạt?”"
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện",
+          "lines": [
+            "- *Mức cơ bản:* mỗi em xếp hai thẻ theo đường đi. Bạn bên cạnh lần theo từng thẻ.",
+            "- *Mức nâng cao:* thử đi sang phải trước và chỉ ra việc rô-bốt bỏ sót."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- Một em đọc lệnh, một em kể: “Đầu tiên… Sau đó…”. Khi rô-bốt mang nước đến hạt, GV đặt thẻ cây non vào ô hạt."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận",
+          "lines": [
+            "- GV mời cả lớp đọc lại hai lệnh. Giữ thứ tự hai sự việc để nối sang bài Kể chuyện số."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "↑ rồi →: lấy nước ở ô trên, đi sang phải đến hạt. Nếu sang phải trước rồi đi lên, rô-bốt đến hạt nhưng chưa lấy nước."
+      ]
+    }
+  ],
+  "rubric": [
+    {
+      "tieu_chi": "Nhận biết khối mũi tên",
+      "T": "Tự chọn đúng cả hai khối và chỉ đúng ô kế tiếp của mỗi khối.",
+      "H": "Chọn đúng hai khối khi đối chiếu với thẻ mẫu.",
+      "C": "Còn nhầm hướng dù đã đối chiếu với thẻ."
+    },
+    {
+      "tieu_chi": "Ghép và chạy chuỗi",
+      "T": "Tự ghép → ↑ liền nhau và chạy cho mèo ghé cá rồi về nhà.",
+      "H": "Hoàn thành đường đi sau gợi ý về thứ tự hoặc mối nối.",
+      "C": "Vẫn chỉ chạy được từng khối hoặc mèo bỏ qua cá sau gợi ý."
+    },
+    {
+      "tieu_chi": "Đọc lệnh theo đường đi mới",
+      "T": "Tự xếp ↑ → và kể đúng hai việc lấy nước, đến hạt theo thứ tự.",
+      "H": "Xếp và đọc đúng hai lệnh khi được nhắc chỉ lần lượt từng ô.",
+      "C": "Còn đảo hai lệnh hoặc bỏ ô lấy nước sau khi được nhắc."
+    }
+  ]
+}

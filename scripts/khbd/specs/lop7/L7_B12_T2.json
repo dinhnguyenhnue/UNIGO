@@ -1,351 +1,351 @@
 {
- "grade": 7,
- "kind": "bai_hoc",
- "classes": [
-  "7A1"
- ],
- "teach_dates": {
-  "7A1": "23/02/2027"
- },
- "subject": "Tin học",
- "topic": "Chủ đề 4: Ứng dụng tin học",
- "lesson_no": "12",
- "lesson_title": "Định dạng đối tượng trên trang chiếu",
- "tiet_in_lesson": 2,
- "tiet_total": 2,
- "ppct": 30,
- "week": 30,
- "prep_date": "20/02/2027",
- "duration": 45,
- "sgk_pages": "61–62, 65–67",
- "output": "KHBD_Tin_học/Lớp_7/Tuần_30/KHBD_Tin_hoc_Lớp_7_Tiet30_Bai_12_Dinh_dang_doi_tuong_tren_trang_chieu_Tiet_2.docx",
- "figures_from": "KHBD_Tin_học/Lớp_7/_hinh_SGK/Bai_12/figures.json",
- "yccd": [
-  "Sao chép dữ liệu từ tệp văn bản sang trang chiếu; chèn hình ảnh minh họa.",
-  "Định dạng văn bản, ảnh minh họa hợp lý."
- ],
- "knowledge": [
-  "Vai trò của hình ảnh minh hoạ và hai căn cứ chọn ảnh: phù hợp với nội dung, có tính thẩm mĩ; kích thước, vị trí ảnh hợp lí.",
-  "Mẫu định dạng (theme) trong nhóm Themes của thẻ Design; nút More của Themes và Variants; áp dụng cho trang được chọn hoặc cả bài.",
-  "Chèn hình ảnh bằng Insert/Pictures hoặc Copy – Paste; lưu ý chọn lọc ảnh và bản quyền hình ảnh.",
-  "Định dạng hình ảnh: thay đổi lớp (Send Backward, Bring Forward), vị trí, kích thước giữ tỉ lệ, đường viền (Picture Border)."
- ],
- "nl_dac_thu": [
-  {
-   "code": "NLa",
-   "text": "Chèn ảnh vào trang tiêu đề, đưa ảnh xuống dưới chữ bằng Send Backward, kéo nút góc để đổi kích thước giữ tỉ lệ và thêm Picture Border như Hình 12.10",
-   "acts": [
-    2,
-    3
-   ]
-  },
-  {
-   "code": "NLb",
-   "text": "Chỉ dùng ảnh tự chụp hoặc ảnh có giấy phép sử dụng cho bài trình chiếu và ghi nguồn ảnh ở góc trang chiếu",
-   "acts": [
-    2,
-    4
-   ]
-  },
-  {
-   "code": "NLd",
-   "text": "Đưa bảng kết quả tính toán của dự án từ THXanh.xlsx vào trang Dự kiến kết quả và chọn mẫu định dạng thống nhất cho tệp Truonghocxanh.pptx",
-   "acts": [
-    3
-   ]
-  }
- ],
- "nls": [
-  {
-   "code": "3.3",
-   "desc": 0,
-   "text": "HS chỉ ra ảnh nào được phép dùng (ảnh tự chụp, ảnh có giấy phép tự do) và ảnh nào không nên dùng khi chưa xin phép tác giả",
-   "acts": [
-    2,
-    4
-   ]
-  },
-  {
-   "code": "5.3",
-   "desc": 0,
-   "text": "HS chọn công cụ Themes, Picture Border, Send Backward phù hợp để tạo trang tiêu đề ấn tượng mà không che nội dung",
-   "acts": [
-    2,
-    3
-   ]
-  }
- ],
- "nl_chung": [
-  {
-   "name": "Tự chủ và tự học",
-   "text": "Tự tìm trên thẻ Format các lệnh cắt hình (Crop) và quay hình (Rotate) ngoài các lệnh GV đã hướng dẫn",
-   "acts": [
-    3
-   ]
-  },
-  {
-   "name": "Giao tiếp và hợp tác",
-   "text": "Nhóm thống nhất chọn một mẫu định dạng chung cho cả bài báo cáo và giải thích lí do chọn",
-   "acts": [
-    3
-   ]
-  },
-  {
-   "name": "Giải quyết vấn đề và sáng tạo",
-   "text": "Xử lí trường hợp ảnh che mất chữ trên trang tiêu đề bằng cách đổi lớp, đổi kích thước hoặc vị trí ảnh",
-   "acts": [
-    2
-   ]
-  }
- ],
- "pham_chat": [
-  {
-   "name": "Trung thực",
-   "text": "Ghi đúng nguồn của từng ảnh đã dùng, không nhận ảnh của người khác là ảnh mình chụp",
-   "acts": [
-    4
-   ]
-  },
-  {
-   "name": "Trách nhiệm",
-   "text": "Chọn ảnh lành mạnh, đúng chủ đề cây xanh, không đưa ảnh cá nhân của bạn khác vào bài khi chưa được đồng ý",
-   "acts": [
-    3,
-    4
-   ]
-  },
-  {
-   "name": "Chăm chỉ",
-   "text": "Hoàn thành ba nhiệm vụ Luyện tập và chỉnh lại kích thước, vị trí ảnh cho cân đối",
-   "acts": [
-    3
-   ]
-  }
- ],
- "equipment": {
-  "gv": [
-   "Máy tính có Microsoft PowerPoint, Excel, máy chiếu; thư mục AnhTruonghocxanh gồm 6 ảnh tự chụp vườn trường và 2 ảnh “không phù hợp” (ảnh hoạt hình, ảnh mờ) để HS lựa chọn.",
-   "Hình SGK đã trích: Hình 12.6, 12.7–12.8, 12.9, 12.10 (SGK Tin học 7, trang 65–67).",
-   "Bốn thẻ phát biểu đúng/sai (SGK tr.62)."
+  "grade": 7,
+  "kind": "bai_hoc",
+  "classes": [
+    "7A1"
   ],
-  "hs": [
-   "SGK Tin học 7, trang 61–62, 65–67.",
-   "Tệp Truonghocxanh.pptx của nhóm, tệp THXanh.xlsx (trang tính 6. Hoàn thiện), Baitaptinhoc7.pptx và ảnh đã sưu tầm."
+  "teach_dates": {
+    "7A1": "23/02/2027"
+  },
+  "subject": "Tin học",
+  "topic": "Chủ đề 4: Ứng dụng tin học",
+  "lesson_no": "12",
+  "lesson_title": "Định dạng đối tượng trên trang chiếu",
+  "tiet_in_lesson": 2,
+  "tiet_total": 2,
+  "ppct": 30,
+  "week": 30,
+  "prep_date": "20/02/2027",
+  "duration": 45,
+  "sgk_pages": "61–62, 65–67",
+  "output": "KHBD_Tin_học/Lớp_7/Tuần_30/KHBD_Tin_hoc_Lớp_7_Tiet30_Bai_12_Dinh_dang_doi_tuong_tren_trang_chieu_Tiet_2.docx",
+  "figures_from": "KHBD_Tin_học/Lớp_7/_hinh_SGK/Bai_12/figures.json",
+  "yccd": [
+    "Sao chép dữ liệu từ tệp văn bản sang trang chiếu; chèn hình ảnh minh họa.",
+    "Định dạng văn bản, ảnh minh họa hợp lý."
+  ],
+  "knowledge": [
+    "Vai trò của hình ảnh minh hoạ và hai căn cứ chọn ảnh: phù hợp với nội dung, có tính thẩm mĩ; kích thước, vị trí ảnh hợp lí.",
+    "Mẫu định dạng (theme) trong nhóm Themes của thẻ Design; nút More của Themes và Variants; áp dụng cho trang được chọn hoặc cả bài.",
+    "Cách chèn hình ảnh bằng Insert/Pictures hoặc Copy – Paste; lưu ý chọn lọc ảnh và bản quyền hình ảnh.",
+    "Cách định dạng hình ảnh: thay đổi lớp (Send Backward, Bring Forward), vị trí, kích thước giữ tỉ lệ, đường viền (Picture Border)."
+  ],
+  "nl_dac_thu": [
+    {
+      "code": "NLa",
+      "text": "Chèn ảnh vào trang tiêu đề, đưa ảnh xuống dưới chữ bằng Send Backward, kéo nút góc để đổi kích thước giữ tỉ lệ và thêm Picture Border như Hình 12.10",
+      "acts": [
+        2,
+        3
+      ]
+    },
+    {
+      "code": "NLb",
+      "text": "Chỉ dùng ảnh tự chụp hoặc ảnh có giấy phép sử dụng cho bài trình chiếu và ghi nguồn ảnh ở góc trang chiếu",
+      "acts": [
+        2,
+        4
+      ]
+    },
+    {
+      "code": "NLd",
+      "text": "Đưa bảng kết quả tính toán của dự án từ THXanh.xlsx vào trang Dự kiến kết quả và chọn mẫu định dạng thống nhất cho tệp Truonghocxanh.pptx",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "3.3",
+      "desc": 0,
+      "text": "HS chỉ ra ảnh nào được phép dùng (ảnh tự chụp, ảnh có giấy phép tự do) và ảnh nào không nên dùng khi chưa xin phép tác giả",
+      "acts": [
+        2,
+        4
+      ]
+    },
+    {
+      "code": "5.3",
+      "desc": 0,
+      "text": "HS chọn công cụ Themes, Picture Border, Send Backward phù hợp để tạo trang tiêu đề ấn tượng mà không che nội dung",
+      "acts": [
+        2,
+        3
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Tự tìm trên thẻ Format các lệnh cắt hình (Crop) và quay hình (Rotate) ngoài các lệnh GV đã hướng dẫn",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Giao tiếp và hợp tác",
+      "text": "Nhóm thống nhất chọn một mẫu định dạng chung cho cả bài báo cáo và giải thích lí do chọn",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Giải quyết vấn đề và sáng tạo",
+      "text": "Xử lí trường hợp ảnh che mất chữ trên trang tiêu đề bằng cách đổi lớp, đổi kích thước hoặc vị trí ảnh",
+      "acts": [
+        2
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trung thực",
+      "text": "Ghi đúng nguồn của từng ảnh đã dùng, không nhận ảnh của người khác là ảnh mình chụp",
+      "acts": [
+        4
+      ]
+    },
+    {
+      "name": "Trách nhiệm",
+      "text": "Chọn ảnh lành mạnh, đúng chủ đề cây xanh, không đưa ảnh cá nhân của bạn khác vào bài khi chưa được đồng ý",
+      "acts": [
+        3,
+        4
+      ]
+    },
+    {
+      "name": "Chăm chỉ",
+      "text": "Hoàn thành ba nhiệm vụ Luyện tập và chỉnh lại kích thước, vị trí ảnh cho cân đối",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Máy tính có Microsoft PowerPoint, Excel, máy chiếu; thư mục AnhTruonghocxanh gồm 6 ảnh tự chụp vườn trường và 2 ảnh “không phù hợp” (ảnh hoạt hình, ảnh mờ) để HS lựa chọn.",
+      "Hình SGK đã trích: Hình 12.6, 12.7–12.8, 12.9, 12.10 (SGK Tin học 7, trang 65–67).",
+      "Bốn thẻ phát biểu đúng/sai (SGK tr.62)."
+    ],
+    "hs": [
+      "SGK Tin học 7, trang 61–62, 65–67.",
+      "Tệp Truonghocxanh.pptx của nhóm, tệp THXanh.xlsx (trang tính 6. Hoàn thiện), Baitaptinhoc7.pptx và ảnh đã sưu tầm."
+    ]
+  },
+  "methods": [
+    "Dạy học trực quan và so sánh trước – sau (Hình 12.7, 12.8).",
+    "Thực hành theo nhóm hoàn thiện sản phẩm dự án.",
+    "Thảo luận tình huống về bản quyền hình ảnh."
+  ],
+  "activities": [
+    {
+      "minutes": 5,
+      "muc_tieu": "Nhận ra vai trò của hình ảnh minh hoạ và nảy sinh nhu cầu chọn, định dạng ảnh cho bài báo cáo dự án (SGK tr.61).",
+      "noi_dung": "Trả lời hai câu hỏi Hoạt động 1 (SGK tr.61); chọn ảnh phù hợp trong thư mục AnhTruonghocxanh.",
+      "san_pham": "Câu trả lời của HS và ảnh được chọn kèm lí do.",
+      "danh_gia": "GV nhận xét lí do chọn ảnh có dựa vào nội dung và tính thẩm mĩ hay không.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+          "lines": [
+            "- GV hỏi (Hoạt động 1, SGK tr.61): (1) Có nên dùng hình ảnh minh hoạ cho bài trình chiếu không? Vì sao? (2) Em sẽ chọn hình ảnh gì cho bài báo cáo dự án?",
+            "- GV chiếu nhanh 8 ảnh trong thư mục AnhTruonghocxanh."
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+          "lines": [
+            "- HS trao đổi cặp, chọn 2 ảnh nên dùng và 1 ảnh không nên dùng."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- 3 cặp nêu lựa chọn và lí do."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV dẫn vào bài: chọn ảnh thế nào, chèn và định dạng ảnh ra sao để bài trình chiếu ấn tượng."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- (1) Nên, vì hình ảnh trực quan, gây ấn tượng, giúp người nghe dễ hiểu và chú ý hơn.",
+        "- (2) Ảnh vườn trường, cây xanh HS trồng, ảnh các lớp tham gia trồng cây; không chọn ảnh mờ hoặc ảnh không liên quan đến cây xanh."
+      ]
+    },
+    {
+      "minutes": 17,
+      "muc_tieu": "Hình thành cách chọn ảnh minh hoạ, áp dụng mẫu định dạng, chèn và định dạng hình ảnh trên trang chiếu.",
+      "noi_dung": "Nhiệm vụ 1: mục 1 Ảnh minh hoạ và câu hỏi đúng/sai (SGK tr.61–62). Nhiệm vụ 2: hướng dẫn 3c, 3d, 3e (SGK tr.65–67) qua Hình 12.6 – 12.10.",
+      "san_pham": "Đáp án câu hỏi đúng/sai; các bước áp dụng theme, chèn ảnh, đổi lớp, đổi kích thước, thêm viền ghi vào vở.",
+      "danh_gia": "Kiểm tra đáp án đúng/sai; câu hỏi: “Ảnh che mất tiêu đề, em dùng lệnh nào?”.",
+      "steps": [
+        {
+          "name": "Nhiệm vụ 1. Ảnh minh hoạ (5 phút)",
+          "lines": []
+        },
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+          "lines": [
+            "- GV yêu cầu HS đọc mục 1 (SGK tr.61), giơ thẻ Đúng/Sai cho 4 phát biểu a) – d) (SGK tr.62)."
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+          "lines": [
+            "- HS đọc SGK, giơ thẻ."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- 1 HS giải thích phát biểu c)."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV chốt kiến thức mục 1 (cột bên phải)."
+          ]
+        },
+        {
+          "name": "Nhiệm vụ 2. Mẫu định dạng, chèn và định dạng hình ảnh (12 phút)",
+          "lines": []
+        },
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+          "lines": [
+            "- GV làm mẫu áp dụng mẫu định dạng cho trang 3, 4:",
+            {
+              "fig": "12.6"
+            },
+            "- GV chèn ảnh vào trang tiêu đề (Insert/Pictures) và hỏi: ảnh đang che chữ, làm sao để chữ hiện lên trên ảnh?",
+            {
+              "fig": "12.7-12.8"
+            }
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+          "lines": [
+            "- HS đọc mục 3e (SGK tr.66–67), quan sát Hình 12.9, chỉ ra nút kéo để đổi kích thước giữ nguyên tỉ lệ.",
+            {
+              "fig": "12.9"
+            },
+            "- *Mức cơ bản:* nêu đúng lệnh đổi lớp và nút góc giữ tỉ lệ.",
+            "- *Mức nâng cao:* nêu thêm các bước tạo trang kết quả như Hình 12.10 (nền xanh, chữ trắng, viền ảnh trắng).",
+            {
+              "fig": "12.10"
+            }
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- 1 HS thực hiện trên máy GV: Send Backward, kéo nút góc, Picture Border; lớp nhận xét kết quả."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV chốt kiến thức mục 3c – 3e."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "**1. Ảnh minh hoạ** (SGK tr.61–62)",
+        "- Đúng/sai: a) Đúng; b) Đúng; c) Sai (màu sắc, hoạ tiết của ảnh cần hợp với chủ đề); d) Đúng.",
+        "**Chốt kiến thức** (theo hộp kiến thức SGK tr.61): Hình ảnh làm bài trình chiếu trực quan, ấn tượng; chọn ảnh phù hợp nội dung, có tính thẩm mĩ; đặt ảnh với kích thước, vị trí hợp lí.",
+        "**3c – 3e. Mẫu định dạng, chèn và định dạng hình ảnh** (SGK tr.65–67)",
+        "- Theme: chọn trang (giữ Ctrl để chọn nhiều trang; không chọn thì áp dụng cả bài) → Design → nhóm Themes → nháy mẫu; nút More để xem thêm; Variants để đổi màu, phông, nền; Ctrl + Z để trở lại mẫu cũ.",
+        "- Chèn ảnh: chọn trang → Insert/Pictures → chọn tệp → Insert (hoặc Copy – Paste); chọn lọc ảnh, lưu ý bản quyền.",
+        "- Đổi lớp: chọn ảnh → Format/Arrange/Send Backward (đưa xuống), Bring Forward (đưa lên). Đổi vị trí: kéo thả ảnh.",
+        "- Đổi kích thước: kéo nút ở cạnh trên/dưới (chiều dọc), cạnh trái/phải (chiều ngang), nút ở góc theo đường chéo để giữ nguyên tỉ lệ.",
+        "- Viền ảnh: chọn ảnh → Format/Picture Styles/Picture Border → màu, kiểu viền.",
+        "**Chốt kiến thức:** Mẫu định dạng giúp các trang thống nhất, chuyên nghiệp; ảnh chèn vào cần được đổi lớp, vị trí, kích thước, viền để không che nội dung và hài hoà với trang chiếu."
+      ]
+    },
+    {
+      "minutes": 16,
+      "muc_tieu": "Bổ sung và định dạng hình ảnh, kết quả tính toán và mẫu định dạng cho bài báo cáo dự án (Luyện tập 1, 2, 3, SGK tr.67).",
+      "noi_dung": "Luyện tập 1: thêm ảnh vào trang Ý tưởng (Hình 12.5) và định dạng. Luyện tập 2: đưa kết quả tính toán từ THXanh.xlsx vào trang Dự kiến kết quả. Luyện tập 3: chọn mẫu định dạng phù hợp cho các trang.",
+      "san_pham": "Tệp Truonghocxanh.pptx có trang tiêu đề như Hình 12.10, trang Ý tưởng có ảnh, trang Dự kiến kết quả có bảng số liệu, toàn bài một mẫu định dạng.",
+      "danh_gia": "GV kiểm tra 4 điểm: ảnh không che chữ; ảnh không bị méo; số liệu trang Dự kiến kết quả đúng với bảng tính; các trang cùng một theme.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+          "lines": [
+            "- GV giao 3 nhiệm vụ Luyện tập (SGK tr.67); nhóm phân công: bạn A trang tiêu đề, bạn B trang Ý tưởng, bạn C trang Dự kiến kết quả, cả nhóm chọn theme."
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+          "lines": [
+            "- *Mức cơ bản:* Luyện tập 1 và 3.",
+            "- *Mức nâng cao:* làm thêm Luyện tập 2: trong THXanh.xlsx chọn và sao chép các ô tổng (Cây hoa, Cây ăn quả, Cây bóng mát, Tổng) rồi dán vào trang Dự kiến kết quả, chỉnh cỡ chữ ≥ 18.",
+            "- GV nhắc: ảnh phải lấy từ thư mục AnhTruonghocxanh hoặc ảnh nhóm tự chụp."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- 2 nhóm trình chiếu 3 trang vừa làm; các nhóm khác nhận xét theo 4 điểm kiểm tra."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV nhận xét, nêu lỗi hay gặp: kéo nút cạnh làm méo ảnh, theme khác nhau giữa các trang do mỗi bạn chọn một mẫu."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Trang tiêu đề: ảnh nằm dưới chữ DỰ ÁN TRƯỜNG HỌC XANH, có viền trắng, nền trang xanh lá như Hình 12.10.",
+        "- Trang Ý tưởng: ảnh vườn trường đặt bên phải, không che 3 dòng nội dung.",
+        "- Trang Dự kiến kết quả (theo Hình 10.6): Cây hoa 287 cây, Cây ăn quả 189 cây, Cây bóng mát 147 cây; tổng 623 cây, chi phí dự kiến 30,692,200 đồng."
+      ]
+    },
+    {
+      "minutes": 7,
+      "muc_tieu": "Vận dụng việc chèn, định dạng ảnh và chọn mẫu định dạng cho bài trình chiếu cá nhân, có ghi nguồn ảnh (Vận dụng, SGK tr.67).",
+      "noi_dung": "Tình huống bản quyền: Lan lấy một bức ảnh đẹp trên trang web của một nhiếp ảnh gia, có dòng chữ “Bản quyền thuộc tác giả” để làm ảnh nền. Sau đó HS bắt đầu chèn ảnh vào Baitaptinhoc7.pptx.",
+      "san_pham": "Ý kiến của HS về tình huống; tệp Baitaptinhoc7.pptx có ít nhất 1 ảnh đã định dạng, có ghi nguồn.",
+      "danh_gia": "GV nhận xét câu trả lời tình huống; tệp Baitaptinhoc7.pptx hoàn thiện ở nhà, nộp tiết sau.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+          "lines": [
+            "- GV nêu tình huống của Lan và hỏi: Lan làm vậy có nên không? Lan nên làm gì?"
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+          "lines": [
+            "- HS thảo luận cặp 1 phút, sau đó mở Baitaptinhoc7.pptx chèn ảnh đã sưu tầm."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- 2 HS trả lời tình huống."
+          ]
+        },
+        {
+          "name": "Bước 4. Giao nhiệm vụ về nhà",
+          "lines": [
+            "- Hoàn thiện Baitaptinhoc7.pptx theo Vận dụng (SGK tr.67): cấu trúc phân cấp, ảnh minh hoạ, mẫu định dạng, định dạng văn bản và ảnh.",
+            "- Đọc trước Bài 13 (SGK tr.68–70)."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Không nên: ảnh có ghi bản quyền thuộc tác giả thì không được tự ý dùng.",
+        "- Nên: tự chụp ảnh, dùng ảnh có giấy phép sử dụng tự do hoặc xin phép tác giả; ghi nguồn ảnh ở góc trang chiếu."
+      ]
+    }
   ]
- },
- "methods": [
-  "Dạy học trực quan và so sánh trước – sau (Hình 12.7, 12.8).",
-  "Thực hành theo nhóm hoàn thiện sản phẩm dự án.",
-  "Thảo luận tình huống về bản quyền hình ảnh."
- ],
- "activities": [
-  {
-   "minutes": 5,
-   "muc_tieu": "Nhận ra vai trò của hình ảnh minh hoạ và nảy sinh nhu cầu chọn, định dạng ảnh cho bài báo cáo dự án (SGK tr.61).",
-   "noi_dung": "Trả lời hai câu hỏi Hoạt động 1 (SGK tr.61); chọn ảnh phù hợp trong thư mục AnhTruonghocxanh.",
-   "san_pham": "Câu trả lời của HS và ảnh được chọn kèm lí do.",
-   "danh_gia": "GV nhận xét lí do chọn ảnh có dựa vào nội dung và tính thẩm mĩ hay không.",
-   "steps": [
-    {
-     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
-     "lines": [
-      "- GV hỏi (Hoạt động 1, SGK tr.61): (1) Có nên dùng hình ảnh minh hoạ cho bài trình chiếu không? Vì sao? (2) Em sẽ chọn hình ảnh gì cho bài báo cáo dự án?",
-      "- GV chiếu nhanh 8 ảnh trong thư mục AnhTruonghocxanh."
-     ]
-    },
-    {
-     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
-     "lines": [
-      "- HS trao đổi cặp, chọn 2 ảnh nên dùng và 1 ảnh không nên dùng."
-     ]
-    },
-    {
-     "name": "Bước 3. Báo cáo, thảo luận",
-     "lines": [
-      "- 3 cặp nêu lựa chọn và lí do."
-     ]
-    },
-    {
-     "name": "Bước 4. Kết luận, nhận định",
-     "lines": [
-      "- GV dẫn vào bài: chọn ảnh thế nào, chèn và định dạng ảnh ra sao để bài trình chiếu ấn tượng."
-     ]
-    }
-   ],
-   "ket_qua": [
-    "- (1) Nên, vì hình ảnh trực quan, gây ấn tượng, giúp người nghe dễ hiểu và chú ý hơn.",
-    "- (2) Ảnh vườn trường, cây xanh HS trồng, ảnh các lớp tham gia trồng cây; không chọn ảnh mờ hoặc ảnh không liên quan đến cây xanh."
-   ]
-  },
-  {
-   "minutes": 17,
-   "muc_tieu": "Hình thành cách chọn ảnh minh hoạ, áp dụng mẫu định dạng, chèn và định dạng hình ảnh trên trang chiếu.",
-   "noi_dung": "Nhiệm vụ 1: mục 1 Ảnh minh hoạ và câu hỏi đúng/sai (SGK tr.61–62). Nhiệm vụ 2: hướng dẫn 3c, 3d, 3e (SGK tr.65–67) qua Hình 12.6 – 12.10.",
-   "san_pham": "Đáp án câu hỏi đúng/sai; các bước áp dụng theme, chèn ảnh, đổi lớp, đổi kích thước, thêm viền ghi vào vở.",
-   "danh_gia": "Kiểm tra đáp án đúng/sai; câu hỏi: “Ảnh che mất tiêu đề, em dùng lệnh nào?”.",
-   "steps": [
-    {
-     "name": "Nhiệm vụ 1. Ảnh minh hoạ (5 phút)",
-     "lines": []
-    },
-    {
-     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
-     "lines": [
-      "- GV yêu cầu HS đọc mục 1 (SGK tr.61), giơ thẻ Đúng/Sai cho 4 phát biểu a) – d) (SGK tr.62)."
-     ]
-    },
-    {
-     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
-     "lines": [
-      "- HS đọc SGK, giơ thẻ."
-     ]
-    },
-    {
-     "name": "Bước 3. Báo cáo, thảo luận",
-     "lines": [
-      "- 1 HS giải thích phát biểu c)."
-     ]
-    },
-    {
-     "name": "Bước 4. Kết luận, nhận định",
-     "lines": [
-      "- GV chốt kiến thức mục 1 (cột bên phải)."
-     ]
-    },
-    {
-     "name": "Nhiệm vụ 2. Mẫu định dạng, chèn và định dạng hình ảnh (12 phút)",
-     "lines": []
-    },
-    {
-     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
-     "lines": [
-      "- GV làm mẫu áp dụng mẫu định dạng cho trang 3, 4:",
-      {
-       "fig": "12.6"
-      },
-      "- GV chèn ảnh vào trang tiêu đề (Insert/Pictures) và hỏi: ảnh đang che chữ, làm sao để chữ hiện lên trên ảnh?",
-      {
-       "fig": "12.7-12.8"
-      }
-     ]
-    },
-    {
-     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
-     "lines": [
-      "- HS đọc mục 3e (SGK tr.66–67), quan sát Hình 12.9, chỉ ra nút kéo để đổi kích thước giữ nguyên tỉ lệ.",
-      {
-       "fig": "12.9"
-      },
-      "- *Mức cơ bản:* nêu đúng lệnh đổi lớp và nút góc giữ tỉ lệ.",
-      "- *Mức nâng cao:* nêu thêm các bước tạo trang kết quả như Hình 12.10 (nền xanh, chữ trắng, viền ảnh trắng).",
-      {
-       "fig": "12.10"
-      }
-     ]
-    },
-    {
-     "name": "Bước 3. Báo cáo, thảo luận",
-     "lines": [
-      "- 1 HS thực hiện trên máy GV: Send Backward, kéo nút góc, Picture Border; lớp nhận xét kết quả."
-     ]
-    },
-    {
-     "name": "Bước 4. Kết luận, nhận định",
-     "lines": [
-      "- GV chốt kiến thức mục 3c – 3e."
-     ]
-    }
-   ],
-   "ket_qua": [
-    "**1. Ảnh minh hoạ** (SGK tr.61–62)",
-    "- Đúng/sai: a) Đúng; b) Đúng; c) Sai (màu sắc, hoạ tiết của ảnh cần hợp với chủ đề); d) Đúng.",
-    "**Chốt kiến thức** (theo hộp kiến thức SGK tr.61): Hình ảnh làm bài trình chiếu trực quan, ấn tượng; chọn ảnh phù hợp nội dung, có tính thẩm mĩ; đặt ảnh với kích thước, vị trí hợp lí.",
-    "**3c – 3e. Mẫu định dạng, chèn và định dạng hình ảnh** (SGK tr.65–67)",
-    "- Theme: chọn trang (giữ Ctrl để chọn nhiều trang; không chọn thì áp dụng cả bài) → Design → nhóm Themes → nháy mẫu; nút More để xem thêm; Variants để đổi màu, phông, nền; Ctrl + Z để trở lại mẫu cũ.",
-    "- Chèn ảnh: chọn trang → Insert/Pictures → chọn tệp → Insert (hoặc Copy – Paste); chọn lọc ảnh, lưu ý bản quyền.",
-    "- Đổi lớp: chọn ảnh → Format/Arrange/Send Backward (đưa xuống), Bring Forward (đưa lên). Đổi vị trí: kéo thả ảnh.",
-    "- Đổi kích thước: kéo nút ở cạnh trên/dưới (chiều dọc), cạnh trái/phải (chiều ngang), nút ở góc theo đường chéo để giữ nguyên tỉ lệ.",
-    "- Viền ảnh: chọn ảnh → Format/Picture Styles/Picture Border → màu, kiểu viền.",
-    "**Chốt kiến thức:** Mẫu định dạng giúp các trang thống nhất, chuyên nghiệp; ảnh chèn vào cần được đổi lớp, vị trí, kích thước, viền để không che nội dung và hài hoà với trang chiếu."
-   ]
-  },
-  {
-   "minutes": 16,
-   "muc_tieu": "Bổ sung và định dạng hình ảnh, kết quả tính toán và mẫu định dạng cho bài báo cáo dự án (Luyện tập 1, 2, 3, SGK tr.67).",
-   "noi_dung": "Luyện tập 1: thêm ảnh vào trang Ý tưởng (Hình 12.5) và định dạng. Luyện tập 2: đưa kết quả tính toán từ THXanh.xlsx vào trang Dự kiến kết quả. Luyện tập 3: chọn mẫu định dạng phù hợp cho các trang.",
-   "san_pham": "Tệp Truonghocxanh.pptx có trang tiêu đề như Hình 12.10, trang Ý tưởng có ảnh, trang Dự kiến kết quả có bảng số liệu, toàn bài một mẫu định dạng.",
-   "danh_gia": "GV kiểm tra 4 điểm: ảnh không che chữ; ảnh không bị méo; số liệu trang Dự kiến kết quả đúng với bảng tính; các trang cùng một theme.",
-   "steps": [
-    {
-     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
-     "lines": [
-      "- GV giao 3 nhiệm vụ Luyện tập (SGK tr.67); nhóm phân công: bạn A trang tiêu đề, bạn B trang Ý tưởng, bạn C trang Dự kiến kết quả, cả nhóm chọn theme."
-     ]
-    },
-    {
-     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
-     "lines": [
-      "- *Mức cơ bản:* Luyện tập 1 và 3.",
-      "- *Mức nâng cao:* làm thêm Luyện tập 2: trong THXanh.xlsx chọn và sao chép các ô tổng (Cây hoa, Cây ăn quả, Cây bóng mát, Tổng) rồi dán vào trang Dự kiến kết quả, chỉnh cỡ chữ ≥ 18.",
-      "- GV nhắc: ảnh phải lấy từ thư mục AnhTruonghocxanh hoặc ảnh nhóm tự chụp."
-     ]
-    },
-    {
-     "name": "Bước 3. Báo cáo, thảo luận",
-     "lines": [
-      "- 2 nhóm trình chiếu 3 trang vừa làm; các nhóm khác nhận xét theo 4 điểm kiểm tra."
-     ]
-    },
-    {
-     "name": "Bước 4. Kết luận, nhận định",
-     "lines": [
-      "- GV nhận xét, nêu lỗi hay gặp: kéo nút cạnh làm méo ảnh, theme khác nhau giữa các trang do mỗi bạn chọn một mẫu."
-     ]
-    }
-   ],
-   "ket_qua": [
-    "- Trang tiêu đề: ảnh nằm dưới chữ DỰ ÁN TRƯỜNG HỌC XANH, có viền trắng, nền trang xanh lá như Hình 12.10.",
-    "- Trang Ý tưởng: ảnh vườn trường đặt bên phải, không che 3 dòng nội dung.",
-    "- Trang Dự kiến kết quả (theo Hình 10.6): Cây hoa 287 cây, Cây ăn quả 189 cây, Cây bóng mát 147 cây; tổng 623 cây, chi phí dự kiến 30,692,200 đồng."
-   ]
-  },
-  {
-   "minutes": 7,
-   "muc_tieu": "Vận dụng việc chèn, định dạng ảnh và chọn mẫu định dạng cho bài trình chiếu cá nhân, có ghi nguồn ảnh (Vận dụng, SGK tr.67).",
-   "noi_dung": "Tình huống bản quyền: Lan lấy một bức ảnh đẹp trên trang web của một nhiếp ảnh gia, có dòng chữ “Bản quyền thuộc tác giả” để làm ảnh nền. Sau đó HS bắt đầu chèn ảnh vào Baitaptinhoc7.pptx.",
-   "san_pham": "Ý kiến của HS về tình huống; tệp Baitaptinhoc7.pptx có ít nhất 1 ảnh đã định dạng, có ghi nguồn.",
-   "danh_gia": "GV nhận xét câu trả lời tình huống; tệp Baitaptinhoc7.pptx hoàn thiện ở nhà, nộp tiết sau.",
-   "steps": [
-    {
-     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
-     "lines": [
-      "- GV nêu tình huống của Lan và hỏi: Lan làm vậy có nên không? Lan nên làm gì?"
-     ]
-    },
-    {
-     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
-     "lines": [
-      "- HS thảo luận cặp 1 phút, sau đó mở Baitaptinhoc7.pptx chèn ảnh đã sưu tầm."
-     ]
-    },
-    {
-     "name": "Bước 3. Báo cáo, thảo luận",
-     "lines": [
-      "- 2 HS trả lời tình huống."
-     ]
-    },
-    {
-     "name": "Bước 4. Giao nhiệm vụ về nhà",
-     "lines": [
-      "- Hoàn thiện Baitaptinhoc7.pptx theo Vận dụng (SGK tr.67): cấu trúc phân cấp, ảnh minh hoạ, mẫu định dạng, định dạng văn bản và ảnh.",
-      "- Đọc trước Bài 13 (SGK tr.68–70)."
-     ]
-    }
-   ],
-   "ket_qua": [
-    "- Không nên: ảnh có ghi bản quyền thuộc tác giả thì không được tự ý dùng.",
-    "- Nên: tự chụp ảnh, dùng ảnh có giấy phép sử dụng tự do hoặc xin phép tác giả; ghi nguồn ảnh ở góc trang chiếu."
-   ]
-  }
- ]
 }

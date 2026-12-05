@@ -1,0 +1,254 @@
+{
+  "grade": 8,
+  "kind": "bai_hoc",
+  "classes": [
+    "8A1"
+  ],
+  "teach_dates": {
+    "8A1": "18/12/2026"
+  },
+  "teach_date": "18/12/2026",
+  "prep_date": "12/12/2026",
+  "subject": "Tin học",
+  "topic": "Soạn thảo văn bản và trình chiếu",
+  "lesson_no": "9a",
+  "lesson_title": "Tạo đầu trang, chân trang cho văn bản",
+  "tiet_in_lesson": 1,
+  "tiet_total": 2,
+  "ppct": 20,
+  "week": 20,
+  "duration": 45,
+  "sgk_pages": "42–43",
+  "output": "KHBD_Tin_học/Lớp_8/Tuần_20/KHBD_Tin_hoc_Lớp_8_Tiet20_Bai_9a_Tao_au_trang_chan_trang_cho_van_ban_Tiet_1.docx",
+  "knowledge": [
+    "Header và Footer là vùng riêng ở lề trên và lề dưới, thường chứa thông tin ngắn gọn và tự động xuất hiện trên các trang; số trang được đánh tự động và có thể đặt ở đầu hoặc chân trang, trái/giữa/phải."
+  ],
+  "yccd": [
+    "Tạo đầu trang và số trang tự động cho tài liệu nhiều trang."
+  ],
+  "figures": {
+    "87c02e099005a46b878339a245702947199a3f3170586e0b411091ead494db2e": {
+      "file": "KHBD_Tin_học/Lớp_8/_hinh_SGK/Bai_09a/t1_87c02e099005.png",
+      "caption": "Hình 9a.1–9a.2. So sánh văn bản có đầu trang và chân trang (SGK Tin học 8, tr.42)."
+    }
+  },
+  "batch_version": 1,
+  "sources": {
+    "sgk": "SGK/SGK_json/thcs-full/08-sgk-tin-hoc-8_full.json",
+    "lesson_id": "VN_GDPT2018_G08_TINHOC_BAI09A",
+    "exercise": "Tình huống và đáp án do giáo viên thiết kế theo nội dung bài."
+  },
+  "nl_dac_thu": [
+    {
+      "code": "NLc",
+      "text": "Tạo đầu trang và số trang tự động cho tài liệu nhiều trang",
+      "acts": [
+        3,
+        4
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "3.1",
+      "desc": 0,
+      "text": "Tạo đầu trang và số trang tự động cho tài liệu nhiều trang; minh chứng là tài liệu ba trang có tên dự án lặp lại và số trang tự tăng",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Tự hoàn thiện và kiểm tra sản phẩm: Tài liệu ba trang có tên dự án lặp lại và số trang tự tăng",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Giao tiếp và hợp tác",
+      "text": "Trao đổi với bạn về tình huống “Nếu chèn thêm một trang vào đầu tài liệu, em kiểm tra số trang ở đâu” và bảo vệ kết luận bằng dữ kiện",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trung thực",
+      "text": "Ghi kết quả quan sát của bản thân khi thực hiện nhiệm vụ “Tạo đầu trang và số trang tự động cho tài liệu nhiều trang”, đánh dấu chỗ đã sửa sau khi đối chiếu",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Trách nhiệm",
+      "text": "Kiểm tra đủ các chi tiết trước khi nộp sản phẩm: Tài liệu ba trang có tên dự án lặp lại và số trang tự tăng",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Máy tính giáo viên, máy chiếu và máy tính cho học sinh thực hành theo cặp."
+    ],
+    "hs": [
+      "SGK Tin học 8, tr. 42–43. Hình trích theo bài, phiếu ghi kết quả và vở học sinh."
+    ]
+  },
+  "activities": [
+    {
+      "minutes": 5,
+      "muc_tieu": "Nêu được nhận xét ban đầu về header và Footer là vùng riêng ở lề trên và lề dưới, thường chứa thông tin ngắn gọn và tự động xuất hiện trên các trang; số trang được đánh tự động và có thể đặt ở đầu hoặc chân trang, trái/giữa/phải.",
+      "noi_dung": "Quan sát Hình 9a.1–9a.3; phân biệt đầu trang, chân trang và nội dung chính. (SGK Tin học 8, tr. 42–43).",
+      "san_pham": "Chỉ đúng vị trí Header và Footer trên mẫu.",
+      "danh_gia": "GV nghe lí do và ghi lại điểm HS còn phân vân.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Quan sát Hình 9a.1–9a.3; phân biệt đầu trang, chân trang và nội dung chính."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS ghi dự đoán trước khi trao đổi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai HS so sánh căn cứ đã dùng."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV liên hệ dự đoán với nội dung cần khám phá: Header và Footer là vùng riêng ở lề trên và lề dưới, thường chứa thông tin ngắn gọn và tự động xuất hiện trên các trang; số trang được đánh tự động và có thể đặt ở đầu hoặc chân trang, trái/giữa/phải."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Chỉ đúng vị trí Header và Footer trên mẫu.",
+        "Căn cứ thảo luận: Header và Footer là vùng riêng ở lề trên và lề dưới, thường chứa thông tin ngắn gọn và tự động xuất hiện trên các trang; số trang được đánh tự động và có thể đặt ở đầu hoặc chân trang, trái/giữa/phải."
+      ]
+    },
+    {
+      "minutes": 17,
+      "muc_tieu": "Giải thích được header và Footer là vùng riêng ở lề trên và lề dưới, thường chứa thông tin ngắn gọn và tự động xuất hiện trên các trang; số trang được đánh tự động và có thể đặt ở đầu hoặc chân trang, trái/giữa/phải.",
+      "noi_dung": "Giải thích vì sao tên tài liệu/tác giả và số trang giúp người đọc theo dõi văn bản. (SGK Tin học 8, tr. 42–43).",
+      "san_pham": "Nêu được thông tin phù hợp để đặt ở mỗi vùng.",
+      "danh_gia": "GV đối chiếu câu trả lời với kiến thức cần chốt và yêu cầu HS giải thích bằng ví dụ của tiết học.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "GV giao nhiệm vụ. Giải thích vì sao tên tài liệu/tác giả và số trang giúp người đọc theo dõi văn bản."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            {
+              "fig": "87c02e099005a46b878339a245702947199a3f3170586e0b411091ead494db2e",
+              "width_cm": 7.4
+            },
+            "HS đối chiếu hình với nội dung đang học; ghi lại một chi tiết giúp giải thích kết quả."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Vì sao nên dùng trường số trang thay việc gõ tay cùng một số ở chân trang?",
+            "HS chỉ vào chi tiết của hình hoặc kết quả thao tác làm căn cứ cho câu trả lời."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV đối chiếu câu trả lời với SGK và chốt ý chính."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Câu hỏi đối chiếu: Vì sao nên dùng trường số trang thay việc gõ tay cùng một số ở chân trang?",
+        "Chốt kiến thức: Đầu trang và chân trang là các vùng riêng có thể lặp theo thiết lập của tài liệu. Trường số trang cập nhật theo thứ tự khi thêm hoặc bớt trang."
+      ]
+    },
+    {
+      "minutes": 15,
+      "muc_tieu": "Tạo đầu trang và số trang tự động cho tài liệu nhiều trang.",
+      "noi_dung": "Trong văn bản hai trang, đặt tên dự án ở đầu trang và số trang tự động ở chân trang. Thêm một trang để thử. (Vận dụng nội dung SGK Tin học 8, tr. 42–43).",
+      "san_pham": "Tài liệu ba trang có tên dự án lặp lại và số trang tự tăng.",
+      "danh_gia": "Đối chiếu bài làm với đáp án và yêu cầu HS giải thích một quyết định.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Trong văn bản hai trang, đặt tên dự án ở đầu trang và số trang tự động ở chân trang. Thêm một trang để thử."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "Mức cơ bản: HS thực hiện nhiệm vụ, ghi kết quả và căn cứ."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Các cặp kiểm tra chéo sản phẩm. Mức nâng cao: dự đoán kết quả trong tình huống tiếp theo. Nếu chèn thêm một trang vào đầu tài liệu, em kiểm tra số trang ở đâu?"
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV đối chiếu kết quả; HS chỉ rõ điểm đã sửa nếu có."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Tên dự án lặp ở các trang cùng thiết lập; số trang tăng tự động 1, 2, 3. Nếu cả ba trang đều hiện cùng một số đã gõ tay thì sản phẩm cần sửa."
+      ]
+    },
+    {
+      "minutes": 8,
+      "muc_tieu": "Vận dụng quy tắc đã học để giải thích một trường hợp mới.",
+      "noi_dung": "Nếu chèn thêm một trang vào đầu tài liệu, em kiểm tra số trang ở đâu? (Liên hệ SGK Tin học 8, tr. 42–43).",
+      "san_pham": "Câu trả lời cá nhân có căn cứ cho trường hợp thay đổi.",
+      "danh_gia": "Đạt khi kết luận phù hợp với tình huống và có căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Nếu chèn thêm một trang vào đầu tài liệu, em kiểm tra số trang ở đâu?"
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS suy nghĩ độc lập, đánh dấu dữ kiện thay đổi so với bài luyện tập."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Một HS trình bày; bạn khác kiểm tra bằng ví dụ hoặc thao tác."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV xác nhận đáp án, yêu cầu HS ghi điều kiện để kết luận đúng."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Đối chiếu các trang sau vị trí chèn: số phải tự cập nhật liên tiếp theo thiết lập."
+      ]
+    }
+  ]
+}

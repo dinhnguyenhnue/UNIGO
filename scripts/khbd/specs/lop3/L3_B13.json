@@ -1,309 +1,309 @@
 {
- "grade": 3,
- "classes": [
-  "3A1",
-  "3C1"
- ],
- "subject": "Tin học",
- "duration": 35,
- "kind": "bai_hoc",
- "topic": "Chủ đề 5: Ứng dụng tin học",
- "lesson_no": "13",
- "lesson_title": "Luyện tập sử dụng chuột",
- "tiet_in_lesson": 1,
- "tiet_total": 1,
- "ppct": 29,
- "week": 30,
- "prep_date": "20/02/2027",
- "teach_dates": {
-  "3A1": "22/02/2027",
-  "3C1": "26/02/2027"
- },
- "sgk_pages": "59–62",
- "output": "KHBD_Tin_học/Lớp_3/Tuần_30/KHBD_Tin_hoc_Lớp_3_Tiet29_Bai_13_Luyen_tap_su_dung_chuot.docx",
- "figures_from": "KHBD_Tin_học/Lớp_3/_hinh_SGK/Bai_13/figures.json",
- "yccd": [
-  "Cầm chuột đúng cách.",
-  "Thực hiện được các thao tác với chuột: di chuyển chuột, nháy chuột, kéo thả chuột, nháy nút phải chuột, nháy đúp chuột, sử dụng nút cuộn của chuột.",
-  "Nhận thấy phần mềm đã hướng dẫn thao tác đúng với chuột máy tính."
- ],
- "knowledge": [
-  "Cách cầm chuột đúng: lòng bàn tay úp lên chuột, ngón trỏ đặt lên nút trái, ngón giữa đặt lên nút phải.",
-  "Năm mức luyện tập của phần mềm Basic Mouse Skills: di chuyển, nháy, nháy đúp, nháy nút phải, kéo thả chuột; phím N, F2, Q.",
-  "Tác dụng của nút cuộn chuột khi xem bài trình chiếu: lăn tiến chuyển tới trang sau, lăn lùi chuyển tới trang trước.",
-  "Chọn thao tác chuột phù hợp với từng việc: nháy đúp để khởi động phần mềm, mở thư mục; nháy chuột để chọn lệnh."
- ],
- "nl_dac_thu": [
-  {
-   "code": "NLa",
-   "text": "Hoàn thành năm mức thao tác chuột trong Basic Mouse Skills và ghi tổng điểm ba lần luyện tập vào bảng theo dõi",
-   "acts": [
-    2,
-    3
-   ]
-  },
-  {
-   "code": "NLd",
-   "text": "Lăn nút cuộn chuột để chuyển qua lại giữa các trang của tệp Hoa mai đã làm ở Bài 11",
-   "acts": [
-    3
-   ]
-  }
- ],
- "nls": [
-  {
-   "code": "4.3",
-   "desc": 0,
-   "text": "HS cầm chuột đúng cách như hình A, giữ cổ tay thả lỏng và nghỉ tay giữa các lượt luyện tập để tránh mỏi",
-   "acts": [
-    1,
-    3
-   ]
-  },
-  {
-   "code": "5.2",
-   "desc": 2,
-   "text": "HS dùng phím N để chuyển tới mức thao tác mình còn yếu và phím F2 để luyện lại từ đầu theo nhu cầu của bản thân",
-   "acts": [
-    3
-   ]
-  }
- ],
- "nl_chung": [
-  {
-   "name": "Tự chủ và tự học",
-   "text": "Tự so sánh tổng điểm của ba lần luyện tập để nhận ra mình đã tiến bộ hay chưa",
-   "acts": [
-    3
-   ]
-  },
-  {
-   "name": "Giao tiếp và hợp tác",
-   "text": "Cùng bạn kể các tình huống cần nháy nút phải chuột hoặc dùng nút cuộn khi dùng máy tính",
-   "acts": [
-    4
-   ]
-  }
- ],
- "pham_chat": [
-  {
-   "name": "Trung thực",
-   "text": "Ghi đúng số điểm phần mềm thông báo vào bảng theo dõi, không sửa cho cao hơn",
-   "acts": [
-    3
-   ]
-  },
-  {
-   "name": "Chăm chỉ",
-   "text": "Kiên trì luyện lại mức kéo thả cho tới khi đưa được biểu tượng Notes.doc vào cửa sổ My Documents",
-   "acts": [
-    3
-   ]
-  }
- ],
- "equipment": {
-  "gv": [
-   "Máy tính đã cài Basic Mouse Skills (biểu tượng trên màn hình nền), máy chiếu.",
-   "Hình SGK đã trích: hình cầm chuột A, B, C và Hình 77, 78, 79 (SGK Tin học 3, trang 59–61).",
-   "Bảng theo dõi điểm 3 lần luyện tập (theo mẫu SGK tr.61)."
+  "grade": 3,
+  "classes": [
+    "3A1",
+    "3C1"
   ],
-  "hs": [
-   "SGK Tin học 3 (Kết nối tri thức với cuộc sống), trang 59–62.",
-   "Tệp Hoa mai (Bài 11) trong thư mục tên em."
+  "subject": "Tin học",
+  "duration": 35,
+  "kind": "bai_hoc",
+  "topic": "Chủ đề 5: Ứng dụng tin học",
+  "lesson_no": "13",
+  "lesson_title": "Luyện tập sử dụng chuột",
+  "tiet_in_lesson": 1,
+  "tiet_total": 1,
+  "ppct": 29,
+  "week": 30,
+  "prep_date": "20/02/2027",
+  "teach_dates": {
+    "3A1": "22/02/2027",
+    "3C1": "26/02/2027"
+  },
+  "sgk_pages": "59–62",
+  "output": "KHBD_Tin_học/Lớp_3/Tuần_30/KHBD_Tin_hoc_Lớp_3_Tiet29_Bai_13_Luyen_tap_su_dung_chuot.docx",
+  "figures_from": "KHBD_Tin_học/Lớp_3/_hinh_SGK/Bai_13/figures.json",
+  "yccd": [
+    "Cầm chuột đúng cách.",
+    "Thực hiện được các thao tác với chuột: di chuyển chuột, nháy chuột, kéo thả chuột, nháy nút phải chuột, nháy đúp chuột, sử dụng nút cuộn của chuột.",
+    "Nhận thấy phần mềm đã hướng dẫn thao tác đúng với chuột máy tính."
+  ],
+  "knowledge": [
+    "Cách cầm chuột đúng: lòng bàn tay úp lên chuột, ngón trỏ đặt lên nút trái, ngón giữa đặt lên nút phải.",
+    "Năm mức luyện tập của phần mềm Basic Mouse Skills: di chuyển, nháy, nháy đúp, nháy nút phải, kéo thả chuột; phím N, F2, Q.",
+    "Tác dụng của nút cuộn chuột khi xem bài trình chiếu: lăn tiến chuyển tới trang sau, lăn lùi chuyển tới trang trước.",
+    "Cách chọn thao tác chuột phù hợp với từng việc: nháy đúp để khởi động phần mềm, mở thư mục; nháy chuột để chọn lệnh."
+  ],
+  "nl_dac_thu": [
+    {
+      "code": "NLa",
+      "text": "Hoàn thành năm mức thao tác chuột trong Basic Mouse Skills và ghi tổng điểm ba lần luyện tập vào bảng theo dõi",
+      "acts": [
+        2,
+        3
+      ]
+    },
+    {
+      "code": "NLd",
+      "text": "Lăn nút cuộn chuột để chuyển qua lại giữa các trang của tệp Hoa mai đã làm ở Bài 11",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "4.3",
+      "desc": 0,
+      "text": "HS cầm chuột đúng cách như hình A, giữ cổ tay thả lỏng và nghỉ tay giữa các lượt luyện tập để tránh mỏi",
+      "acts": [
+        1,
+        3
+      ]
+    },
+    {
+      "code": "5.2",
+      "desc": 2,
+      "text": "HS dùng phím N để chuyển tới mức thao tác mình còn yếu và phím F2 để luyện lại từ đầu theo nhu cầu của bản thân",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Tự so sánh tổng điểm của ba lần luyện tập để nhận ra mình đã tiến bộ hay chưa",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Giao tiếp và hợp tác",
+      "text": "Cùng bạn kể các tình huống cần nháy nút phải chuột hoặc dùng nút cuộn khi dùng máy tính",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trung thực",
+      "text": "Ghi đúng số điểm phần mềm thông báo vào bảng theo dõi, không sửa cho cao hơn",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Chăm chỉ",
+      "text": "Kiên trì luyện lại mức kéo thả cho tới khi đưa được biểu tượng Notes.doc vào cửa sổ My Documents",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Máy tính đã cài Basic Mouse Skills (biểu tượng trên màn hình nền), máy chiếu.",
+      "Hình SGK đã trích: hình cầm chuột A, B, C và Hình 77, 78, 79 (SGK Tin học 3, trang 59–61).",
+      "Bảng theo dõi điểm 3 lần luyện tập (theo mẫu SGK tr.61)."
+    ],
+    "hs": [
+      "SGK Tin học 3 (Kết nối tri thức với cuộc sống), trang 59–62.",
+      "Tệp Hoa mai (Bài 11) trong thư mục tên em."
+    ]
+  },
+  "methods": [
+    "Luyện tập kĩ năng với phần mềm có phản hồi tức thì.",
+    "Tự theo dõi tiến bộ bằng bảng điểm.",
+    "Hỏi – đáp tình huống để chọn thao tác chuột phù hợp."
+  ],
+  "activities": [
+    {
+      "minutes": 4,
+      "muc_tieu": "Kiểm tra cách cầm chuột trước khi luyện tập.",
+      "noi_dung": "Câu hỏi phần Khởi động (SGK tr.59): hình nào minh hoạ cách cầm chuột đúng?",
+      "san_pham": "Lựa chọn của HS và tư thế cầm chuột thật trên máy.",
+      "danh_gia": "GV đi quan sát tay cầm chuột của HS, chỉnh cho HS cầm sai.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV chiếu ba hình A, B, C, hỏi: Hình nào cầm chuột đúng? Vì sao hai hình còn lại chưa đúng?",
+            {
+              "fig": "KD"
+            }
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS chọn đáp án rồi đặt tay lên chuột của mình theo đúng cách."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- HS giơ thẻ chọn; 2 HS giải thích."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV kết luận và nêu nhiệm vụ: luyện các thao tác chuột thật chính xác, nhanh với phần mềm."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Đáp án: hình A – bàn tay úp lên chuột, ngón trỏ ở nút trái, ngón giữa ở nút phải.",
+        "- Hình B, C: ngón tay không đặt đúng lên hai nút nên khó nháy chính xác."
+      ]
+    },
+    {
+      "minutes": 12,
+      "muc_tieu": "Biết cách dùng phần mềm Basic Mouse Skills và yêu cầu của từng mức luyện tập.",
+      "noi_dung": "Nhiệm vụ 1 Bước 1–4 (SGK tr.59–61, Hình 77, 78, 79).",
+      "san_pham": "HS nêu đúng tên thao tác của 5 mức và tác dụng các phím N, F2, Q.",
+      "danh_gia": "Hỏi nhanh: “Mức 3 luyện thao tác gì?”, “Muốn bỏ qua sang mức sau nhấn phím nào?”.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV khởi động phần mềm, làm mẫu mức 1, 2; giới thiệu các thông báo trên màn hình.",
+            {
+              "fig": "77"
+            },
+            "- GV giới thiệu mức 5 kéo thả và màn hình tổng kết điểm.",
+            {
+              "fig": "78"
+            },
+            {
+              "fig": "79"
+            }
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS đọc SGK tr.60–61, ghi tên thao tác của từng mức vào vở.",
+            "- *Mức cơ bản:* kể đúng 5 mức.",
+            "- *Mức nâng cao:* giải thích vì sao các hình vuông nhỏ dần lại giúp luyện thao tác chính xác hơn."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- 2 HS trả lời câu hỏi nhanh."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV chốt kiến thức (cột bên phải)."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Mức 1: di chuyển chuột; Mức 2: nháy chuột; Mức 3: nháy đúp chuột; Mức 4: nháy nút phải chuột; Mức 5: kéo thả chuột.",
+        "- Mỗi mức 10 lần; hình vuông xuất hiện ngẫu nhiên, nhỏ dần; mức 5 kéo biểu tượng vào cửa sổ nhỏ.",
+        "- Phím N: sang mức tiếp theo; F2: luyện lại từ đầu; Q: kết thúc.",
+        "**Chốt kiến thức** (theo hướng dẫn SGK tr.60–61): Phần mềm Basic Mouse Skills hướng dẫn và chấm điểm từng thao tác chuột qua 5 mức; thông báo làm đúng giúp em biết mình đã thao tác chính xác hay chưa."
+      ]
+    },
+    {
+      "minutes": 14,
+      "muc_tieu": "Thực hiện thành thạo các thao tác chuột và dùng nút cuộn chuột.",
+      "noi_dung": "Luyện tập ba lần, ghi điểm vào bảng (SGK tr.61); Luyện tập 1 (SGK tr.62); Nhiệm vụ 2 dùng nút cuộn trên tệp Hoa mai và ghép cột Thao tác – Tác dụng (SGK tr.61–62).",
+      "san_pham": "Bảng điểm 3 lần luyện tập; đáp án ghép cột.",
+      "danh_gia": "GV xem bảng điểm từng HS, đánh dấu HS có điểm tăng; kiểm tra đáp án ghép cột.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV giao: luyện tập 3 lần, ghi tổng điểm mỗi lần; sau đó mở tệp Hoa mai, lăn nút cuộn tiến, lùi và ghép cột."
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS luyện tập trên máy; nghỉ tay 30 giây giữa các lần.",
+            "- *Mức cơ bản:* hoàn thành 2–3 lần luyện tập và ghép cột.",
+            "- *Mức nâng cao:* nhấn N để luyện riêng mức còn yếu cho tới khi đạt điểm cao hơn lần trước."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- 3 HS đọc bảng điểm; cả lớp đọc đáp án ghép cột."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV tuyên dương HS tiến bộ; nhắc đóng phần mềm trình chiếu khi xong."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Bảng điểm ghi đủ 3 lần; tổng điểm lần sau thường cao hơn lần trước khi thao tác nhanh, chính xác hơn.",
+        "- Ghép cột: 1 – a (lăn nút cuộn tiến: chuyển tới trang chiếu sau); 2 – b (lăn nút cuộn lùi: chuyển tới trang chiếu trước)."
+      ]
+    },
+    {
+      "minutes": 5,
+      "muc_tieu": "Chọn đúng thao tác chuột trong tình huống sử dụng máy tính hằng ngày.",
+      "noi_dung": "Vận dụng 1, 2 (SGK tr.62).",
+      "san_pham": "Đáp án câu 1 và ví dụ tình huống của HS ở câu 2.",
+      "danh_gia": "Giơ thẻ chọn đáp án; GV nhận xét ví dụ của HS.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV nêu câu Vận dụng 1 và 2 (SGK tr.62)."
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS trao đổi cặp đôi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- HS giơ thẻ câu 1; 2–3 HS kể ví dụ câu 2."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV kết luận, dặn HS ngồi đúng tư thế và cầm chuột đúng cách khi dùng máy tính ở nhà."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Câu 1: A và C cần nháy đúp chuột; B chỉ cần nháy chuột vào lệnh New Folder.",
+        "- Câu 2: ví dụ nháy nút phải chuột trên màn hình nền để mở bảng chọn; lăn nút cuộn để xem tiếp một trang dài hoặc chuyển trang chiếu."
+      ]
+    }
+  ],
+  "rubric": [
+    {
+      "tieu_chi": "Cầm chuột đúng cách",
+      "T": "Cầm đúng suốt giờ học, chỉ ra được lỗi ở hình B, C.",
+      "H": "Cầm đúng sau khi GV nhắc.",
+      "C": "Còn cầm sai."
+    },
+    {
+      "tieu_chi": "Thực hiện 5 thao tác chuột",
+      "T": "Hoàn thành 5 mức, điểm tăng qua 3 lần.",
+      "H": "Hoàn thành 5 mức ít nhất 1 lần.",
+      "C": "Chưa hoàn thành mức 5."
+    },
+    {
+      "tieu_chi": "Dùng nút cuộn và chọn thao tác phù hợp",
+      "T": "Ghép đúng cột và đúng câu Vận dụng 1, nêu được ví dụ câu 2.",
+      "H": "Ghép đúng cột.",
+      "C": "Ghép sai hoặc chưa dùng được nút cuộn."
+    }
   ]
- },
- "methods": [
-  "Luyện tập kĩ năng với phần mềm có phản hồi tức thì.",
-  "Tự theo dõi tiến bộ bằng bảng điểm.",
-  "Hỏi – đáp tình huống để chọn thao tác chuột phù hợp."
- ],
- "activities": [
-  {
-   "minutes": 4,
-   "muc_tieu": "Kiểm tra cách cầm chuột trước khi luyện tập.",
-   "noi_dung": "Câu hỏi phần Khởi động (SGK tr.59): hình nào minh hoạ cách cầm chuột đúng?",
-   "san_pham": "Lựa chọn của HS và tư thế cầm chuột thật trên máy.",
-   "danh_gia": "GV đi quan sát tay cầm chuột của HS, chỉnh cho HS cầm sai.",
-   "steps": [
-    {
-     "name": "Bước 1. Giao nhiệm vụ",
-     "lines": [
-      "- GV chiếu ba hình A, B, C, hỏi: Hình nào cầm chuột đúng? Vì sao hai hình còn lại chưa đúng?",
-      {
-       "fig": "KD"
-      }
-     ]
-    },
-    {
-     "name": "Bước 2. HS thực hiện",
-     "lines": [
-      "- HS chọn đáp án rồi đặt tay lên chuột của mình theo đúng cách."
-     ]
-    },
-    {
-     "name": "Bước 3. Báo cáo, thảo luận",
-     "lines": [
-      "- HS giơ thẻ chọn; 2 HS giải thích."
-     ]
-    },
-    {
-     "name": "Bước 4. Kết luận, nhận định",
-     "lines": [
-      "- GV kết luận và nêu nhiệm vụ: luyện các thao tác chuột thật chính xác, nhanh với phần mềm."
-     ]
-    }
-   ],
-   "ket_qua": [
-    "- Đáp án: hình A – bàn tay úp lên chuột, ngón trỏ ở nút trái, ngón giữa ở nút phải.",
-    "- Hình B, C: ngón tay không đặt đúng lên hai nút nên khó nháy chính xác."
-   ]
-  },
-  {
-   "minutes": 12,
-   "muc_tieu": "Biết cách dùng phần mềm Basic Mouse Skills và yêu cầu của từng mức luyện tập.",
-   "noi_dung": "Nhiệm vụ 1 Bước 1–4 (SGK tr.59–61, Hình 77, 78, 79).",
-   "san_pham": "HS nêu đúng tên thao tác của 5 mức và tác dụng các phím N, F2, Q.",
-   "danh_gia": "Hỏi nhanh: “Mức 3 luyện thao tác gì?”, “Muốn bỏ qua sang mức sau nhấn phím nào?”.",
-   "steps": [
-    {
-     "name": "Bước 1. Giao nhiệm vụ",
-     "lines": [
-      "- GV khởi động phần mềm, làm mẫu mức 1, 2; giới thiệu các thông báo trên màn hình.",
-      {
-       "fig": "77"
-      },
-      "- GV giới thiệu mức 5 kéo thả và màn hình tổng kết điểm.",
-      {
-       "fig": "78"
-      },
-      {
-       "fig": "79"
-      }
-     ]
-    },
-    {
-     "name": "Bước 2. HS thực hiện",
-     "lines": [
-      "- HS đọc SGK tr.60–61, ghi tên thao tác của từng mức vào vở.",
-      "- *Mức cơ bản:* kể đúng 5 mức.",
-      "- *Mức nâng cao:* giải thích vì sao các hình vuông nhỏ dần lại giúp luyện thao tác chính xác hơn."
-     ]
-    },
-    {
-     "name": "Bước 3. Báo cáo, thảo luận",
-     "lines": [
-      "- 2 HS trả lời câu hỏi nhanh."
-     ]
-    },
-    {
-     "name": "Bước 4. Kết luận, nhận định",
-     "lines": [
-      "- GV chốt kiến thức (cột bên phải)."
-     ]
-    }
-   ],
-   "ket_qua": [
-    "- Mức 1: di chuyển chuột; Mức 2: nháy chuột; Mức 3: nháy đúp chuột; Mức 4: nháy nút phải chuột; Mức 5: kéo thả chuột.",
-    "- Mỗi mức 10 lần; hình vuông xuất hiện ngẫu nhiên, nhỏ dần; mức 5 kéo biểu tượng vào cửa sổ nhỏ.",
-    "- Phím N: sang mức tiếp theo; F2: luyện lại từ đầu; Q: kết thúc.",
-    "**Chốt kiến thức** (theo hướng dẫn SGK tr.60–61): Phần mềm Basic Mouse Skills hướng dẫn và chấm điểm từng thao tác chuột qua 5 mức; thông báo làm đúng giúp em biết mình đã thao tác chính xác hay chưa."
-   ]
-  },
-  {
-   "minutes": 14,
-   "muc_tieu": "Thực hiện thành thạo các thao tác chuột và dùng nút cuộn chuột.",
-   "noi_dung": "Luyện tập ba lần, ghi điểm vào bảng (SGK tr.61); Luyện tập 1 (SGK tr.62); Nhiệm vụ 2 dùng nút cuộn trên tệp Hoa mai và ghép cột Thao tác – Tác dụng (SGK tr.61–62).",
-   "san_pham": "Bảng điểm 3 lần luyện tập; đáp án ghép cột.",
-   "danh_gia": "GV xem bảng điểm từng HS, đánh dấu HS có điểm tăng; kiểm tra đáp án ghép cột.",
-   "steps": [
-    {
-     "name": "Bước 1. Giao nhiệm vụ",
-     "lines": [
-      "- GV giao: luyện tập 3 lần, ghi tổng điểm mỗi lần; sau đó mở tệp Hoa mai, lăn nút cuộn tiến, lùi và ghép cột."
-     ]
-    },
-    {
-     "name": "Bước 2. HS thực hiện",
-     "lines": [
-      "- HS luyện tập trên máy; nghỉ tay 30 giây giữa các lần.",
-      "- *Mức cơ bản:* hoàn thành 2–3 lần luyện tập và ghép cột.",
-      "- *Mức nâng cao:* nhấn N để luyện riêng mức còn yếu cho tới khi đạt điểm cao hơn lần trước."
-     ]
-    },
-    {
-     "name": "Bước 3. Báo cáo, thảo luận",
-     "lines": [
-      "- 3 HS đọc bảng điểm; cả lớp đọc đáp án ghép cột."
-     ]
-    },
-    {
-     "name": "Bước 4. Kết luận, nhận định",
-     "lines": [
-      "- GV tuyên dương HS tiến bộ; nhắc đóng phần mềm trình chiếu khi xong."
-     ]
-    }
-   ],
-   "ket_qua": [
-    "- Bảng điểm ghi đủ 3 lần; tổng điểm lần sau thường cao hơn lần trước khi thao tác nhanh, chính xác hơn.",
-    "- Ghép cột: 1 – a (lăn nút cuộn tiến: chuyển tới trang chiếu sau); 2 – b (lăn nút cuộn lùi: chuyển tới trang chiếu trước)."
-   ]
-  },
-  {
-   "minutes": 5,
-   "muc_tieu": "Chọn đúng thao tác chuột trong tình huống sử dụng máy tính hằng ngày.",
-   "noi_dung": "Vận dụng 1, 2 (SGK tr.62).",
-   "san_pham": "Đáp án câu 1 và ví dụ tình huống của HS ở câu 2.",
-   "danh_gia": "Giơ thẻ chọn đáp án; GV nhận xét ví dụ của HS.",
-   "steps": [
-    {
-     "name": "Bước 1. Giao nhiệm vụ",
-     "lines": [
-      "- GV nêu câu Vận dụng 1 và 2 (SGK tr.62)."
-     ]
-    },
-    {
-     "name": "Bước 2. HS thực hiện",
-     "lines": [
-      "- HS trao đổi cặp đôi."
-     ]
-    },
-    {
-     "name": "Bước 3. Báo cáo, thảo luận",
-     "lines": [
-      "- HS giơ thẻ câu 1; 2–3 HS kể ví dụ câu 2."
-     ]
-    },
-    {
-     "name": "Bước 4. Kết luận, nhận định",
-     "lines": [
-      "- GV kết luận, dặn HS ngồi đúng tư thế và cầm chuột đúng cách khi dùng máy tính ở nhà."
-     ]
-    }
-   ],
-   "ket_qua": [
-    "- Câu 1: A và C cần nháy đúp chuột; B chỉ cần nháy chuột vào lệnh New Folder.",
-    "- Câu 2: ví dụ nháy nút phải chuột trên màn hình nền để mở bảng chọn; lăn nút cuộn để xem tiếp một trang dài hoặc chuyển trang chiếu."
-   ]
-  }
- ],
- "rubric": [
-  {
-   "tieu_chi": "Cầm chuột đúng cách",
-   "T": "Cầm đúng suốt giờ học, chỉ ra được lỗi ở hình B, C.",
-   "H": "Cầm đúng sau khi GV nhắc.",
-   "C": "Còn cầm sai."
-  },
-  {
-   "tieu_chi": "Thực hiện 5 thao tác chuột",
-   "T": "Hoàn thành 5 mức, điểm tăng qua 3 lần.",
-   "H": "Hoàn thành 5 mức ít nhất 1 lần.",
-   "C": "Chưa hoàn thành mức 5."
-  },
-  {
-   "tieu_chi": "Dùng nút cuộn và chọn thao tác phù hợp",
-   "T": "Ghép đúng cột và đúng câu Vận dụng 1, nêu được ví dụ câu 2.",
-   "H": "Ghép đúng cột.",
-   "C": "Ghép sai hoặc chưa dùng được nút cuộn."
-  }
- ]
 }

@@ -280,6 +280,22 @@ def filter_merged_for_cap(doc, keep_cap):
 # HAM CHINH
 # ─────────────────────────────────────────────────────────────────────────────
 
+def ensure_week_page_breaks(doc):
+    """Keep each weekly heading on a fresh page in split yearly files.
+
+    Reloading and saving filtered DOCX files can drop intermediate section
+    breaks from the merged source. A paragraph-level pageBreakBefore is
+    supported by Word and stays attached to its weekly heading.
+    """
+    week_count = 0
+    for paragraph in doc.paragraphs:
+        if paragraph.text.strip().upper().startswith('TUẦN '):
+            if week_count > 0:
+                paragraph.paragraph_format.page_break_before = True
+            week_count += 1
+    return week_count
+
+
 def main():
     max_weeks = TOTAL_WEEKS
     if len(sys.argv) >= 2:
@@ -321,6 +337,7 @@ def main():
         filter_merged_for_cap(d2, keep_cap)
         update_sign_names(d2, to_truong)
         compact_sign_tables(d2)
+        ensure_week_page_breaks(d2)
 
         split_name = f'Lịch báo giảng - Cả năm ({suffix}).docx'
         split_path = os.path.join(LBG_DIR, split_name)

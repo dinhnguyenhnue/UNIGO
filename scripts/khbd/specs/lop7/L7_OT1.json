@@ -1,0 +1,238 @@
+{
+  "grade": 7,
+  "kind": "on_tap",
+  "classes": [
+    "7A1"
+  ],
+  "teach_date": "06/10/2026",
+  "teach_dates": {
+    "7A1": "06/10/2026"
+  },
+  "prep_date": "03/10/2026",
+  "subject": "Tin học",
+  "topic": "",
+  "lesson_no": "",
+  "lesson_title": "Ôn tập đánh giá định kỳ 1",
+  "tiet_total": 1,
+  "tiet_in_lesson": 1,
+  "ppct": 9,
+  "week": 10,
+  "duration": 45,
+  "output": "KHBD_Tin_học/Lớp_7/Tuần_10/KHBD_Tin_hoc_Lớp_7_Tiet09_On_tap_anh_gia_inh_ky_1.docx",
+  "knowledge": [
+    "Các kiến thức trọng tâm về thiết bị vào-ra, hệ điều hành, phần mềm ứng dụng, quản lý dữ liệu và mạng xã hội."
+  ],
+  "figures": {
+    "minh_hoa": {
+      "file": "KHBD_Tin_học/Lớp_7/_hinh_SGK/Bai_01/t1_679b274233a3.jpg",
+      "caption": "Trích SGK Tin học 7, trang 5."
+    }
+  },
+  "special_batch": true,
+  "sources": [
+    "Kiemtra_danhgia/De_on_tap_va_kiem_tra_DGDK1_Tin_hoc/De_on_tap_DGDK1_Tin_hoc_Lop_7.docx",
+    "scripts/khbd/specs/lop7/L7_B01_T1.json"
+  ],
+  "equipment": {
+    "gv": [
+      "Máy chiếu và máy tính có phần mềm phù hợp với sản phẩm của học sinh."
+    ],
+    "hs": [
+      "Vở ghi, phiếu tự đối chiếu và đề cương ôn tập Tin học 7 tương ứng với kì đánh giá."
+    ]
+  },
+  "activities": [
+    {
+      "minutes": 5,
+      "muc_tieu": "Xác định kiến thức cần dùng để giải thích tình huống.",
+      "noi_dung": "Micro thu lời kể, loa phát lại. Với máy tính, đâu là chiều vào và chiều ra?",
+      "san_pham": "Câu trả lời mở đầu có căn cứ.",
+      "danh_gia": "Đối chiếu với kết quả dự kiến; yêu cầu HS nêu căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Micro thu lời kể, loa phát lại. Với máy tính, đâu là chiều vào và chiều ra?",
+            "Chỉ micro, loa và chiều dữ liệu qua mỗi thiết bị.",
+            {
+              "fig": "minh_hoa",
+              "width_cm": 6.5
+            }
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS tự ghi câu trả lời trước khi trao đổi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai HS đối chiếu căn cứ, thống nhất điểm còn khác nhau."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV nhận xét dựa trên kết quả dự kiến; HS đánh dấu chỗ cần sửa."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Âm thanh qua micro đi vào máy; tín hiệu từ máy tới loa là đầu ra."
+      ]
+    },
+    {
+      "minutes": 15,
+      "muc_tieu": "Hệ thống hoá mối liên hệ giữa kiến thức và ví dụ.",
+      "noi_dung": "Ghép hệ điều hành, trình soạn thảo và trình quản lí tệp với ba việc quản lí tài nguyên, sửa báo cáo và tìm thư mục đã lưu.",
+      "san_pham": "Phiếu đối chiếu giữa các khái niệm và ví dụ.",
+      "danh_gia": "Đối chiếu với kết quả dự kiến; yêu cầu HS nêu căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Ghép hệ điều hành, trình soạn thảo và trình quản lí tệp với ba việc quản lí tài nguyên, sửa báo cáo và tìm thư mục đã lưu."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS tự ghi câu trả lời trước khi trao đổi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai HS đối chiếu căn cứ, thống nhất điểm còn khác nhau."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV nhận xét dựa trên kết quả dự kiến; HS đánh dấu chỗ cần sửa."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Chốt kiến thức: Hệ điều hành quản lí tài nguyên, trình soạn thảo biên tập báo cáo, trình quản lí tệp hỗ trợ tìm và tổ chức tệp."
+      ]
+    },
+    {
+      "minutes": 17,
+      "muc_tieu": "Kiểm tra kết quả bằng dữ kiện hoặc thao tác thực tế.",
+      "noi_dung": "Tổ chức hai tệp BaoCao.docx và Anh.png theo thư mục nhóm rồi chọn kênh gửi báo cáo riêng cho giáo viên.",
+      "san_pham": "Bài làm đã kiểm tra và ghi chỗ cần sửa.",
+      "danh_gia": "Đối chiếu với kết quả dự kiến; yêu cầu HS nêu căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Tổ chức hai tệp BaoCao.docx và Anh.png theo thư mục nhóm rồi chọn kênh gửi báo cáo riêng cho giáo viên."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "Mức cơ bản: thực hiện nhiệm vụ và ghi kết quả."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Mức nâng cao: kiểm tra kết quả bằng cách thay một dữ kiện."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV nhận xét dựa trên kết quả dự kiến; HS đánh dấu chỗ cần sửa.",
+            "HS ghi một kĩ năng còn cần rèn và minh chứng từ bài làm."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Cây thư mục phân biệt văn bản và ảnh; kênh gửi riêng xác định đúng người nhận. Kiểm tra được tệp qua đường dẫn."
+      ]
+    },
+    {
+      "minutes": 8,
+      "muc_tieu": "Giải thích cách điều chỉnh trong tình huống thay đổi.",
+      "noi_dung": "Một bạn đổi đuôi .png thành .docx để sửa ảnh như văn bản. Vì sao cách này không đạt mục đích?",
+      "san_pham": "Lời giải thích cá nhân trong tình huống mới.",
+      "danh_gia": "Đối chiếu với kết quả dự kiến; yêu cầu HS nêu căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Một bạn đổi đuôi .png thành .docx để sửa ảnh như văn bản. Vì sao cách này không đạt mục đích?"
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS tự ghi câu trả lời trước khi trao đổi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai HS đối chiếu căn cứ, thống nhất điểm còn khác nhau."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV nhận xét dựa trên kết quả dự kiến; HS đánh dấu chỗ cần sửa."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Đổi phần mở rộng chưa chuyển đổi định dạng hoặc nội dung."
+      ]
+    }
+  ],
+  "yccd": [
+    "Tổ chức hai tệp BaoCao.docx và Anh.png theo thư mục nhóm rồi chọn kênh gửi báo cáo riêng cho giáo viên."
+  ],
+  "nl_dac_thu": [
+    {
+      "code": "NLc",
+      "text": "Tổ chức hai tệp BaoCao.docx và Anh.png theo thư mục nhóm rồi chọn kênh gửi báo cáo riêng cho giáo viên.",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "5.4",
+      "desc": 0,
+      "text": "Xác định một kĩ năng còn cần rèn sau nhiệm vụ: tổ chức hai tệp BaoCao.docx và Anh.png theo thư mục nhóm rồi chọn kênh gửi báo cáo riêng cho giáo viên.",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Tự phân bổ thời gian cho nhiệm vụ tổ chức hai tệp BaoCao.docx và Anh.png theo thư mục nhóm rồi chọn kênh gửi báo cáo riêng cho giáo viên.",
+      "acts": [
+        2,
+        3
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trung thực",
+      "text": "Ghi đúng kết quả cá nhân trước và sau khi tự kiểm tra trong nhiệm vụ: tổ chức hai tệp BaoCao.docx và Anh.png theo thư mục nhóm rồi chọn kênh gửi báo cáo riêng cho giáo viên.",
+      "acts": [
+        3,
+        4
+      ]
+    }
+  ]
+}

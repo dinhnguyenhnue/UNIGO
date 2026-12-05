@@ -1,0 +1,238 @@
+{
+  "grade": 8,
+  "kind": "on_tap",
+  "classes": [
+    "8A1"
+  ],
+  "teach_date": "04/12/2026",
+  "teach_dates": {
+    "8A1": "04/12/2026"
+  },
+  "prep_date": "28/11/2026",
+  "subject": "Tin học",
+  "topic": "",
+  "lesson_no": "",
+  "lesson_title": "Ôn tập đánh giá định kỳ 2",
+  "tiet_total": 1,
+  "tiet_in_lesson": 1,
+  "ppct": 18,
+  "week": 18,
+  "duration": 45,
+  "output": "KHBD_Tin_học/Lớp_8/Tuần_18/KHBD_Tin_hoc_Lớp_8_Tiet18_On_tap_anh_gia_inh_ky_2.docx",
+  "knowledge": [
+    "Các kiến thức trọng tâm về sắp xếp lọc dữ liệu, biểu đồ thống kê, định dạng danh sách và xử lý hình ảnh văn bản."
+  ],
+  "figures": {
+    "minh_hoa": {
+      "file": "KHBD_Tin_học/Lớp_8/_hinh_SGK/Bai_06/t2_c5b19b759b69.png",
+      "caption": "Hình 6.7–6.8. Chọn tiêu chí lọc và kết quả lọc dữ liệu (SGK Tin học 8, tr.31)."
+    }
+  },
+  "special_batch": true,
+  "sources": [
+    "Kiemtra_danhgia/Cuoi_ki_1_Tin_hoc/De_cuong_on_tap_Cuoi_ki_1/De_cuong_on_tap_Cuoi_ki_1_Tin_hoc_Lop_8.docx",
+    "scripts/khbd/specs/lop8/L8_B06_T2.json"
+  ],
+  "equipment": {
+    "gv": [
+      "Máy chiếu và máy tính có phần mềm phù hợp với sản phẩm của học sinh."
+    ],
+    "hs": [
+      "Vở ghi, phiếu tự đối chiếu và đề cương ôn tập Tin học 8 tương ứng với kì đánh giá."
+    ]
+  },
+  "activities": [
+    {
+      "minutes": 5,
+      "muc_tieu": "Xác định kiến thức cần dùng để giải thích tình huống.",
+      "noi_dung": "Nếu cần tìm những học sinh tổ 2 đạt 8 điểm trở lên, em sắp xếp hay lọc?",
+      "san_pham": "Câu trả lời mở đầu có căn cứ.",
+      "danh_gia": "Đối chiếu với kết quả dự kiến; yêu cầu HS nêu căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Nếu cần tìm những học sinh tổ 2 đạt 8 điểm trở lên, em sắp xếp hay lọc?"
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS tự ghi câu trả lời trước khi trao đổi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai HS đối chiếu căn cứ, thống nhất điểm còn khác nhau."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV nhận xét dựa trên kết quả dự kiến; HS đánh dấu chỗ cần sửa."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Lọc đồng thời theo tổ và điểm; sắp xếp chỉ thay đổi thứ tự."
+      ]
+    },
+    {
+      "minutes": 15,
+      "muc_tieu": "Hệ thống hoá mối liên hệ giữa kiến thức và ví dụ.",
+      "noi_dung": "So sánh bảng đã lọc với bảng đã sắp xếp. Chọn dạng biểu đồ biểu diễn số học sinh của từng tổ, giải thích lựa chọn.",
+      "san_pham": "Phiếu đối chiếu giữa các khái niệm và ví dụ.",
+      "danh_gia": "Đối chiếu với kết quả dự kiến; yêu cầu HS nêu căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "So sánh bảng đã lọc với bảng đã sắp xếp. Chọn dạng biểu đồ biểu diễn số học sinh của từng tổ, giải thích lựa chọn.",
+            "Phân biệt hàng hiển thị sau lọc với hàng bị xoá.",
+            {
+              "fig": "minh_hoa",
+              "width_cm": 6.5
+            }
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS tự ghi câu trả lời trước khi trao đổi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai HS đối chiếu căn cứ, thống nhất điểm còn khác nhau."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV nhận xét dựa trên kết quả dự kiến; HS đánh dấu chỗ cần sửa."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Chốt kiến thức: Lọc làm ẩn dòng không đạt tiêu chí; sắp xếp giữ các dòng và đổi thứ tự. Biểu đồ cột phù hợp so sánh các tổ."
+      ]
+    },
+    {
+      "minutes": 17,
+      "muc_tieu": "Kiểm tra kết quả bằng dữ kiện hoặc thao tác thực tế.",
+      "noi_dung": "Tạo một danh sách hai cấp trong văn bản và chèn ảnh minh hoạ kết quả. Đối chiếu nhãn, cấp mục và việc giữ tỉ lệ ảnh.",
+      "san_pham": "Bài làm đã kiểm tra và ghi chỗ cần sửa.",
+      "danh_gia": "Đối chiếu với kết quả dự kiến; yêu cầu HS nêu căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Tạo một danh sách hai cấp trong văn bản và chèn ảnh minh hoạ kết quả. Đối chiếu nhãn, cấp mục và việc giữ tỉ lệ ảnh."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "Mức cơ bản: thực hiện nhiệm vụ và ghi kết quả."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Mức nâng cao: kiểm tra kết quả bằng cách thay một dữ kiện."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV nhận xét dựa trên kết quả dự kiến; HS đánh dấu chỗ cần sửa.",
+            "HS ghi một kĩ năng còn cần rèn và minh chứng từ bài làm."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Mục con nằm đúng cấp; ảnh giữ tỉ lệ, giải thích đúng số liệu trong bảng."
+      ]
+    },
+    {
+      "minutes": 8,
+      "muc_tieu": "Giải thích cách điều chỉnh trong tình huống thay đổi.",
+      "noi_dung": "Sau khi thêm một tổ, biểu đồ không có cột mới. Em kiểm tra chỗ nào?",
+      "san_pham": "Lời giải thích cá nhân trong tình huống mới.",
+      "danh_gia": "Đối chiếu với kết quả dự kiến; yêu cầu HS nêu căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Sau khi thêm một tổ, biểu đồ không có cột mới. Em kiểm tra chỗ nào?"
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS tự ghi câu trả lời trước khi trao đổi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai HS đối chiếu căn cứ, thống nhất điểm còn khác nhau."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV nhận xét dựa trên kết quả dự kiến; HS đánh dấu chỗ cần sửa."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Kiểm tra vùng dữ liệu nguồn và bổ sung hàng mới vào vùng biểu đồ."
+      ]
+    }
+  ],
+  "yccd": [
+    "Tạo một danh sách hai cấp trong văn bản và chèn ảnh minh hoạ kết quả. Đối chiếu nhãn, cấp mục và việc giữ tỉ lệ ảnh."
+  ],
+  "nl_dac_thu": [
+    {
+      "code": "NLc",
+      "text": "Tạo một danh sách hai cấp trong văn bản và chèn ảnh minh hoạ kết quả. Đối chiếu nhãn, cấp mục và việc giữ tỉ lệ ảnh.",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "5.4",
+      "desc": 0,
+      "text": "Xác định một kĩ năng còn cần rèn sau nhiệm vụ: tạo một danh sách hai cấp trong văn bản và chèn ảnh minh hoạ kết quả. Đối chiếu nhãn, cấp mục và việc giữ tỉ lệ ảnh.",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Tự phân bổ thời gian cho nhiệm vụ tạo một danh sách hai cấp trong văn bản và chèn ảnh minh hoạ kết quả. Đối chiếu nhãn, cấp mục và việc giữ tỉ lệ ảnh.",
+      "acts": [
+        2,
+        3
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trung thực",
+      "text": "Ghi đúng kết quả cá nhân trước và sau khi tự kiểm tra trong nhiệm vụ: tạo một danh sách hai cấp trong văn bản và chèn ảnh minh hoạ kết quả. Đối chiếu nhãn, cấp mục và việc giữ tỉ lệ ảnh.",
+      "acts": [
+        3,
+        4
+      ]
+    }
+  ]
+}

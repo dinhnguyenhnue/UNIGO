@@ -1,0 +1,244 @@
+{
+  "grade": 6,
+  "kind": "tong_ket",
+  "classes": [
+    "6A1"
+  ],
+  "teach_date": "02/04/2027",
+  "teach_dates": {
+    "6A1": "02/04/2027"
+  },
+  "prep_date": "27/03/2027",
+  "subject": "Tin học",
+  "topic": "",
+  "lesson_no": "",
+  "lesson_title": "Tổng kết năm học",
+  "tiet_total": 1,
+  "tiet_in_lesson": 1,
+  "ppct": 35,
+  "week": 35,
+  "duration": 45,
+  "output": "KHBD_Tin_học/Lớp_6/Tuần_35/KHBD_Tin_hoc_Lớp_6_Tiet35_Tong_ket_nam_hoc.docx",
+  "knowledge": [
+    "Các sản phẩm Tin học lớp 6, tiêu chí tự đánh giá kết quả cả năm và định hướng học tập lớp 7."
+  ],
+  "figures": {
+    "minh_hoa": {
+      "file": "KHBD_Tin_học\\Lớp_6\\_hinh_SGK\\Bai_12\\Hinh_5_11.png",
+      "caption": "Hình 5.11. Danh sách lớp (SGK Tin học 6, trang 59)",
+      "width_cm": 9,
+      "printed_page": 59,
+      "size": [
+        674,
+        449
+      ]
+    }
+  },
+  "special_batch": true,
+  "sources": [
+    "SGK/SGK_json/thcs-full/06-sgk-tin-hoc-6_full.json",
+    "scripts/khbd/specs/lop6/L6_B12_T1.json"
+  ],
+  "equipment": {
+    "gv": [
+      "Máy chiếu và máy tính có phần mềm phù hợp với sản phẩm của học sinh."
+    ],
+    "hs": [
+      "Vở ghi, phiếu tự đối chiếu và sản phẩm học tập đã lưu trong năm."
+    ]
+  },
+  "activities": [
+    {
+      "minutes": 5,
+      "muc_tieu": "Xác định kiến thức cần dùng để giải thích tình huống.",
+      "noi_dung": "Trong sản phẩm sổ lưu niệm, phần nào giúp người đọc tìm thông tin thành viên nhanh nhất?",
+      "san_pham": "Câu trả lời mở đầu có căn cứ.",
+      "danh_gia": "Đối chiếu với kết quả dự kiến; yêu cầu HS nêu căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Trong sản phẩm sổ lưu niệm, phần nào giúp người đọc tìm thông tin thành viên nhanh nhất?",
+            "Đối chiếu thông tin về thành viên trên hình với cấu trúc bảng nhóm đề xuất.",
+            {
+              "fig": "minh_hoa",
+              "width_cm": 6.5
+            }
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS tự ghi câu trả lời trước khi trao đổi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai HS đối chiếu căn cứ, thống nhất điểm còn khác nhau."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV nhận xét dựa trên kết quả dự kiến; HS đánh dấu chỗ cần sửa."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Bảng có tiêu đề cột rõ giúp tra cứu, so sánh thông tin thành viên."
+      ]
+    },
+    {
+      "minutes": 15,
+      "muc_tieu": "Hệ thống hoá mối liên hệ giữa kiến thức và ví dụ.",
+      "noi_dung": "Đối chiếu một trang sổ lưu niệm với sơ đồ tư duy ban đầu; đánh dấu mục đủ, thiếu và một lỗi định dạng.",
+      "san_pham": "Phiếu đối chiếu giữa các khái niệm và ví dụ.",
+      "danh_gia": "Đối chiếu với kết quả dự kiến; yêu cầu HS nêu căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Đối chiếu một trang sổ lưu niệm với sơ đồ tư duy ban đầu; đánh dấu mục đủ, thiếu và một lỗi định dạng."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS tự ghi câu trả lời trước khi trao đổi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai HS đối chiếu căn cứ, thống nhất điểm còn khác nhau."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV nhận xét dựa trên kết quả dự kiến; HS đánh dấu chỗ cần sửa."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Chốt kiến thức: Phiếu ghi vị trí trang, mục đối chiếu và lỗi xác định được trong bản đang dùng."
+      ]
+    },
+    {
+      "minutes": 17,
+      "muc_tieu": "Kiểm tra kết quả bằng dữ kiện hoặc thao tác thực tế.",
+      "noi_dung": "Chọn một lỗi, sửa trên bản sao rồi so sánh trước và sau.",
+      "san_pham": "Bài làm đã kiểm tra và ghi chỗ cần sửa.",
+      "danh_gia": "Đối chiếu với kết quả dự kiến; yêu cầu HS nêu căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Chọn một lỗi, sửa trên bản sao rồi so sánh trước và sau."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "Mức cơ bản: thực hiện nhiệm vụ và ghi kết quả."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Mức nâng cao: kiểm tra kết quả bằng cách thay một dữ kiện."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV nhận xét dựa trên kết quả dự kiến; HS đánh dấu chỗ cần sửa.",
+            "HS ghi một kĩ năng còn cần rèn và minh chứng từ bài làm."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Bản mới giữ đủ nội dung, chỉnh đúng lỗi; HS chỉ ra được đoạn hoặc ô đã thay đổi."
+      ]
+    },
+    {
+      "minutes": 8,
+      "muc_tieu": "Giải thích cách điều chỉnh trong tình huống thay đổi.",
+      "noi_dung": "Nếu làm lại sản phẩm, em thay đổi bước nào để giảm thời gian sửa?",
+      "san_pham": "Lời giải thích cá nhân trong tình huống mới.",
+      "danh_gia": "Đối chiếu với kết quả dự kiến; yêu cầu HS nêu căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Nếu làm lại sản phẩm, em thay đổi bước nào để giảm thời gian sửa?"
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS tự ghi câu trả lời trước khi trao đổi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai HS đối chiếu căn cứ, thống nhất điểm còn khác nhau."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV nhận xét dựa trên kết quả dự kiến; HS đánh dấu chỗ cần sửa."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Chấp nhận đề xuất cụ thể như lập trước cấu trúc bảng, thống nhất kiểu đoạn hay kiểm tra nội dung trước khi ghép tệp."
+      ]
+    }
+  ],
+  "yccd": [
+    "Chọn một lỗi, sửa trên bản sao rồi so sánh trước và sau."
+  ],
+  "nl_dac_thu": [
+    {
+      "code": "NLc",
+      "text": "Chọn một lỗi, sửa trên bản sao rồi so sánh trước và sau.",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "5.4",
+      "desc": 0,
+      "text": "Xác định một kĩ năng còn cần rèn sau nhiệm vụ: chọn một lỗi, sửa trên bản sao rồi so sánh trước và sau.",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Tự phân bổ thời gian cho nhiệm vụ chọn một lỗi, sửa trên bản sao rồi so sánh trước và sau.",
+      "acts": [
+        2,
+        3
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trung thực",
+      "text": "Ghi đúng kết quả cá nhân trước và sau khi tự kiểm tra trong nhiệm vụ: chọn một lỗi, sửa trên bản sao rồi so sánh trước và sau.",
+      "acts": [
+        3,
+        4
+      ]
+    }
+  ]
+}

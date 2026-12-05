@@ -1,0 +1,231 @@
+{
+  "grade": 7,
+  "kind": "kiem_tra",
+  "classes": [
+    "7A1"
+  ],
+  "teach_date": "06/10/2026",
+  "teach_dates": {
+    "7A1": "06/10/2026"
+  },
+  "prep_date": "03/10/2026",
+  "subject": "Tin học",
+  "topic": "",
+  "lesson_no": "",
+  "lesson_title": "Đánh giá định kỳ 1",
+  "tiet_total": 1,
+  "tiet_in_lesson": 1,
+  "ppct": 10,
+  "week": 10,
+  "duration": 45,
+  "output": "KHBD_Tin_học/Lớp_7/Tuần_10/KHBD_Tin_hoc_Lớp_7_Tiet10_anh_gia_inh_ky_1.docx",
+  "knowledge": [
+    "Thiết bị vào – ra, hệ điều hành, phần mềm ứng dụng, cách quản lí dữ liệu và kênh trao đổi thông tin trên mạng."
+  ],
+  "figures": {},
+  "special_batch": true,
+  "sources": [
+    "Kiemtra_danhgia/De_on_tap_va_kiem_tra_DGDK1_Tin_hoc/De_kiem_tra_DGDK1_Tin_hoc_Lop_7.docx"
+  ],
+  "equipment": {
+    "gv": [
+      "Đề kiểm tra, hướng dẫn chấm, danh sách lớp và thiết bị theo yêu cầu của đề."
+    ],
+    "hs": [
+      "Giấy làm bài, bút và máy tính khi đề yêu cầu thực hành."
+    ]
+  },
+  "activities": [
+    {
+      "minutes": 3,
+      "muc_tieu": "Tiếp nhận đề và quy định.",
+      "noi_dung": "GV phát đề, hướng dẫn ghi thông tin và quy cách nộp bài.",
+      "san_pham": "Đề và giấy làm bài đúng lớp.",
+      "danh_gia": "GV kiểm tra việc thực hiện theo yêu cầu của đề và đối chiếu danh sách bài nộp.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "GV phát đề, hướng dẫn ghi thông tin và quy cách nộp bài."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS kiểm tra số trang và mã đề nếu có."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "GV xác nhận cả lớp đã nhận đủ đề."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV thông báo thời điểm bắt đầu và kết thúc."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Đề và giấy làm bài đúng lớp."
+      ],
+      "title": "Tiếp nhận đề và quy định"
+    },
+    {
+      "minutes": 2,
+      "muc_tieu": "Đọc đề và chuẩn bị bài làm.",
+      "noi_dung": "HS đọc yêu cầu, xác định sản phẩm phải nộp và phân bổ thời gian.",
+      "san_pham": "Danh mục các phần cần hoàn thành theo đề.",
+      "danh_gia": "GV kiểm tra việc thực hiện theo yêu cầu của đề và đối chiếu danh sách bài nộp.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "HS đọc yêu cầu, xác định sản phẩm phải nộp và phân bổ thời gian."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS tự đọc đề, chỉ hỏi lại nếu có lỗi in hoặc thiếu dữ liệu."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "GV giải đáp về hình thức làm bài."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "HS bắt đầu làm bài sau hiệu lệnh."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Đề đánh giá định kì 1 của trường gồm 20 câu trắc nghiệm (5 điểm) và hai câu ở phần thực hành và bài tập (5 điểm)."
+      ],
+      "title": "Đọc đề và chuẩn bị bài làm"
+    },
+    {
+      "minutes": 37,
+      "muc_tieu": "Thực hiện bài kiểm tra.",
+      "noi_dung": "HS làm bài cá nhân theo đề. Trọng tâm kiểm tra gồm tạo cây thư mục, tạo tệp văn bản và sao chép tệp.",
+      "san_pham": "Bài làm cá nhân và tệp thực hành nếu đề yêu cầu.",
+      "danh_gia": "GV kiểm tra việc thực hiện theo yêu cầu của đề và đối chiếu danh sách bài nộp.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "HS làm bài cá nhân theo đề. Trọng tâm kiểm tra gồm tạo cây thư mục, tạo tệp văn bản và sao chép tệp."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS thực hiện độc lập, lưu bài trong quá trình làm."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "GV ghi nhận sự cố thiết bị và hỗ trợ theo quy định của buổi kiểm tra."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "HS kết thúc thao tác và chuyển sang kiểm tra việc nộp bài."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Bài làm cá nhân và tệp thực hành nếu đề yêu cầu."
+      ],
+      "title": "Thực hiện bài kiểm tra"
+    },
+    {
+      "minutes": 3,
+      "muc_tieu": "Rà soát và nộp bài.",
+      "noi_dung": "HS rà soát bài, kiểm tra thông tin nhận diện và nộp sản phẩm theo hướng dẫn.",
+      "san_pham": "Bài hoặc tệp đã nộp, có thể đối chiếu người nộp.",
+      "danh_gia": "GV kiểm tra việc thực hiện theo yêu cầu của đề và đối chiếu danh sách bài nộp.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "HS rà soát bài, kiểm tra thông tin nhận diện và nộp sản phẩm theo hướng dẫn."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS kiểm tra đủ phần trả lời, mở lại tệp đã lưu nếu có.",
+            "HS ghi riêng một kĩ năng cần rèn sau bài kiểm tra; nội dung tự nhận xét dùng để phản hồi sau tiết."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "GV đối chiếu số bài thu với danh sách học sinh dự kiểm tra."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV lưu bài và chấm theo hướng dẫn của đề đã sử dụng."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Bài hoặc tệp đã nộp, có thể đối chiếu người nộp."
+      ],
+      "title": "Rà soát và nộp bài"
+    }
+  ],
+  "yccd": [
+    "Hoàn thành độc lập nhiệm vụ tạo cây thư mục, tạo tệp văn bản và sao chép tệp theo đề kiểm tra."
+  ],
+  "nl_dac_thu": [
+    {
+      "code": "NLc",
+      "text": "Hoàn thành độc lập nhiệm vụ tạo cây thư mục, tạo tệp văn bản và sao chép tệp theo đề kiểm tra.",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "5.4",
+      "desc": 0,
+      "text": "Tự xác định nội dung cần kiểm tra lại khi rà soát phần tạo cây thư mục, tạo tệp văn bản và sao chép tệp.",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Tự phân bổ thời gian cho nhiệm vụ hoàn thành độc lập nhiệm vụ tạo cây thư mục, tạo tệp văn bản và sao chép tệp theo đề kiểm tra.",
+      "acts": [
+        2,
+        3
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trung thực",
+      "text": "Nộp đúng sản phẩm cá nhân trong phần tạo cây thư mục, tạo tệp văn bản và sao chép tệp.",
+      "acts": [
+        3,
+        4
+      ]
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+{
+  "grade": 6,
+  "kind": "bai_hoc",
+  "classes": [
+    "6A1"
+  ],
+  "teach_dates": {
+    "6A1": "11/09/2026"
+  },
+  "teach_date": "11/09/2026",
+  "prep_date": "05/09/2026",
+  "subject": "Tin học",
+  "topic": "Chủ đề 1. Máy tính và cộng đồng",
+  "lesson_no": "3",
+  "lesson_title": "Thông tin trong máy tính",
+  "tiet_in_lesson": 2,
+  "tiet_total": 2,
+  "ppct": 6,
+  "week": 6,
+  "duration": 45,
+  "sgk_pages": "15–16",
+  "output": "KHBD_Tin_học/Lớp_6/Tuần_06/KHBD_Tin_hoc_Lớp_6_Tiet06_Bai_3_Thong_tin_trong_may_tinh_Tiet_2.docx",
+  "figures": {
+    "disk": {
+      "file": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_03/h1_7.png",
+      "caption": "Hình 1.7. Dung lượng ổ đĩa (SGK Tin học 6, tr. 16)."
+    },
+    "files": {
+      "file": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_03/h1_8.png",
+      "caption": "Hình 1.8. Kích thước tệp ảnh (SGK Tin học 6, tr. 16)."
+    }
+  },
+  "knowledge": [
+    "Mối quan hệ giữa bit, byte, KB, MB, GB và TB theo bảng đơn vị trong SGK.",
+    "Dung lượng của tệp, dung lượng còn trống của thiết bị và cách ước lượng số tệp có thể lưu."
+  ],
+  "yccd": [
+    "Nêu mối quan hệ giữa bit, byte, KB, MB, GB và TB theo bảng đơn vị ở SGK.",
+    "Đọc dung lượng tệp, dung lượng còn trống và ước lượng số tệp có thể lưu."
+  ],
+  "nl_dac_thu": [
+    {
+      "code": "NLa",
+      "text": "Tìm tệp theo tên trong trình quản lí tệp và đọc dung lượng đi cùng đúng tên tệp.",
+      "acts": [
+        2
+      ]
+    },
+    {
+      "code": "NLc",
+      "text": "Quy dung lượng về cùng đơn vị, dùng phép chia để ước lượng số tệp nguyên có thể lưu.",
+      "acts": [
+        3,
+        4
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "1.1",
+      "desc": 1,
+      "text": "Xác định tên tệp cần tìm, tìm trong thư mục học tập, đối chiếu tên kết quả và ghi dung lượng cùng đơn vị.",
+      "acts": [
+        2
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Tự chọn phép nhân hoặc chia khi đổi đơn vị và kiểm tra chiều đổi.",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Giao tiếp và hợp tác",
+      "text": "Trao đổi vai người tìm tệp và người kiểm tra để xác nhận đúng tên, đúng số đo.",
+      "acts": [
+        2
+      ]
+    },
+    {
+      "name": "Giải quyết vấn đề và sáng tạo",
+      "text": "Giải thích cách xử lí phần dư khi ước lượng số ảnh lưu trên thẻ.",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trung thực",
+      "text": "Ghi đúng số đo hiện trên máy, kể cả khi khác với hình trong sách.",
+      "acts": [
+        2
+      ]
+    },
+    {
+      "name": "Trách nhiệm",
+      "text": "Kiểm tra đơn vị của cả hai số trước khi kết luận thiết bị đủ chỗ.",
+      "acts": [
+        3,
+        4
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Máy chiếu và máy tính cho từng cặp học sinh, có trình quản lí tệp."
+    ],
+    "hs": [
+      "SGK Tin học 6, tr. 15–16. Phiếu đổi đơn vị; thư mục học tập có hai tệp ảnh do GV chuẩn bị, đặt tên IMG_0013.jpg và IMG_0024.jpg."
+    ]
+  },
+  "activities": [
+    {
+      "minutes": 5,
+      "muc_tieu": "Phân biệt dung lượng còn trống và tổng dung lượng.",
+      "noi_dung": "Đọc hai số trên ổ C trong Hình 1.7, SGK tr. 16.",
+      "san_pham": "Hai số đo có đơn vị và lời giải thích số cần dùng khi lưu thêm tệp.",
+      "danh_gia": "HS chỉ đúng số cần dùng và giải thích được vì sao 99,9 GB chưa đủ để kết luận.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "GV chiếu Hình 1.7 và hỏi: Nếu muốn chép thêm ảnh, em cần nhìn số nào của ổ C?",
+            {
+              "fig": "disk"
+            }
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS đọc dòng mô tả ổ C, ghi hai số kèm đơn vị và khoanh phần còn trống."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai HS nêu cách đọc. Cả lớp dự đoán có thể chép tệp 60 GB vào ổ C hay không."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV yêu cầu giải thích bằng một bất đẳng thức và giữ lại dự đoán để kiểm tra cuối tiết."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Ổ C có tổng dung lượng 99,9 GB, còn trống 55,0 GB. Tệp 60 GB lớn hơn phần còn trống."
+      ]
+    },
+    {
+      "minutes": 15,
+      "muc_tieu": "Đổi đơn vị lưu trữ và đọc kích thước đúng tệp sau khi tìm kiếm.",
+      "noi_dung": "Dùng bảng đơn vị ở SGK tr. 15, khai thác Hình 1.7–1.8 ở tr. 16 rồi thực hành trên máy.",
+      "san_pham": "Bảng đổi đơn vị và hai dòng kết quả tìm kiếm gồm tên tệp, kích thước, đơn vị.",
+      "danh_gia": "Kiểm tra thao tác tìm theo tên, kết quả đi cùng đúng tệp và đơn vị. Chấp nhận kích thước thực tế của tệp mẫu trên máy.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "GV yêu cầu đổi 2 byte ra bit, 2 MB ra KB. Sau đó giao nhiệm vụ tìm IMG_0013.jpg và IMG_0024.jpg trong thư mục học tập."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS tra bảng. Trên máy, mở đúng thư mục, nhập lần lượt từng tên vào ô tìm kiếm, đối chiếu tên và đọc cột kích thước hoặc mục thuộc tính.",
+            {
+              "fig": "files"
+            }
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Các cặp đổi vai, kiểm tra kết quả trên máy rồi so với Hình 1.8. Nếu số đo khác, ghi riêng số trong sách và số trên máy."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV hỏi vì sao phải ghi cả đơn vị. HS nêu quy tắc đổi giữa hai đơn vị liền nhau và phân biệt phép tính theo bảng với ước lượng gần đúng."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "2 byte = 16 bit. Theo bảng, 2 MB = 2 048 KB. Hình 1.8: IMG_0013.jpg là 372 KB, IMG_0024.jpg là 512 KB.",
+        "Chốt kiến thức: 1 byte = 8 bit. Theo bảng SGK, từ KB đến TB, mỗi đơn vị bằng 1 024 đơn vị liền nhỏ hơn (1 KB = 1 024 byte). Khi ước lượng nhanh có thể dùng hệ số gần đúng 1 000."
+      ]
+    },
+    {
+      "minutes": 15,
+      "muc_tieu": "Chọn đúng chiều đổi và so sánh hai dung lượng khác đơn vị.",
+      "noi_dung": "Áp dụng bảng SGK tr. 15 và số đo tệp ảnh tr. 16 vào ba câu hỏi.",
+      "san_pham": "Phiếu tính ghi phép đổi, kết quả và lời giải thích.",
+      "danh_gia": "Đạt khi đúng cả hai chiều đổi và nêu được căn cứ cho kết luận lưu vừa.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "GV giao ba câu: 3 KB bằng bao nhiêu byte? 2 048 MB bằng bao nhiêu GB? Hai ảnh trong Hình 1.8 có vừa phần trống 1 MB không?"
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "Mức cơ bản: HS hoàn thành hai phép đổi với bảng đơn vị. Mức nâng cao: tính thêm phần còn trống sau khi lưu hai ảnh."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Một cặp trình bày phép nhân, một cặp trình bày phép chia. Cả lớp kiểm tra kết luận bằng cách đưa về cùng đơn vị."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV đối chiếu từng kết quả, yêu cầu HS giải thích lỗi nếu lấy 372 + 512 so trực tiếp với 1."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "3 KB = 3 072 byte. 2 048 MB = 2 GB. Hai ảnh chiếm 884 KB, nhỏ hơn 1 024 KB nên lưu vừa và còn 140 KB theo số đo đã cho."
+      ]
+    },
+    {
+      "minutes": 10,
+      "muc_tieu": "Ước lượng số tệp nguyên có thể lưu và giải thích giả thiết.",
+      "noi_dung": "Vận dụng tình huống lưu trữ ở SGK tr. 16 với thẻ trống 16 GB, mỗi ảnh 12 MB.",
+      "san_pham": "Lời giải có phép đổi, số ảnh nguyên và giả thiết về dung lượng sử dụng.",
+      "danh_gia": "Kiểm tra đúng đơn vị, chọn được 1 365 ảnh và giải thích phần dư chưa đủ cho một ảnh.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "GV hỏi: Một thẻ còn trống 16 GB chứa được bao nhiêu ảnh 12 MB theo bảng quy đổi đã học?"
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS tự tính, sau đó thử nhân ngược số ảnh dự kiến và số lớn hơn một ảnh để kiểm tra giới hạn."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai HS trình bày. Bạn nghe chỉ ra vì sao làm tròn lên sẽ làm vượt dung lượng trống."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV chốt giả thiết các ảnh cùng kích thước và bỏ qua dung lượng quản lí tệp. Liên hệ trường hợp ảnh chụp thực tế có kích thước khác nhau."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "16 × 1 024 = 16 384 MB. 1 365 ảnh chiếm 16 380 MB, còn 4 MB. 1 366 ảnh cần 16 392 MB nên vượt giới hạn."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "grade": 7,
+  "kind": "bai_hoc",
+  "classes": [
+    "7A1"
+  ],
+  "teach_dates": {
+    "7A1": "01/12/2026"
+  },
+  "teach_date": "01/12/2026",
+  "prep_date": "28/11/2026",
+  "subject": "Tin học",
+  "topic": "Chủ đề 4: Ứng dụng tin học",
+  "lesson_no": "8",
+  "lesson_title": "Công cụ hỗ trợ tính toán",
+  "tiet_in_lesson": 1,
+  "tiet_total": 2,
+  "ppct": 17,
+  "week": 18,
+  "duration": 45,
+  "sgk_pages": "39–40",
+  "output": "KHBD_Tin_học/Lớp_7/Tuần_18/KHBD_Tin_hoc_Lớp_7_Tiet17_Bai_8_Cong_cu_ho_tro_tinh_toan_Tiet_1.docx",
+  "knowledge": [
+    "Các hàm SUM, AVERAGE, MAX và MIN trong bảng tính.",
+    "Cú pháp của hàm và phạm vi ô tham chiếu."
+  ],
+  "yccd": [
+    "Chọn hàm theo yêu cầu tổng hợp một vùng số liệu."
+  ],
+  "figures": {
+    "fba4cee749ad804d723044aca398bdc8f19f2c96ed3e5e93f9b60d3d473f38c7": {
+      "file": "KHBD_Tin_học/Lớp_7/_hinh_SGK/Bai_08/t1_fba4cee749ad.jpg",
+      "caption": "Trích SGK Tin học 7, trang 39."
+    },
+    "c0002f20b05a9450869e3dd9d800b4cf9f268b90497b1c49a8ba8d165dbb87c2": {
+      "file": "KHBD_Tin_học/Lớp_7/_hinh_SGK/Bai_08/t1_c0002f20b05a.jpg",
+      "caption": "Trích SGK Tin học 7, trang 40."
+    }
+  },
+  "batch_version": 1,
+  "sources": {
+    "sgk": "SGK/SGK_json/thcs-full/07-sgk-tin-hoc-7_full.json",
+    "lesson_id": "VN_GDPT2018_G7_TINHOC_BAI08",
+    "exercise": "Tình huống và đáp án do giáo viên thiết kế theo nội dung bài."
+  },
+  "nl_dac_thu": [
+    {
+      "code": "NLc",
+      "text": "Chọn hàm theo yêu cầu tổng hợp một vùng số liệu",
+      "acts": [
+        3,
+        4
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "5.2",
+      "desc": 1,
+      "text": "Chọn hàm theo yêu cầu tổng hợp một vùng số liệu; minh chứng là bốn công thức dùng cùng vùng dữ liệu, có kết quả đối chiếu",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Tự hoàn thiện và kiểm tra sản phẩm: Bốn công thức dùng cùng vùng dữ liệu, có kết quả đối chiếu",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Giao tiếp và hợp tác",
+      "text": "Trao đổi với bạn về tình huống “Thêm số 10 vào B5. Trung bình của cả bốn số bằng bao nhiêu” và bảo vệ kết luận bằng dữ kiện",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trung thực",
+      "text": "Ghi kết quả quan sát của bản thân khi thực hiện nhiệm vụ “Chọn hàm theo yêu cầu tổng hợp một vùng số liệu”, đánh dấu chỗ đã sửa sau khi đối chiếu",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Trách nhiệm",
+      "text": "Kiểm tra đủ các chi tiết trước khi nộp sản phẩm: Bốn công thức dùng cùng vùng dữ liệu, có kết quả đối chiếu",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Máy tính giáo viên, máy chiếu và máy tính cho học sinh thực hành theo cặp."
+    ],
+    "hs": [
+      "SGK Tin học 7, tr. 39–40. Hình trích theo bài, phiếu ghi kết quả và vở học sinh."
+    ]
+  },
+  "activities": [
+    {
+      "minutes": 5,
+      "muc_tieu": "Nêu được nhận xét ban đầu về các hàm SUM, AVERAGE, MAX và MIN trong bảng tính.",
+      "noi_dung": "Đọc cú pháp hàm trong ví dụ SGK. (SGK Tin học 7, tr. 39–40).",
+      "san_pham": "Cú pháp hàm được chú giải.",
+      "danh_gia": "GV nghe lí do và ghi lại điểm HS còn phân vân.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Đọc cú pháp hàm trong ví dụ SGK."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS ghi dự đoán trước khi trao đổi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai HS so sánh căn cứ đã dùng."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV liên hệ dự đoán với nội dung cần khám phá: Các hàm SUM, AVERAGE, MAX và MIN trong bảng tính."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Cú pháp hàm được chú giải.",
+        "Căn cứ thảo luận: Các hàm SUM, AVERAGE, MAX và MIN trong bảng tính."
+      ]
+    },
+    {
+      "minutes": 17,
+      "muc_tieu": "Giải thích được các hàm SUM, AVERAGE, MAX và MIN trong bảng tính.",
+      "noi_dung": "Dùng SUM tính tổng một vùng dữ liệu. (SGK Tin học 7, tr. 39–40).",
+      "san_pham": "Cú pháp hàm được chú giải.",
+      "danh_gia": "GV đối chiếu câu trả lời với kiến thức cần chốt và yêu cầu HS giải thích bằng ví dụ của tiết học.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "GV giao nhiệm vụ. Dùng SUM tính tổng một vùng dữ liệu."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            {
+              "fig": "fba4cee749ad804d723044aca398bdc8f19f2c96ed3e5e93f9b60d3d473f38c7",
+              "width_cm": 7.4
+            },
+            {
+              "fig": "c0002f20b05a9450869e3dd9d800b4cf9f268b90497b1c49a8ba8d165dbb87c2",
+              "width_cm": 7.4
+            },
+            "HS đối chiếu hình với nội dung đang học; ghi lại một chi tiết giúp giải thích kết quả."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Với cùng một vùng dữ liệu, khi nào cần SUM, AVERAGE, MAX hoặc MIN?",
+            "HS chỉ vào chi tiết của hình hoặc kết quả thao tác làm căn cứ cho câu trả lời."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV đối chiếu câu trả lời với SGK và chốt ý chính."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Câu hỏi đối chiếu: Với cùng một vùng dữ liệu, khi nào cần SUM, AVERAGE, MAX hoặc MIN?",
+        "Chốt kiến thức: SUM tính tổng, AVERAGE tính trung bình cộng, MAX trả số lớn nhất, MIN trả số nhỏ nhất. Vùng tham chiếu phải bao quát đúng các ô cần thống kê."
+      ]
+    },
+    {
+      "minutes": 15,
+      "muc_tieu": "Chọn hàm theo yêu cầu tổng hợp một vùng số liệu.",
+      "noi_dung": "Vùng B2:B4 chứa 4, 6, 8. Chọn hàm để tính tổng, trung bình, lớn nhất và nhỏ nhất; kiểm tra trên bảng tính. (Vận dụng nội dung SGK Tin học 7, tr. 39–40).",
+      "san_pham": "Bốn công thức dùng cùng vùng dữ liệu, có kết quả đối chiếu.",
+      "danh_gia": "Đối chiếu bài làm với đáp án và yêu cầu HS giải thích một quyết định.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Vùng B2:B4 chứa 4, 6, 8. Chọn hàm để tính tổng, trung bình, lớn nhất và nhỏ nhất; kiểm tra trên bảng tính."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "Mức cơ bản: HS thực hiện nhiệm vụ, ghi kết quả và căn cứ."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Các cặp kiểm tra chéo sản phẩm. Mức nâng cao: dự đoán kết quả trong tình huống tiếp theo. Thêm số 10 vào B5. Trung bình của cả bốn số bằng bao nhiêu?"
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV đối chiếu kết quả; HS chỉ rõ điểm đã sửa nếu có."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "SUM cho 18, AVERAGE cho 6, MAX cho 8, MIN cho 4. Bốn công thức tham chiếu cùng vùng B2:B4."
+      ]
+    },
+    {
+      "minutes": 8,
+      "muc_tieu": "Vận dụng quy tắc đã học để giải thích một trường hợp mới.",
+      "noi_dung": "Thêm số 10 vào B5. Trung bình của cả bốn số bằng bao nhiêu? (Liên hệ SGK Tin học 7, tr. 39–40).",
+      "san_pham": "Câu trả lời cá nhân có căn cứ cho trường hợp thay đổi.",
+      "danh_gia": "Đạt khi kết luận phù hợp với tình huống và có căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Thêm số 10 vào B5. Trung bình của cả bốn số bằng bao nhiêu?"
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS suy nghĩ độc lập, đánh dấu dữ kiện thay đổi so với bài luyện tập."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Một HS trình bày; bạn khác kiểm tra bằng ví dụ hoặc thao tác."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV xác nhận đáp án, yêu cầu HS ghi điều kiện để kết luận đúng."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "AVERAGE(B2:B5) cho 7 vì tổng bằng 28 và có bốn giá trị."
+      ]
+    }
+  ]
+}

@@ -1,334 +1,334 @@
 {
- "grade": 6,
- "kind": "bai_hoc",
- "classes": [
-  "6A1"
- ],
- "teach_dates": {
-  "6A1": "26/02/2027"
- },
- "teach_date": "26/02/2027",
- "subject": "Tin học",
- "topic": "Chủ đề 5: Ứng dụng tin học",
- "lesson_no": "12",
- "lesson_title": "Trình bày thông tin ở dạng bảng",
- "tiet_in_lesson": 1,
- "tiet_total": 2,
- "ppct": 29,
- "week": 30,
- "prep_date": "20/02/2027",
- "duration": 45,
- "sgk_pages": "59–61",
- "output": "KHBD_Tin_học/Lớp_6/Tuần_30/KHBD_Tin_hoc_Lớp_6_Tiet29_Bai_12_Trinh_bay_thong_tin_o_dang_bang_Tiet_1.docx",
- "figures_from": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_12/figures.json",
- "yccd": [
-  "Biết ưu điểm của việc trình bày thông tin ở dạng bảng.",
-  "Trình bày thông tin dạng bảng bằng phần mềm soạn thảo văn bản."
- ],
- "knowledge": [
-  "Ưu điểm của trình bày thông tin ở dạng bảng: cô đọng; dễ tìm kiếm, so sánh, tổng hợp; thường dùng ghi dữ liệu thống kê, điều tra, khảo sát.",
-  "Cấu trúc bảng: hàng, cột, ô; hàng tiêu đề.",
-  "Tạo bảng bằng Insert → Table, kéo chuột chọn số cột, số hàng (tối đa 10 cột, 8 hàng); bảng lớn hơn dùng Insert → Table → Insert Table, nhập Number of columns, Number of rows.",
-  "Nhập dữ liệu vào ô (văn bản, hình ảnh), di chuyển con trỏ bằng phím mũi tên hoặc chuột, căn lề dữ liệu trong ô như căn lề văn bản."
- ],
- "nl_dac_thu": [
-  {
-   "code": "NLc",
-   "text": "Đọc bảng khảo sát trò chơi tập thể để tìm trò chơi được bạn nam, bạn nữ và cả lớp thích nhất, so sánh với cách tìm khi thông tin viết thành đoạn văn",
-   "acts": [
-    1,
-    2
-   ]
-  },
-  {
-   "code": "NLa",
-   "text": "Tạo bảng 4 cột × 5 hàng bằng kéo chuột trong Insert → Table và bảng 4 cột × 10 hàng bằng Insert Table, nhập đúng số liệu khảo sát",
-   "acts": [
-    2,
-    3
-   ]
-  }
- ],
- "nls": [
-  {
-   "code": "1.2",
-   "desc": 1,
-   "text": "HS diễn giải số liệu trong bảng khảo sát (Kéo co 19 + 16 = 35 bạn, Trao tín gậy 16 + 18 = 34 bạn) để kết luận trò chơi được cả lớp yêu thích nhất",
-   "acts": [
-    2
-   ]
-  },
-  {
-   "code": "3.1",
-   "desc": 0,
-   "text": "HS chuyển nội dung bản tin “Phong trào đọc sách” thành bảng ba cột Năm – Số học sinh yêu thích đọc sách – Tỉ lệ",
-   "acts": [
-    3
-   ]
-  }
- ],
- "nl_chung": [
-  {
-   "name": "Tự chủ và tự học",
-   "text": "Tự đọc lưu ý giới hạn 10 cột, 8 hàng (SGK tr.61) và tự chọn cách tạo bảng phù hợp với số hàng cần dùng",
-   "acts": [
-    2
-   ]
-  },
-  {
-   "name": "Giao tiếp và hợp tác",
-   "text": "Cặp đôi đối chiếu kết quả đếm cột, hàng và đáp án câu hỏi về Hình 5.15, thống nhất trước khi báo cáo",
-   "acts": [
-    2
-   ]
-  }
- ],
- "pham_chat": [
-  {
-   "name": "Trung thực",
-   "text": "Nhập đúng số liệu của bảng khảo sát và bản tin, không làm tròn hay tự sửa số khi lập bảng",
-   "acts": [
-    3
-   ]
-  },
-  {
-   "name": "Chăm chỉ",
-   "text": "Hoàn thành khung thời khoá biểu của lớp 6A1 ở nhà để dùng tiếp ở tiết sau",
-   "acts": [
-    4
-   ]
-  }
- ],
- "equipment": {
-  "gv": [
-   "Phòng máy có Microsoft Word, máy chiếu; đoạn văn mô tả kết quả khảo sát viết liền (không dùng bảng) để so sánh.",
-   "Hình SGK đã trích: Hình 5.11, bảng khảo sát và phiếu khảo sát (tr.60), Hình 5.12, 5.13, 5.14, 5.15 (SGK Tin học 6, tr.59–61).",
-   "Phiếu học tập Hoạt động 2 (3 câu hỏi) và 2 câu hỏi củng cố SGK tr.61."
+  "grade": 6,
+  "kind": "bai_hoc",
+  "classes": [
+    "6A1"
   ],
-  "hs": [
-   "SGK Tin học 6 (Kết nối tri thức với cuộc sống), trang 59–61.",
-   "Thời khoá biểu của lớp (bản giấy)."
+  "teach_dates": {
+    "6A1": "26/02/2027"
+  },
+  "teach_date": "26/02/2027",
+  "subject": "Tin học",
+  "topic": "Chủ đề 5: Ứng dụng tin học",
+  "lesson_no": "12",
+  "lesson_title": "Trình bày thông tin ở dạng bảng",
+  "tiet_in_lesson": 1,
+  "tiet_total": 2,
+  "ppct": 29,
+  "week": 30,
+  "prep_date": "20/02/2027",
+  "duration": 45,
+  "sgk_pages": "59–61",
+  "output": "KHBD_Tin_học/Lớp_6/Tuần_30/KHBD_Tin_hoc_Lớp_6_Tiet29_Bai_12_Trinh_bay_thong_tin_o_dang_bang_Tiet_1.docx",
+  "figures_from": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_12/figures.json",
+  "yccd": [
+    "Biết ưu điểm của việc trình bày thông tin ở dạng bảng.",
+    "Trình bày thông tin dạng bảng bằng phần mềm soạn thảo văn bản."
+  ],
+  "knowledge": [
+    "Ưu điểm của trình bày thông tin ở dạng bảng: cô đọng; dễ tìm kiếm, so sánh, tổng hợp; thường dùng ghi dữ liệu thống kê, điều tra, khảo sát.",
+    "Cấu trúc bảng: hàng, cột, ô; hàng tiêu đề.",
+    "Cách tạo bảng bằng Insert → Table, kéo chuột chọn số cột, số hàng (tối đa 10 cột, 8 hàng); bảng lớn hơn dùng Insert → Table → Insert Table, nhập Number of columns, Number of rows.",
+    "Cách nhập dữ liệu vào ô (văn bản, hình ảnh), di chuyển con trỏ bằng phím mũi tên hoặc chuột, căn lề dữ liệu trong ô như căn lề văn bản."
+  ],
+  "nl_dac_thu": [
+    {
+      "code": "NLc",
+      "text": "Đọc bảng khảo sát trò chơi tập thể để tìm trò chơi được bạn nam, bạn nữ và cả lớp thích nhất, so sánh với cách tìm khi thông tin viết thành đoạn văn",
+      "acts": [
+        1,
+        2
+      ]
+    },
+    {
+      "code": "NLa",
+      "text": "Tạo bảng 4 cột × 5 hàng bằng kéo chuột trong Insert → Table và bảng 4 cột × 10 hàng bằng Insert Table, nhập đúng số liệu khảo sát",
+      "acts": [
+        2,
+        3
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "1.2",
+      "desc": 1,
+      "text": "HS diễn giải số liệu trong bảng khảo sát (Kéo co 19 + 16 = 35 bạn, Trao tín gậy 16 + 18 = 34 bạn) để kết luận trò chơi được cả lớp yêu thích nhất",
+      "acts": [
+        2
+      ]
+    },
+    {
+      "code": "3.1",
+      "desc": 0,
+      "text": "HS chuyển nội dung bản tin “Phong trào đọc sách” thành bảng ba cột Năm – Số học sinh yêu thích đọc sách – Tỉ lệ",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Tự đọc lưu ý giới hạn 10 cột, 8 hàng (SGK tr.61) và tự chọn cách tạo bảng phù hợp với số hàng cần dùng",
+      "acts": [
+        2
+      ]
+    },
+    {
+      "name": "Giao tiếp và hợp tác",
+      "text": "Cặp đôi đối chiếu kết quả đếm cột, hàng và đáp án câu hỏi về Hình 5.15, thống nhất trước khi báo cáo",
+      "acts": [
+        2
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trung thực",
+      "text": "Nhập đúng số liệu của bảng khảo sát và bản tin, không làm tròn hay tự sửa số khi lập bảng",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Chăm chỉ",
+      "text": "Hoàn thành khung thời khoá biểu của lớp 6A1 ở nhà để dùng tiếp ở tiết sau",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Phòng máy có Microsoft Word, máy chiếu; đoạn văn mô tả kết quả khảo sát viết liền (không dùng bảng) để so sánh.",
+      "Hình SGK đã trích: Hình 5.11, bảng khảo sát và phiếu khảo sát (tr.60), Hình 5.12, 5.13, 5.14, 5.15 (SGK Tin học 6, tr.59–61).",
+      "Phiếu học tập Hoạt động 2 (3 câu hỏi) và 2 câu hỏi củng cố SGK tr.61."
+    ],
+    "hs": [
+      "SGK Tin học 6 (Kết nối tri thức với cuộc sống), trang 59–61.",
+      "Thời khoá biểu của lớp (bản giấy)."
+    ]
+  },
+  "methods": [
+    "Dạy học trực quan: so sánh cùng dữ liệu viết thành đoạn văn và trình bày bằng bảng.",
+    "Thực hành có hướng dẫn trên Word.",
+    "Kĩ thuật suy nghĩ – cặp đôi – chia sẻ."
+  ],
+  "activities": [
+    {
+      "minutes": 5,
+      "muc_tieu": "Nhận ra ưu điểm của bảng qua hai cách trình bày danh sách học sinh trong sổ lưu niệm (Hoạt động 1, SGK tr.59).",
+      "noi_dung": "Quan sát Hình 5.11; trả lời câu 1, 2 Hoạt động 1 (SGK tr.59).",
+      "san_pham": "Nhận xét của HS về hai cách trình bày và lựa chọn của em.",
+      "danh_gia": "Hỏi – đáp; GV ghi các ưu điểm HS nêu để đối chiếu với hộp kiến thức.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+          "lines": [
+            "- GV chiếu Hình 5.11 và đọc đoạn hội thoại An – Minh – Khoa (SGK tr.59):",
+            {
+              "fig": "5.11"
+            },
+            "- Câu hỏi: nhận xét hai cách trình bày (trang trái dùng bảng, trang phải liệt kê); em chọn cách nào cho sổ của lớp, vì sao?"
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+          "lines": [
+            "- HS suy nghĩ 1 phút, trao đổi cặp đôi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- 3 HS nêu lựa chọn và lí do."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV dẫn dắt: bảng giúp trình bày gọn và đẹp; tiết này học cách tạo bảng trong Word."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Trang trái (bảng): ảnh xếp thẳng hàng, gọn, ô to cho thầy giáo chủ nhiệm, một trang chứa được nhiều bạn.",
+        "- Trang phải (liệt kê): ảnh xếp một cột, tốn nhiều trang, khó nhìn tổng thể.",
+        "- Nên chọn cách dùng bảng vì cô đọng, dễ tìm một bạn, dễ bổ sung thông tin."
+      ]
+    },
+    {
+      "minutes": 20,
+      "muc_tieu": "Hình thành hiểu biết về ưu điểm của bảng và cách tạo bảng, nhập dữ liệu vào bảng trong phần mềm soạn thảo.",
+      "noi_dung": "Nhiệm vụ 1: Hoạt động 2 – Bảng (SGK tr.60), đọc bảng khảo sát trò chơi tập thể. Nhiệm vụ 2: mục 2 Tạo bảng (SGK tr.60–61), Hình 5.12–5.15 và 2 câu hỏi tr.61.",
+      "san_pham": "Phiếu trả lời 3 câu Hoạt động 2; bảng trống 4 × 5 trên máy mỗi HS; đáp án 2 câu hỏi tr.61.",
+      "danh_gia": "Chấm phiếu theo đáp án; quan sát thao tác tạo bảng; câu hỏi kiểm tra: “Bảng 12 hàng có tạo được bằng cách kéo chuột không?”.",
+      "steps": [
+        {
+          "name": "Nhiệm vụ 1. Trình bày thông tin ở dạng bảng (8 phút)",
+          "lines": []
+        },
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+          "lines": [
+            "- GV chiếu trước đoạn văn mô tả kết quả khảo sát viết liền, hỏi: trò chơi nào được nhiều bạn nữ thích nhất? Sau 20 giây chiếu bảng khảo sát:",
+            {
+              "fig": "12.a"
+            },
+            "- HS trả lời 3 câu Hoạt động 2 (SGK tr.60)."
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+          "lines": [
+            "- HS làm phiếu cá nhân, tính tổng số bạn thích mỗi trò chơi.",
+            "- *Mức cơ bản:* trả lời câu 1, 2.",
+            "- *Mức nâng cao:* trả lời câu 3 và chỉ ra phiếu của bạn Thu An đã được tính vào những ô nào của bảng."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- 2 HS báo cáo; lớp so sánh thời gian tìm câu trả lời khi đọc đoạn văn và khi đọc bảng."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV chốt ưu điểm của bảng (cột bên phải)."
+          ]
+        },
+        {
+          "name": "Nhiệm vụ 2. Tạo bảng (12 phút)",
+          "lines": []
+        },
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+          "lines": [
+            "- GV làm mẫu: Insert → Table, kéo chuột chọn 4 cột, 5 hàng:",
+            {
+              "fig": "5.12"
+            },
+            {
+              "fig": "5.13"
+            },
+            "- GV giới thiệu lưu ý: kéo chuột chỉ tạo tối đa 10 cột, 8 hàng; bảng lớn hơn dùng Insert Table:",
+            {
+              "fig": "5.14"
+            }
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+          "lines": [
+            "- HS tạo bảng 4 × 5 bằng kéo chuột, thử nhập “STT” vào ô đầu, dùng phím mũi tên sang ô bên cạnh; tạo bảng 4 cột × 10 hàng bằng Insert Table.",
+            "- HS làm 2 câu hỏi SGK tr.61 (sắp xếp các bước; số cột, hàng ở Hình 5.15):",
+            {
+              "fig": "5.15"
+            }
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- 2 HS trả lời; GV chiếu một máy tạo nhầm 5 cột × 4 hàng để lớp chỉ ra lỗi đọc nhầm cột và hàng."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV chốt cách tạo bảng và nhập dữ liệu."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "**1. Trình bày thông tin ở dạng bảng** (SGK tr.60)",
+        "- Câu 1: bảng có 4 cột, 5 hàng (1 hàng tiêu đề và 4 hàng trò chơi).",
+        "- Câu 2: bạn nam thích nhất Kéo co (19); bạn nữ thích nhất Trao tín gậy (18); cả lớp thích nhất Kéo co (35 bạn), tiếp theo Trao tín gậy (34), Ném bóng trúng đích (27), Trốn tìm (18).",
+        "- Câu 3: không dùng bảng thì phải đọc hết đoạn văn, khó so sánh và dễ nhầm.",
+        "**Chốt kiến thức** (diễn đạt theo hộp kiến thức SGK tr.60): Bảng giúp trình bày thông tin cô đọng, thường dùng để ghi dữ liệu thống kê, điều tra, khảo sát; nhờ bảng có thể tìm kiếm, so sánh, tổng hợp thông tin nhanh.",
+        "**2. Tạo bảng** (SGK tr.60–61)",
+        "- Insert → nhóm Tables → Table → kéo chuột chọn số cột, số hàng → nháy chuột: bảng chèn tại vị trí con trỏ.",
+        "- Bảng quá 10 cột hoặc 8 hàng: Insert → Table → Insert Table → nhập Number of columns, Number of rows → OK.",
+        "- Ô chứa được văn bản, hình ảnh; di chuyển bằng phím ↑ ↓ → ← hoặc nháy chuột; căn lề trong ô như căn lề văn bản.",
+        "- Câu hỏi tr.61: 1) c → a → b; 2) A – 4 cột, 35 hàng.",
+        "**Chốt kiến thức:** Tạo bảng ở thẻ Insert, nhóm Tables; chọn số cột, số hàng bằng kéo chuột hoặc nhập trong hộp thoại Insert Table."
+      ]
+    },
+    {
+      "minutes": 14,
+      "muc_tieu": "Rèn kĩ năng tạo bảng và nhập dữ liệu từ bảng khảo sát và từ một bản tin (Luyện tập 1, 2a, SGK tr.63).",
+      "noi_dung": "Soạn thảo bảng kết quả khảo sát trò chơi tập thể (phần đầu Luyện tập 1) và tạo bảng trình bày bản tin “Phong trào đọc sách” (Luyện tập 2a, SGK tr.63).",
+      "san_pham": "Tệp BangKhaoSat.docx gồm bảng khảo sát 4 × 5 và bảng bản tin đọc sách.",
+      "danh_gia": "GV kiểm tra số liệu từng bảng theo đáp án; HS tự đối chiếu với SGK.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+          "lines": [
+            "- *Mức cơ bản:* tạo và nhập đủ bảng khảo sát 4 cột × 5 hàng như SGK tr.60, căn giữa hàng tiêu đề.",
+            "- *Mức nâng cao:* đọc bản tin SGK tr.63, tự xác định số cột, số hàng rồi tạo bảng trình bày cô đọng nội dung; căn giữa các ô số liệu."
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+          "lines": [
+            "- HS làm cá nhân trên máy, lưu tệp BangKhaoSat.docx; GV hỗ trợ HS nhấn Enter trong ô làm hàng cao lên."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- GV chiếu 2 bài; lớp kiểm tra số liệu và cách chọn tiêu đề cột của bảng bản tin."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV nhận xét; giữ tệp để tiết sau chèn thêm cột Tổng số và hàng năm 2016."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Bảng khảo sát: STT | Tên trò chơi | Số bạn nam thích | Số bạn nữ thích; 1 Kéo co 19 16; 2 Ném bóng trúng đích 12 15; 3 Trao tín gậy 16 18; 4 Trốn tìm 8 10.",
+        "- Bảng bản tin: 3 cột × 4 hàng – Năm | Số học sinh yêu thích đọc sách | Tỉ lệ so với cả khối; 2017 | 230 | 52%; 2018 | 256 | 64%; 2019 | 345 | 78%."
+      ]
+    },
+    {
+      "minutes": 6,
+      "muc_tieu": "Vận dụng cách tạo bảng để trình bày thời khoá biểu của lớp (Vận dụng 1a, SGK tr.63).",
+      "noi_dung": "Xác định số cột, số hàng và tạo khung thời khoá biểu lớp 6A1 trong Word.",
+      "san_pham": "Khung bảng thời khoá biểu (tệp ThoiKhoaBieu.docx) với hàng tiêu đề đã nhập.",
+      "danh_gia": "GV hỏi nhanh số cột, hàng; kiểm tra tệp hoàn chỉnh ở tiết sau.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+          "lines": [
+            "- GV hỏi: thời khoá biểu từ thứ Hai đến thứ Sáu, mỗi buổi sáng 5 tiết thì cần bảng mấy cột, mấy hàng?"
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+          "lines": [
+            "- HS tính, tạo bảng, nhập hàng tiêu đề Tiết | Thứ Hai | … | Thứ Sáu."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- 2 HS nêu kích thước bảng và cách tạo."
+          ]
+        },
+        {
+          "name": "Bước 4. Giao nhiệm vụ về nhà",
+          "lines": [
+            "- Nhập đủ các môn theo thời khoá biểu giấy; đọc trước mục 3 Chỉnh sửa bảng (SGK tr.61)."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Bảng 6 cột (cột Tiết + 5 ngày) × 6 hàng (1 hàng tiêu đề + 5 tiết); có thể tạo bằng kéo chuột vì không vượt 10 cột, 8 hàng."
+      ]
+    }
   ]
- },
- "methods": [
-  "Dạy học trực quan: so sánh cùng dữ liệu viết thành đoạn văn và trình bày bằng bảng.",
-  "Thực hành có hướng dẫn trên Word.",
-  "Kĩ thuật suy nghĩ – cặp đôi – chia sẻ."
- ],
- "activities": [
-  {
-   "minutes": 5,
-   "muc_tieu": "Nhận ra ưu điểm của bảng qua hai cách trình bày danh sách học sinh trong sổ lưu niệm (Hoạt động 1, SGK tr.59).",
-   "noi_dung": "Quan sát Hình 5.11; trả lời câu 1, 2 Hoạt động 1 (SGK tr.59).",
-   "san_pham": "Nhận xét của HS về hai cách trình bày và lựa chọn của em.",
-   "danh_gia": "Hỏi – đáp; GV ghi các ưu điểm HS nêu để đối chiếu với hộp kiến thức.",
-   "steps": [
-    {
-     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
-     "lines": [
-      "- GV chiếu Hình 5.11 và đọc đoạn hội thoại An – Minh – Khoa (SGK tr.59):",
-      {
-       "fig": "5.11"
-      },
-      "- Câu hỏi: nhận xét hai cách trình bày (trang trái dùng bảng, trang phải liệt kê); em chọn cách nào cho sổ của lớp, vì sao?"
-     ]
-    },
-    {
-     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
-     "lines": [
-      "- HS suy nghĩ 1 phút, trao đổi cặp đôi."
-     ]
-    },
-    {
-     "name": "Bước 3. Báo cáo, thảo luận",
-     "lines": [
-      "- 3 HS nêu lựa chọn và lí do."
-     ]
-    },
-    {
-     "name": "Bước 4. Kết luận, nhận định",
-     "lines": [
-      "- GV dẫn dắt: bảng giúp trình bày gọn và đẹp; tiết này học cách tạo bảng trong Word."
-     ]
-    }
-   ],
-   "ket_qua": [
-    "- Trang trái (bảng): ảnh xếp thẳng hàng, gọn, ô to cho thầy giáo chủ nhiệm, một trang chứa được nhiều bạn.",
-    "- Trang phải (liệt kê): ảnh xếp một cột, tốn nhiều trang, khó nhìn tổng thể.",
-    "- Nên chọn cách dùng bảng vì cô đọng, dễ tìm một bạn, dễ bổ sung thông tin."
-   ]
-  },
-  {
-   "minutes": 20,
-   "muc_tieu": "Hình thành hiểu biết về ưu điểm của bảng và cách tạo bảng, nhập dữ liệu vào bảng trong phần mềm soạn thảo.",
-   "noi_dung": "Nhiệm vụ 1: Hoạt động 2 – Bảng (SGK tr.60), đọc bảng khảo sát trò chơi tập thể. Nhiệm vụ 2: mục 2 Tạo bảng (SGK tr.60–61), Hình 5.12–5.15 và 2 câu hỏi tr.61.",
-   "san_pham": "Phiếu trả lời 3 câu Hoạt động 2; bảng trống 4 × 5 trên máy mỗi HS; đáp án 2 câu hỏi tr.61.",
-   "danh_gia": "Chấm phiếu theo đáp án; quan sát thao tác tạo bảng; câu hỏi kiểm tra: “Bảng 12 hàng có tạo được bằng cách kéo chuột không?”.",
-   "steps": [
-    {
-     "name": "Nhiệm vụ 1. Trình bày thông tin ở dạng bảng (8 phút)",
-     "lines": []
-    },
-    {
-     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
-     "lines": [
-      "- GV chiếu trước đoạn văn mô tả kết quả khảo sát viết liền, hỏi: trò chơi nào được nhiều bạn nữ thích nhất? Sau 20 giây chiếu bảng khảo sát:",
-      {
-       "fig": "12.a"
-      },
-      "- HS trả lời 3 câu Hoạt động 2 (SGK tr.60)."
-     ]
-    },
-    {
-     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
-     "lines": [
-      "- HS làm phiếu cá nhân, tính tổng số bạn thích mỗi trò chơi.",
-      "- *Mức cơ bản:* trả lời câu 1, 2.",
-      "- *Mức nâng cao:* trả lời câu 3 và chỉ ra phiếu của bạn Thu An đã được tính vào những ô nào của bảng."
-     ]
-    },
-    {
-     "name": "Bước 3. Báo cáo, thảo luận",
-     "lines": [
-      "- 2 HS báo cáo; lớp so sánh thời gian tìm câu trả lời khi đọc đoạn văn và khi đọc bảng."
-     ]
-    },
-    {
-     "name": "Bước 4. Kết luận, nhận định",
-     "lines": [
-      "- GV chốt ưu điểm của bảng (cột bên phải)."
-     ]
-    },
-    {
-     "name": "Nhiệm vụ 2. Tạo bảng (12 phút)",
-     "lines": []
-    },
-    {
-     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
-     "lines": [
-      "- GV làm mẫu: Insert → Table, kéo chuột chọn 4 cột, 5 hàng:",
-      {
-       "fig": "5.12"
-      },
-      {
-       "fig": "5.13"
-      },
-      "- GV giới thiệu lưu ý: kéo chuột chỉ tạo tối đa 10 cột, 8 hàng; bảng lớn hơn dùng Insert Table:",
-      {
-       "fig": "5.14"
-      }
-     ]
-    },
-    {
-     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
-     "lines": [
-      "- HS tạo bảng 4 × 5 bằng kéo chuột, thử nhập “STT” vào ô đầu, dùng phím mũi tên sang ô bên cạnh; tạo bảng 4 cột × 10 hàng bằng Insert Table.",
-      "- HS làm 2 câu hỏi SGK tr.61 (sắp xếp các bước; số cột, hàng ở Hình 5.15):",
-      {
-       "fig": "5.15"
-      }
-     ]
-    },
-    {
-     "name": "Bước 3. Báo cáo, thảo luận",
-     "lines": [
-      "- 2 HS trả lời; GV chiếu một máy tạo nhầm 5 cột × 4 hàng để lớp chỉ ra lỗi đọc nhầm cột và hàng."
-     ]
-    },
-    {
-     "name": "Bước 4. Kết luận, nhận định",
-     "lines": [
-      "- GV chốt cách tạo bảng và nhập dữ liệu."
-     ]
-    }
-   ],
-   "ket_qua": [
-    "**1. Trình bày thông tin ở dạng bảng** (SGK tr.60)",
-    "- Câu 1: bảng có 4 cột, 5 hàng (1 hàng tiêu đề và 4 hàng trò chơi).",
-    "- Câu 2: bạn nam thích nhất Kéo co (19); bạn nữ thích nhất Trao tín gậy (18); cả lớp thích nhất Kéo co (35 bạn), tiếp theo Trao tín gậy (34), Ném bóng trúng đích (27), Trốn tìm (18).",
-    "- Câu 3: không dùng bảng thì phải đọc hết đoạn văn, khó so sánh và dễ nhầm.",
-    "**Chốt kiến thức** (diễn đạt theo hộp kiến thức SGK tr.60): Bảng giúp trình bày thông tin cô đọng, thường dùng để ghi dữ liệu thống kê, điều tra, khảo sát; nhờ bảng có thể tìm kiếm, so sánh, tổng hợp thông tin nhanh.",
-    "**2. Tạo bảng** (SGK tr.60–61)",
-    "- Insert → nhóm Tables → Table → kéo chuột chọn số cột, số hàng → nháy chuột: bảng chèn tại vị trí con trỏ.",
-    "- Bảng quá 10 cột hoặc 8 hàng: Insert → Table → Insert Table → nhập Number of columns, Number of rows → OK.",
-    "- Ô chứa được văn bản, hình ảnh; di chuyển bằng phím ↑ ↓ → ← hoặc nháy chuột; căn lề trong ô như căn lề văn bản.",
-    "- Câu hỏi tr.61: 1) c → a → b; 2) A – 4 cột, 35 hàng.",
-    "**Chốt kiến thức:** Tạo bảng ở thẻ Insert, nhóm Tables; chọn số cột, số hàng bằng kéo chuột hoặc nhập trong hộp thoại Insert Table."
-   ]
-  },
-  {
-   "minutes": 14,
-   "muc_tieu": "Rèn kĩ năng tạo bảng và nhập dữ liệu từ bảng khảo sát và từ một bản tin (Luyện tập 1, 2a, SGK tr.63).",
-   "noi_dung": "Soạn thảo bảng kết quả khảo sát trò chơi tập thể (phần đầu Luyện tập 1) và tạo bảng trình bày bản tin “Phong trào đọc sách” (Luyện tập 2a, SGK tr.63).",
-   "san_pham": "Tệp BangKhaoSat.docx gồm bảng khảo sát 4 × 5 và bảng bản tin đọc sách.",
-   "danh_gia": "GV kiểm tra số liệu từng bảng theo đáp án; HS tự đối chiếu với SGK.",
-   "steps": [
-    {
-     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
-     "lines": [
-      "- *Mức cơ bản:* tạo và nhập đủ bảng khảo sát 4 cột × 5 hàng như SGK tr.60, căn giữa hàng tiêu đề.",
-      "- *Mức nâng cao:* đọc bản tin SGK tr.63, tự xác định số cột, số hàng rồi tạo bảng trình bày cô đọng nội dung; căn giữa các ô số liệu."
-     ]
-    },
-    {
-     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
-     "lines": [
-      "- HS làm cá nhân trên máy, lưu tệp BangKhaoSat.docx; GV hỗ trợ HS nhấn Enter trong ô làm hàng cao lên."
-     ]
-    },
-    {
-     "name": "Bước 3. Báo cáo, thảo luận",
-     "lines": [
-      "- GV chiếu 2 bài; lớp kiểm tra số liệu và cách chọn tiêu đề cột của bảng bản tin."
-     ]
-    },
-    {
-     "name": "Bước 4. Kết luận, nhận định",
-     "lines": [
-      "- GV nhận xét; giữ tệp để tiết sau chèn thêm cột Tổng số và hàng năm 2016."
-     ]
-    }
-   ],
-   "ket_qua": [
-    "- Bảng khảo sát: STT | Tên trò chơi | Số bạn nam thích | Số bạn nữ thích; 1 Kéo co 19 16; 2 Ném bóng trúng đích 12 15; 3 Trao tín gậy 16 18; 4 Trốn tìm 8 10.",
-    "- Bảng bản tin: 3 cột × 4 hàng – Năm | Số học sinh yêu thích đọc sách | Tỉ lệ so với cả khối; 2017 | 230 | 52%; 2018 | 256 | 64%; 2019 | 345 | 78%."
-   ]
-  },
-  {
-   "minutes": 6,
-   "muc_tieu": "Vận dụng cách tạo bảng để trình bày thời khoá biểu của lớp (Vận dụng 1a, SGK tr.63).",
-   "noi_dung": "Xác định số cột, số hàng và tạo khung thời khoá biểu lớp 6A1 trong Word.",
-   "san_pham": "Khung bảng thời khoá biểu (tệp ThoiKhoaBieu.docx) với hàng tiêu đề đã nhập.",
-   "danh_gia": "GV hỏi nhanh số cột, hàng; kiểm tra tệp hoàn chỉnh ở tiết sau.",
-   "steps": [
-    {
-     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
-     "lines": [
-      "- GV hỏi: thời khoá biểu từ thứ Hai đến thứ Sáu, mỗi buổi sáng 5 tiết thì cần bảng mấy cột, mấy hàng?"
-     ]
-    },
-    {
-     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
-     "lines": [
-      "- HS tính, tạo bảng, nhập hàng tiêu đề Tiết | Thứ Hai | … | Thứ Sáu."
-     ]
-    },
-    {
-     "name": "Bước 3. Báo cáo, thảo luận",
-     "lines": [
-      "- 2 HS nêu kích thước bảng và cách tạo."
-     ]
-    },
-    {
-     "name": "Bước 4. Giao nhiệm vụ về nhà",
-     "lines": [
-      "- Nhập đủ các môn theo thời khoá biểu giấy; đọc trước mục 3 Chỉnh sửa bảng (SGK tr.61)."
-     ]
-    }
-   ],
-   "ket_qua": [
-    "- Bảng 6 cột (cột Tiết + 5 ngày) × 6 hàng (1 hàng tiêu đề + 5 tiết); có thể tạo bằng kéo chuột vì không vượt 10 cột, 8 hàng."
-   ]
-  }
- ]
 }

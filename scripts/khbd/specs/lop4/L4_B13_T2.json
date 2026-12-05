@@ -1,298 +1,298 @@
 {
- "grade": 4,
- "kind": "bai_hoc",
- "classes": [
-  "4C1"
- ],
- "teach_dates": {
-  "4C1": "22/02/2027"
- },
- "subject": "Tin học",
- "topic": "Chủ đề 6: Giải quyết vấn đề với sự trợ giúp của máy tính",
- "lesson_no": "13",
- "lesson_title": "Chơi với máy tính",
- "tiet_in_lesson": 2,
- "tiet_total": 2,
- "ppct": 29,
- "week": 30,
- "prep_date": "20/02/2027",
- "duration": 35,
- "sgk_pages": "61–62",
- "output": "KHBD_Tin_học/Lớp_4/Tuần_30/KHBD_Tin_hoc_Lớp_4_Tiet29_Bai_13_Choi_voi_may_tinh_Tiet_2.docx",
- "figures_from": "KHBD_Tin_học/Lớp_4/_hinh_SGK/Bai_13/figures.json",
- "yccd": [
-  "Nhận ra chương trình máy tính qua các trò chơi.",
-  "Nhận biết các vùng cơ bản trong cửa sổ lập trình trực quan (Scratch).",
-  "Thao tác mở, chạy chương trình và đóng phần mềm."
- ],
- "knowledge": [
-  "Mở tệp chương trình: bảng chọn Tập tin → Mở từ máy tính.",
-  "Các vùng của màn hình Scratch: nhóm lệnh, các lệnh của nhóm, vùng tạo chương trình, sân khấu, nhân vật, vùng tạo nhân vật, vùng tạo phông nền sân khấu.",
-  "Nút cờ xanh để chạy, nút tròn đỏ để dừng chương trình.",
-  "Thoát Scratch: nháy nút X ở góc trên bên phải và chọn Leave."
- ],
- "nl_dac_thu": [
-  {
-   "code": "NLa",
-   "text": "Mở tệp Robot bằng lệnh Mở từ máy tính trong bảng chọn Tập tin, chạy bằng nút cờ xanh, dừng bằng nút tròn đỏ và thoát Scratch đúng cách",
-   "acts": [
-    2,
-    3
-   ]
-  },
-  {
-   "code": "NLd",
-   "text": "Tự áp dụng các bước vừa học để mở tệp Trochoi, chạy chương trình và chơi trò chơi",
-   "acts": [
-    4
-   ]
-  }
- ],
- "nls": [
-  {
-   "code": "1.1",
-   "desc": 2,
-   "text": "HS điều hướng qua bảng chọn Tập tin và cửa sổ mở tệp để tìm tới tệp Robot, tệp Trochoi",
-   "acts": [
-    2,
-    4
-   ]
-  },
-  {
-   "code": "5.1",
-   "desc": 1,
-   "text": "HS xử lí tình huống nhân vật đang chạy muốn chơi lại từ đầu bằng nút dừng rồi nháy lại cờ xanh",
-   "acts": [
-    3
-   ]
-  }
- ],
- "nl_chung": [
-  {
-   "name": "Giao tiếp và hợp tác",
-   "text": "Chỉ trên Hình 63 vị trí sân khấu, vùng tạo chương trình, vùng tạo nhân vật và đố bạn gọi tên",
-   "acts": [
-    2
-   ]
-  },
-  {
-   "name": "Giải quyết vấn đề và sáng tạo",
-   "text": "Thử chạy chương trình bằng hai cách nháy cờ xanh và nháy vào khối lệnh rồi nhận xét kết quả",
-   "acts": [
-    3
-   ]
-  }
- ],
- "pham_chat": [
-  {
-   "name": "Trách nhiệm",
-   "text": "Chọn Leave để thoát Scratch, không tắt ngang máy tính khi chương trình đang chạy",
-   "acts": [
-    3
-   ]
-  },
-  {
-   "name": "Nhân ái",
-   "text": "Nhường bạn cùng máy lần lượt chơi tệp Trochoi",
-   "acts": [
-    4
-   ]
-  }
- ],
- "equipment": {
-  "gv": [
-   "Máy tính có Scratch 3, máy chiếu; tệp Robot (chương trình “Điều khiển rô-bốt” như Hình 62b) và tệp Trochoi chép sẵn vào thư mục của từng máy.",
-   "Hình SGK đã trích: Hình 63 và bảng câu Luyện tập 2 (SGK Tin học 4, trang 61–62)."
+  "grade": 4,
+  "kind": "bai_hoc",
+  "classes": [
+    "4C1"
   ],
-  "hs": [
-   "SGK Tin học 4, trang 61–62.",
-   "Máy tính phòng thực hành."
+  "teach_dates": {
+    "4C1": "22/02/2027"
+  },
+  "subject": "Tin học",
+  "topic": "Chủ đề 6: Giải quyết vấn đề với sự trợ giúp của máy tính",
+  "lesson_no": "13",
+  "lesson_title": "Chơi với máy tính",
+  "tiet_in_lesson": 2,
+  "tiet_total": 2,
+  "ppct": 29,
+  "week": 30,
+  "prep_date": "20/02/2027",
+  "duration": 35,
+  "sgk_pages": "61–62",
+  "output": "KHBD_Tin_học/Lớp_4/Tuần_30/KHBD_Tin_hoc_Lớp_4_Tiet29_Bai_13_Choi_voi_may_tinh_Tiet_2.docx",
+  "figures_from": "KHBD_Tin_học/Lớp_4/_hinh_SGK/Bai_13/figures.json",
+  "yccd": [
+    "Nhận ra chương trình máy tính qua các trò chơi.",
+    "Nhận biết các vùng cơ bản trong cửa sổ lập trình trực quan (Scratch).",
+    "Thao tác mở, chạy chương trình và đóng phần mềm."
+  ],
+  "knowledge": [
+    "Cách mở tệp chương trình: bảng chọn Tập tin → Mở từ máy tính.",
+    "Các vùng của màn hình Scratch: nhóm lệnh, các lệnh của nhóm, vùng tạo chương trình, sân khấu, nhân vật, vùng tạo nhân vật, vùng tạo phông nền sân khấu.",
+    "Nút cờ xanh để chạy, nút tròn đỏ để dừng chương trình.",
+    "Cách thoát Scratch: nháy nút X ở góc trên bên phải và chọn Leave."
+  ],
+  "nl_dac_thu": [
+    {
+      "code": "NLa",
+      "text": "Mở tệp Robot bằng lệnh Mở từ máy tính trong bảng chọn Tập tin, chạy bằng nút cờ xanh, dừng bằng nút tròn đỏ và thoát Scratch đúng cách",
+      "acts": [
+        2,
+        3
+      ]
+    },
+    {
+      "code": "NLd",
+      "text": "Tự áp dụng các bước vừa học để mở tệp Trochoi, chạy chương trình và chơi trò chơi",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "1.1",
+      "desc": 2,
+      "text": "HS điều hướng qua bảng chọn Tập tin và cửa sổ mở tệp để tìm tới tệp Robot, tệp Trochoi",
+      "acts": [
+        2,
+        4
+      ]
+    },
+    {
+      "code": "5.1",
+      "desc": 1,
+      "text": "HS xử lí tình huống nhân vật đang chạy muốn chơi lại từ đầu bằng nút dừng rồi nháy lại cờ xanh",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Giao tiếp và hợp tác",
+      "text": "Chỉ trên Hình 63 vị trí sân khấu, vùng tạo chương trình, vùng tạo nhân vật và đố bạn gọi tên",
+      "acts": [
+        2
+      ]
+    },
+    {
+      "name": "Giải quyết vấn đề và sáng tạo",
+      "text": "Thử chạy chương trình bằng hai cách nháy cờ xanh và nháy vào khối lệnh rồi nhận xét kết quả",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trách nhiệm",
+      "text": "Chọn Leave để thoát Scratch, không tắt ngang máy tính khi chương trình đang chạy",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Nhân ái",
+      "text": "Nhường bạn cùng máy lần lượt chơi tệp Trochoi",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Máy tính có Scratch 3, máy chiếu; tệp Robot (chương trình “Điều khiển rô-bốt” như Hình 62b) và tệp Trochoi chép sẵn vào thư mục của từng máy.",
+      "Hình SGK đã trích: Hình 63 và bảng câu Luyện tập 2 (SGK Tin học 4, trang 61–62)."
+    ],
+    "hs": [
+      "SGK Tin học 4, trang 61–62.",
+      "Máy tính phòng thực hành."
+    ]
+  },
+  "methods": [
+    "Trò chơi đoán ý nghĩa biểu tượng.",
+    "Dạy học trực quan với Hình 63; thực hành theo hướng dẫn từng bước.",
+    "Học theo cặp tại máy, thay phiên điều khiển."
+  ],
+  "activities": [
+    {
+      "minutes": 5,
+      "muc_tieu": "Nhớ lại biểu tượng Scratch, nút chọn ngôn ngữ và đoán công dụng nút tròn đỏ.",
+      "noi_dung": "Luyện tập 2 (SGK trang 62): ghép biểu tượng ở cột A với ý nghĩa ở cột B.",
+      "san_pham": "Kết quả ghép 1–3 với a–c.",
+      "danh_gia": "Giơ tay trả lời nhanh; GV ghi đáp án lên bảng.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV chiếu bảng ghép, hỏi: biểu tượng nào em đã dùng ở tiết trước? Biểu tượng nào em chưa dùng, thử đoán xem?",
+            {
+              "fig": "LT2"
+            }
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS suy nghĩ, trao đổi cặp đôi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo",
+          "lines": [
+            "- 3 HS lần lượt ghép từng dòng."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận",
+          "lines": [
+            "- GV: hôm nay mở chương trình trò chơi “Điều khiển rô-bốt” để kiểm tra nút tròn đỏ."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- 1) nút tròn đỏ – b) dừng chương trình; 2) quả địa cầu – c) chọn ngôn ngữ hiển thị; 3) Scratch 3 – a) biểu tượng phần mềm Scratch."
+      ]
+    },
+    {
+      "minutes": 10,
+      "muc_tieu": "Nhận biết các vùng cơ bản trên màn hình Scratch.",
+      "noi_dung": "Nhiệm vụ 1, Bước 3 (SGK trang 61): mở tệp Robot bằng Tập tin → Mở từ máy tính; quan sát Hình 63 và màn hình thật.",
+      "san_pham": "Tệp Robot mở trên máy HS; HS gọi tên đúng các vùng trên màn hình.",
+      "danh_gia": "Trò chơi “chỉ – gọi tên” theo cặp; GV hỏi ngẫu nhiên 4 HS.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV làm mẫu: Tập tin → Mở từ máy tính → chọn tệp Robot; chiếu Hình 63 và yêu cầu HS tìm các vùng tương ứng trên máy mình:",
+            {
+              "fig": "63"
+            }
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS mở tệp Robot; một bạn chỉ, bạn kia gọi tên vùng rồi đổi vai.",
+            "- *Mức cơ bản:* gọi đúng sân khấu, nhân vật, vùng tạo chương trình, nút cờ xanh, nút dừng.",
+            "- *Mức nâng cao:* gọi đúng cả nhóm lệnh cơ bản, các lệnh thuộc nhóm Chuyển động, vùng tạo nhân vật, vùng tạo phông nền sân khấu và nói vùng nào chứa chương trình của chú mèo."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo",
+          "lines": [
+            "- 2 HS lên máy GV chỉ và gọi tên; lớp nhận xét."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận",
+          "lines": [
+            "- GV chốt kiến thức (cột bên phải)."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Cột trái: các nhóm lệnh cơ bản (Chuyển động, Hiển thị, Âm thanh, Sự kiện, Điều khiển, Cảm biến, Các phép toán, Các biến số, Khối của tôi) và các lệnh của nhóm đang chọn.",
+        "- Giữa: vùng tạo chương trình – nơi có khối lệnh của chú mèo.",
+        "- Phải trên: sân khấu có nhân vật, phía trên có nút cờ xanh và nút tròn đỏ; phải dưới: vùng tạo nhân vật và vùng tạo phông nền sân khấu.",
+        "**Chốt kiến thức** (theo SGK trang 61): Màn hình Scratch gồm khu vực nhóm lệnh, vùng tạo chương trình, sân khấu, vùng tạo nhân vật và phông nền; mở chương trình có sẵn bằng Tập tin → Mở từ máy tính."
+      ]
+    },
+    {
+      "minutes": 15,
+      "muc_tieu": "Chạy, dừng chương trình và thoát được phần mềm Scratch.",
+      "noi_dung": "Nhiệm vụ 2 (SGK trang 62): chạy chương trình bằng khối lệnh hoặc nút cờ xanh, dừng bằng nút tròn đỏ, chơi lượt khác, thoát bằng nút X và Leave; Luyện tập 3 (SGK trang 62).",
+      "san_pham": "HS chạy, dừng, chạy lại được chương trình nhiều lần; thoát Scratch đúng cách.",
+      "danh_gia": "GV đi các máy đánh dấu bảng kiểm: chạy – dừng – chạy lại – thoát Leave.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV làm mẫu nháy cờ xanh, mèo đi và vẽ, nói “Xin chào các bạn!”; nháy nút tròn đỏ để dừng giữa chừng; nháy cờ xanh chơi lượt mới."
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS làm theo cặp, mỗi bạn chạy ít nhất 3 lượt (Luyện tập 3).",
+            "- *Mức cơ bản:* chạy bằng cờ xanh, dừng bằng nút tròn đỏ.",
+            "- *Mức nâng cao:* chạy bằng cách nháy trực tiếp vào khối lệnh ở vùng tạo chương trình, so sánh với cách nháy cờ xanh; dừng đúng lúc mèo vẽ xong cạnh thứ hai."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo",
+          "lines": [
+            "- HS mô tả đường mèo đi và nói đã dừng chương trình bằng cách nào; cuối hoạt động cả lớp thoát Scratch: nút X → Leave."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận",
+          "lines": [
+            "- GV nhận xét; nhắc: không tắt máy khi chương trình đang chạy."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Mèo đi bốn cạnh, mỗi lần quay trái 90 độ và dừng 1 giây, vẽ được hình vuông rồi nói “Xin chào các bạn!” – đúng như dự đoán ở câu hỏi trang 61.",
+        "- Nháy vào khối lệnh hoặc nháy cờ xanh đều chạy chương trình; nút tròn đỏ dừng ngay; nháy cờ xanh lần nữa thì hình cũ bị xoá và mèo vẽ lại.",
+        "- Thoát: nháy X ở góc trên bên phải → chọn Leave."
+      ]
+    },
+    {
+      "minutes": 5,
+      "muc_tieu": "Tự mở và chạy được một chương trình trò chơi khác.",
+      "noi_dung": "Vận dụng (SGK trang 62): mở tệp Trochoi, chạy chương trình và chơi trò chơi.",
+      "san_pham": "Tệp Trochoi được mở, chạy và thoát đúng cách trên máy HS.",
+      "danh_gia": "GV quan sát; hỏi 2 HS đã dùng những thao tác nào.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV nêu nhiệm vụ Vận dụng, nhắc dùng lại các bước của Nhiệm vụ 1, 2."
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS khởi động Scratch, mở Trochoi, chơi lần lượt theo cặp."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo",
+          "lines": [
+            "- 2 HS kể lại các bước đã làm."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, dặn dò",
+          "lines": [
+            "- GV dặn HS chuẩn bị Bài 14: tự tạo chương trình “Điều khiển rô-bốt”."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Các bước: nháy đúp Scratch 3 → Tập tin → Mở từ máy tính → chọn Trochoi → nháy cờ xanh để chơi → nút tròn đỏ để dừng → X → Leave."
+      ]
+    }
+  ],
+  "rubric": [
+    {
+      "tieu_chi": "Nhận biết vùng màn hình Scratch",
+      "T": "Gọi đúng tên và chỉ đúng tất cả các vùng trong Hình 63.",
+      "H": "Gọi đúng sân khấu, nhân vật, vùng tạo chương trình, hai nút chạy/dừng.",
+      "C": "Gọi đúng dưới ba vùng."
+    },
+    {
+      "tieu_chi": "Mở, chạy, dừng chương trình",
+      "T": "Tự mở Robot và Trochoi, chạy bằng hai cách, dừng đúng lúc.",
+      "H": "Mở được tệp khi có hỗ trợ, chạy và dừng bằng nút.",
+      "C": "Chưa mở hoặc chưa chạy được chương trình."
+    },
+    {
+      "tieu_chi": "Thoát phần mềm",
+      "T": "Thoát bằng X và Leave, để máy gọn gàng.",
+      "H": "Thoát được khi được nhắc chọn Leave.",
+      "C": "Chưa thoát đúng cách."
+    }
   ]
- },
- "methods": [
-  "Trò chơi đoán ý nghĩa biểu tượng.",
-  "Dạy học trực quan với Hình 63; thực hành theo hướng dẫn từng bước.",
-  "Học theo cặp tại máy, thay phiên điều khiển."
- ],
- "activities": [
-  {
-   "minutes": 5,
-   "muc_tieu": "Nhớ lại biểu tượng Scratch, nút chọn ngôn ngữ và đoán công dụng nút tròn đỏ.",
-   "noi_dung": "Luyện tập 2 (SGK trang 62): ghép biểu tượng ở cột A với ý nghĩa ở cột B.",
-   "san_pham": "Kết quả ghép 1–3 với a–c.",
-   "danh_gia": "Giơ tay trả lời nhanh; GV ghi đáp án lên bảng.",
-   "steps": [
-    {
-     "name": "Bước 1. Giao nhiệm vụ",
-     "lines": [
-      "- GV chiếu bảng ghép, hỏi: biểu tượng nào em đã dùng ở tiết trước? Biểu tượng nào em chưa dùng, thử đoán xem?",
-      {
-       "fig": "LT2"
-      }
-     ]
-    },
-    {
-     "name": "Bước 2. HS thực hiện",
-     "lines": [
-      "- HS suy nghĩ, trao đổi cặp đôi."
-     ]
-    },
-    {
-     "name": "Bước 3. Báo cáo",
-     "lines": [
-      "- 3 HS lần lượt ghép từng dòng."
-     ]
-    },
-    {
-     "name": "Bước 4. Kết luận",
-     "lines": [
-      "- GV: hôm nay mở chương trình trò chơi “Điều khiển rô-bốt” để kiểm tra nút tròn đỏ."
-     ]
-    }
-   ],
-   "ket_qua": [
-    "- 1) nút tròn đỏ – b) dừng chương trình; 2) quả địa cầu – c) chọn ngôn ngữ hiển thị; 3) Scratch 3 – a) biểu tượng phần mềm Scratch."
-   ]
-  },
-  {
-   "minutes": 10,
-   "muc_tieu": "Nhận biết các vùng cơ bản trên màn hình Scratch.",
-   "noi_dung": "Nhiệm vụ 1, Bước 3 (SGK trang 61): mở tệp Robot bằng Tập tin → Mở từ máy tính; quan sát Hình 63 và màn hình thật.",
-   "san_pham": "Tệp Robot mở trên máy HS; HS gọi tên đúng các vùng trên màn hình.",
-   "danh_gia": "Trò chơi “chỉ – gọi tên” theo cặp; GV hỏi ngẫu nhiên 4 HS.",
-   "steps": [
-    {
-     "name": "Bước 1. Giao nhiệm vụ",
-     "lines": [
-      "- GV làm mẫu: Tập tin → Mở từ máy tính → chọn tệp Robot; chiếu Hình 63 và yêu cầu HS tìm các vùng tương ứng trên máy mình:",
-      {
-       "fig": "63"
-      }
-     ]
-    },
-    {
-     "name": "Bước 2. HS thực hiện",
-     "lines": [
-      "- HS mở tệp Robot; một bạn chỉ, bạn kia gọi tên vùng rồi đổi vai.",
-      "- *Mức cơ bản:* gọi đúng sân khấu, nhân vật, vùng tạo chương trình, nút cờ xanh, nút dừng.",
-      "- *Mức nâng cao:* gọi đúng cả nhóm lệnh cơ bản, các lệnh thuộc nhóm Chuyển động, vùng tạo nhân vật, vùng tạo phông nền sân khấu và nói vùng nào chứa chương trình của chú mèo."
-     ]
-    },
-    {
-     "name": "Bước 3. Báo cáo",
-     "lines": [
-      "- 2 HS lên máy GV chỉ và gọi tên; lớp nhận xét."
-     ]
-    },
-    {
-     "name": "Bước 4. Kết luận",
-     "lines": [
-      "- GV chốt kiến thức (cột bên phải)."
-     ]
-    }
-   ],
-   "ket_qua": [
-    "- Cột trái: các nhóm lệnh cơ bản (Chuyển động, Hiển thị, Âm thanh, Sự kiện, Điều khiển, Cảm biến, Các phép toán, Các biến số, Khối của tôi) và các lệnh của nhóm đang chọn.",
-    "- Giữa: vùng tạo chương trình – nơi có khối lệnh của chú mèo.",
-    "- Phải trên: sân khấu có nhân vật, phía trên có nút cờ xanh và nút tròn đỏ; phải dưới: vùng tạo nhân vật và vùng tạo phông nền sân khấu.",
-    "**Chốt kiến thức** (theo SGK trang 61): Màn hình Scratch gồm khu vực nhóm lệnh, vùng tạo chương trình, sân khấu, vùng tạo nhân vật và phông nền; mở chương trình có sẵn bằng Tập tin → Mở từ máy tính."
-   ]
-  },
-  {
-   "minutes": 15,
-   "muc_tieu": "Chạy, dừng chương trình và thoát được phần mềm Scratch.",
-   "noi_dung": "Nhiệm vụ 2 (SGK trang 62): chạy chương trình bằng khối lệnh hoặc nút cờ xanh, dừng bằng nút tròn đỏ, chơi lượt khác, thoát bằng nút X và Leave; Luyện tập 3 (SGK trang 62).",
-   "san_pham": "HS chạy, dừng, chạy lại được chương trình nhiều lần; thoát Scratch đúng cách.",
-   "danh_gia": "GV đi các máy đánh dấu bảng kiểm: chạy – dừng – chạy lại – thoát Leave.",
-   "steps": [
-    {
-     "name": "Bước 1. Giao nhiệm vụ",
-     "lines": [
-      "- GV làm mẫu nháy cờ xanh, mèo đi và vẽ, nói “Xin chào các bạn!”; nháy nút tròn đỏ để dừng giữa chừng; nháy cờ xanh chơi lượt mới."
-     ]
-    },
-    {
-     "name": "Bước 2. HS thực hiện",
-     "lines": [
-      "- HS làm theo cặp, mỗi bạn chạy ít nhất 3 lượt (Luyện tập 3).",
-      "- *Mức cơ bản:* chạy bằng cờ xanh, dừng bằng nút tròn đỏ.",
-      "- *Mức nâng cao:* chạy bằng cách nháy trực tiếp vào khối lệnh ở vùng tạo chương trình, so sánh với cách nháy cờ xanh; dừng đúng lúc mèo vẽ xong cạnh thứ hai."
-     ]
-    },
-    {
-     "name": "Bước 3. Báo cáo",
-     "lines": [
-      "- HS mô tả đường mèo đi và nói đã dừng chương trình bằng cách nào; cuối hoạt động cả lớp thoát Scratch: nút X → Leave."
-     ]
-    },
-    {
-     "name": "Bước 4. Kết luận",
-     "lines": [
-      "- GV nhận xét; nhắc: không tắt máy khi chương trình đang chạy."
-     ]
-    }
-   ],
-   "ket_qua": [
-    "- Mèo đi bốn cạnh, mỗi lần quay trái 90 độ và dừng 1 giây, vẽ được hình vuông rồi nói “Xin chào các bạn!” – đúng như dự đoán ở câu hỏi trang 61.",
-    "- Nháy vào khối lệnh hoặc nháy cờ xanh đều chạy chương trình; nút tròn đỏ dừng ngay; nháy cờ xanh lần nữa thì hình cũ bị xoá và mèo vẽ lại.",
-    "- Thoát: nháy X ở góc trên bên phải → chọn Leave."
-   ]
-  },
-  {
-   "minutes": 5,
-   "muc_tieu": "Tự mở và chạy được một chương trình trò chơi khác.",
-   "noi_dung": "Vận dụng (SGK trang 62): mở tệp Trochoi, chạy chương trình và chơi trò chơi.",
-   "san_pham": "Tệp Trochoi được mở, chạy và thoát đúng cách trên máy HS.",
-   "danh_gia": "GV quan sát; hỏi 2 HS đã dùng những thao tác nào.",
-   "steps": [
-    {
-     "name": "Bước 1. Giao nhiệm vụ",
-     "lines": [
-      "- GV nêu nhiệm vụ Vận dụng, nhắc dùng lại các bước của Nhiệm vụ 1, 2."
-     ]
-    },
-    {
-     "name": "Bước 2. HS thực hiện",
-     "lines": [
-      "- HS khởi động Scratch, mở Trochoi, chơi lần lượt theo cặp."
-     ]
-    },
-    {
-     "name": "Bước 3. Báo cáo",
-     "lines": [
-      "- 2 HS kể lại các bước đã làm."
-     ]
-    },
-    {
-     "name": "Bước 4. Kết luận, dặn dò",
-     "lines": [
-      "- GV dặn HS chuẩn bị Bài 14: tự tạo chương trình “Điều khiển rô-bốt”."
-     ]
-    }
-   ],
-   "ket_qua": [
-    "- Các bước: nháy đúp Scratch 3 → Tập tin → Mở từ máy tính → chọn Trochoi → nháy cờ xanh để chơi → nút tròn đỏ để dừng → X → Leave."
-   ]
-  }
- ],
- "rubric": [
-  {
-   "tieu_chi": "Nhận biết vùng màn hình Scratch",
-   "T": "Gọi đúng tên và chỉ đúng tất cả các vùng trong Hình 63.",
-   "H": "Gọi đúng sân khấu, nhân vật, vùng tạo chương trình, hai nút chạy/dừng.",
-   "C": "Gọi đúng dưới ba vùng."
-  },
-  {
-   "tieu_chi": "Mở, chạy, dừng chương trình",
-   "T": "Tự mở Robot và Trochoi, chạy bằng hai cách, dừng đúng lúc.",
-   "H": "Mở được tệp khi có hỗ trợ, chạy và dừng bằng nút.",
-   "C": "Chưa mở hoặc chưa chạy được chương trình."
-  },
-  {
-   "tieu_chi": "Thoát phần mềm",
-   "T": "Thoát bằng X và Leave, để máy gọn gàng.",
-   "H": "Thoát được khi được nhắc chọn Leave.",
-   "C": "Chưa thoát đúng cách."
-  }
- ]
 }

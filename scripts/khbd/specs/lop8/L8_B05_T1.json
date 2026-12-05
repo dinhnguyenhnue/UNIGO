@@ -1,0 +1,254 @@
+{
+  "grade": 8,
+  "kind": "bai_hoc",
+  "classes": [
+    "8A1"
+  ],
+  "teach_dates": {
+    "8A1": "25/09/2026"
+  },
+  "teach_date": "25/09/2026",
+  "prep_date": "19/09/2026",
+  "subject": "Tin học",
+  "topic": "Phần mềm bảng tính nâng cao",
+  "lesson_no": "5",
+  "lesson_title": "Sử dụng bảng tính giải quyết bài toán thực tế",
+  "tiet_in_lesson": 1,
+  "tiet_total": 2,
+  "ppct": 8,
+  "week": 8,
+  "duration": 45,
+  "sgk_pages": "21–23",
+  "output": "KHBD_Tin_học/Lớp_8/Tuần_08/KHBD_Tin_hoc_Lớp_8_Tiet08_Bai_5_Su_dung_bang_tinh_giai_quyet_bai_toan_thuc_te_Tiet_1.docx",
+  "knowledge": [
+    "Mô hình doanh thu trong bảng tính, công thức nhân và quy tắc thay đổi địa chỉ tương đối khi sao chép công thức (SGK tr. 21–23)."
+  ],
+  "yccd": [
+    "Mô hình hoá doanh thu bằng công thức tham chiếu tương đối."
+  ],
+  "figures": {
+    "0ee410c70fad7b2e4b0f9b10913631eb56b0c42b51171af955fbfc371064792e": {
+      "file": "KHBD_Tin_học/Lớp_8/_hinh_SGK/Bai_05/t1_0ee410c70fad.png",
+      "caption": "Bảng dữ liệu cho bài toán tính doanh thu (SGK Tin học 8, tr. 21–23)."
+    }
+  },
+  "batch_version": 1,
+  "sources": {
+    "sgk": "SGK/SGK_json/thcs-full/08-sgk-tin-hoc-8_full.json",
+    "lesson_id": "VN_GDPT2018_G08_TINHOC_BAI05",
+    "exercise": "Tình huống và đáp án do giáo viên thiết kế theo nội dung bài."
+  },
+  "nl_dac_thu": [
+    {
+      "code": "NLc",
+      "text": "Mô hình hoá doanh thu bằng công thức tham chiếu tương đối",
+      "acts": [
+        3,
+        4
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "3.1",
+      "desc": 0,
+      "text": "Mô hình hoá doanh thu bằng công thức tham chiếu tương đối; minh chứng là hai dòng doanh thu và phép thử thay số lượng",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Tự hoàn thiện và kiểm tra sản phẩm: Hai dòng doanh thu và phép thử thay số lượng",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Giao tiếp và hợp tác",
+      "text": "Trao đổi với bạn về tình huống “Nếu số lượng bằng 0 nhưng đơn giá vẫn là 15 thì doanh thu của dòng đó bằng bao nhiêu” và bảo vệ kết luận bằng dữ kiện",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trung thực",
+      "text": "Ghi kết quả quan sát của bản thân khi thực hiện nhiệm vụ “Mô hình hoá doanh thu bằng công thức tham chiếu tương đối”, đánh dấu chỗ đã sửa sau khi đối chiếu",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Trách nhiệm",
+      "text": "Kiểm tra đủ các chi tiết trước khi nộp sản phẩm: Hai dòng doanh thu và phép thử thay số lượng",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Máy tính giáo viên, máy chiếu và máy tính cho học sinh thực hành theo cặp."
+    ],
+    "hs": [
+      "SGK Tin học 8, tr. 21–23. Hình trích theo bài, phiếu ghi kết quả và vở học sinh."
+    ]
+  },
+  "activities": [
+    {
+      "minutes": 5,
+      "muc_tieu": "Nêu được nhận xét ban đầu về mô hình doanh thu trong bảng tính, công thức nhân và quy tắc thay đổi địa chỉ tương đối khi sao chép công thức (SGK tr. 21–23).",
+      "noi_dung": "Xác định đơn giá, số lượt mua và doanh thu; mô tả quan hệ giữa các cột. (SGK Tin học 8, tr. 21–23).",
+      "san_pham": "Sơ đồ input–formula–output cho một dòng dữ liệu.",
+      "danh_gia": "GV nghe lí do và ghi lại điểm HS còn phân vân.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Xác định đơn giá, số lượt mua và doanh thu; mô tả quan hệ giữa các cột."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS ghi dự đoán trước khi trao đổi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai HS so sánh căn cứ đã dùng."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV liên hệ dự đoán với nội dung cần khám phá: Mô hình doanh thu trong bảng tính, công thức nhân và quy tắc thay đổi địa chỉ tương đối khi sao chép công thức (SGK tr. 21–23)."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Sơ đồ input–formula–output cho một dòng dữ liệu.",
+        "Căn cứ thảo luận: Mô hình doanh thu trong bảng tính, công thức nhân và quy tắc thay đổi địa chỉ tương đối khi sao chép công thức (SGK tr. 21–23)."
+      ]
+    },
+    {
+      "minutes": 17,
+      "muc_tieu": "Giải thích được mô hình doanh thu trong bảng tính, công thức nhân và quy tắc thay đổi địa chỉ tương đối khi sao chép công thức (SGK tr. 21–23).",
+      "noi_dung": "Nhập công thức =C4*D4 tại E4, sao chép xuống E5:E9 và quan sát địa chỉ tự đổi (SGK tr.22–23). (SGK Tin học 8, tr. 21–23).",
+      "san_pham": "Bảng tính có công thức đúng và câu giải thích vì sao E5 thành =C5*D5.",
+      "danh_gia": "GV đối chiếu câu trả lời với kiến thức cần chốt và yêu cầu HS giải thích bằng ví dụ của tiết học.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "GV giao nhiệm vụ. Nhập công thức =C4*D4 tại E4, sao chép xuống E5:E9 và quan sát địa chỉ tự đổi (SGK tr.22–23)."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            {
+              "fig": "0ee410c70fad7b2e4b0f9b10913631eb56b0c42b51171af955fbfc371064792e",
+              "width_cm": 7.4
+            },
+            "HS đối chiếu hình với nội dung đang học; ghi lại một chi tiết giúp giải thích kết quả."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Khi sao chép công thức doanh thu xuống hàng sau, vì sao kết quả phải dùng số lượng và đơn giá của hàng mới?",
+            "HS chỉ vào chi tiết của hình hoặc kết quả thao tác làm căn cứ cho câu trả lời."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV đối chiếu câu trả lời với SGK và chốt ý chính."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Câu hỏi đối chiếu: Khi sao chép công thức doanh thu xuống hàng sau, vì sao kết quả phải dùng số lượng và đơn giá của hàng mới?",
+        "Chốt kiến thức: Doanh thu bằng số lượng nhân đơn giá. Địa chỉ tương đối dịch theo vị trí sao chép, nên mỗi dòng phải tham chiếu hai ô cùng dòng."
+      ]
+    },
+    {
+      "minutes": 15,
+      "muc_tieu": "Mô hình hoá doanh thu bằng công thức tham chiếu tương đối.",
+      "noi_dung": "Điền số lượng 4 tại B2 và đơn giá 15 tại C2. Viết công thức doanh thu ở D2 rồi sao chép xuống dòng có số lượng 3 và đơn giá 20. (Vận dụng nội dung SGK Tin học 8, tr. 21–23).",
+      "san_pham": "Hai dòng doanh thu và phép thử thay số lượng.",
+      "danh_gia": "Đối chiếu bài làm với đáp án và yêu cầu HS giải thích một quyết định.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Điền số lượng 4 tại B2 và đơn giá 15 tại C2. Viết công thức doanh thu ở D2 rồi sao chép xuống dòng có số lượng 3 và đơn giá 20."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "Mức cơ bản: HS thực hiện nhiệm vụ, ghi kết quả và căn cứ."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Các cặp kiểm tra chéo sản phẩm. Mức nâng cao: dự đoán kết quả trong tình huống tiếp theo. Nếu số lượng bằng 0 nhưng đơn giá vẫn là 15 thì doanh thu của dòng đó bằng bao nhiêu?"
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV đối chiếu kết quả; HS chỉ rõ điểm đã sửa nếu có."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "D2 =B2*C2, D3 =B3*C3; cả hai kết quả là 60 theo đơn vị của đơn giá. Thay B3 bằng 5 thì D3 thành 100."
+      ]
+    },
+    {
+      "minutes": 8,
+      "muc_tieu": "Vận dụng quy tắc đã học để giải thích một trường hợp mới.",
+      "noi_dung": "Nếu số lượng bằng 0 nhưng đơn giá vẫn là 15 thì doanh thu của dòng đó bằng bao nhiêu? (Liên hệ SGK Tin học 8, tr. 21–23).",
+      "san_pham": "Câu trả lời cá nhân có căn cứ cho trường hợp thay đổi.",
+      "danh_gia": "Đạt khi kết luận phù hợp với tình huống và có căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Nếu số lượng bằng 0 nhưng đơn giá vẫn là 15 thì doanh thu của dòng đó bằng bao nhiêu?"
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS suy nghĩ độc lập, đánh dấu dữ kiện thay đổi so với bài luyện tập."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Một HS trình bày; bạn khác kiểm tra bằng ví dụ hoặc thao tác."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV xác nhận đáp án, yêu cầu HS ghi điều kiện để kết luận đúng."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Bằng 0. Dùng tình huống này để thử công thức và kiểm tra ô tham chiếu."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "grade": 6,
+  "kind": "bai_hoc",
+  "classes": [
+    "6A1"
+  ],
+  "teach_dates": {
+    "6A1": "14/08/2026"
+  },
+  "teach_date": "14/08/2026",
+  "prep_date": "08/08/2026",
+  "subject": "Tin học",
+  "topic": "Chủ đề 1: Máy tính và cộng đồng",
+  "lesson_no": "1",
+  "lesson_title": "Thông tin và dữ liệu",
+  "tiet_in_lesson": 2,
+  "tiet_total": 2,
+  "ppct": 2,
+  "week": 2,
+  "duration": 45,
+  "sgk_pages": "8",
+  "output": "KHBD_Tin_học/Lớp_6/Tuần_02/KHBD_Tin_hoc_Lớp_6_Tiet02_Bai_1_Thong_tin_va_du_lieu_Tiet_2.docx",
+  "knowledge": [
+    "Các dạng dữ liệu cơ bản.",
+    "Mối quan hệ giữa dữ liệu, thông tin và vật mang tin.",
+    "Vai trò của vật mang tin trong lưu trữ và truyền dữ liệu."
+  ],
+  "yccd": [
+    "Phân loại dữ liệu theo dạng biểu diễn và phân biệt dữ liệu với vật mang tin."
+  ],
+  "figures": {
+    "da63edaf750c062527ec60bc5500f97e5f1cb98e3649a919fb06f3b4e6d59791": {
+      "file": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_01/t2_da63edaf750c.jpg",
+      "caption": "Trích SGK Tin học 6, trang 8."
+    }
+  },
+  "batch_version": 1,
+  "sources": {
+    "sgk": "SGK/SGK_json/thcs-full/06-sgk-tin-hoc-6_full.json",
+    "lesson_id": "VN_GDPT2018_G6_TINHOC_BAI01",
+    "exercise": "Tình huống và đáp án do giáo viên thiết kế theo nội dung bài."
+  },
+  "nl_dac_thu": [
+    {
+      "code": "NLa",
+      "text": "Phân loại dữ liệu theo dạng biểu diễn và phân biệt dữ liệu với vật mang tin",
+      "acts": [
+        3,
+        4
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "1.3",
+      "desc": 1,
+      "text": "Phân loại dữ liệu theo dạng biểu diễn và phân biệt dữ liệu với vật mang tin; minh chứng là ba thư mục có tệp được phân loại và lời giải thích về USB",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Tự hoàn thiện và kiểm tra sản phẩm: Ba thư mục có tệp được phân loại và lời giải thích về USB",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Giao tiếp và hợp tác",
+      "text": "Trao đổi với bạn về tình huống “Một video có cả lời nói và hình chuyển động. Có thể xếp nó chỉ vào nhóm âm thanh không” và bảo vệ kết luận bằng dữ kiện",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trung thực",
+      "text": "Ghi kết quả quan sát của bản thân khi thực hiện nhiệm vụ “Phân loại dữ liệu theo dạng biểu diễn và phân biệt dữ liệu với vật mang tin”, đánh dấu chỗ đã sửa sau khi đối chiếu",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Trách nhiệm",
+      "text": "Kiểm tra đủ các chi tiết trước khi nộp sản phẩm: Ba thư mục có tệp được phân loại và lời giải thích về USB",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Máy tính giáo viên, máy chiếu và máy tính cho học sinh thực hành theo cặp."
+    ],
+    "hs": [
+      "SGK Tin học 6, tr. 8. Hình trích theo bài, phiếu ghi kết quả và vở học sinh."
+    ]
+  },
+  "activities": [
+    {
+      "minutes": 5,
+      "muc_tieu": "Nêu được nhận xét ban đầu về các dạng dữ liệu cơ bản.",
+      "noi_dung": "Nhận diện dạng thông tin qua hình và ví dụ SGK, không lặp lại bài thời tiết tiết trước. (SGK Tin học 6, tr. 8).",
+      "san_pham": "Phiếu phân loại dạng thông tin và vật mang tin.",
+      "danh_gia": "GV nghe lí do và ghi lại điểm HS còn phân vân.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Nhận diện dạng thông tin qua hình và ví dụ SGK, không lặp lại bài thời tiết tiết trước."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS ghi dự đoán trước khi trao đổi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai HS so sánh căn cứ đã dùng."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV liên hệ dự đoán với nội dung cần khám phá: Các dạng dữ liệu cơ bản."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Phiếu phân loại dạng thông tin và vật mang tin.",
+        "Căn cứ thảo luận: Các dạng dữ liệu cơ bản."
+      ]
+    },
+    {
+      "minutes": 17,
+      "muc_tieu": "Giải thích được các dạng dữ liệu cơ bản.",
+      "noi_dung": "Nêu được dạng thông tin và mô tả quan hệ giữa dữ liệu, thông tin, vật mang tin. (SGK Tin học 6, tr. 8).",
+      "san_pham": "Sơ đồ quan hệ giữa dữ liệu, thông tin và vật mang tin.",
+      "danh_gia": "GV đối chiếu câu trả lời với kiến thức cần chốt và yêu cầu HS giải thích bằng ví dụ của tiết học.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "GV giao nhiệm vụ. Nêu được dạng thông tin và mô tả quan hệ giữa dữ liệu, thông tin, vật mang tin."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            {
+              "fig": "da63edaf750c062527ec60bc5500f97e5f1cb98e3649a919fb06f3b4e6d59791",
+              "width_cm": 7.4
+            },
+            "HS đối chiếu hình với nội dung đang học; ghi lại một chi tiết giúp giải thích kết quả."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Một bản tin được in ra giấy và lưu trên USB. Nội dung bản tin có nhất thiết thay đổi khi đổi vật mang tin không?",
+            "HS chỉ vào chi tiết của hình hoặc kết quả thao tác làm căn cứ cho câu trả lời."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV đối chiếu câu trả lời với SGK và chốt ý chính."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Câu hỏi đối chiếu: Một bản tin được in ra giấy và lưu trên USB. Nội dung bản tin có nhất thiết thay đổi khi đổi vật mang tin không?",
+        "Chốt kiến thức: Cùng một nội dung có thể được biểu diễn bằng dữ liệu và lưu trên các vật mang tin khác nhau. Giấy và USB là vật mang tin; chữ, ảnh hay âm thanh là các dạng biểu diễn."
+      ]
+    },
+    {
+      "minutes": 15,
+      "muc_tieu": "Phân loại dữ liệu theo dạng biểu diễn và phân biệt dữ liệu với vật mang tin.",
+      "noi_dung": "Xếp ba tệp ban_tin.txt, chuong.wav và so_do.png vào ba thư mục theo dạng dữ liệu. Giải thích vì sao một USB có thể chứa cả ba. (Vận dụng nội dung SGK Tin học 6, tr. 8).",
+      "san_pham": "Ba thư mục có tệp được phân loại và lời giải thích về USB.",
+      "danh_gia": "Đối chiếu bài làm với đáp án và yêu cầu HS giải thích một quyết định.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Xếp ba tệp ban_tin.txt, chuong.wav và so_do.png vào ba thư mục theo dạng dữ liệu. Giải thích vì sao một USB có thể chứa cả ba."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "Mức cơ bản: HS thực hiện nhiệm vụ, ghi kết quả và căn cứ."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Các cặp kiểm tra chéo sản phẩm. Mức nâng cao: dự đoán kết quả trong tình huống tiếp theo. Một video có cả lời nói và hình chuyển động. Có thể xếp nó chỉ vào nhóm âm thanh không?"
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV đối chiếu kết quả; HS chỉ rõ điểm đã sửa nếu có."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Văn bản, âm thanh và hình ảnh là ba dạng dữ liệu. USB là vật mang tin. Chấm bằng cách mở mỗi thư mục và kiểm tra đúng tệp."
+      ]
+    },
+    {
+      "minutes": 8,
+      "muc_tieu": "Vận dụng quy tắc đã học để giải thích một trường hợp mới.",
+      "noi_dung": "Một video có cả lời nói và hình chuyển động. Có thể xếp nó chỉ vào nhóm âm thanh không? (Liên hệ SGK Tin học 6, tr. 8).",
+      "san_pham": "Câu trả lời cá nhân có căn cứ cho trường hợp thay đổi.",
+      "danh_gia": "Đạt khi kết luận phù hợp với tình huống và có căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Một video có cả lời nói và hình chuyển động. Có thể xếp nó chỉ vào nhóm âm thanh không?"
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS suy nghĩ độc lập, đánh dấu dữ kiện thay đổi so với bài luyện tập."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Một HS trình bày; bạn khác kiểm tra bằng ví dụ hoặc thao tác."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV xác nhận đáp án, yêu cầu HS ghi điều kiện để kết luận đúng."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Video phối hợp nhiều dạng dữ liệu; có thể thêm thư mục video hoặc ghi hai đặc điểm."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "grade": 6,
+  "kind": "bai_hoc",
+  "classes": [
+    "6A1"
+  ],
+  "teach_dates": {
+    "6A1": "06/11/2026"
+  },
+  "teach_date": "06/11/2026",
+  "prep_date": "31/10/2026",
+  "subject": "Tin học",
+  "topic": "Chủ đề 3: Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+  "lesson_no": "6",
+  "lesson_title": "Mạng thông tin toàn cầu",
+  "tiet_in_lesson": 1,
+  "tiet_total": 2,
+  "ppct": 13,
+  "week": 14,
+  "duration": 45,
+  "sgk_pages": "27–28",
+  "output": "KHBD_Tin_học/Lớp_6/Tuần_14/KHBD_Tin_hoc_Lớp_6_Tiet13_Bai_6_Mang_thong_tin_toan_cau_Tiet_1.docx",
+  "knowledge": [
+    "Mối quan hệ giữa Internet và mạng thông tin toàn cầu (World Wide Web).",
+    "Khái niệm website và địa chỉ trang web."
+  ],
+  "yccd": [
+    "Phân biệt Internet, WWW, website và trang web khi truy cập một địa chỉ."
+  ],
+  "figures": {
+    "3cab903bc8b7f1b998e86db12892f86a98a81ddd6139d022e23fc9f703f35ec1": {
+      "file": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_06/t1_3cab903bc8b7.jpg",
+      "caption": "Trích SGK Tin học 6, trang 27."
+    },
+    "038fa3cf0d0fd2f82403e9bba77a1cb2c565ff1d4ce048114addaf762a7e6dad": {
+      "file": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_06/t1_038fa3cf0d0f.jpg",
+      "caption": "Trích SGK Tin học 6, trang 28."
+    }
+  },
+  "batch_version": 1,
+  "sources": {
+    "sgk": "SGK/SGK_json/thcs-full/06-sgk-tin-hoc-6_full.json",
+    "lesson_id": "VN_GDPT2018_G6_TINHOC_BAI06",
+    "exercise": "Tình huống và đáp án do giáo viên thiết kế theo nội dung bài."
+  },
+  "nl_dac_thu": [
+    {
+      "code": "NLc",
+      "text": "Phân biệt Internet, WWW, website và trang web khi truy cập một địa chỉ",
+      "acts": [
+        3,
+        4
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "1.1",
+      "desc": 2,
+      "text": "Phân biệt Internet, WWW, website và trang web khi truy cập một địa chỉ; minh chứng là ảnh hoặc phiếu chỉ rõ địa chỉ, trang và liên kết",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Tự hoàn thiện và kiểm tra sản phẩm: Ảnh hoặc phiếu chỉ rõ địa chỉ, trang và liên kết",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Giao tiếp và hợp tác",
+      "text": "Trao đổi với bạn về tình huống “Gửi thư điện tử có đồng nghĩa với xem một trang web không” và bảo vệ kết luận bằng dữ kiện",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trung thực",
+      "text": "Ghi kết quả quan sát của bản thân khi thực hiện nhiệm vụ “Phân biệt Internet, WWW, website và trang web khi truy cập một địa chỉ”, đánh dấu chỗ đã sửa sau khi đối chiếu",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Trách nhiệm",
+      "text": "Kiểm tra đủ các chi tiết trước khi nộp sản phẩm: Ảnh hoặc phiếu chỉ rõ địa chỉ, trang và liên kết",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Máy tính giáo viên, máy chiếu và máy tính cho học sinh thực hành theo cặp."
+    ],
+    "hs": [
+      "SGK Tin học 6, tr. 27–28. Hình trích theo bài, phiếu ghi kết quả và vở học sinh."
+    ]
+  },
+  "activities": [
+    {
+      "minutes": 5,
+      "muc_tieu": "Nêu được nhận xét ban đầu về mối quan hệ giữa Internet và mạng thông tin toàn cầu (World Wide Web).",
+      "noi_dung": "Phân biệt Internet (hạ tầng kết nối các mạng) với WWW (dịch vụ thông tin hoạt động trên Internet). (SGK Tin học 6, tr. 27–28).",
+      "san_pham": "Sơ đồ hai khái niệm Internet và WWW với quan hệ đúng.",
+      "danh_gia": "GV nghe lí do và ghi lại điểm HS còn phân vân.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Phân biệt Internet (hạ tầng kết nối các mạng) với WWW (dịch vụ thông tin hoạt động trên Internet)."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS ghi dự đoán trước khi trao đổi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai HS so sánh căn cứ đã dùng."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV liên hệ dự đoán với nội dung cần khám phá: Mối quan hệ giữa Internet và mạng thông tin toàn cầu (World Wide Web)."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Sơ đồ hai khái niệm Internet và WWW với quan hệ đúng.",
+        "Căn cứ thảo luận: Mối quan hệ giữa Internet và mạng thông tin toàn cầu (World Wide Web)."
+      ]
+    },
+    {
+      "minutes": 17,
+      "muc_tieu": "Giải thích được mối quan hệ giữa Internet và mạng thông tin toàn cầu (World Wide Web).",
+      "noi_dung": "Giải thích website là tập hợp trang web có liên kết, được tổ chức dưới một địa chỉ website. (SGK Tin học 6, tr. 27–28).",
+      "san_pham": "Mô tả website và các trang thuộc website bằng ví dụ.",
+      "danh_gia": "GV đối chiếu câu trả lời với kiến thức cần chốt và yêu cầu HS giải thích bằng ví dụ của tiết học.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "GV giao nhiệm vụ. Giải thích website là tập hợp trang web có liên kết, được tổ chức dưới một địa chỉ website."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            {
+              "fig": "3cab903bc8b7f1b998e86db12892f86a98a81ddd6139d022e23fc9f703f35ec1",
+              "width_cm": 7.4
+            },
+            {
+              "fig": "038fa3cf0d0fd2f82403e9bba77a1cb2c565ff1d4ce048114addaf762a7e6dad",
+              "width_cm": 7.4
+            },
+            "HS đối chiếu hình với nội dung đang học; ghi lại một chi tiết giúp giải thích kết quả."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Internet, WWW, website và một trang cụ thể liên hệ thế nào?",
+            "HS chỉ vào chi tiết của hình hoặc kết quả thao tác làm căn cứ cho câu trả lời."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV đối chiếu câu trả lời với SGK và chốt ý chính."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Câu hỏi đối chiếu: Internet, WWW, website và một trang cụ thể liên hệ thế nào?",
+        "Chốt kiến thức: Internet là hạ tầng kết nối các mạng. WWW là dịch vụ cung cấp các trang liên kết với nhau. Một website thường gồm nhiều trang dưới cùng một địa chỉ truy cập chung."
+      ]
+    },
+    {
+      "minutes": 15,
+      "muc_tieu": "Phân biệt Internet, WWW, website và trang web khi truy cập một địa chỉ.",
+      "noi_dung": "Quan sát trình duyệt khi mở website của trường. Chỉ thanh địa chỉ, trang đang xem và một liên kết đến trang khác. (Vận dụng nội dung SGK Tin học 6, tr. 27–28).",
+      "san_pham": "Ảnh hoặc phiếu chỉ rõ địa chỉ, trang và liên kết.",
+      "danh_gia": "Đối chiếu bài làm với đáp án và yêu cầu HS giải thích một quyết định.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Quan sát trình duyệt khi mở website của trường. Chỉ thanh địa chỉ, trang đang xem và một liên kết đến trang khác."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "Mức cơ bản: HS thực hiện nhiệm vụ, ghi kết quả và căn cứ."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Các cặp kiểm tra chéo sản phẩm. Mức nâng cao: dự đoán kết quả trong tình huống tiếp theo. Gửi thư điện tử có đồng nghĩa với xem một trang web không?"
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV đối chiếu kết quả; HS chỉ rõ điểm đã sửa nếu có."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Địa chỉ xác định trang hoặc tài nguyên truy cập; liên kết dẫn tới tài nguyên khác. WWW là một dịch vụ hoạt động trên Internet."
+      ]
+    },
+    {
+      "minutes": 8,
+      "muc_tieu": "Vận dụng quy tắc đã học để giải thích một trường hợp mới.",
+      "noi_dung": "Gửi thư điện tử có đồng nghĩa với xem một trang web không? (Liên hệ SGK Tin học 6, tr. 27–28).",
+      "san_pham": "Câu trả lời cá nhân có căn cứ cho trường hợp thay đổi.",
+      "danh_gia": "Đạt khi kết luận phù hợp với tình huống và có căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Gửi thư điện tử có đồng nghĩa với xem một trang web không?"
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS suy nghĩ độc lập, đánh dấu dữ kiện thay đổi so với bài luyện tập."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Một HS trình bày; bạn khác kiểm tra bằng ví dụ hoặc thao tác."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV xác nhận đáp án, yêu cầu HS ghi điều kiện để kết luận đúng."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Đây là hai dịch vụ khác nhau. Có thể truy cập hộp thư qua giao diện web."
+      ]
+    }
+  ]
+}

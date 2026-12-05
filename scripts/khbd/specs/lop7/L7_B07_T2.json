@@ -1,0 +1,263 @@
+{
+  "grade": 7,
+  "kind": "bai_hoc",
+  "classes": [
+    "7A1"
+  ],
+  "teach_dates": {
+    "7A1": "17/11/2026"
+  },
+  "teach_date": "17/11/2026",
+  "prep_date": "14/11/2026",
+  "subject": "Tin học",
+  "topic": "Chủ đề 4: Ứng dụng tin học",
+  "lesson_no": "7",
+  "lesson_title": "Tính toán tự động trên bảng tính",
+  "tiet_in_lesson": 2,
+  "tiet_total": 2,
+  "ppct": 16,
+  "week": 16,
+  "duration": 45,
+  "sgk_pages": "37–38",
+  "output": "KHBD_Tin_học/Lớp_7/Tuần_16/KHBD_Tin_hoc_Lớp_7_Tiet16_Bai_7_Tinh_toan_tu_ong_tren_bang_tinh_Tiet_2.docx",
+  "knowledge": [
+    "Địa chỉ ô và các phép toán cộng, trừ, nhân, chia trong công thức.",
+    "Quy tắc thay đổi địa chỉ tương đối khi sao chép công thức."
+  ],
+  "yccd": [
+    "Giải thích sự thay đổi địa chỉ tương đối khi sao chép công thức."
+  ],
+  "figures": {
+    "b03b5a21aa20937e3e968cb21e162c050e6e21a2fc464edfc5296adf6696f3fd": {
+      "file": "KHBD_Tin_học/Lớp_7/_hinh_SGK/Bai_07/t2_b03b5a21aa20.jpg",
+      "caption": "Trích SGK Tin học 7, trang 37."
+    },
+    "14f9d98f764b33f4d12ecb36011ca80342730439b4c2e83eaf7f80c75fa422d5": {
+      "file": "KHBD_Tin_học/Lớp_7/_hinh_SGK/Bai_07/t2_14f9d98f764b.jpg",
+      "caption": "Trích SGK Tin học 7, trang 38."
+    }
+  },
+  "batch_version": 1,
+  "sources": {
+    "sgk": "SGK/SGK_json/thcs-full/07-sgk-tin-hoc-7_full.json",
+    "lesson_id": "VN_GDPT2018_G7_TINHOC_BAI07",
+    "exercise": "Tình huống và đáp án do giáo viên thiết kế theo nội dung bài."
+  },
+  "nl_dac_thu": [
+    {
+      "code": "NLc",
+      "text": "Giải thích sự thay đổi địa chỉ tương đối khi sao chép công thức",
+      "acts": [
+        3,
+        4
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "3.1",
+      "desc": 0,
+      "text": "Giải thích sự thay đổi địa chỉ tương đối khi sao chép công thức; minh chứng là hai dòng tích và phép thử thay đổi giá trị đầu vào",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Tự hoàn thiện và kiểm tra sản phẩm: Hai dòng tích và phép thử thay đổi giá trị đầu vào",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Giao tiếp và hợp tác",
+      "text": "Trao đổi với bạn về tình huống “Nếu công thức là =3*5 thay cho =B2*C2, thay B2 có làm kết quả đổi không” và bảo vệ kết luận bằng dữ kiện",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trung thực",
+      "text": "Ghi kết quả quan sát của bản thân khi thực hiện nhiệm vụ “Giải thích sự thay đổi địa chỉ tương đối khi sao chép công thức”, đánh dấu chỗ đã sửa sau khi đối chiếu",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Trách nhiệm",
+      "text": "Kiểm tra đủ các chi tiết trước khi nộp sản phẩm: Hai dòng tích và phép thử thay đổi giá trị đầu vào",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Máy tính giáo viên, máy chiếu và máy tính cho học sinh thực hành theo cặp."
+    ],
+    "hs": [
+      "SGK Tin học 7, tr. 37–38. Hình trích theo bài, phiếu ghi kết quả và vở học sinh."
+    ]
+  },
+  "activities": [
+    {
+      "minutes": 5,
+      "muc_tieu": "Nêu được nhận xét ban đầu về địa chỉ ô và các phép toán cộng, trừ, nhân, chia trong công thức.",
+      "noi_dung": "Xác định địa chỉ ô dữ liệu dùng trong công thức. (SGK Tin học 7, tr. 37–38).",
+      "san_pham": "Sơ đồ dữ liệu và ô kết quả.",
+      "danh_gia": "GV nghe lí do và ghi lại điểm HS còn phân vân.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Xác định địa chỉ ô dữ liệu dùng trong công thức."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS ghi dự đoán trước khi trao đổi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai HS so sánh căn cứ đã dùng."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV liên hệ dự đoán với nội dung cần khám phá: Địa chỉ ô và các phép toán cộng, trừ, nhân, chia trong công thức."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Sơ đồ dữ liệu và ô kết quả.",
+        "Căn cứ thảo luận: Địa chỉ ô và các phép toán cộng, trừ, nhân, chia trong công thức."
+      ]
+    },
+    {
+      "minutes": 17,
+      "muc_tieu": "Giải thích được địa chỉ ô và các phép toán cộng, trừ, nhân, chia trong công thức.",
+      "noi_dung": "Tạo công thức cộng, trừ, nhân, chia bằng địa chỉ ô. (SGK Tin học 7, tr. 37–38).",
+      "san_pham": "Sơ đồ dữ liệu và ô kết quả.",
+      "danh_gia": "GV đối chiếu câu trả lời với kiến thức cần chốt và yêu cầu HS giải thích bằng ví dụ của tiết học.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "GV giao nhiệm vụ. Tạo công thức cộng, trừ, nhân, chia bằng địa chỉ ô."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            {
+              "fig": "b03b5a21aa20937e3e968cb21e162c050e6e21a2fc464edfc5296adf6696f3fd",
+              "width_cm": 7.4
+            },
+            {
+              "fig": "14f9d98f764b33f4d12ecb36011ca80342730439b4c2e83eaf7f80c75fa422d5",
+              "width_cm": 7.4
+            },
+            "HS đối chiếu hình với nội dung đang học; ghi lại một chi tiết giúp giải thích kết quả."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Sao chép =B2*C2 xuống cùng cột ở hàng tiếp theo thì địa chỉ nào thay đổi?",
+            "HS chỉ vào chi tiết của hình hoặc kết quả thao tác làm căn cứ cho câu trả lời."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV đối chiếu câu trả lời với SGK và chốt ý chính."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Câu hỏi đối chiếu: Sao chép =B2*C2 xuống cùng cột ở hàng tiếp theo thì địa chỉ nào thay đổi?",
+        "Chốt kiến thức: Hai tham chiếu tương đối dịch theo hàng thành =B3*C3. Khi dữ liệu đầu vào thay đổi, kết quả công thức phụ thuộc vào các ô đó sẽ được tính lại."
+      ]
+    },
+    {
+      "minutes": 15,
+      "muc_tieu": "Giải thích sự thay đổi địa chỉ tương đối khi sao chép công thức.",
+      "noi_dung": "Nhập 3 và 5 ở B2 và C2, dùng công thức tại D2 tính tích. Sao chép xuống D3, đặt B3 bằng 4 và C3 bằng 6. (Vận dụng nội dung SGK Tin học 7, tr. 37–38).",
+      "san_pham": "Hai dòng tích và phép thử thay đổi giá trị đầu vào.",
+      "danh_gia": "Đối chiếu bài làm với đáp án và yêu cầu HS giải thích một quyết định.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Nhập 3 và 5 ở B2 và C2, dùng công thức tại D2 tính tích. Sao chép xuống D3, đặt B3 bằng 4 và C3 bằng 6."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "Mức cơ bản: HS thực hiện nhiệm vụ, ghi kết quả và căn cứ."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Các cặp kiểm tra chéo sản phẩm. Mức nâng cao: dự đoán kết quả trong tình huống tiếp theo. Nếu công thức là =3*5 thay cho =B2*C2, thay B2 có làm kết quả đổi không?"
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV đối chiếu kết quả; HS chỉ rõ điểm đã sửa nếu có."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "D2 chứa =B2*C2 cho 15; D3 chứa =B3*C3 cho 24. Đạt khi sửa B3 thì D3 cập nhật."
+      ]
+    },
+    {
+      "minutes": 8,
+      "muc_tieu": "Vận dụng quy tắc đã học để giải thích một trường hợp mới.",
+      "noi_dung": "Nếu công thức là =3*5 thay cho =B2*C2, thay B2 có làm kết quả đổi không? (Liên hệ SGK Tin học 7, tr. 37–38).",
+      "san_pham": "Câu trả lời cá nhân có căn cứ cho trường hợp thay đổi.",
+      "danh_gia": "Đạt khi kết luận phù hợp với tình huống và có căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Nếu công thức là =3*5 thay cho =B2*C2, thay B2 có làm kết quả đổi không?"
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS suy nghĩ độc lập, đánh dấu dữ kiện thay đổi so với bài luyện tập."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Một HS trình bày; bạn khác kiểm tra bằng ví dụ hoặc thao tác."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV xác nhận đáp án, yêu cầu HS ghi điều kiện để kết luận đúng."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Không. Công thức chứa hằng số nên không phụ thuộc B2."
+      ]
+    }
+  ]
+}

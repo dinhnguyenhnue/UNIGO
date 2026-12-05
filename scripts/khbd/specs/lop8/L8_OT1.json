@@ -1,0 +1,238 @@
+{
+  "grade": 8,
+  "kind": "on_tap",
+  "classes": [
+    "8A1"
+  ],
+  "teach_date": "09/10/2026",
+  "teach_dates": {
+    "8A1": "09/10/2026"
+  },
+  "prep_date": "03/10/2026",
+  "subject": "Tin học",
+  "topic": "",
+  "lesson_no": "",
+  "lesson_title": "Ôn tập đánh giá định kỳ 1",
+  "tiet_total": 1,
+  "tiet_in_lesson": 1,
+  "ppct": 9,
+  "week": 10,
+  "duration": 45,
+  "output": "KHBD_Tin_học/Lớp_8/Tuần_10/KHBD_Tin_hoc_Lớp_8_Tiet09_On_tap_anh_gia_inh_ky_1.docx",
+  "knowledge": [
+    "Các kiến thức trọng tâm về lịch sử máy tính, khai thác thông tin số, đạo đức số và ứng dụng bảng tính giải quyết bài toán."
+  ],
+  "figures": {
+    "minh_hoa": {
+      "file": "KHBD_Tin_học/Lớp_8/_hinh_SGK/Bai_01/t1_2bc57c3cf998.png",
+      "caption": "Hình 1.2. Máy tính cơ khí Pascaline (SGK Tin học 8, tr.5)."
+    }
+  },
+  "special_batch": true,
+  "sources": [
+    "Kiemtra_danhgia/De_on_tap_va_kiem_tra_DGDK1_Tin_hoc/De_on_tap_DGDK1_Tin_hoc_Lop_8.docx",
+    "scripts/khbd/specs/lop8/L8_B01_T1.json"
+  ],
+  "equipment": {
+    "gv": [
+      "Máy chiếu và máy tính có phần mềm phù hợp với sản phẩm của học sinh."
+    ],
+    "hs": [
+      "Vở ghi, phiếu tự đối chiếu và đề cương ôn tập Tin học 8 tương ứng với kì đánh giá."
+    ]
+  },
+  "activities": [
+    {
+      "minutes": 5,
+      "muc_tieu": "Xác định kiến thức cần dùng để giải thích tình huống.",
+      "noi_dung": "Ảnh chụp thông báo có thể được thay đổi rồi phát tán nhanh. Em kiểm tra hai dữ kiện nào trước khi chia sẻ?",
+      "san_pham": "Câu trả lời mở đầu có căn cứ.",
+      "danh_gia": "Đối chiếu với kết quả dự kiến; yêu cầu HS nêu căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Ảnh chụp thông báo có thể được thay đổi rồi phát tán nhanh. Em kiểm tra hai dữ kiện nào trước khi chia sẻ?"
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS tự ghi câu trả lời trước khi trao đổi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai HS đối chiếu căn cứ, thống nhất điểm còn khác nhau."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV nhận xét dựa trên kết quả dự kiến; HS đánh dấu chỗ cần sửa."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Đối chiếu đơn vị ban hành và thời điểm áp dụng với nguồn gốc của thông báo."
+      ]
+    },
+    {
+      "minutes": 15,
+      "muc_tieu": "Hệ thống hoá mối liên hệ giữa kiến thức và ví dụ.",
+      "noi_dung": "Lập trục thời gian cho bàn tính, Pascaline và máy tính điện tử. Sau đó chọn một hình có quyền sử dụng và ghi nguồn cho trục thời gian.",
+      "san_pham": "Phiếu đối chiếu giữa các khái niệm và ví dụ.",
+      "danh_gia": "Đối chiếu với kết quả dự kiến; yêu cầu HS nêu căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Lập trục thời gian cho bàn tính, Pascaline và máy tính điện tử. Sau đó chọn một hình có quyền sử dụng và ghi nguồn cho trục thời gian.",
+            "Xác định vị trí của máy tính cơ khí trên trục thời gian.",
+            {
+              "fig": "minh_hoa",
+              "width_cm": 6.5
+            }
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS tự ghi câu trả lời trước khi trao đổi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai HS đối chiếu căn cứ, thống nhất điểm còn khác nhau."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV nhận xét dựa trên kết quả dự kiến; HS đánh dấu chỗ cần sửa."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Chốt kiến thức: Ba mốc đúng thứ tự, nêu được một thay đổi trong cách thực hiện phép tính và ghi được nguồn hình."
+      ]
+    },
+    {
+      "minutes": 17,
+      "muc_tieu": "Kiểm tra kết quả bằng dữ kiện hoặc thao tác thực tế.",
+      "noi_dung": "Với số lượng tại B2 và đơn giá tại C2, viết công thức doanh thu và dự đoán công thức khi sao chép xuống dòng 3.",
+      "san_pham": "Bài làm đã kiểm tra và ghi chỗ cần sửa.",
+      "danh_gia": "Đối chiếu với kết quả dự kiến; yêu cầu HS nêu căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Với số lượng tại B2 và đơn giá tại C2, viết công thức doanh thu và dự đoán công thức khi sao chép xuống dòng 3."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "Mức cơ bản: thực hiện nhiệm vụ và ghi kết quả."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Mức nâng cao: kiểm tra kết quả bằng cách thay một dữ kiện."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV nhận xét dựa trên kết quả dự kiến; HS đánh dấu chỗ cần sửa.",
+            "HS ghi một kĩ năng còn cần rèn và minh chứng từ bài làm."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "D2 dùng =B2*C2, D3 dùng =B3*C3. Với số lượng 3 và đơn giá 20, kết quả là 60."
+      ]
+    },
+    {
+      "minutes": 8,
+      "muc_tieu": "Giải thích cách điều chỉnh trong tình huống thay đổi.",
+      "noi_dung": "Nếu chia sẻ trục thời gian của nhóm ra ngoài lớp, em còn phải kiểm tra điều gì?",
+      "san_pham": "Lời giải thích cá nhân trong tình huống mới.",
+      "danh_gia": "Đối chiếu với kết quả dự kiến; yêu cầu HS nêu căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Nếu chia sẻ trục thời gian của nhóm ra ngoài lớp, em còn phải kiểm tra điều gì?"
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS tự ghi câu trả lời trước khi trao đổi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai HS đối chiếu căn cứ, thống nhất điểm còn khác nhau."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV nhận xét dựa trên kết quả dự kiến; HS đánh dấu chỗ cần sửa."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Quyền sử dụng hình, điều kiện ghi công và thông tin cá nhân xuất hiện trong sản phẩm."
+      ]
+    }
+  ],
+  "yccd": [
+    "Với số lượng tại B2 và đơn giá tại C2, viết công thức doanh thu và dự đoán công thức khi sao chép xuống dòng 3."
+  ],
+  "nl_dac_thu": [
+    {
+      "code": "NLc",
+      "text": "Với số lượng tại B2 và đơn giá tại C2, viết công thức doanh thu và dự đoán công thức khi sao chép xuống dòng 3.",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "5.4",
+      "desc": 0,
+      "text": "Xác định một kĩ năng còn cần rèn sau nhiệm vụ: với số lượng tại B2 và đơn giá tại C2, viết công thức doanh thu và dự đoán công thức khi sao chép xuống dòng 3.",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Tự phân bổ thời gian cho nhiệm vụ với số lượng tại B2 và đơn giá tại C2, viết công thức doanh thu và dự đoán công thức khi sao chép xuống dòng 3.",
+      "acts": [
+        2,
+        3
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trung thực",
+      "text": "Ghi đúng kết quả cá nhân trước và sau khi tự kiểm tra trong nhiệm vụ: với số lượng tại B2 và đơn giá tại C2, viết công thức doanh thu và dự đoán công thức khi sao chép xuống dòng 3.",
+      "acts": [
+        3,
+        4
+      ]
+    }
+  ]
+}

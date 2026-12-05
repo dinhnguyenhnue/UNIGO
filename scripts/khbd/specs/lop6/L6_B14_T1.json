@@ -1,287 +1,287 @@
 {
- "grade": 6,
- "kind": "bai_hoc",
- "classes": [
-  "6A1"
- ],
- "teach_dates": {
-  "6A1": "12/03/2027"
- },
- "teach_date": "12/03/2027",
- "subject": "Tin học",
- "topic": "Chủ đề 5: Ứng dụng tin học",
- "lesson_no": "14",
- "lesson_title": "Thực hành tổng hợp: Hoàn thiện sổ lưu niệm",
- "tiet_in_lesson": 1,
- "tiet_total": 1,
- "ppct": 32,
- "week": 32,
- "prep_date": "06/03/2027",
- "duration": 45,
- "sgk_pages": "67–68",
- "output": "KHBD_Tin_học/Lớp_6/Tuần_32/KHBD_Tin_hoc_Lớp_6_Tiet32_Bai_14_Thuc_hanh_tong_hop.docx",
- "figures_from": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_14/figures.json",
- "yccd": [
-  "Biết cách tổng hợp, sắp xếp các nội dung đã có thành một sản phẩm hoàn chỉnh (theo mục tiêu SGK tr.67; bảng YCCĐ của KHDH chưa có dòng riêng cho Bài 14)."
- ],
- "knowledge": [
-  "Tập hợp nội dung nhiều tệp vào một tệp Soluuniem.docx: Insert → nhóm Text → Object → Text from File...",
-  "Tạo trang bìa: Insert → nhóm Pages → Cover Page → chọn một mẫu → sửa nội dung và thay hình trang bìa.",
-  "Bổ sung, hoàn thiện nội dung theo sơ đồ tư duy Bài 10, phối hợp các kĩ năng: định dạng chữ, căn lề đoạn, hướng trang, lề trang, chèn ảnh, chèn bảng, tìm kiếm và thay thế.",
-  "Xem lại, chia sẻ, góp ý để hoàn thiện sản phẩm chung của lớp."
- ],
- "nl_dac_thu": [
-  {
-   "code": "NLa",
-   "text": "Dùng Insert → Object → Text from File ghép các tệp CamNghiVeBan.docx, DanhSachLop.docx của nhóm vào Soluuniem.docx và tạo trang bìa bằng Cover Page",
-   "acts": [
-    2,
-    3
-   ]
-  },
-  {
-   "code": "NLe",
-   "text": "Phân công trong nhóm 3–5 bạn việc thu thập ảnh, viết bài, rà soát chính tả và ghép tệp để cùng hoàn thiện một cuốn sổ lưu niệm",
-   "acts": [
-    3
-   ]
-  }
- ],
- "nls": [
-  {
-   "code": "3.2",
-   "desc": 0,
-   "text": "HS tích hợp bài viết, bảng danh sách, ảnh từ nhiều tệp thành một tệp thống nhất rồi chỉnh định dạng cho đồng bộ giữa các phần",
-   "acts": [
-    2,
-    3
-   ]
-  },
-  {
-   "code": "2.4",
-   "desc": 0,
-   "text": "HS dùng thư mục chung trên mạng phòng máy để các thành viên cùng đặt tệp nội dung trước khi nhóm trưởng ghép",
-   "acts": [
-    3
-   ]
-  }
- ],
- "nl_chung": [
-  {
-   "name": "Tự chủ và tự học",
-   "text": "Tự tìm cách thay hình trang bìa và sửa các ô chữ mẫu của Cover Page khi mẫu chưa phù hợp với sổ của nhóm",
-   "acts": [
-    3
-   ]
-  },
-  {
-   "name": "Giao tiếp và hợp tác",
-   "text": "Trình bày sản phẩm nhóm trước lớp và trả lời câu hỏi “Tại sao chúng ta lại đưa nội dung này vào sổ?”",
-   "acts": [
-    4
-   ]
-  }
- ],
- "pham_chat": [
-  {
-   "name": "Nhân ái",
-   "text": "Chọn ảnh và lời viết thể hiện sự quý mến, gắn bó với thầy cô, bạn bè lớp 6A1 khi hoàn thiện cuốn sổ",
-   "acts": [
-    3,
-    4
-   ]
-  },
-  {
-   "name": "Trách nhiệm",
-   "text": "Hoàn thành đúng phần việc nhóm giao và nộp tệp đúng hạn để nhóm có sản phẩm trình bày",
-   "acts": [
-    3
-   ]
-  }
- ],
- "equipment": {
-  "gv": [
-   "Phòng máy có Microsoft Word, máy chiếu; thư mục SoLuuNiem_6A1 chứa các tệp HS đã làm ở Bài 11–13.",
-   "Hình SGK đã trích: Hình 5.25, 5.26, 5.27 (SGK Tin học 6, tr.67–68).",
-   "Bảng kiểm sản phẩm 6 mục."
+  "grade": 6,
+  "kind": "bai_hoc",
+  "classes": [
+    "6A1"
   ],
-  "hs": [
-   "SGK Tin học 6 (Kết nối tri thức với cuộc sống), trang 67–68.",
-   "Các tệp CamNghiVeBan.docx, DanhSachLop.docx, tệp bài viết bổ sung; sơ đồ SoLuuNiem.emm; ảnh hoạt động của lớp."
+  "teach_dates": {
+    "6A1": "12/03/2027"
+  },
+  "teach_date": "12/03/2027",
+  "subject": "Tin học",
+  "topic": "Chủ đề 5: Ứng dụng tin học",
+  "lesson_no": "14",
+  "lesson_title": "Thực hành tổng hợp: Hoàn thiện sổ lưu niệm",
+  "tiet_in_lesson": 1,
+  "tiet_total": 1,
+  "ppct": 32,
+  "week": 32,
+  "prep_date": "06/03/2027",
+  "duration": 45,
+  "sgk_pages": "67–68",
+  "output": "KHBD_Tin_học/Lớp_6/Tuần_32/KHBD_Tin_hoc_Lớp_6_Tiet32_Bai_14_Thuc_hanh_tong_hop.docx",
+  "figures_from": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_14/figures.json",
+  "yccd": [
+    "Biết cách tổng hợp, sắp xếp các nội dung đã có thành một sản phẩm hoàn chỉnh (theo mục tiêu SGK tr.67; bảng YCCĐ của KHDH chưa có dòng riêng cho Bài 14)."
+  ],
+  "knowledge": [
+    "Cách tập hợp nội dung nhiều tệp vào một tệp Soluuniem.docx: Insert → nhóm Text → Object → Text from File...",
+    "Cách tạo trang bìa: Insert → nhóm Pages → Cover Page → chọn một mẫu → sửa nội dung và thay hình trang bìa.",
+    "Cách bổ sung, hoàn thiện nội dung theo sơ đồ tư duy Bài 10, phối hợp các kĩ năng: định dạng chữ, căn lề đoạn, hướng trang, lề trang, chèn ảnh, chèn bảng, tìm kiếm và thay thế.",
+    "Cách xem lại, chia sẻ, góp ý để hoàn thiện sản phẩm chung của lớp."
+  ],
+  "nl_dac_thu": [
+    {
+      "code": "NLa",
+      "text": "Dùng Insert → Object → Text from File ghép các tệp CamNghiVeBan.docx, DanhSachLop.docx của nhóm vào Soluuniem.docx và tạo trang bìa bằng Cover Page",
+      "acts": [
+        2,
+        3
+      ]
+    },
+    {
+      "code": "NLe",
+      "text": "Phân công trong nhóm 3–5 bạn việc thu thập ảnh, viết bài, rà soát chính tả và ghép tệp để cùng hoàn thiện một cuốn sổ lưu niệm",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "3.2",
+      "desc": 0,
+      "text": "HS tích hợp bài viết, bảng danh sách, ảnh từ nhiều tệp thành một tệp thống nhất rồi chỉnh định dạng cho đồng bộ giữa các phần",
+      "acts": [
+        2,
+        3
+      ]
+    },
+    {
+      "code": "2.4",
+      "desc": 0,
+      "text": "HS dùng thư mục chung trên mạng phòng máy để các thành viên cùng đặt tệp nội dung trước khi nhóm trưởng ghép",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Tự tìm cách thay hình trang bìa và sửa các ô chữ mẫu của Cover Page khi mẫu chưa phù hợp với sổ của nhóm",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Giao tiếp và hợp tác",
+      "text": "Trình bày sản phẩm nhóm trước lớp và trả lời câu hỏi “Tại sao chúng ta lại đưa nội dung này vào sổ?”",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Nhân ái",
+      "text": "Chọn ảnh và lời viết thể hiện sự quý mến, gắn bó với thầy cô, bạn bè lớp 6A1 khi hoàn thiện cuốn sổ",
+      "acts": [
+        3,
+        4
+      ]
+    },
+    {
+      "name": "Trách nhiệm",
+      "text": "Hoàn thành đúng phần việc nhóm giao và nộp tệp đúng hạn để nhóm có sản phẩm trình bày",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Phòng máy có Microsoft Word, máy chiếu; thư mục SoLuuNiem_6A1 chứa các tệp HS đã làm ở Bài 11–13.",
+      "Hình SGK đã trích: Hình 5.25, 5.26, 5.27 (SGK Tin học 6, tr.67–68).",
+      "Bảng kiểm sản phẩm 6 mục."
+    ],
+    "hs": [
+      "SGK Tin học 6 (Kết nối tri thức với cuộc sống), trang 67–68.",
+      "Các tệp CamNghiVeBan.docx, DanhSachLop.docx, tệp bài viết bổ sung; sơ đồ SoLuuNiem.emm; ảnh hoạt động của lớp."
+    ]
+  },
+  "methods": [
+    "Dạy học dự án (giai đoạn hoàn thiện sản phẩm).",
+    "Làm việc nhóm 3–5 HS, có phân vai.",
+    "Trưng bày, chia sẻ và đánh giá đồng đẳng theo bảng kiểm."
+  ],
+  "activities": [
+    {
+      "minutes": 4,
+      "muc_tieu": "Xác định sản phẩm cần hoàn thành và các tệp đã có để ghép thành sổ lưu niệm (SGK tr.67–68).",
+      "noi_dung": "Quan sát Hình 5.27, nêu nhiệm vụ (SGK tr.67); liệt kê các tệp nhóm đã có từ Bài 10–13.",
+      "san_pham": "Danh sách tệp của nhóm và phần còn thiếu so với sơ đồ tư duy.",
+      "danh_gia": "GV kiểm tra nhanh danh sách tệp của từng nhóm.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+          "lines": [
+            "- GV chiếu cuốn sổ mẫu, nêu nhiệm vụ: nhóm tập hợp và bổ sung nội dung để hoàn thiện sổ lưu niệm:",
+            {
+              "fig": "5.27"
+            },
+            "- Hỏi: nhóm đã có những tệp nào? So với sơ đồ SoLuuNiem.emm còn thiếu nhánh nào?"
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+          "lines": [
+            "- Nhóm mở thư mục, ghi danh sách tệp."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- 2 nhóm báo cáo."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV giới thiệu hai lệnh mới cần dùng: ghép tệp và tạo trang bìa."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Tệp đã có: sơ đồ SoLuuNiem.emm (Bài 10), CamNghiVeBan.docx và bài viết bổ sung (Bài 11), DanhSachLop.docx (Bài 12), các tệp đã rà soát chính tả (Bài 13).",
+        "- Phần thường còn thiếu: nhánh Giáo viên, nhánh Hoạt động – sự kiện, trang bìa."
+      ]
+    },
+    {
+      "minutes": 10,
+      "muc_tieu": "Hình thành kĩ năng ghép nội dung nhiều tệp vào một tệp và tạo trang bìa cho văn bản.",
+      "noi_dung": "Bước 1 và Bước 3 của Hướng dẫn (SGK tr.67–68): Insert → Object → Text from File; Insert → Cover Page.",
+      "san_pham": "Tệp Soluuniem.docx của nhóm đã ghép ít nhất 2 tệp và có trang bìa.",
+      "danh_gia": "GV quan sát máy từng nhóm: có đủ nội dung tệp được ghép, trang bìa đã sửa tên “Sổ lưu niệm lớp 6A1”.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+          "lines": [
+            "- GV làm mẫu: tạo tệp mới Soluuniem.docx → Insert → Text → Object → Text from File → chọn CamNghiVeBan.docx:",
+            {
+              "fig": "5.25"
+            },
+            "- GV làm mẫu tạo trang bìa: Insert → Pages → Cover Page → chọn mẫu → sửa chữ, thay hình:",
+            {
+              "fig": "5.26"
+            }
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+          "lines": [
+            "- Nhóm trưởng thao tác ghép 2 tệp đầu và tạo trang bìa; các bạn quan sát, nhắc thứ tự tệp.",
+            "- *Mức cơ bản:* ghép đúng thứ tự 2 tệp, có trang bìa.",
+            "- *Mức nâng cao:* đặt con trỏ đúng chỗ để chèn tệp vào giữa hai phần đã có; thay ảnh bìa bằng ảnh của lớp."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- GV chiếu một nhóm chèn tệp vào nhầm vị trí; lớp chỉ ra nguyên nhân (con trỏ đặt sai chỗ)."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV chốt hai thao tác (cột bên phải)."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "**Tập hợp nội dung và tạo trang bìa** (SGK tr.67–68)",
+        "- Ghép tệp: đặt con trỏ tại vị trí cần chèn → Insert → nhóm Text → Object → Text from File... → chọn tệp → Insert.",
+        "- Trang bìa: Insert → nhóm Pages → Cover Page → chọn mẫu (ví dụ Motion) → sửa tiêu đề “Sổ lưu niệm lớp 6A1”, năm học, thay hình.",
+        "**Chốt kiến thức:** Text from File đưa toàn bộ nội dung một tệp vào vị trí con trỏ của tệp đang mở; Cover Page tạo nhanh trang bìa theo mẫu và luôn đặt ở đầu văn bản."
+      ]
+    },
+    {
+      "minutes": 23,
+      "muc_tieu": "Hoàn thiện cuốn sổ lưu niệm của nhóm bằng cách phối hợp các kĩ năng soạn thảo đã học (Bước 1–3, SGK tr.67–68).",
+      "noi_dung": "Nhóm ghép các tệp còn lại, bổ sung nội dung còn thiếu theo sơ đồ tư duy, định dạng thống nhất, chèn bảng, ảnh, rà soát bằng Tìm kiếm và Thay thế.",
+      "san_pham": "Tệp Soluuniem.docx hoàn chỉnh của nhóm.",
+      "danh_gia": "Bảng kiểm 6 mục: có trang bìa; đủ 4 nhánh nội dung; có ít nhất một bảng; ảnh vừa trang; định dạng thống nhất (cỡ chữ, căn lề, hướng trang); không còn lỗi chính tả.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+          "lines": [
+            "- GV phát bảng kiểm; nhóm phân công: 1 bạn ghép tệp, 1–2 bạn soạn phần còn thiếu, 1 bạn chèn ảnh, chỉnh định dạng, 1 bạn rà soát chính tả.",
+            "- *Mức cơ bản:* đạt 4/6 mục bảng kiểm.",
+            "- *Mức nâng cao:* đạt đủ 6 mục, thêm bảng lịch hoạt động – sự kiện của lớp và mục lục đơn giản ở trang 2."
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+          "lines": [
+            "- Các thành viên đặt tệp vào thư mục chung, nhóm trưởng ghép; GV hỗ trợ lỗi định dạng không đồng nhất sau khi ghép (cỡ chữ, phông khác nhau)."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- Các nhóm tự chấm theo bảng kiểm, ghi mục chưa đạt."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV nhận xét tiến độ, nhắc các nhóm lưu tệp vào thư mục chung."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Soluuniem.docx gồm: trang bìa; bài viết cảm nghĩ; bảng danh sách thành viên; phần thầy cô; phần hoạt động – sự kiện có ảnh.",
+        "- Định dạng thống nhất: cùng phông, cỡ chữ nội dung; tiêu đề căn giữa, nội dung căn thẳng hai lề; trang đứng, lề Normal.",
+        "- Đã dùng Find/Replace sửa thống nhất tên lớp “6A1” và các từ viết tắt."
+      ]
+    },
+    {
+      "minutes": 8,
+      "muc_tieu": "Chia sẻ, xem lại và góp ý để cuốn sổ lưu niệm chung của lớp đầy đủ, đẹp (Bước 4, SGK tr.68).",
+      "noi_dung": "Các nhóm trình chiếu sổ của mình, trả lời câu hỏi “Tại sao chúng ta lại đưa nội dung này vào sổ?”; cả lớp góp ý, thống nhất cuốn sổ chung.",
+      "san_pham": "Ý kiến góp ý của lớp; danh sách phần sẽ chọn đưa vào cuốn sổ chung.",
+      "danh_gia": "Lớp bình chọn sổ có nội dung đầy đủ nhất và trình bày đẹp nhất; GV nhận xét theo bảng kiểm.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+          "lines": [
+            "- GV nêu tình huống tưởng tượng (SGK tr.68): 50 năm sau cả lớp họp lớp, cùng xem lại cuốn sổ."
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+          "lines": [
+            "- 2–3 nhóm trình chiếu sổ, mỗi nhóm 2 phút."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- Lớp đặt câu hỏi, góp ý; bình chọn."
+          ]
+        },
+        {
+          "name": "Bước 4. Giao nhiệm vụ về nhà",
+          "lines": [
+            "- Sửa sổ theo góp ý; GV tổng hợp các phần được chọn thành cuốn sổ chung của lớp.",
+            "- Ôn tập Bài 12–14 chuẩn bị tiết Ôn tập Đánh giá định kỳ 4."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Câu trả lời mẫu: đưa bài cảm nghĩ, danh sách, ảnh hoạt động vào sổ để lưu giữ kỉ niệm, nhớ về bạn bè, thầy cô khi trưởng thành.",
+        "- Lớp thống nhất nội dung cuốn sổ chung gồm các phần tốt nhất của các nhóm."
+      ]
+    }
   ]
- },
- "methods": [
-  "Dạy học dự án (giai đoạn hoàn thiện sản phẩm).",
-  "Làm việc nhóm 3–5 HS, có phân vai.",
-  "Trưng bày, chia sẻ và đánh giá đồng đẳng theo bảng kiểm."
- ],
- "activities": [
-  {
-   "minutes": 4,
-   "muc_tieu": "Xác định sản phẩm cần hoàn thành và các tệp đã có để ghép thành sổ lưu niệm (SGK tr.67–68).",
-   "noi_dung": "Quan sát Hình 5.27, nêu nhiệm vụ (SGK tr.67); liệt kê các tệp nhóm đã có từ Bài 10–13.",
-   "san_pham": "Danh sách tệp của nhóm và phần còn thiếu so với sơ đồ tư duy.",
-   "danh_gia": "GV kiểm tra nhanh danh sách tệp của từng nhóm.",
-   "steps": [
-    {
-     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
-     "lines": [
-      "- GV chiếu cuốn sổ mẫu, nêu nhiệm vụ: nhóm tập hợp và bổ sung nội dung để hoàn thiện sổ lưu niệm:",
-      {
-       "fig": "5.27"
-      },
-      "- Hỏi: nhóm đã có những tệp nào? So với sơ đồ SoLuuNiem.emm còn thiếu nhánh nào?"
-     ]
-    },
-    {
-     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
-     "lines": [
-      "- Nhóm mở thư mục, ghi danh sách tệp."
-     ]
-    },
-    {
-     "name": "Bước 3. Báo cáo, thảo luận",
-     "lines": [
-      "- 2 nhóm báo cáo."
-     ]
-    },
-    {
-     "name": "Bước 4. Kết luận, nhận định",
-     "lines": [
-      "- GV giới thiệu hai lệnh mới cần dùng: ghép tệp và tạo trang bìa."
-     ]
-    }
-   ],
-   "ket_qua": [
-    "- Tệp đã có: sơ đồ SoLuuNiem.emm (Bài 10), CamNghiVeBan.docx và bài viết bổ sung (Bài 11), DanhSachLop.docx (Bài 12), các tệp đã rà soát chính tả (Bài 13).",
-    "- Phần thường còn thiếu: nhánh Giáo viên, nhánh Hoạt động – sự kiện, trang bìa."
-   ]
-  },
-  {
-   "minutes": 10,
-   "muc_tieu": "Hình thành kĩ năng ghép nội dung nhiều tệp vào một tệp và tạo trang bìa cho văn bản.",
-   "noi_dung": "Bước 1 và Bước 3 của Hướng dẫn (SGK tr.67–68): Insert → Object → Text from File; Insert → Cover Page.",
-   "san_pham": "Tệp Soluuniem.docx của nhóm đã ghép ít nhất 2 tệp và có trang bìa.",
-   "danh_gia": "GV quan sát máy từng nhóm: có đủ nội dung tệp được ghép, trang bìa đã sửa tên “Sổ lưu niệm lớp 6A1”.",
-   "steps": [
-    {
-     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
-     "lines": [
-      "- GV làm mẫu: tạo tệp mới Soluuniem.docx → Insert → Text → Object → Text from File → chọn CamNghiVeBan.docx:",
-      {
-       "fig": "5.25"
-      },
-      "- GV làm mẫu tạo trang bìa: Insert → Pages → Cover Page → chọn mẫu → sửa chữ, thay hình:",
-      {
-       "fig": "5.26"
-      }
-     ]
-    },
-    {
-     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
-     "lines": [
-      "- Nhóm trưởng thao tác ghép 2 tệp đầu và tạo trang bìa; các bạn quan sát, nhắc thứ tự tệp.",
-      "- *Mức cơ bản:* ghép đúng thứ tự 2 tệp, có trang bìa.",
-      "- *Mức nâng cao:* đặt con trỏ đúng chỗ để chèn tệp vào giữa hai phần đã có; thay ảnh bìa bằng ảnh của lớp."
-     ]
-    },
-    {
-     "name": "Bước 3. Báo cáo, thảo luận",
-     "lines": [
-      "- GV chiếu một nhóm chèn tệp vào nhầm vị trí; lớp chỉ ra nguyên nhân (con trỏ đặt sai chỗ)."
-     ]
-    },
-    {
-     "name": "Bước 4. Kết luận, nhận định",
-     "lines": [
-      "- GV chốt hai thao tác (cột bên phải)."
-     ]
-    }
-   ],
-   "ket_qua": [
-    "**Tập hợp nội dung và tạo trang bìa** (SGK tr.67–68)",
-    "- Ghép tệp: đặt con trỏ tại vị trí cần chèn → Insert → nhóm Text → Object → Text from File... → chọn tệp → Insert.",
-    "- Trang bìa: Insert → nhóm Pages → Cover Page → chọn mẫu (ví dụ Motion) → sửa tiêu đề “Sổ lưu niệm lớp 6A1”, năm học, thay hình.",
-    "**Chốt kiến thức:** Text from File đưa toàn bộ nội dung một tệp vào vị trí con trỏ của tệp đang mở; Cover Page tạo nhanh trang bìa theo mẫu và luôn đặt ở đầu văn bản."
-   ]
-  },
-  {
-   "minutes": 23,
-   "muc_tieu": "Hoàn thiện cuốn sổ lưu niệm của nhóm bằng cách phối hợp các kĩ năng soạn thảo đã học (Bước 1–3, SGK tr.67–68).",
-   "noi_dung": "Nhóm ghép các tệp còn lại, bổ sung nội dung còn thiếu theo sơ đồ tư duy, định dạng thống nhất, chèn bảng, ảnh, rà soát bằng Tìm kiếm và Thay thế.",
-   "san_pham": "Tệp Soluuniem.docx hoàn chỉnh của nhóm.",
-   "danh_gia": "Bảng kiểm 6 mục: có trang bìa; đủ 4 nhánh nội dung; có ít nhất một bảng; ảnh vừa trang; định dạng thống nhất (cỡ chữ, căn lề, hướng trang); không còn lỗi chính tả.",
-   "steps": [
-    {
-     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
-     "lines": [
-      "- GV phát bảng kiểm; nhóm phân công: 1 bạn ghép tệp, 1–2 bạn soạn phần còn thiếu, 1 bạn chèn ảnh, chỉnh định dạng, 1 bạn rà soát chính tả.",
-      "- *Mức cơ bản:* đạt 4/6 mục bảng kiểm.",
-      "- *Mức nâng cao:* đạt đủ 6 mục, thêm bảng lịch hoạt động – sự kiện của lớp và mục lục đơn giản ở trang 2."
-     ]
-    },
-    {
-     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
-     "lines": [
-      "- Các thành viên đặt tệp vào thư mục chung, nhóm trưởng ghép; GV hỗ trợ lỗi định dạng không đồng nhất sau khi ghép (cỡ chữ, phông khác nhau)."
-     ]
-    },
-    {
-     "name": "Bước 3. Báo cáo, thảo luận",
-     "lines": [
-      "- Các nhóm tự chấm theo bảng kiểm, ghi mục chưa đạt."
-     ]
-    },
-    {
-     "name": "Bước 4. Kết luận, nhận định",
-     "lines": [
-      "- GV nhận xét tiến độ, nhắc các nhóm lưu tệp vào thư mục chung."
-     ]
-    }
-   ],
-   "ket_qua": [
-    "- Soluuniem.docx gồm: trang bìa; bài viết cảm nghĩ; bảng danh sách thành viên; phần thầy cô; phần hoạt động – sự kiện có ảnh.",
-    "- Định dạng thống nhất: cùng phông, cỡ chữ nội dung; tiêu đề căn giữa, nội dung căn thẳng hai lề; trang đứng, lề Normal.",
-    "- Đã dùng Find/Replace sửa thống nhất tên lớp “6A1” và các từ viết tắt."
-   ]
-  },
-  {
-   "minutes": 8,
-   "muc_tieu": "Chia sẻ, xem lại và góp ý để cuốn sổ lưu niệm chung của lớp đầy đủ, đẹp (Bước 4, SGK tr.68).",
-   "noi_dung": "Các nhóm trình chiếu sổ của mình, trả lời câu hỏi “Tại sao chúng ta lại đưa nội dung này vào sổ?”; cả lớp góp ý, thống nhất cuốn sổ chung.",
-   "san_pham": "Ý kiến góp ý của lớp; danh sách phần sẽ chọn đưa vào cuốn sổ chung.",
-   "danh_gia": "Lớp bình chọn sổ có nội dung đầy đủ nhất và trình bày đẹp nhất; GV nhận xét theo bảng kiểm.",
-   "steps": [
-    {
-     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
-     "lines": [
-      "- GV nêu tình huống tưởng tượng (SGK tr.68): 50 năm sau cả lớp họp lớp, cùng xem lại cuốn sổ."
-     ]
-    },
-    {
-     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
-     "lines": [
-      "- 2–3 nhóm trình chiếu sổ, mỗi nhóm 2 phút."
-     ]
-    },
-    {
-     "name": "Bước 3. Báo cáo, thảo luận",
-     "lines": [
-      "- Lớp đặt câu hỏi, góp ý; bình chọn."
-     ]
-    },
-    {
-     "name": "Bước 4. Giao nhiệm vụ về nhà",
-     "lines": [
-      "- Sửa sổ theo góp ý; GV tổng hợp các phần được chọn thành cuốn sổ chung của lớp.",
-      "- Ôn tập Bài 12–14 chuẩn bị tiết Ôn tập Đánh giá định kỳ 4."
-     ]
-    }
-   ],
-   "ket_qua": [
-    "- Câu trả lời mẫu: đưa bài cảm nghĩ, danh sách, ảnh hoạt động vào sổ để lưu giữ kỉ niệm, nhớ về bạn bè, thầy cô khi trưởng thành.",
-    "- Lớp thống nhất nội dung cuốn sổ chung gồm các phần tốt nhất của các nhóm."
-   ]
-  }
- ]
 }

@@ -1,0 +1,238 @@
+{
+  "grade": 6,
+  "kind": "on_tap",
+  "classes": [
+    "6A1"
+  ],
+  "teach_date": "09/10/2026",
+  "teach_dates": {
+    "6A1": "09/10/2026"
+  },
+  "prep_date": "03/10/2026",
+  "subject": "Tin học",
+  "topic": "",
+  "lesson_no": "",
+  "lesson_title": "Ôn tập đánh giá định kỳ 1",
+  "tiet_total": 1,
+  "tiet_in_lesson": 1,
+  "ppct": 9,
+  "week": 10,
+  "duration": 45,
+  "output": "KHBD_Tin_học/Lớp_6/Tuần_10/KHBD_Tin_hoc_Lớp_6_Tiet09_On_tap_anh_gia_inh_ky_1.docx",
+  "knowledge": [
+    "Các kiến thức trọng tâm về thông tin, dữ liệu, biểu diễn thông tin dạng bit và các thành phần của mạng máy tính."
+  ],
+  "figures": {
+    "minh_hoa": {
+      "file": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_03/h1_7.png",
+      "caption": "Hình 1.7. Dung lượng ổ đĩa (SGK Tin học 6, tr. 16)."
+    }
+  },
+  "special_batch": true,
+  "sources": [
+    "Kiemtra_danhgia/De_on_tap_va_kiem_tra_DGDK1_Tin_hoc/De_on_tap_DGDK1_Tin_hoc_Lop_6.docx",
+    "scripts/khbd/specs/lop6/L6_B03_T2.json"
+  ],
+  "equipment": {
+    "gv": [
+      "Máy chiếu và máy tính có phần mềm phù hợp với sản phẩm của học sinh."
+    ],
+    "hs": [
+      "Vở ghi, phiếu tự đối chiếu và đề cương ôn tập Tin học 6 tương ứng với kì đánh giá."
+    ]
+  },
+  "activities": [
+    {
+      "minutes": 5,
+      "muc_tieu": "Xác định kiến thức cần dùng để giải thích tình huống.",
+      "noi_dung": "Một USB chứa ảnh chụp tờ thông báo. Trong ví dụ này, đâu là vật mang tin và đâu là dữ liệu?",
+      "san_pham": "Câu trả lời mở đầu có căn cứ.",
+      "danh_gia": "Đối chiếu với kết quả dự kiến; yêu cầu HS nêu căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Một USB chứa ảnh chụp tờ thông báo. Trong ví dụ này, đâu là vật mang tin và đâu là dữ liệu?"
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS tự ghi câu trả lời trước khi trao đổi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai HS đối chiếu căn cứ, thống nhất điểm còn khác nhau."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV nhận xét dựa trên kết quả dự kiến; HS đánh dấu chỗ cần sửa."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "USB là vật mang tin, các điểm ảnh được mã hoá là dữ liệu; nội dung lịch học đọc được từ ảnh là thông tin."
+      ]
+    },
+    {
+      "minutes": 15,
+      "muc_tieu": "Hệ thống hoá mối liên hệ giữa kiến thức và ví dụ.",
+      "noi_dung": "Ba câu hỏi nối tiếp: ghi lại dữ liệu đầu vào khi đọc thông báo, nêu một quyết định từ dữ liệu đó, chọn cách gửi thông báo cho nhiều máy trong phòng.",
+      "san_pham": "Phiếu đối chiếu giữa các khái niệm và ví dụ.",
+      "danh_gia": "Đối chiếu với kết quả dự kiến; yêu cầu HS nêu căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Ba câu hỏi nối tiếp: ghi lại dữ liệu đầu vào khi đọc thông báo, nêu một quyết định từ dữ liệu đó, chọn cách gửi thông báo cho nhiều máy trong phòng."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS tự ghi câu trả lời trước khi trao đổi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai HS đối chiếu căn cứ, thống nhất điểm còn khác nhau."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV nhận xét dựa trên kết quả dự kiến; HS đánh dấu chỗ cần sửa."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Chốt kiến thức: Bản ghi nhận dạng được vật mang tin, dữ liệu và thông tin; mạng cho phép chia sẻ một bản tài liệu tới nhiều máy."
+      ]
+    },
+    {
+      "minutes": 17,
+      "muc_tieu": "Kiểm tra kết quả bằng dữ kiện hoặc thao tác thực tế.",
+      "noi_dung": "Thẻ trống 2 GB có lưu vừa tệp 1 500 MB không? Trình bày phép đổi theo bảng SGK.",
+      "san_pham": "Bài làm đã kiểm tra và ghi chỗ cần sửa.",
+      "danh_gia": "Đối chiếu với kết quả dự kiến; yêu cầu HS nêu căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Thẻ trống 2 GB có lưu vừa tệp 1 500 MB không? Trình bày phép đổi theo bảng SGK.",
+            "Đọc số dung lượng còn trống trên ổ đĩa rồi so sánh với dung lượng tổng.",
+            {
+              "fig": "minh_hoa",
+              "width_cm": 6.5
+            }
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "Mức cơ bản: thực hiện nhiệm vụ và ghi kết quả."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Mức nâng cao: kiểm tra kết quả bằng cách thay một dữ kiện."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV nhận xét dựa trên kết quả dự kiến; HS đánh dấu chỗ cần sửa.",
+            "HS ghi một kĩ năng còn cần rèn và minh chứng từ bài làm."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "2 GB = 2 048 MB nên lưu vừa, còn 548 MB."
+      ]
+    },
+    {
+      "minutes": 8,
+      "muc_tieu": "Giải thích cách điều chỉnh trong tình huống thay đổi.",
+      "noi_dung": "Nếu bản thông báo được lưu ở một máy duy nhất và không chia sẻ, các máy khác có tự đọc được tệp không?",
+      "san_pham": "Lời giải thích cá nhân trong tình huống mới.",
+      "danh_gia": "Đối chiếu với kết quả dự kiến; yêu cầu HS nêu căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Nếu bản thông báo được lưu ở một máy duy nhất và không chia sẻ, các máy khác có tự đọc được tệp không?"
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS tự ghi câu trả lời trước khi trao đổi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai HS đối chiếu căn cứ, thống nhất điểm còn khác nhau."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV nhận xét dựa trên kết quả dự kiến; HS đánh dấu chỗ cần sửa."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Chưa thể. Cần cấp quyền chia sẻ hoặc gửi bản sao tới người nhận."
+      ]
+    }
+  ],
+  "yccd": [
+    "Thẻ trống 2 GB có lưu vừa tệp 1 500 MB không? Trình bày phép đổi theo bảng SGK."
+  ],
+  "nl_dac_thu": [
+    {
+      "code": "NLc",
+      "text": "Thẻ trống 2 GB có lưu vừa tệp 1 500 MB không? Trình bày phép đổi theo bảng SGK.",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "5.4",
+      "desc": 0,
+      "text": "Xác định một kĩ năng còn cần rèn sau nhiệm vụ: thẻ trống 2 GB có lưu vừa tệp 1 500 MB không? Trình bày phép đổi theo bảng SGK.",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Tự phân bổ thời gian cho nhiệm vụ thẻ trống 2 GB có lưu vừa tệp 1 500 MB không? Trình bày phép đổi theo bảng SGK.",
+      "acts": [
+        2,
+        3
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trung thực",
+      "text": "Ghi đúng kết quả cá nhân trước và sau khi tự kiểm tra trong nhiệm vụ: thẻ trống 2 GB có lưu vừa tệp 1 500 MB không? Trình bày phép đổi theo bảng SGK.",
+      "acts": [
+        3,
+        4
+      ]
+    }
+  ]
+}

@@ -1,323 +1,323 @@
 {
- "grade": 3,
- "classes": [
-  "3A1",
-  "3C1"
- ],
- "subject": "Tin học",
- "duration": 35,
- "kind": "bai_hoc",
- "topic": "Chủ đề 3: Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
- "lesson_no": "9",
- "lesson_title": "Thực hành với tệp và thư mục trong máy tính",
- "tiet_in_lesson": 1,
- "tiet_total": 2,
- "ppct": 21,
- "week": 22,
- "prep_date": "26/12/2026",
- "teach_dates": {
-  "3A1": "28/12/2026",
-  "3C1": "01/01/2027"
- },
- "sgk_pages": "42–44",
- "output": "KHBD_Tin_học/Lớp_3/Tuần_22/KHBD_Tin_hoc_Lớp_3_Tiet21_Bai_9_Thuc_hanh_voi_tep_va_thu_muc_trong_may_tinh_Tiet_1.docx",
- "figures_from": "KHBD_Tin_học/Lớp_3/_hinh_SGK/Bai_09/figures.json",
- "yccd": [
-  "Tìm hiểu được cấu trúc cây của một thư mục để biết nó chứa những thư mục con nào, những tệp nào.",
-  "Thực hiện được việc tạo, xoá, đổi tên thư mục; tìm được tệp ở thư mục cho trước theo yêu cầu."
- ],
- "knowledge": [
-  "Cửa sổ This PC: khung bên trái (danh sách ổ đĩa, thư mục) và khung bên phải (nội dung của mục đang chọn).",
-  "Mở ổ đĩa, thư mục: nháy chuột ở khung bên trái hoặc nháy đúp chuột ở khung bên phải.",
-  "Tạo thư mục mới: chọn nơi tạo → dải lệnh Home → New folder → gõ tên → nhấn Enter.",
-  "Đổi tên thư mục: chọn thư mục → Home → Rename → gõ tên mới → nhấn Enter.",
-  "Xoá thư mục: chọn thư mục → Home → Delete (hoặc phím Delete); cân nhắc kĩ trước khi xoá để tránh mất thông tin."
- ],
- "nl_dac_thu": [
-  {
-   "code": "NLa",
-   "text": "Mở cửa sổ This PC, chọn ổ đĩa D: ở khung bên trái và tạo đúng hai thư mục Truyen tranh, Truyen co tich cùng ba thư mục con theo Hình 52",
-   "acts": [
-    2,
-    3
-   ]
-  },
-  {
-   "code": "NLc",
-   "text": "Xử lí tình huống bạn lỡ tay xoá nhầm thư mục có bài làm: dừng thao tác, báo thầy cô để khôi phục",
-   "acts": [
-    4
-   ]
-  }
- ],
- "nls": [
-  {
-   "code": "1.3",
-   "desc": 0,
-   "text": "HS tạo cây thư mục, đổi tên Do-re-mon thành Hoang tu Ech và xoá Co-nan để cây thư mục trên máy khớp với yêu cầu",
-   "acts": [
-    3
-   ]
-  },
-  {
-   "code": "4.1",
-   "desc": 0,
-   "text": "HS mở thư mục Co-nan xem bên trong có gì trước khi chọn Delete và biết báo thầy cô khi lỡ xoá nhầm",
-   "acts": [
-    3,
-    4
-   ]
-  }
- ],
- "nl_chung": [
-  {
-   "name": "Tự chủ và tự học",
-   "text": "Tự làm theo các bước hướng dẫn kèm Hình 53–57 (SGK trang 43–44) để hoàn thành ba thao tác tạo, đổi tên, xoá thư mục",
-   "acts": [
-    3
-   ]
-  },
-  {
-   "name": "Giao tiếp và hợp tác",
-   "text": "Nói lại cho bạn cùng máy ba bước tạo thư mục mới và nhắc bạn khi bạn quên nhấn Enter để kết thúc",
-   "acts": [
-    2,
-    3
-   ]
-  }
- ],
- "pham_chat": [
-  {
-   "name": "Trách nhiệm",
-   "text": "Chỉ tạo, đổi tên, xoá thư mục trong thư mục riêng của mình, không xoá thư mục của bạn hay của máy",
-   "acts": [
-    3
-   ]
-  },
-  {
-   "name": "Trung thực",
-   "text": "Báo ngay với thầy cô khi lỡ xoá nhầm thư mục thay vì giấu đi",
-   "acts": [
-    4
-   ]
-  }
- ],
- "equipment": {
-  "gv": [
-   "Máy tính có máy chiếu; trên ổ D: mỗi máy HS đã có thư mục lớp (3A1 hoặc 3C1) và thư mục tên HS để làm bài.",
-   "Hình SGK đã trích: Hình 51, 52, 53, 54, 55, 56, 57 (SGK Tin học 3, trang 43–44).",
-   "Bảng kiểm thực hành: tạo đủ 5 thư mục; đổi tên đúng; xoá đúng thư mục."
+  "grade": 3,
+  "classes": [
+    "3A1",
+    "3C1"
   ],
-  "hs": [
-   "SGK Tin học 3 (Kết nối tri thức với cuộc sống), trang 42–44.",
-   "Sơ đồ thư mục ảnh du lịch đã vẽ ở nhà (Vận dụng Bài 8); máy tính phòng thực hành."
+  "subject": "Tin học",
+  "duration": 35,
+  "kind": "bai_hoc",
+  "topic": "Chủ đề 3: Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+  "lesson_no": "9",
+  "lesson_title": "Thực hành với tệp và thư mục trong máy tính",
+  "tiet_in_lesson": 1,
+  "tiet_total": 2,
+  "ppct": 21,
+  "week": 22,
+  "prep_date": "26/12/2026",
+  "teach_dates": {
+    "3A1": "28/12/2026",
+    "3C1": "01/01/2027"
+  },
+  "sgk_pages": "42–44",
+  "output": "KHBD_Tin_học/Lớp_3/Tuần_22/KHBD_Tin_hoc_Lớp_3_Tiet21_Bai_9_Thuc_hanh_voi_tep_va_thu_muc_trong_may_tinh_Tiet_1.docx",
+  "figures_from": "KHBD_Tin_học/Lớp_3/_hinh_SGK/Bai_09/figures.json",
+  "yccd": [
+    "Tìm hiểu được cấu trúc cây của một thư mục để biết nó chứa những thư mục con nào, những tệp nào.",
+    "Thực hiện được việc tạo, xoá, đổi tên thư mục; tìm được tệp ở thư mục cho trước theo yêu cầu."
+  ],
+  "knowledge": [
+    "Cửa sổ This PC: khung bên trái (danh sách ổ đĩa, thư mục) và khung bên phải (nội dung của mục đang chọn).",
+    "Cách mở ổ đĩa, thư mục: nháy chuột ở khung bên trái hoặc nháy đúp chuột ở khung bên phải.",
+    "Cách tạo thư mục mới: chọn nơi tạo → dải lệnh Home → New folder → gõ tên → nhấn Enter.",
+    "Cách đổi tên thư mục: chọn thư mục → Home → Rename → gõ tên mới → nhấn Enter.",
+    "Cách xoá thư mục: chọn thư mục → Home → Delete (hoặc phím Delete); cân nhắc kĩ trước khi xoá để tránh mất thông tin."
+  ],
+  "nl_dac_thu": [
+    {
+      "code": "NLa",
+      "text": "Mở cửa sổ This PC, chọn ổ đĩa D: ở khung bên trái và tạo đúng hai thư mục Truyen tranh, Truyen co tich cùng ba thư mục con theo Hình 52",
+      "acts": [
+        2,
+        3
+      ]
+    },
+    {
+      "code": "NLc",
+      "text": "Xử lí tình huống bạn lỡ tay xoá nhầm thư mục có bài làm: dừng thao tác, báo thầy cô để khôi phục",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "1.3",
+      "desc": 0,
+      "text": "HS tạo cây thư mục, đổi tên Do-re-mon thành Hoang tu Ech và xoá Co-nan để cây thư mục trên máy khớp với yêu cầu",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "code": "4.1",
+      "desc": 0,
+      "text": "HS mở thư mục Co-nan xem bên trong có gì trước khi chọn Delete và biết báo thầy cô khi lỡ xoá nhầm",
+      "acts": [
+        3,
+        4
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Tự làm theo các bước hướng dẫn kèm Hình 53–57 (SGK trang 43–44) để hoàn thành ba thao tác tạo, đổi tên, xoá thư mục",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Giao tiếp và hợp tác",
+      "text": "Nói lại cho bạn cùng máy ba bước tạo thư mục mới và nhắc bạn khi bạn quên nhấn Enter để kết thúc",
+      "acts": [
+        2,
+        3
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trách nhiệm",
+      "text": "Chỉ tạo, đổi tên, xoá thư mục trong thư mục riêng của mình, không xoá thư mục của bạn hay của máy",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Trung thực",
+      "text": "Báo ngay với thầy cô khi lỡ xoá nhầm thư mục thay vì giấu đi",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Máy tính có máy chiếu; trên ổ D: mỗi máy HS đã có thư mục lớp (3A1 hoặc 3C1) và thư mục tên HS để làm bài.",
+      "Hình SGK đã trích: Hình 51, 52, 53, 54, 55, 56, 57 (SGK Tin học 3, trang 43–44).",
+      "Bảng kiểm thực hành: tạo đủ 5 thư mục; đổi tên đúng; xoá đúng thư mục."
+    ],
+    "hs": [
+      "SGK Tin học 3 (Kết nối tri thức với cuộc sống), trang 42–44.",
+      "Sơ đồ thư mục ảnh du lịch đã vẽ ở nhà (Vận dụng Bài 8); máy tính phòng thực hành."
+    ]
+  },
+  "methods": [
+    "Thực hành có hướng dẫn: GV làm mẫu từng thao tác trên máy chiếu – HS làm theo – HS tự làm phần còn lại.",
+    "Học theo cặp “bạn kèm bạn” tại mỗi máy.",
+    "Xử lí tình huống để rèn ý thức cẩn trọng khi xoá."
+  ],
+  "activities": [
+    {
+      "minutes": 4,
+      "muc_tieu": "Nhận nhiệm vụ của tiết thực hành: biến sơ đồ cây thư mục trên giấy thành thư mục thật trong máy.",
+      "noi_dung": "Đoạn hội thoại của An và Khoa ở phần Khởi động (SGK tr.42); quan sát sơ đồ cây thư mục Hình 52 (SGK tr.43).",
+      "san_pham": "Câu trả lời của HS: cần tạo những thư mục nào, thư mục nào nằm trong thư mục nào.",
+      "danh_gia": "Hỏi – đáp; GV kiểm tra HS đọc đúng quan hệ “nằm trong” trên Hình 52.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV cho 2 HS đọc phân vai hội thoại An – Khoa (SGK tr.42), hỏi: Bạn Khoa muốn làm gì trên máy tính? Theo sơ đồ Hình 52, ổ D: cần có những thư mục nào?",
+            {
+              "fig": "52"
+            }
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS quan sát Hình 52, đếm số thư mục cần tạo."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- 2 HS trả lời; cả lớp bổ sung."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV giới thiệu nhiệm vụ: hôm nay mỗi em sẽ tạo đúng cây thư mục này trong thư mục tên mình, rồi đổi tên và xoá thư mục."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Khoa muốn tạo trên máy tính các thư mục ảnh của gia đình theo sơ đồ đã vẽ.",
+        "- Hình 52: ổ D: chứa Truyen tranh và Truyen co tich; Truyen tranh chứa Do-re-mon, Co-nan, Trang Quynh – tổng cộng 5 thư mục cần tạo."
+      ]
+    },
+    {
+      "minutes": 14,
+      "muc_tieu": "Biết mở cửa sổ This PC, nhận ra hai khung và nắm các bước tạo, đổi tên, xoá thư mục.",
+      "noi_dung": "Nhiệm vụ 1 (SGK tr.42–43, Hình 51); phần Hướng dẫn của Nhiệm vụ 2 (SGK tr.43–44, Hình 53–57) do GV làm mẫu.",
+      "san_pham": "HS chỉ đúng khung bên trái, khung bên phải, ổ D: trên máy mình; HS nói lại được các bước của ba thao tác.",
+      "danh_gia": "Quan sát thao tác trên máy HS; hỏi nhanh: “Đổi tên thì chọn lệnh nào?”, “Kết thúc gõ tên thì nhấn phím gì?”.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV làm mẫu Nhiệm vụ 1: nháy đúp biểu tượng This PC, nháy This PC ở khung bên trái, nháy đúp ổ D: ở khung bên phải.",
+            {
+              "fig": "51"
+            },
+            "- GV làm mẫu tạo thư mục Truyen tranh: chọn nơi tạo → Home → New folder → gõ tên → Enter.",
+            {
+              "fig": "53"
+            },
+            {
+              "fig": "54"
+            },
+            "- GV làm mẫu đổi tên và xoá thư mục bằng Rename, Delete.",
+            {
+              "fig": "55"
+            },
+            {
+              "fig": "56"
+            },
+            {
+              "fig": "57"
+            }
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS làm Nhiệm vụ 1 trên máy mình: mở This PC, mở ổ D:, rồi mở thư mục lớp và thư mục tên mình.",
+            "- *Mức cơ bản:* chỉ được hai khung và ổ D:; nói được tên ba lệnh New folder, Rename, Delete.",
+            "- *Mức nâng cao:* kể thêm cách mở thư mục thứ hai (nháy ở khung bên trái thay vì nháy đúp ở khung bên phải)."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- 2 HS nói lại các bước tạo thư mục; cả lớp nhắc đồng thanh “chọn – New folder – gõ tên – Enter”."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV chốt kiến thức (cột bên phải)."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Khi chọn This PC ở khung bên trái, khung bên phải hiện các ổ đĩa, ví dụ System (C:), Du lieu (D:), Cai dat (E:) (tên ổ trên máy phòng học có thể khác).",
+        "- Tạo thư mục: chọn nơi tạo → Home → New folder → gõ tên (thay cho tên mặc định New folder) → Enter.",
+        "- Đổi tên: chọn thư mục → Home → Rename → gõ tên mới → Enter.",
+        "- Xoá: chọn thư mục → Home → Delete hoặc nhấn phím Delete.",
+        "**Chốt kiến thức** (theo hướng dẫn SGK tr.42–44): Làm việc với tệp và thư mục trong cửa sổ This PC; các lệnh New folder, Rename, Delete nằm trên dải lệnh Home. Cần kiểm tra kĩ trước khi xoá thư mục vì có thể mất thông tin bên trong."
+      ]
+    },
+    {
+      "minutes": 12,
+      "muc_tieu": "Tự tạo được cây thư mục theo Hình 52, đổi tên và xoá thư mục theo yêu cầu.",
+      "noi_dung": "Nhiệm vụ 2 a), b), c) (SGK tr.43–44) thực hiện trong thư mục tên em trên ổ D:.",
+      "san_pham": "Cây thư mục trên máy HS: Truyen tranh chứa Hoang tu Ech và Trang Quynh; Truyen co tich.",
+      "danh_gia": "GV đi các máy, đối chiếu bảng kiểm 3 mục; HS chụp màn hình (Print Screen) hoặc giơ tay báo khi xong.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV giao: a) tạo cây thư mục theo Hình 52; b) đổi tên Do-re-mon thành Hoang tu Ech; c) xoá thư mục Co-nan."
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS thực hành theo cặp, mỗi bạn làm trên máy của mình, bạn kia quan sát nhắc bước.",
+            "- *Mức cơ bản:* hoàn thành a), b), c).",
+            "- *Mức nâng cao:* tạo thêm hai thư mục con Tam Cam và Thach Sanh trong Truyen co tich."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- GV chiếu màn hình của 2 HS; cả lớp so với yêu cầu."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV nhận xét; nhắc lỗi hay gặp: tạo Do-re-mon ngay trong ổ D: vì quên nháy đúp mở Truyen tranh trước (Bước 4, SGK tr.44)."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Sau a): trong thư mục tên em có Truyen tranh, Truyen co tich; trong Truyen tranh có Do-re-mon, Co-nan, Trang Quynh.",
+        "- Sau b) và c): Truyen tranh còn hai thư mục Hoang tu Ech và Trang Quynh.",
+        "- Mức nâng cao: Truyen co tich chứa Tam Cam và Thach Sanh."
+      ]
+    },
+    {
+      "minutes": 5,
+      "muc_tieu": "Có ý thức cân nhắc trước khi xoá và biết cách xử lí khi xoá nhầm.",
+      "noi_dung": "Tình huống: bạn Lan chọn nhầm thư mục Truyen co tich (đang chứa bài làm) rồi nhấn Delete. Liên hệ lưu ý “cân nhắc kĩ trước khi xoá” (SGK tr.44).",
+      "san_pham": "Lời khuyên của HS cho bạn Lan.",
+      "danh_gia": "GV nhận xét câu trả lời theo hai ý: kiểm tra trước khi xoá, báo người lớn khi lỡ xoá.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV nêu tình huống, hỏi: Lan đã làm sai ở đâu? Bây giờ Lan nên làm gì? Lần sau trước khi xoá cần kiểm tra gì?"
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS thảo luận cặp đôi 2 phút."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- 2–3 cặp trả lời."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV kết luận; dặn HS giữ nguyên các thư mục vừa tạo cho tiết sau."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Lan chưa kiểm tra tên thư mục đang chọn trước khi xoá.",
+        "- Xử lí: dừng lại, báo thầy cô; thầy cô có thể lấy lại thư mục vừa xoá trong Thùng rác (Recycle Bin).",
+        "- Lần sau: nháy đúp xem bên trong thư mục có gì và đọc lại tên trước khi chọn Delete."
+      ]
+    }
+  ],
+  "rubric": [
+    {
+      "tieu_chi": "Mở This PC và nhận biết hai khung",
+      "T": "Tự mở This PC, ổ D:, thư mục tên mình bằng cả hai cách.",
+      "H": "Mở được khi nhìn hướng dẫn SGK.",
+      "C": "Cần GV hỗ trợ mới mở được."
+    },
+    {
+      "tieu_chi": "Tạo cây thư mục theo Hình 52",
+      "T": "Tạo đủ 5 thư mục, đúng vị trí, đúng tên (làm thêm phần nâng cao).",
+      "H": "Tạo đủ 5 thư mục, có 1 thư mục sai vị trí hoặc sai tên.",
+      "C": "Tạo được dưới 5 thư mục."
+    },
+    {
+      "tieu_chi": "Đổi tên, xoá thư mục",
+      "T": "Đổi tên và xoá đúng, có kiểm tra trước khi xoá.",
+      "H": "Làm đúng một trong hai thao tác.",
+      "C": "Chưa đổi tên, xoá được hoặc xoá nhầm."
+    }
   ]
- },
- "methods": [
-  "Thực hành có hướng dẫn: GV làm mẫu từng thao tác trên máy chiếu – HS làm theo – HS tự làm phần còn lại.",
-  "Học theo cặp “bạn kèm bạn” tại mỗi máy.",
-  "Xử lí tình huống để rèn ý thức cẩn trọng khi xoá."
- ],
- "activities": [
-  {
-   "minutes": 4,
-   "muc_tieu": "Nhận nhiệm vụ của tiết thực hành: biến sơ đồ cây thư mục trên giấy thành thư mục thật trong máy.",
-   "noi_dung": "Đoạn hội thoại của An và Khoa ở phần Khởi động (SGK tr.42); quan sát sơ đồ cây thư mục Hình 52 (SGK tr.43).",
-   "san_pham": "Câu trả lời của HS: cần tạo những thư mục nào, thư mục nào nằm trong thư mục nào.",
-   "danh_gia": "Hỏi – đáp; GV kiểm tra HS đọc đúng quan hệ “nằm trong” trên Hình 52.",
-   "steps": [
-    {
-     "name": "Bước 1. Giao nhiệm vụ",
-     "lines": [
-      "- GV cho 2 HS đọc phân vai hội thoại An – Khoa (SGK tr.42), hỏi: Bạn Khoa muốn làm gì trên máy tính? Theo sơ đồ Hình 52, ổ D: cần có những thư mục nào?",
-      {
-       "fig": "52"
-      }
-     ]
-    },
-    {
-     "name": "Bước 2. HS thực hiện",
-     "lines": [
-      "- HS quan sát Hình 52, đếm số thư mục cần tạo."
-     ]
-    },
-    {
-     "name": "Bước 3. Báo cáo, thảo luận",
-     "lines": [
-      "- 2 HS trả lời; cả lớp bổ sung."
-     ]
-    },
-    {
-     "name": "Bước 4. Kết luận, nhận định",
-     "lines": [
-      "- GV giới thiệu nhiệm vụ: hôm nay mỗi em sẽ tạo đúng cây thư mục này trong thư mục tên mình, rồi đổi tên và xoá thư mục."
-     ]
-    }
-   ],
-   "ket_qua": [
-    "- Khoa muốn tạo trên máy tính các thư mục ảnh của gia đình theo sơ đồ đã vẽ.",
-    "- Hình 52: ổ D: chứa Truyen tranh và Truyen co tich; Truyen tranh chứa Do-re-mon, Co-nan, Trang Quynh – tổng cộng 5 thư mục cần tạo."
-   ]
-  },
-  {
-   "minutes": 14,
-   "muc_tieu": "Biết mở cửa sổ This PC, nhận ra hai khung và nắm các bước tạo, đổi tên, xoá thư mục.",
-   "noi_dung": "Nhiệm vụ 1 (SGK tr.42–43, Hình 51); phần Hướng dẫn của Nhiệm vụ 2 (SGK tr.43–44, Hình 53–57) do GV làm mẫu.",
-   "san_pham": "HS chỉ đúng khung bên trái, khung bên phải, ổ D: trên máy mình; HS nói lại được các bước của ba thao tác.",
-   "danh_gia": "Quan sát thao tác trên máy HS; hỏi nhanh: “Đổi tên thì chọn lệnh nào?”, “Kết thúc gõ tên thì nhấn phím gì?”.",
-   "steps": [
-    {
-     "name": "Bước 1. Giao nhiệm vụ",
-     "lines": [
-      "- GV làm mẫu Nhiệm vụ 1: nháy đúp biểu tượng This PC, nháy This PC ở khung bên trái, nháy đúp ổ D: ở khung bên phải.",
-      {
-       "fig": "51"
-      },
-      "- GV làm mẫu tạo thư mục Truyen tranh: chọn nơi tạo → Home → New folder → gõ tên → Enter.",
-      {
-       "fig": "53"
-      },
-      {
-       "fig": "54"
-      },
-      "- GV làm mẫu đổi tên và xoá thư mục bằng Rename, Delete.",
-      {
-       "fig": "55"
-      },
-      {
-       "fig": "56"
-      },
-      {
-       "fig": "57"
-      }
-     ]
-    },
-    {
-     "name": "Bước 2. HS thực hiện",
-     "lines": [
-      "- HS làm Nhiệm vụ 1 trên máy mình: mở This PC, mở ổ D:, rồi mở thư mục lớp và thư mục tên mình.",
-      "- *Mức cơ bản:* chỉ được hai khung và ổ D:; nói được tên ba lệnh New folder, Rename, Delete.",
-      "- *Mức nâng cao:* kể thêm cách mở thư mục thứ hai (nháy ở khung bên trái thay vì nháy đúp ở khung bên phải)."
-     ]
-    },
-    {
-     "name": "Bước 3. Báo cáo, thảo luận",
-     "lines": [
-      "- 2 HS nói lại các bước tạo thư mục; cả lớp nhắc đồng thanh “chọn – New folder – gõ tên – Enter”."
-     ]
-    },
-    {
-     "name": "Bước 4. Kết luận, nhận định",
-     "lines": [
-      "- GV chốt kiến thức (cột bên phải)."
-     ]
-    }
-   ],
-   "ket_qua": [
-    "- Khi chọn This PC ở khung bên trái, khung bên phải hiện các ổ đĩa, ví dụ System (C:), Du lieu (D:), Cai dat (E:) (tên ổ trên máy phòng học có thể khác).",
-    "- Tạo thư mục: chọn nơi tạo → Home → New folder → gõ tên (thay cho tên mặc định New folder) → Enter.",
-    "- Đổi tên: chọn thư mục → Home → Rename → gõ tên mới → Enter.",
-    "- Xoá: chọn thư mục → Home → Delete hoặc nhấn phím Delete.",
-    "**Chốt kiến thức** (theo hướng dẫn SGK tr.42–44): Làm việc với tệp và thư mục trong cửa sổ This PC; các lệnh New folder, Rename, Delete nằm trên dải lệnh Home. Cần kiểm tra kĩ trước khi xoá thư mục vì có thể mất thông tin bên trong."
-   ]
-  },
-  {
-   "minutes": 12,
-   "muc_tieu": "Tự tạo được cây thư mục theo Hình 52, đổi tên và xoá thư mục theo yêu cầu.",
-   "noi_dung": "Nhiệm vụ 2 a), b), c) (SGK tr.43–44) thực hiện trong thư mục tên em trên ổ D:.",
-   "san_pham": "Cây thư mục trên máy HS: Truyen tranh chứa Hoang tu Ech và Trang Quynh; Truyen co tich.",
-   "danh_gia": "GV đi các máy, đối chiếu bảng kiểm 3 mục; HS chụp màn hình (Print Screen) hoặc giơ tay báo khi xong.",
-   "steps": [
-    {
-     "name": "Bước 1. Giao nhiệm vụ",
-     "lines": [
-      "- GV giao: a) tạo cây thư mục theo Hình 52; b) đổi tên Do-re-mon thành Hoang tu Ech; c) xoá thư mục Co-nan."
-     ]
-    },
-    {
-     "name": "Bước 2. HS thực hiện",
-     "lines": [
-      "- HS thực hành theo cặp, mỗi bạn làm trên máy của mình, bạn kia quan sát nhắc bước.",
-      "- *Mức cơ bản:* hoàn thành a), b), c).",
-      "- *Mức nâng cao:* tạo thêm hai thư mục con Tam Cam và Thach Sanh trong Truyen co tich."
-     ]
-    },
-    {
-     "name": "Bước 3. Báo cáo, thảo luận",
-     "lines": [
-      "- GV chiếu màn hình của 2 HS; cả lớp so với yêu cầu."
-     ]
-    },
-    {
-     "name": "Bước 4. Kết luận, nhận định",
-     "lines": [
-      "- GV nhận xét; nhắc lỗi hay gặp: tạo Do-re-mon ngay trong ổ D: vì quên nháy đúp mở Truyen tranh trước (Bước 4, SGK tr.44)."
-     ]
-    }
-   ],
-   "ket_qua": [
-    "- Sau a): trong thư mục tên em có Truyen tranh, Truyen co tich; trong Truyen tranh có Do-re-mon, Co-nan, Trang Quynh.",
-    "- Sau b) và c): Truyen tranh còn hai thư mục Hoang tu Ech và Trang Quynh.",
-    "- Mức nâng cao: Truyen co tich chứa Tam Cam và Thach Sanh."
-   ]
-  },
-  {
-   "minutes": 5,
-   "muc_tieu": "Có ý thức cân nhắc trước khi xoá và biết cách xử lí khi xoá nhầm.",
-   "noi_dung": "Tình huống: bạn Lan chọn nhầm thư mục Truyen co tich (đang chứa bài làm) rồi nhấn Delete. Liên hệ lưu ý “cân nhắc kĩ trước khi xoá” (SGK tr.44).",
-   "san_pham": "Lời khuyên của HS cho bạn Lan.",
-   "danh_gia": "GV nhận xét câu trả lời theo hai ý: kiểm tra trước khi xoá, báo người lớn khi lỡ xoá.",
-   "steps": [
-    {
-     "name": "Bước 1. Giao nhiệm vụ",
-     "lines": [
-      "- GV nêu tình huống, hỏi: Lan đã làm sai ở đâu? Bây giờ Lan nên làm gì? Lần sau trước khi xoá cần kiểm tra gì?"
-     ]
-    },
-    {
-     "name": "Bước 2. HS thực hiện",
-     "lines": [
-      "- HS thảo luận cặp đôi 2 phút."
-     ]
-    },
-    {
-     "name": "Bước 3. Báo cáo, thảo luận",
-     "lines": [
-      "- 2–3 cặp trả lời."
-     ]
-    },
-    {
-     "name": "Bước 4. Kết luận, nhận định",
-     "lines": [
-      "- GV kết luận; dặn HS giữ nguyên các thư mục vừa tạo cho tiết sau."
-     ]
-    }
-   ],
-   "ket_qua": [
-    "- Lan chưa kiểm tra tên thư mục đang chọn trước khi xoá.",
-    "- Xử lí: dừng lại, báo thầy cô; thầy cô có thể lấy lại thư mục vừa xoá trong Thùng rác (Recycle Bin).",
-    "- Lần sau: nháy đúp xem bên trong thư mục có gì và đọc lại tên trước khi chọn Delete."
-   ]
-  }
- ],
- "rubric": [
-  {
-   "tieu_chi": "Mở This PC và nhận biết hai khung",
-   "T": "Tự mở This PC, ổ D:, thư mục tên mình bằng cả hai cách.",
-   "H": "Mở được khi nhìn hướng dẫn SGK.",
-   "C": "Cần GV hỗ trợ mới mở được."
-  },
-  {
-   "tieu_chi": "Tạo cây thư mục theo Hình 52",
-   "T": "Tạo đủ 5 thư mục, đúng vị trí, đúng tên (làm thêm phần nâng cao).",
-   "H": "Tạo đủ 5 thư mục, có 1 thư mục sai vị trí hoặc sai tên.",
-   "C": "Tạo được dưới 5 thư mục."
-  },
-  {
-   "tieu_chi": "Đổi tên, xoá thư mục",
-   "T": "Đổi tên và xoá đúng, có kiểm tra trước khi xoá.",
-   "H": "Làm đúng một trong hai thao tác.",
-   "C": "Chưa đổi tên, xoá được hoặc xoá nhầm."
-  }
- ]
 }

@@ -1,0 +1,263 @@
+{
+  "grade": 7,
+  "kind": "bai_hoc",
+  "classes": [
+    "7A1"
+  ],
+  "teach_dates": {
+    "7A1": "08/09/2026"
+  },
+  "teach_date": "08/09/2026",
+  "prep_date": "05/09/2026",
+  "subject": "Tin học",
+  "topic": "Chủ đề 1: Máy tính và cộng đồng",
+  "lesson_no": "3",
+  "lesson_title": "Quản lí dữ liệu trong máy tính",
+  "tiet_in_lesson": 1,
+  "tiet_total": 2,
+  "ppct": 5,
+  "week": 6,
+  "duration": 45,
+  "sgk_pages": "13–14",
+  "output": "KHBD_Tin_học/Lớp_7/Tuần_06/KHBD_Tin_hoc_Lớp_7_Tiet05_Bai_3_Quan_ly_du_lieu_trong_may_tinh_Tiet_1.docx",
+  "knowledge": [
+    "Nguyên tắc tổ chức lưu trữ dữ liệu trên máy tính.",
+    "Thuộc tính của tệp và thông tin dung lượng ổ đĩa."
+  ],
+  "yccd": [
+    "Tổ chức tệp để có thể truy xuất theo đường dẫn."
+  ],
+  "figures": {
+    "ef17f8302eb7e0ab0cedf6bfc34311d799c863639b26c15de4f04796da94dc65": {
+      "file": "KHBD_Tin_học/Lớp_7/_hinh_SGK/Bai_03/t1_ef17f8302eb7.jpg",
+      "caption": "Trích SGK Tin học 7, trang 13."
+    },
+    "8a4cb7ba81d607f2657671800ff878870fda9697b36050c036b6099411566ab2": {
+      "file": "KHBD_Tin_học/Lớp_7/_hinh_SGK/Bai_03/t1_8a4cb7ba81d6.jpg",
+      "caption": "Trích SGK Tin học 7, trang 14."
+    }
+  },
+  "batch_version": 1,
+  "sources": {
+    "sgk": "SGK/SGK_json/thcs-full/07-sgk-tin-hoc-7_full.json",
+    "lesson_id": "VN_GDPT2018_G7_TINHOC_BAI03",
+    "exercise": "Tình huống và đáp án do giáo viên thiết kế theo nội dung bài."
+  },
+  "nl_dac_thu": [
+    {
+      "code": "NLa",
+      "text": "Tổ chức tệp để có thể truy xuất theo đường dẫn",
+      "acts": [
+        3,
+        4
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "1.3",
+      "desc": 1,
+      "text": "Tổ chức tệp để có thể truy xuất theo đường dẫn; minh chứng là cây thư mục dự án và đường dẫn đã kiểm tra",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Tự hoàn thiện và kiểm tra sản phẩm: Cây thư mục dự án và đường dẫn đã kiểm tra",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Giao tiếp và hợp tác",
+      "text": "Trao đổi với bạn về tình huống “Nếu hai nhóm cùng đặt tên bao_cao.docx, làm sao giữ được cả hai tệp” và bảo vệ kết luận bằng dữ kiện",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trung thực",
+      "text": "Ghi kết quả quan sát của bản thân khi thực hiện nhiệm vụ “Tổ chức tệp để có thể truy xuất theo đường dẫn”, đánh dấu chỗ đã sửa sau khi đối chiếu",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Trách nhiệm",
+      "text": "Kiểm tra đủ các chi tiết trước khi nộp sản phẩm: Cây thư mục dự án và đường dẫn đã kiểm tra",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Máy tính giáo viên, máy chiếu và máy tính cho học sinh thực hành theo cặp."
+    ],
+    "hs": [
+      "SGK Tin học 7, tr. 13–14. Hình trích theo bài, phiếu ghi kết quả và vở học sinh."
+    ]
+  },
+  "activities": [
+    {
+      "minutes": 5,
+      "muc_tieu": "Nêu được nhận xét ban đầu về nguyên tắc tổ chức lưu trữ dữ liệu trên máy tính.",
+      "noi_dung": "Thiết kế cây thư mục theo môn học/chủ đề để tìm dữ liệu thuận tiện. (SGK Tin học 7, tr. 13–14).",
+      "san_pham": "Cây thư mục có cấu trúc.",
+      "danh_gia": "GV nghe lí do và ghi lại điểm HS còn phân vân.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Thiết kế cây thư mục theo môn học/chủ đề để tìm dữ liệu thuận tiện."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS ghi dự đoán trước khi trao đổi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai HS so sánh căn cứ đã dùng."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV liên hệ dự đoán với nội dung cần khám phá: Nguyên tắc tổ chức lưu trữ dữ liệu trên máy tính."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Cây thư mục có cấu trúc.",
+        "Căn cứ thảo luận: Nguyên tắc tổ chức lưu trữ dữ liệu trên máy tính."
+      ]
+    },
+    {
+      "minutes": 17,
+      "muc_tieu": "Giải thích được nguyên tắc tổ chức lưu trữ dữ liệu trên máy tính.",
+      "noi_dung": "Giải thích cách đặt tên thư mục và tệp nhất quán. (SGK Tin học 7, tr. 13–14).",
+      "san_pham": "Cây thư mục có cấu trúc.",
+      "danh_gia": "GV đối chiếu câu trả lời với kiến thức cần chốt và yêu cầu HS giải thích bằng ví dụ của tiết học.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "GV giao nhiệm vụ. Giải thích cách đặt tên thư mục và tệp nhất quán."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            {
+              "fig": "ef17f8302eb7e0ab0cedf6bfc34311d799c863639b26c15de4f04796da94dc65",
+              "width_cm": 7.4
+            },
+            {
+              "fig": "8a4cb7ba81d607f2657671800ff878870fda9697b36050c036b6099411566ab2",
+              "width_cm": 7.4
+            },
+            "HS đối chiếu hình với nội dung đang học; ghi lại một chi tiết giúp giải thích kết quả."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai thư mục có tệp cùng tên. Em cung cấp thông tin nào để bạn mở đúng bản cần tìm?",
+            "HS chỉ vào chi tiết của hình hoặc kết quả thao tác làm căn cứ cho câu trả lời."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV đối chiếu câu trả lời với SGK và chốt ý chính."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Câu hỏi đối chiếu: Hai thư mục có tệp cùng tên. Em cung cấp thông tin nào để bạn mở đúng bản cần tìm?",
+        "Chốt kiến thức: Đường dẫn xác định vị trí tệp trong cây thư mục. Tên, kiểu, kích thước và thời điểm sửa giúp kiểm tra đúng tệp; dung lượng trống thuộc về thiết bị lưu trữ."
+      ]
+    },
+    {
+      "minutes": 15,
+      "muc_tieu": "Tổ chức tệp để có thể truy xuất theo đường dẫn.",
+      "noi_dung": "Tổ chức tệp bao_cao.docx và anh_nhom.jpg vào hai thư mục con của Du_an. Đọc thuộc tính của một tệp và ghi đường dẫn. (Vận dụng nội dung SGK Tin học 7, tr. 13–14).",
+      "san_pham": "Cây thư mục dự án và đường dẫn đã kiểm tra.",
+      "danh_gia": "Đối chiếu bài làm với đáp án và yêu cầu HS giải thích một quyết định.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Tổ chức tệp bao_cao.docx và anh_nhom.jpg vào hai thư mục con của Du_an. Đọc thuộc tính của một tệp và ghi đường dẫn."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "Mức cơ bản: HS thực hiện nhiệm vụ, ghi kết quả và căn cứ."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Các cặp kiểm tra chéo sản phẩm. Mức nâng cao: dự đoán kết quả trong tình huống tiếp theo. Nếu hai nhóm cùng đặt tên bao_cao.docx, làm sao giữ được cả hai tệp?"
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV đối chiếu kết quả; HS chỉ rõ điểm đã sửa nếu có."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Ví dụ Du_an/Van_ban/bao_cao.docx và Du_an/Hinh_anh/anh_nhom.jpg. Đường dẫn phải trỏ được tới đúng tệp; dung lượng ghi cùng đơn vị."
+      ]
+    },
+    {
+      "minutes": 8,
+      "muc_tieu": "Vận dụng quy tắc đã học để giải thích một trường hợp mới.",
+      "noi_dung": "Nếu hai nhóm cùng đặt tên bao_cao.docx, làm sao giữ được cả hai tệp? (Liên hệ SGK Tin học 7, tr. 13–14).",
+      "san_pham": "Câu trả lời cá nhân có căn cứ cho trường hợp thay đổi.",
+      "danh_gia": "Đạt khi kết luận phù hợp với tình huống và có căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Nếu hai nhóm cùng đặt tên bao_cao.docx, làm sao giữ được cả hai tệp?"
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS suy nghĩ độc lập, đánh dấu dữ kiện thay đổi so với bài luyện tập."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Một HS trình bày; bạn khác kiểm tra bằng ví dụ hoặc thao tác."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV xác nhận đáp án, yêu cầu HS ghi điều kiện để kết luận đúng."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Dùng hai thư mục nhóm hoặc tên tệp khác nhau; kiểm tra đường dẫn trước khi thay thế."
+      ]
+    }
+  ]
+}

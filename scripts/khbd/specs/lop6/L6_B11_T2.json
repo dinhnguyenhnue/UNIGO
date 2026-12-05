@@ -1,293 +1,293 @@
 {
- "grade": 6,
- "kind": "bai_hoc",
- "classes": [
-  "6A1"
- ],
- "teach_dates": {
-  "6A1": "29/01/2027"
- },
- "teach_date": "29/01/2027",
- "subject": "Tin học",
- "topic": "Chủ đề 5: Ứng dụng tin học",
- "lesson_no": "11",
- "lesson_title": "Định dạng văn bản",
- "tiet_in_lesson": 2,
- "tiet_total": 2,
- "ppct": 26,
- "week": 26,
- "prep_date": "23/01/2027",
- "duration": 45,
- "sgk_pages": "57–58",
- "output": "KHBD_Tin_học/Lớp_6/Tuần_26/KHBD_Tin_hoc_Lớp_6_Tiet26_Bai_11_Dinh_dang_van_ban_Tiet_2.docx",
- "figures_from": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_11/figures.json",
- "yccd": [
-  "Nêu chức năng đặc trưng của phần mềm soạn thảo văn bản.",
-  "Trình bày tác dụng của công cụ căn lề, định dạng văn bản.",
-  "Định dạng văn bản, trình bày trang văn bản và in."
- ],
- "knowledge": [
-  "Quy trình thực hành trình bày một trang bài viết: nhập nội dung, chèn ảnh (Insert/Picture) → căn lề các đoạn → chọn hướng trang, lề trang → xem trang in để điều chỉnh → lưu tệp.",
-  "Căn giữa cho tiêu đề, hình ảnh, dòng giới thiệu và căn thẳng hai lề cho các đoạn nội dung của bài viết cảm nghĩ.",
-  "Thao tác Page Layout → Page Setup → Orientation → Portrait và Page Layout → Page Setup → Margins → Normal.",
-  "Lưu văn bản bằng File/Save với tên CamNghiVeBan.docx; bố cục hợp lí của một lá đơn (tiêu đề căn giữa, nội dung căn thẳng hai lề, phần kí tên căn phải)."
- ],
- "nl_dac_thu": [
-  {
-   "code": "NLa",
-   "text": "Chèn ảnh bằng Insert/Picture, căn giữa tiêu đề – ảnh – dòng giới thiệu, căn thẳng hai lề các đoạn và đặt trang Portrait, lề Normal cho tệp CamNghiVeBan.docx",
-   "acts": [
-    2,
-    3
-   ]
-  },
-  {
-   "code": "NLd",
-   "text": "Soạn thảo Đơn xin nghỉ học đúng bố cục: quốc hiệu và tên đơn căn giữa, nội dung căn thẳng hai lề, ngày tháng và chữ kí căn phải",
-   "acts": [
-    3
-   ]
-  }
- ],
- "nls": [
-  {
-   "code": "3.1",
-   "desc": 1,
-   "text": "HS tự viết và trình bày bài cảm nghĩ của chính mình về bạn bè, thầy cô hoặc mái trường thành một trang sổ lưu niệm trên Word",
-   "acts": [
-    2,
-    3
-   ]
-  },
-  {
-   "code": "1.3",
-   "desc": 0,
-   "text": "HS lưu bài viết với tên CamNghiVeBan.docx vào thư mục SoLuuNiem_6A1 của nhóm để tập hợp nội dung cho Bài 14",
-   "acts": [
-    3,
-    4
-   ]
-  }
- ],
- "nl_chung": [
-  {
-   "name": "Tự chủ và tự học",
-   "text": "Tự xem trang in (File → Print) và tự điều chỉnh căn lề đoạn, lề trang trước khi báo GV hoàn thành",
-   "acts": [
-    3
-   ]
-  },
-  {
-   "name": "Giao tiếp và hợp tác",
-   "text": "Đổi máy với bạn bên cạnh, nhận xét bố cục bài viết của bạn theo 4 tiêu chí và góp ý một điểm cần sửa",
-   "acts": [
-    3
-   ]
-  }
- ],
- "pham_chat": [
-  {
-   "name": "Trung thực",
-   "text": "Viết cảm nghĩ bằng lời văn của chính mình, không chép lại bài viết của bạn An trong SGK",
-   "acts": [
-    2,
-    3
-   ]
-  },
-  {
-   "name": "Nhân ái",
-   "text": "Dùng lời lẽ tích cực, tôn trọng khi viết về bạn bè và thầy cô trong bài cảm nghĩ cho sổ lưu niệm",
-   "acts": [
-    3,
-    4
-   ]
-  }
- ],
- "equipment": {
-  "gv": [
-   "Phòng máy có Microsoft Word, máy chiếu; thư mục SoLuuNiem_6A1 trên mạng phòng máy; vài ảnh mẫu (ảnh lớp, ảnh hoạt động) để HS chèn nếu chưa có ảnh.",
-   "Hình SGK đã trích: Hình 5.8, hình căn giữa tiêu đề – ảnh, Hình 5.9, Hình 5.10 (SGK Tin học 6, tr.57–58).",
-   "Bảng kiểm 4 tiêu chí trình bày bài viết; mẫu nội dung Đơn xin nghỉ học."
+  "grade": 6,
+  "kind": "bai_hoc",
+  "classes": [
+    "6A1"
   ],
-  "hs": [
-   "SGK Tin học 6 (Kết nối tri thức với cuộc sống), trang 57–58.",
-   "Dàn ý bài viết cảm nghĩ và ảnh minh hoạ đã chuẩn bị ở nhà."
+  "teach_dates": {
+    "6A1": "29/01/2027"
+  },
+  "teach_date": "29/01/2027",
+  "subject": "Tin học",
+  "topic": "Chủ đề 5: Ứng dụng tin học",
+  "lesson_no": "11",
+  "lesson_title": "Định dạng văn bản",
+  "tiet_in_lesson": 2,
+  "tiet_total": 2,
+  "ppct": 26,
+  "week": 26,
+  "prep_date": "23/01/2027",
+  "duration": 45,
+  "sgk_pages": "57–58",
+  "output": "KHBD_Tin_học/Lớp_6/Tuần_26/KHBD_Tin_hoc_Lớp_6_Tiet26_Bai_11_Dinh_dang_van_ban_Tiet_2.docx",
+  "figures_from": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_11/figures.json",
+  "yccd": [
+    "Nêu chức năng đặc trưng của phần mềm soạn thảo văn bản.",
+    "Trình bày tác dụng của công cụ căn lề, định dạng văn bản.",
+    "Định dạng văn bản, trình bày trang văn bản và in."
+  ],
+  "knowledge": [
+    "Quy trình thực hành trình bày một trang bài viết: nhập nội dung, chèn ảnh (Insert/Picture) → căn lề các đoạn → chọn hướng trang, lề trang → xem trang in để điều chỉnh → lưu tệp.",
+    "Cách căn giữa cho tiêu đề, hình ảnh, dòng giới thiệu và căn thẳng hai lề cho các đoạn nội dung của bài viết cảm nghĩ.",
+    "Thao tác Page Layout → Page Setup → Orientation → Portrait và Page Layout → Page Setup → Margins → Normal.",
+    "Cách lưu văn bản bằng File/Save với tên CamNghiVeBan.docx; bố cục hợp lí của một lá đơn (tiêu đề căn giữa, nội dung căn thẳng hai lề, phần kí tên căn phải)."
+  ],
+  "nl_dac_thu": [
+    {
+      "code": "NLa",
+      "text": "Chèn ảnh bằng Insert/Picture, căn giữa tiêu đề – ảnh – dòng giới thiệu, căn thẳng hai lề các đoạn và đặt trang Portrait, lề Normal cho tệp CamNghiVeBan.docx",
+      "acts": [
+        2,
+        3
+      ]
+    },
+    {
+      "code": "NLd",
+      "text": "Soạn thảo Đơn xin nghỉ học đúng bố cục: quốc hiệu và tên đơn căn giữa, nội dung căn thẳng hai lề, ngày tháng và chữ kí căn phải",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "3.1",
+      "desc": 1,
+      "text": "HS tự viết và trình bày bài cảm nghĩ của chính mình về bạn bè, thầy cô hoặc mái trường thành một trang sổ lưu niệm trên Word",
+      "acts": [
+        2,
+        3
+      ]
+    },
+    {
+      "code": "1.3",
+      "desc": 0,
+      "text": "HS lưu bài viết với tên CamNghiVeBan.docx vào thư mục SoLuuNiem_6A1 của nhóm để tập hợp nội dung cho Bài 14",
+      "acts": [
+        3,
+        4
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Tự xem trang in (File → Print) và tự điều chỉnh căn lề đoạn, lề trang trước khi báo GV hoàn thành",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Giao tiếp và hợp tác",
+      "text": "Đổi máy với bạn bên cạnh, nhận xét bố cục bài viết của bạn theo 4 tiêu chí và góp ý một điểm cần sửa",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trung thực",
+      "text": "Viết cảm nghĩ bằng lời văn của chính mình, không chép lại bài viết của bạn An trong SGK",
+      "acts": [
+        2,
+        3
+      ]
+    },
+    {
+      "name": "Nhân ái",
+      "text": "Dùng lời lẽ tích cực, tôn trọng khi viết về bạn bè và thầy cô trong bài cảm nghĩ cho sổ lưu niệm",
+      "acts": [
+        3,
+        4
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Phòng máy có Microsoft Word, máy chiếu; thư mục SoLuuNiem_6A1 trên mạng phòng máy; vài ảnh mẫu (ảnh lớp, ảnh hoạt động) để HS chèn nếu chưa có ảnh.",
+      "Hình SGK đã trích: Hình 5.8, hình căn giữa tiêu đề – ảnh, Hình 5.9, Hình 5.10 (SGK Tin học 6, tr.57–58).",
+      "Bảng kiểm 4 tiêu chí trình bày bài viết; mẫu nội dung Đơn xin nghỉ học."
+    ],
+    "hs": [
+      "SGK Tin học 6 (Kết nối tri thức với cuộc sống), trang 57–58.",
+      "Dàn ý bài viết cảm nghĩ và ảnh minh hoạ đã chuẩn bị ở nhà."
+    ]
+  },
+  "methods": [
+    "Thực hành có hướng dẫn theo các bước a–d của SGK.",
+    "Học theo dự án nhỏ: mỗi HS làm một trang của sổ lưu niệm lớp.",
+    "Đánh giá đồng đẳng bằng bảng kiểm."
+  ],
+  "activities": [
+    {
+      "minutes": 4,
+      "muc_tieu": "Xác định yêu cầu trình bày của một trang sổ lưu niệm qua bài viết mẫu của bạn An (Hình 5.8, SGK tr.57).",
+      "noi_dung": "Quan sát Hình 5.8, nhận diện các phần được căn giữa, căn thẳng hai lề và hướng trang của bài viết.",
+      "san_pham": "Câu trả lời của HS về cách trình bày từng phần của bài viết mẫu.",
+      "danh_gia": "Hỏi – đáp nhanh; GV đối chiếu với nội dung tiết 1.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+          "lines": [
+            "- GV chiếu bài viết mẫu và nêu nhiệm vụ của tiết (SGK tr.57): mỗi em soạn một bài cảm nghĩ làm một trang của sổ lưu niệm lớp.",
+            {
+              "fig": "5.8"
+            },
+            "- GV hỏi: bài của An có những phần nào được căn giữa? Phần nào căn thẳng hai lề? Trang đặt hướng gì?"
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+          "lines": [
+            "- HS quan sát, trả lời cá nhân."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- 2 HS trả lời, lớp bổ sung."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV liệt kê 5 việc cần làm (SGK tr.57) lên bảng làm mục tiêu của buổi thực hành."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Căn giữa: tiêu đề “Cảm nghĩ về nhóm bạn thân lớp 6A”, ảnh, dòng “Tớ là An”; căn thẳng hai lề: ba đoạn nội dung; hướng trang đứng.",
+        "- 5 việc cần làm: nhập nội dung và chèn ảnh; căn lề các đoạn; chọn hướng trang, lề trang; xem trang in để điều chỉnh; lưu tệp."
+      ]
+    },
+    {
+      "minutes": 14,
+      "muc_tieu": "Hình thành kĩ năng thực hiện các bước định dạng một bài viết trên Word: chèn ảnh, căn lề đoạn, chọn hướng trang, lề trang và lưu tệp.",
+      "noi_dung": "Hướng dẫn thực hành a–d (SGK tr.57–58): khởi động Word và nhập nội dung; căn lề đoạn; chọn hướng trang, lề trang; lưu tệp CamNghiVeBan.docx.",
+      "san_pham": "Bài viết của HS đã có tiêu đề, ảnh căn giữa, đoạn văn căn thẳng hai lề, trang Portrait, lề Normal.",
+      "danh_gia": "GV quan sát từng máy sau mỗi bước, đánh dấu vào danh sách lớp các HS cần hỗ trợ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+          "lines": [
+            "- GV làm mẫu từng thao tác, HS làm theo ngay trên bài của mình: Insert/Picture chèn ảnh; chọn tiêu đề, ảnh, dòng giới thiệu → Home → nút căn giữa:",
+            {
+              "fig": "11.a"
+            },
+            "- Chọn hướng trang: Page Layout → Page Setup → Orientation → Portrait; chọn lề trang: Margins → Normal:",
+            {
+              "fig": "5.9"
+            },
+            {
+              "fig": "5.10"
+            }
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+          "lines": [
+            "- HS nhập phần đầu bài viết theo dàn ý (ít nhất tiêu đề và 2 đoạn), thực hiện lần lượt các thao tác.",
+            "- *Mức cơ bản:* làm đúng các bước như GV làm mẫu.",
+            "- *Mức nâng cao:* thêm khoảng cách giữa các đoạn và thụt lề dòng đầu cho đoạn văn; thử đổi sang Landscape rồi quan sát và giải thích vì sao bài viết nên để Portrait."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- GV chiếu màn hình một HS làm đúng và một HS chọn sai đối tượng khi căn lề (chỉ chọn tiêu đề, quên ảnh); lớp chỉ ra lỗi."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV hướng dẫn File/Save, đặt tên CamNghiVeBan.docx; chốt quy trình thực hành."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "**3. Thực hành: Định dạng văn bản** (SGK tr.57–58)",
+        "- Chèn ảnh: Insert → Picture → chọn tệp ảnh → Insert.",
+        "- Căn lề: chọn (bôi đen) đúng phần cần căn rồi mới bấm nút; tiêu đề, ảnh, dòng giới thiệu căn giữa; đoạn nội dung căn thẳng hai lề.",
+        "- Hướng trang: Page Layout → Page Setup → Orientation → Portrait; lề trang: Margins → Normal (lề trên, dưới 2,54 cm; trái, phải 3,17 cm).",
+        "- Lưu tệp: File → Save → CamNghiVeBan.docx.",
+        "**Chốt kiến thức:** Trình bày một trang văn bản theo thứ tự: nhập nội dung, chèn ảnh → căn lề đoạn → chọn hướng, lề trang → xem trang in → lưu tệp; muốn định dạng phần nào phải chọn phần đó trước (SGK tr.57–58)."
+      ]
+    },
+    {
+      "minutes": 19,
+      "muc_tieu": "Rèn kĩ năng định dạng văn bản qua việc hoàn thiện bài cảm nghĩ và soạn một lá đơn (Luyện tập 3, SGK tr.58).",
+      "noi_dung": "Hoàn thiện CamNghiVeBan.docx, kiểm tra trang in; soạn thảo Đơn xin nghỉ học (Luyện tập 3, SGK tr.58) và định dạng hợp lí.",
+      "san_pham": "Tệp CamNghiVeBan.docx hoàn chỉnh; tệp DonXinNghiHoc.docx đúng bố cục.",
+      "danh_gia": "Bảng kiểm 4 tiêu chí (căn lề đúng từng phần; hướng trang, lề trang hợp lí; ảnh vừa trang; đã lưu đúng tên, đúng thư mục); HS đổi máy chấm chéo.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+          "lines": [
+            "- *Mức cơ bản:* hoàn thiện bài cảm nghĩ, xem trước khi in (File → Print) để điều chỉnh, lưu tệp.",
+            "- *Mức nâng cao:* soạn thêm Đơn xin nghỉ học gồm: quốc hiệu, tiêu ngữ, tên đơn ĐƠN XIN NGHỈ HỌC, kính gửi, họ tên, lớp, lí do, thời gian nghỉ, lời hứa, ngày tháng và chữ kí."
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+          "lines": [
+            "- HS làm cá nhân; GV hỗ trợ HS chèn ảnh quá to (kéo góc ảnh để thu nhỏ) và HS chưa biết căn phải phần chữ kí."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- HS đổi máy chấm chéo theo bảng kiểm, ghi một góp ý; GV chiếu 2 bài tiêu biểu (một bài cảm nghĩ, một lá đơn)."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV nhận xét, nhắc lỗi thường gặp: nhấn nhiều phím cách để đưa chữ vào giữa thay vì dùng nút căn giữa."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Bài cảm nghĩ: tiêu đề, ảnh, tên tác giả căn giữa; đoạn văn căn thẳng hai lề; trang đứng, lề Normal; ảnh không tràn lề; lưu CamNghiVeBan.docx.",
+        "- Đơn xin nghỉ học: “CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM – Độc lập – Tự do – Hạnh phúc” và “ĐƠN XIN NGHỈ HỌC” căn giữa; phần kính gửi và nội dung căn thẳng hai lề; dòng ngày tháng, chữ kí, họ tên căn phải; trang đứng, khổ A4."
+      ]
+    },
+    {
+      "minutes": 8,
+      "muc_tieu": "Vận dụng kĩ năng định dạng để tạo thêm nội dung cho sổ lưu niệm của lớp (Vận dụng, SGK tr.58).",
+      "noi_dung": "Vận dụng a–d (SGK tr.58): phân công soạn thêm bài viết giới thiệu hoạt động, sự kiện theo các nhánh của sơ đồ tư duy Bài 10; chèn ảnh, căn lề, định dạng trang và lưu tệp.",
+      "san_pham": "Bảng phân công nội dung trong nhóm; các tệp nội dung bổ sung (nộp vào thư mục chung trước tiết Bài 12).",
+      "danh_gia": "GV kiểm tra bảng phân công tại lớp và số tệp có trong thư mục chung ở tiết sau.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+          "lines": [
+            "- GV mở lại sơ đồ SoLuuNiem.emm, giao mỗi nhóm một nhánh (Các bài viết cảm nghĩ, Hoạt động – sự kiện, Giáo viên) để soạn thêm nội dung."
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+          "lines": [
+            "- Nhóm phân công: mỗi bạn một bài, ghi tên bài và người thực hiện."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- Nhóm trưởng đọc bảng phân công; GV điều chỉnh nếu hai nhóm trùng nội dung."
+          ]
+        },
+        {
+          "name": "Bước 4. Giao nhiệm vụ về nhà",
+          "lines": [
+            "- Soạn bài theo phân công, chèn ảnh minh hoạ, căn lề và định dạng trang, lưu vào thư mục SoLuuNiem_6A1 với tên không dấu, ví dụ HoatDong_DaNgoai.docx."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Mỗi nhóm có bảng phân công rõ người – nội dung – tên tệp.",
+        "- Các tệp bổ sung được định dạng giống quy cách bài cảm nghĩ (trang đứng, lề Normal, tiêu đề căn giữa, nội dung căn thẳng hai lề) để sau này ghép thành cuốn sổ thống nhất."
+      ]
+    }
   ]
- },
- "methods": [
-  "Thực hành có hướng dẫn theo các bước a–d của SGK.",
-  "Học theo dự án nhỏ: mỗi HS làm một trang của sổ lưu niệm lớp.",
-  "Đánh giá đồng đẳng bằng bảng kiểm."
- ],
- "activities": [
-  {
-   "minutes": 4,
-   "muc_tieu": "Xác định yêu cầu trình bày của một trang sổ lưu niệm qua bài viết mẫu của bạn An (Hình 5.8, SGK tr.57).",
-   "noi_dung": "Quan sát Hình 5.8, nhận diện các phần được căn giữa, căn thẳng hai lề và hướng trang của bài viết.",
-   "san_pham": "Câu trả lời của HS về cách trình bày từng phần của bài viết mẫu.",
-   "danh_gia": "Hỏi – đáp nhanh; GV đối chiếu với nội dung tiết 1.",
-   "steps": [
-    {
-     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
-     "lines": [
-      "- GV chiếu bài viết mẫu và nêu nhiệm vụ của tiết (SGK tr.57): mỗi em soạn một bài cảm nghĩ làm một trang của sổ lưu niệm lớp.",
-      {
-       "fig": "5.8"
-      },
-      "- GV hỏi: bài của An có những phần nào được căn giữa? Phần nào căn thẳng hai lề? Trang đặt hướng gì?"
-     ]
-    },
-    {
-     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
-     "lines": [
-      "- HS quan sát, trả lời cá nhân."
-     ]
-    },
-    {
-     "name": "Bước 3. Báo cáo, thảo luận",
-     "lines": [
-      "- 2 HS trả lời, lớp bổ sung."
-     ]
-    },
-    {
-     "name": "Bước 4. Kết luận, nhận định",
-     "lines": [
-      "- GV liệt kê 5 việc cần làm (SGK tr.57) lên bảng làm mục tiêu của buổi thực hành."
-     ]
-    }
-   ],
-   "ket_qua": [
-    "- Căn giữa: tiêu đề “Cảm nghĩ về nhóm bạn thân lớp 6A”, ảnh, dòng “Tớ là An”; căn thẳng hai lề: ba đoạn nội dung; hướng trang đứng.",
-    "- 5 việc cần làm: nhập nội dung và chèn ảnh; căn lề các đoạn; chọn hướng trang, lề trang; xem trang in để điều chỉnh; lưu tệp."
-   ]
-  },
-  {
-   "minutes": 14,
-   "muc_tieu": "Hình thành kĩ năng thực hiện các bước định dạng một bài viết trên Word: chèn ảnh, căn lề đoạn, chọn hướng trang, lề trang và lưu tệp.",
-   "noi_dung": "Hướng dẫn thực hành a–d (SGK tr.57–58): khởi động Word và nhập nội dung; căn lề đoạn; chọn hướng trang, lề trang; lưu tệp CamNghiVeBan.docx.",
-   "san_pham": "Bài viết của HS đã có tiêu đề, ảnh căn giữa, đoạn văn căn thẳng hai lề, trang Portrait, lề Normal.",
-   "danh_gia": "GV quan sát từng máy sau mỗi bước, đánh dấu vào danh sách lớp các HS cần hỗ trợ.",
-   "steps": [
-    {
-     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
-     "lines": [
-      "- GV làm mẫu từng thao tác, HS làm theo ngay trên bài của mình: Insert/Picture chèn ảnh; chọn tiêu đề, ảnh, dòng giới thiệu → Home → nút căn giữa:",
-      {
-       "fig": "11.a"
-      },
-      "- Chọn hướng trang: Page Layout → Page Setup → Orientation → Portrait; chọn lề trang: Margins → Normal:",
-      {
-       "fig": "5.9"
-      },
-      {
-       "fig": "5.10"
-      }
-     ]
-    },
-    {
-     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
-     "lines": [
-      "- HS nhập phần đầu bài viết theo dàn ý (ít nhất tiêu đề và 2 đoạn), thực hiện lần lượt các thao tác.",
-      "- *Mức cơ bản:* làm đúng các bước như GV làm mẫu.",
-      "- *Mức nâng cao:* thêm khoảng cách giữa các đoạn và thụt lề dòng đầu cho đoạn văn; thử đổi sang Landscape rồi quan sát và giải thích vì sao bài viết nên để Portrait."
-     ]
-    },
-    {
-     "name": "Bước 3. Báo cáo, thảo luận",
-     "lines": [
-      "- GV chiếu màn hình một HS làm đúng và một HS chọn sai đối tượng khi căn lề (chỉ chọn tiêu đề, quên ảnh); lớp chỉ ra lỗi."
-     ]
-    },
-    {
-     "name": "Bước 4. Kết luận, nhận định",
-     "lines": [
-      "- GV hướng dẫn File/Save, đặt tên CamNghiVeBan.docx; chốt quy trình thực hành."
-     ]
-    }
-   ],
-   "ket_qua": [
-    "**3. Thực hành: Định dạng văn bản** (SGK tr.57–58)",
-    "- Chèn ảnh: Insert → Picture → chọn tệp ảnh → Insert.",
-    "- Căn lề: chọn (bôi đen) đúng phần cần căn rồi mới bấm nút; tiêu đề, ảnh, dòng giới thiệu căn giữa; đoạn nội dung căn thẳng hai lề.",
-    "- Hướng trang: Page Layout → Page Setup → Orientation → Portrait; lề trang: Margins → Normal (lề trên, dưới 2,54 cm; trái, phải 3,17 cm).",
-    "- Lưu tệp: File → Save → CamNghiVeBan.docx.",
-    "**Chốt kiến thức:** Trình bày một trang văn bản theo thứ tự: nhập nội dung, chèn ảnh → căn lề đoạn → chọn hướng, lề trang → xem trang in → lưu tệp; muốn định dạng phần nào phải chọn phần đó trước (SGK tr.57–58)."
-   ]
-  },
-  {
-   "minutes": 19,
-   "muc_tieu": "Rèn kĩ năng định dạng văn bản qua việc hoàn thiện bài cảm nghĩ và soạn một lá đơn (Luyện tập 3, SGK tr.58).",
-   "noi_dung": "Hoàn thiện CamNghiVeBan.docx, kiểm tra trang in; soạn thảo Đơn xin nghỉ học (Luyện tập 3, SGK tr.58) và định dạng hợp lí.",
-   "san_pham": "Tệp CamNghiVeBan.docx hoàn chỉnh; tệp DonXinNghiHoc.docx đúng bố cục.",
-   "danh_gia": "Bảng kiểm 4 tiêu chí (căn lề đúng từng phần; hướng trang, lề trang hợp lí; ảnh vừa trang; đã lưu đúng tên, đúng thư mục); HS đổi máy chấm chéo.",
-   "steps": [
-    {
-     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
-     "lines": [
-      "- *Mức cơ bản:* hoàn thiện bài cảm nghĩ, xem trước khi in (File → Print) để điều chỉnh, lưu tệp.",
-      "- *Mức nâng cao:* soạn thêm Đơn xin nghỉ học gồm: quốc hiệu, tiêu ngữ, tên đơn ĐƠN XIN NGHỈ HỌC, kính gửi, họ tên, lớp, lí do, thời gian nghỉ, lời hứa, ngày tháng và chữ kí."
-     ]
-    },
-    {
-     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
-     "lines": [
-      "- HS làm cá nhân; GV hỗ trợ HS chèn ảnh quá to (kéo góc ảnh để thu nhỏ) và HS chưa biết căn phải phần chữ kí."
-     ]
-    },
-    {
-     "name": "Bước 3. Báo cáo, thảo luận",
-     "lines": [
-      "- HS đổi máy chấm chéo theo bảng kiểm, ghi một góp ý; GV chiếu 2 bài tiêu biểu (một bài cảm nghĩ, một lá đơn)."
-     ]
-    },
-    {
-     "name": "Bước 4. Kết luận, nhận định",
-     "lines": [
-      "- GV nhận xét, nhắc lỗi thường gặp: nhấn nhiều phím cách để đưa chữ vào giữa thay vì dùng nút căn giữa."
-     ]
-    }
-   ],
-   "ket_qua": [
-    "- Bài cảm nghĩ: tiêu đề, ảnh, tên tác giả căn giữa; đoạn văn căn thẳng hai lề; trang đứng, lề Normal; ảnh không tràn lề; lưu CamNghiVeBan.docx.",
-    "- Đơn xin nghỉ học: “CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM – Độc lập – Tự do – Hạnh phúc” và “ĐƠN XIN NGHỈ HỌC” căn giữa; phần kính gửi và nội dung căn thẳng hai lề; dòng ngày tháng, chữ kí, họ tên căn phải; trang đứng, khổ A4."
-   ]
-  },
-  {
-   "minutes": 8,
-   "muc_tieu": "Vận dụng kĩ năng định dạng để tạo thêm nội dung cho sổ lưu niệm của lớp (Vận dụng, SGK tr.58).",
-   "noi_dung": "Vận dụng a–d (SGK tr.58): phân công soạn thêm bài viết giới thiệu hoạt động, sự kiện theo các nhánh của sơ đồ tư duy Bài 10; chèn ảnh, căn lề, định dạng trang và lưu tệp.",
-   "san_pham": "Bảng phân công nội dung trong nhóm; các tệp nội dung bổ sung (nộp vào thư mục chung trước tiết Bài 12).",
-   "danh_gia": "GV kiểm tra bảng phân công tại lớp và số tệp có trong thư mục chung ở tiết sau.",
-   "steps": [
-    {
-     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
-     "lines": [
-      "- GV mở lại sơ đồ SoLuuNiem.emm, giao mỗi nhóm một nhánh (Các bài viết cảm nghĩ, Hoạt động – sự kiện, Giáo viên) để soạn thêm nội dung."
-     ]
-    },
-    {
-     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
-     "lines": [
-      "- Nhóm phân công: mỗi bạn một bài, ghi tên bài và người thực hiện."
-     ]
-    },
-    {
-     "name": "Bước 3. Báo cáo, thảo luận",
-     "lines": [
-      "- Nhóm trưởng đọc bảng phân công; GV điều chỉnh nếu hai nhóm trùng nội dung."
-     ]
-    },
-    {
-     "name": "Bước 4. Giao nhiệm vụ về nhà",
-     "lines": [
-      "- Soạn bài theo phân công, chèn ảnh minh hoạ, căn lề và định dạng trang, lưu vào thư mục SoLuuNiem_6A1 với tên không dấu, ví dụ HoatDong_DaNgoai.docx."
-     ]
-    }
-   ],
-   "ket_qua": [
-    "- Mỗi nhóm có bảng phân công rõ người – nội dung – tên tệp.",
-    "- Các tệp bổ sung được định dạng giống quy cách bài cảm nghĩ (trang đứng, lề Normal, tiêu đề căn giữa, nội dung căn thẳng hai lề) để sau này ghép thành cuốn sổ thống nhất."
-   ]
-  }
- ]
 }

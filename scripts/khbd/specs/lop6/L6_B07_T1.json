@@ -1,0 +1,263 @@
+{
+  "grade": 6,
+  "kind": "bai_hoc",
+  "classes": [
+    "6A1"
+  ],
+  "teach_dates": {
+    "6A1": "20/11/2026"
+  },
+  "teach_date": "20/11/2026",
+  "prep_date": "14/11/2026",
+  "subject": "Tin học",
+  "topic": "Chủ đề 3: Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+  "lesson_no": "7",
+  "lesson_title": "Tìm kiếm thông tin trên Internet",
+  "tiet_in_lesson": 1,
+  "tiet_total": 2,
+  "ppct": 15,
+  "week": 16,
+  "duration": 45,
+  "sgk_pages": "32–33",
+  "output": "KHBD_Tin_học/Lớp_6/Tuần_16/KHBD_Tin_hoc_Lớp_6_Tiet15_Bai_7_Tim_kiem_thong_tin_tren_Internet_Tiet_1.docx",
+  "knowledge": [
+    "Công dụng của máy tìm kiếm.",
+    "Đặc điểm của từ khoá phù hợp với nhu cầu tìm kiếm."
+  ],
+  "yccd": [
+    "Điều chỉnh từ khoá để tìm đúng giờ mở cửa của một địa điểm."
+  ],
+  "figures": {
+    "5c4bce97ee57f575e165183f392f798d94262c2bd781fcf142de030355d900c2": {
+      "file": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_07/t1_5c4bce97ee57.jpg",
+      "caption": "Trích SGK Tin học 6, trang 32."
+    },
+    "56aad4ee58405bc72e37c458fc0c15db0d0b0a90fb78610d91547e7b6679a99d": {
+      "file": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_07/t1_56aad4ee5840.jpg",
+      "caption": "Trích SGK Tin học 6, trang 33."
+    }
+  },
+  "batch_version": 1,
+  "sources": {
+    "sgk": "SGK/SGK_json/thcs-full/06-sgk-tin-hoc-6_full.json",
+    "lesson_id": "VN_GDPT2018_G6_TINHOC_BAI07",
+    "exercise": "Tình huống và đáp án do giáo viên thiết kế theo nội dung bài."
+  },
+  "nl_dac_thu": [
+    {
+      "code": "NLc",
+      "text": "Điều chỉnh từ khoá để tìm đúng giờ mở cửa của một địa điểm",
+      "acts": [
+        3,
+        4
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "1.1",
+      "desc": 1,
+      "text": "Điều chỉnh từ khoá để tìm đúng giờ mở cửa của một địa điểm; minh chứng là hai truy vấn và một kết quả đúng địa điểm",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Tự hoàn thiện và kiểm tra sản phẩm: Hai truy vấn và một kết quả đúng địa điểm",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Giao tiếp và hợp tác",
+      "text": "Trao đổi với bạn về tình huống “Nếu kết quả thuộc bảo tàng cùng tên ở tỉnh khác, em sửa truy vấn thế nào” và bảo vệ kết luận bằng dữ kiện",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trung thực",
+      "text": "Ghi kết quả quan sát của bản thân khi thực hiện nhiệm vụ “Điều chỉnh từ khoá để tìm đúng giờ mở cửa của một địa điểm”, đánh dấu chỗ đã sửa sau khi đối chiếu",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Trách nhiệm",
+      "text": "Kiểm tra đủ các chi tiết trước khi nộp sản phẩm: Hai truy vấn và một kết quả đúng địa điểm",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Máy tính giáo viên, máy chiếu và máy tính cho học sinh thực hành theo cặp."
+    ],
+    "hs": [
+      "SGK Tin học 6, tr. 32–33. Hình trích theo bài, phiếu ghi kết quả và vở học sinh."
+    ]
+  },
+  "activities": [
+    {
+      "minutes": 5,
+      "muc_tieu": "Nêu được nhận xét ban đầu về công dụng của máy tìm kiếm.",
+      "noi_dung": "Nêu công dụng máy tìm kiếm: hỗ trợ tìm thông tin trên Internet theo yêu cầu. (SGK Tin học 6, tr. 32–33).",
+      "san_pham": "Mô tả đầu vào và kết quả máy tìm kiếm cung cấp.",
+      "danh_gia": "GV nghe lí do và ghi lại điểm HS còn phân vân.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Nêu công dụng máy tìm kiếm: hỗ trợ tìm thông tin trên Internet theo yêu cầu."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS ghi dự đoán trước khi trao đổi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai HS so sánh căn cứ đã dùng."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV liên hệ dự đoán với nội dung cần khám phá: Công dụng của máy tìm kiếm."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Mô tả đầu vào và kết quả máy tìm kiếm cung cấp.",
+        "Căn cứ thảo luận: Công dụng của máy tìm kiếm."
+      ]
+    },
+    {
+      "minutes": 17,
+      "muc_tieu": "Giải thích được công dụng của máy tìm kiếm.",
+      "noi_dung": "Tạo hai truy vấn cho cùng một nhu cầu; so sánh độ rộng và mức liên quan của kết quả dự kiến. (SGK Tin học 6, tr. 32–33).",
+      "san_pham": "Hai truy vấn và nhận xét về mức phù hợp dự kiến.",
+      "danh_gia": "GV đối chiếu câu trả lời với kiến thức cần chốt và yêu cầu HS giải thích bằng ví dụ của tiết học.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "GV giao nhiệm vụ. Tạo hai truy vấn cho cùng một nhu cầu; so sánh độ rộng và mức liên quan của kết quả dự kiến."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            {
+              "fig": "5c4bce97ee57f575e165183f392f798d94262c2bd781fcf142de030355d900c2",
+              "width_cm": 7.4
+            },
+            {
+              "fig": "56aad4ee58405bc72e37c458fc0c15db0d0b0a90fb78610d91547e7b6679a99d",
+              "width_cm": 7.4
+            },
+            "HS đối chiếu hình với nội dung đang học; ghi lại một chi tiết giúp giải thích kết quả."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Nếu truy vấn ban đầu trả về quá nhiều địa điểm khác nhau, em giữ lại và bổ sung từ khoá nào?",
+            "HS chỉ vào chi tiết của hình hoặc kết quả thao tác làm căn cứ cho câu trả lời."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV đối chiếu câu trả lời với SGK và chốt ý chính."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Câu hỏi đối chiếu: Nếu truy vấn ban đầu trả về quá nhiều địa điểm khác nhau, em giữ lại và bổ sung từ khoá nào?",
+        "Chốt kiến thức: Từ khoá cần thể hiện đối tượng và điều cần biết. Tên riêng, địa danh và đặc điểm cần tìm giúp thu hẹp kết quả."
+      ]
+    },
+    {
+      "minutes": 15,
+      "muc_tieu": "Điều chỉnh từ khoá để tìm đúng giờ mở cửa của một địa điểm.",
+      "noi_dung": "Muốn tìm giờ mở cửa của một bảo tàng tại Hà Nội, em sẽ dùng từ khoá nào? Thử truy vấn rồi điều chỉnh khi kết quả nhầm địa điểm. (Vận dụng nội dung SGK Tin học 6, tr. 32–33).",
+      "san_pham": "Hai truy vấn và một kết quả đúng địa điểm.",
+      "danh_gia": "Đối chiếu bài làm với đáp án và yêu cầu HS giải thích một quyết định.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Muốn tìm giờ mở cửa của một bảo tàng tại Hà Nội, em sẽ dùng từ khoá nào? Thử truy vấn rồi điều chỉnh khi kết quả nhầm địa điểm."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "Mức cơ bản: HS thực hiện nhiệm vụ, ghi kết quả và căn cứ."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Các cặp kiểm tra chéo sản phẩm. Mức nâng cao: dự đoán kết quả trong tình huống tiếp theo. Nếu kết quả thuộc bảo tàng cùng tên ở tỉnh khác, em sửa truy vấn thế nào?"
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV đối chiếu kết quả; HS chỉ rõ điểm đã sửa nếu có."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Từ khoá gồm tên riêng bảo tàng, địa điểm và “giờ mở cửa”. Đạt khi truy vấn đã sửa cho kết quả đúng địa điểm và có nguồn cung cấp giờ mở cửa."
+      ]
+    },
+    {
+      "minutes": 8,
+      "muc_tieu": "Vận dụng quy tắc đã học để giải thích một trường hợp mới.",
+      "noi_dung": "Nếu kết quả thuộc bảo tàng cùng tên ở tỉnh khác, em sửa truy vấn thế nào? (Liên hệ SGK Tin học 6, tr. 32–33).",
+      "san_pham": "Câu trả lời cá nhân có căn cứ cho trường hợp thay đổi.",
+      "danh_gia": "Đạt khi kết luận phù hợp với tình huống và có căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Nếu kết quả thuộc bảo tàng cùng tên ở tỉnh khác, em sửa truy vấn thế nào?"
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS suy nghĩ độc lập, đánh dấu dữ kiện thay đổi so với bài luyện tập."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Một HS trình bày; bạn khác kiểm tra bằng ví dụ hoặc thao tác."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV xác nhận đáp án, yêu cầu HS ghi điều kiện để kết luận đúng."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Thêm địa phương, tên đầy đủ hoặc địa chỉ để thu hẹp kết quả."
+      ]
+    }
+  ]
+}

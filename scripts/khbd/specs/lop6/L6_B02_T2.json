@@ -1,0 +1,263 @@
+{
+  "grade": 6,
+  "kind": "bai_hoc",
+  "classes": [
+    "6A1"
+  ],
+  "teach_dates": {
+    "6A1": "28/08/2026"
+  },
+  "teach_date": "28/08/2026",
+  "prep_date": "22/08/2026",
+  "subject": "Tin học",
+  "topic": "Chủ đề 1: Máy tính và cộng đồng",
+  "lesson_no": "2",
+  "lesson_title": "Xử lí thông tin",
+  "tiet_in_lesson": 2,
+  "tiet_total": 2,
+  "ppct": 4,
+  "week": 4,
+  "duration": 45,
+  "sgk_pages": "11–12",
+  "output": "KHBD_Tin_học/Lớp_6/Tuần_04/KHBD_Tin_hoc_Lớp_6_Tiet04_Bai_2_Xu_li_thong_tin_Tiet_2.docx",
+  "knowledge": [
+    "Các hoạt động thu nhận, lưu trữ, xử lí và truyền thông tin trong thực tiễn.",
+    "Nguyên lí hoạt động cơ bản của máy tính số."
+  ],
+  "yccd": [
+    "Xác định chức năng của thiết bị nhập, lưu trữ, xử lí và xuất thông tin."
+  ],
+  "figures": {
+    "96606c55acacba8dd80f427d991fbac4265d7f5cbf114762d9a705977b51d4cd": {
+      "file": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_02/t2_96606c55acac.jpg",
+      "caption": "Trích SGK Tin học 6, trang 11."
+    },
+    "11aee13c5a2fbd458565fd9adf90a4691483dfa7c0acb18002535fd1226b56e7": {
+      "file": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_02/t2_11aee13c5a2f.jpg",
+      "caption": "Trích SGK Tin học 6, trang 12."
+    }
+  },
+  "batch_version": 1,
+  "sources": {
+    "sgk": "SGK/SGK_json/thcs-full/06-sgk-tin-hoc-6_full.json",
+    "lesson_id": "VN_GDPT2018_G6_TINHOC_BAI02",
+    "exercise": "Tình huống và đáp án do giáo viên thiết kế theo nội dung bài."
+  },
+  "nl_dac_thu": [
+    {
+      "code": "NLc",
+      "text": "Xác định chức năng của thiết bị nhập, lưu trữ, xử lí và xuất thông tin",
+      "acts": [
+        3,
+        4
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "5.2",
+      "desc": 1,
+      "text": "Xác định chức năng của thiết bị nhập, lưu trữ, xử lí và xuất thông tin; minh chứng là bảng ghép bộ phận máy tính với nhiệm vụ",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Tự hoàn thiện và kiểm tra sản phẩm: Bảng ghép bộ phận máy tính với nhiệm vụ",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Giao tiếp và hợp tác",
+      "text": "Trao đổi với bạn về tình huống “Nếu tắt màn hình sau khi lưu tệp, tệp còn không? Vì sao” và bảo vệ kết luận bằng dữ kiện",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trung thực",
+      "text": "Ghi kết quả quan sát của bản thân khi thực hiện nhiệm vụ “Xác định chức năng của thiết bị nhập, lưu trữ, xử lí và xuất thông tin”, đánh dấu chỗ đã sửa sau khi đối chiếu",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Trách nhiệm",
+      "text": "Kiểm tra đủ các chi tiết trước khi nộp sản phẩm: Bảng ghép bộ phận máy tính với nhiệm vụ",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Máy tính giáo viên, máy chiếu và máy tính cho học sinh thực hành theo cặp."
+    ],
+    "hs": [
+      "SGK Tin học 6, tr. 11–12. Hình trích theo bài, phiếu ghi kết quả và vở học sinh."
+    ]
+  },
+  "activities": [
+    {
+      "minutes": 5,
+      "muc_tieu": "Nêu được nhận xét ban đầu về các hoạt động thu nhận, lưu trữ, xử lí và truyền thông tin trong thực tiễn.",
+      "noi_dung": "Dùng sơ đồ máy tính ở SGK làm hoạt động mở đầu khác tiết trước. (SGK Tin học 6, tr. 11–12).",
+      "san_pham": "Sơ đồ gắn tên với thiết bị vào/bộ xử lí/bộ nhớ/thiết bị ra.",
+      "danh_gia": "GV nghe lí do và ghi lại điểm HS còn phân vân.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Dùng sơ đồ máy tính ở SGK làm hoạt động mở đầu khác tiết trước."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS ghi dự đoán trước khi trao đổi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai HS so sánh căn cứ đã dùng."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV liên hệ dự đoán với nội dung cần khám phá: Các hoạt động thu nhận, lưu trữ, xử lí và truyền thông tin trong thực tiễn."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Sơ đồ gắn tên với thiết bị vào/bộ xử lí/bộ nhớ/thiết bị ra.",
+        "Căn cứ thảo luận: Các hoạt động thu nhận, lưu trữ, xử lí và truyền thông tin trong thực tiễn."
+      ]
+    },
+    {
+      "minutes": 17,
+      "muc_tieu": "Giải thích được các hoạt động thu nhận, lưu trữ, xử lí và truyền thông tin trong thực tiễn.",
+      "noi_dung": "Giải thích nguyên lí xử lí thông tin của máy tính theo sơ đồ vào–xử lí–lưu trữ–ra. (SGK Tin học 6, tr. 11–12).",
+      "san_pham": "Luồng xử lí thông tin trên máy tính, có chức năng từng khâu.",
+      "danh_gia": "GV đối chiếu câu trả lời với kiến thức cần chốt và yêu cầu HS giải thích bằng ví dụ của tiết học.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "GV giao nhiệm vụ. Giải thích nguyên lí xử lí thông tin của máy tính theo sơ đồ vào–xử lí–lưu trữ–ra."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            {
+              "fig": "96606c55acacba8dd80f427d991fbac4265d7f5cbf114762d9a705977b51d4cd",
+              "width_cm": 7.4
+            },
+            {
+              "fig": "11aee13c5a2fbd458565fd9adf90a4691483dfa7c0acb18002535fd1226b56e7",
+              "width_cm": 7.4
+            },
+            "HS đối chiếu hình với nội dung đang học; ghi lại một chi tiết giúp giải thích kết quả."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Trong tình huống gõ tên vào máy, hiển thị tên rồi lưu lại, bộ phận nào đảm nhiệm từng việc?",
+            "HS chỉ vào chi tiết của hình hoặc kết quả thao tác làm căn cứ cho câu trả lời."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV đối chiếu câu trả lời với SGK và chốt ý chính."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Câu hỏi đối chiếu: Trong tình huống gõ tên vào máy, hiển thị tên rồi lưu lại, bộ phận nào đảm nhiệm từng việc?",
+        "Chốt kiến thức: Bàn phím nhận dữ liệu vào, bộ xử lí thực hiện lệnh, màn hình đưa kết quả ra, thiết bị lưu trữ giữ tệp sau khi lưu."
+      ]
+    },
+    {
+      "minutes": 15,
+      "muc_tieu": "Xác định chức năng của thiết bị nhập, lưu trữ, xử lí và xuất thông tin.",
+      "noi_dung": "Em chọn bộ phận nào để nhập tên, lưu tệp tên lớp và hiển thị danh sách? Chỉ trên máy bộ phận đảm nhiệm mỗi việc. (Vận dụng nội dung SGK Tin học 6, tr. 11–12).",
+      "san_pham": "Bảng ghép bộ phận máy tính với nhiệm vụ.",
+      "danh_gia": "Đối chiếu bài làm với đáp án và yêu cầu HS giải thích một quyết định.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Em chọn bộ phận nào để nhập tên, lưu tệp tên lớp và hiển thị danh sách? Chỉ trên máy bộ phận đảm nhiệm mỗi việc."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "Mức cơ bản: HS thực hiện nhiệm vụ, ghi kết quả và căn cứ."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Các cặp kiểm tra chéo sản phẩm. Mức nâng cao: dự đoán kết quả trong tình huống tiếp theo. Nếu tắt màn hình sau khi lưu tệp, tệp còn không? Vì sao?"
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV đối chiếu kết quả; HS chỉ rõ điểm đã sửa nếu có."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Bàn phím nhập kí tự, thiết bị lưu trữ giữ tệp, màn hình hiển thị danh sách. Bộ xử lí thực hiện lệnh xử lí dữ liệu."
+      ]
+    },
+    {
+      "minutes": 8,
+      "muc_tieu": "Vận dụng quy tắc đã học để giải thích một trường hợp mới.",
+      "noi_dung": "Nếu tắt màn hình sau khi lưu tệp, tệp còn không? Vì sao? (Liên hệ SGK Tin học 6, tr. 11–12).",
+      "san_pham": "Câu trả lời cá nhân có căn cứ cho trường hợp thay đổi.",
+      "danh_gia": "Đạt khi kết luận phù hợp với tình huống và có căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Nếu tắt màn hình sau khi lưu tệp, tệp còn không? Vì sao?"
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS suy nghĩ độc lập, đánh dấu dữ kiện thay đổi so với bài luyện tập."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Một HS trình bày; bạn khác kiểm tra bằng ví dụ hoặc thao tác."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV xác nhận đáp án, yêu cầu HS ghi điều kiện để kết luận đúng."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Tệp vẫn trên thiết bị lưu trữ. Màn hình chỉ hiển thị kết quả."
+      ]
+    }
+  ]
+}

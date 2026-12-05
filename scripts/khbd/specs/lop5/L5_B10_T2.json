@@ -1,311 +1,311 @@
 {
- "grade": 5,
- "classes": [
-  "5C1"
- ],
- "subject": "Tin học",
- "topic": "Chủ đề 6: Giải quyết vấn đề với sự trợ giúp của máy tính",
- "kind": "bai_hoc",
- "lesson_no": "10",
- "lesson_title": "Cấu trúc tuần tự",
- "tiet_in_lesson": 2,
- "tiet_total": 2,
- "ppct": 22,
- "week": 23,
- "prep_date": "02/01/2027",
- "teach_dates": {
-  "5C1": "07/01/2027"
- },
- "teach_date": "07/01/2027",
- "duration": 35,
- "sgk_pages": "54–55",
- "output": "KHBD_Tin_học/Lớp_5/Tuần_23/KHBD_Tin_hoc_Lớp_5_Tiet22_Bai_10_Cau_truc_tuan_tu_Tiet_2.docx",
- "figures_from": "KHBD_Tin_học/Lớp_5/_hinh_SGK/Bai_10/figures.json",
- "yccd": [
-  "Nêu được ví dụ cụ thể mô tả cấu trúc tuần tự.",
-  "Sử dụng được cấu trúc tuần tự trong một số chương trình Scratch đơn giản."
- ],
- "knowledge": [
-  "Chương trình mèo di chuyển: ba lệnh di chuyển 10 bước – trang phục kế tiếp – đợi 1 giây ghép tuần tự ba lần (Hình 74).",
-  "Lệnh trang phục kế tiếp: đổi trang phục của nhân vật; đổi liên tiếp các trang phục tạo hiệu ứng hoạt hình.",
-  "Đọc chương trình tuần tự: xác định lần lượt các hành động nhân vật thực hiện (Hình 75)."
- ],
- "nl_dac_thu": [
-  {
-   "code": "NLa",
-   "text": "Mở tệp chương trình mới, ghép 9 lệnh theo Hình 74 và lưu với tên MeoDiChuyen",
-   "acts": [
-    2
-   ]
-  },
-  {
-   "code": "NLc",
-   "text": "Đọc chương trình Hình 75 và kể đúng thứ tự 4 hành động của mèo trước khi chạy thử để kiểm tra",
-   "acts": [
-    3
-   ]
-  },
-  {
-   "code": "NLd",
-   "text": "Tự mô tả ý tưởng chào tạm biệt rồi chuyển thành chương trình Scratch dựa trên tệp XinChao đã làm",
-   "acts": [
-    4
-   ]
-  }
- ],
- "nls": [
-  {
-   "code": "3.2",
-   "desc": 0,
-   "text": "HS sửa chương trình XinChao thành chương trình nói “Tạm biệt!” và “Hẹn gặp lại!” rồi lưu thành tệp mới",
-   "acts": [
-    4
-   ]
-  },
-  {
-   "code": "3.1",
-   "desc": 0,
-   "text": "HS dùng lệnh trang phục kế tiếp xen giữa các lệnh di chuyển để tạo hiệu ứng mèo bước đi trên sân khấu",
-   "acts": [
-    2
-   ]
-  }
- ],
- "nl_chung": [
-  {
-   "name": "Giải quyết vấn đề và sáng tạo",
-   "text": "Tự tìm cách làm mèo bước chậm hơn hoặc nhanh hơn bằng cách đổi số giây trong lệnh đợi",
-   "acts": [
-    2
-   ]
-  },
-  {
-   "name": "Giao tiếp và hợp tác",
-   "text": "Đọc to cho bạn nghe lần lượt các hành động của mèo trong Hình 75 và cùng bạn sửa chỗ đọc sai",
-   "acts": [
-    3
-   ]
-  }
- ],
- "pham_chat": [
-  {
-   "name": "Chăm chỉ",
-   "text": "Ghép đủ 9 lệnh của chương trình MeoDiChuyen dù các lệnh lặp đi lặp lại",
-   "acts": [
-    2
-   ]
-  },
-  {
-   "name": "Nhân ái",
-   "text": "Chọn lời chào tạm biệt lịch sự, thân thiện cho nhân vật khi viết chương trình",
-   "acts": [
-    4
-   ]
-  }
- ],
- "equipment": {
-  "gv": [
-   "Máy tính có Scratch 3, máy chiếu; tệp MeoDiChuyen mẫu.",
-   "Hình SGK đã trích: bảng lệnh Nhiệm vụ 2, Hình 74, Hình 75 (SGK Tin học 5, trang 54–55)."
+  "grade": 5,
+  "classes": [
+    "5C1"
   ],
-  "hs": [
-   "SGK Tin học 5, trang 54–55.",
-   "Tệp XinChao đã lưu ở tiết trước trong thư mục của em."
+  "subject": "Tin học",
+  "topic": "Chủ đề 6: Giải quyết vấn đề với sự trợ giúp của máy tính",
+  "kind": "bai_hoc",
+  "lesson_no": "10",
+  "lesson_title": "Cấu trúc tuần tự",
+  "tiet_in_lesson": 2,
+  "tiet_total": 2,
+  "ppct": 22,
+  "week": 23,
+  "prep_date": "02/01/2027",
+  "teach_dates": {
+    "5C1": "07/01/2027"
+  },
+  "teach_date": "07/01/2027",
+  "duration": 35,
+  "sgk_pages": "54–55",
+  "output": "KHBD_Tin_học/Lớp_5/Tuần_23/KHBD_Tin_hoc_Lớp_5_Tiet22_Bai_10_Cau_truc_tuan_tu_Tiet_2.docx",
+  "figures_from": "KHBD_Tin_học/Lớp_5/_hinh_SGK/Bai_10/figures.json",
+  "yccd": [
+    "Nêu được ví dụ cụ thể mô tả cấu trúc tuần tự.",
+    "Sử dụng được cấu trúc tuần tự trong một số chương trình Scratch đơn giản."
+  ],
+  "knowledge": [
+    "Chương trình mèo di chuyển: ba lệnh di chuyển 10 bước – trang phục kế tiếp – đợi 1 giây ghép tuần tự ba lần (Hình 74).",
+    "Lệnh trang phục kế tiếp: đổi trang phục của nhân vật; đổi liên tiếp các trang phục tạo hiệu ứng hoạt hình.",
+    "Cách đọc chương trình tuần tự: xác định lần lượt các hành động nhân vật thực hiện (Hình 75)."
+  ],
+  "nl_dac_thu": [
+    {
+      "code": "NLa",
+      "text": "Mở tệp chương trình mới, ghép 9 lệnh theo Hình 74 và lưu với tên MeoDiChuyen",
+      "acts": [
+        2
+      ]
+    },
+    {
+      "code": "NLc",
+      "text": "Đọc chương trình Hình 75 và kể đúng thứ tự 4 hành động của mèo trước khi chạy thử để kiểm tra",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "code": "NLd",
+      "text": "Tự mô tả ý tưởng chào tạm biệt rồi chuyển thành chương trình Scratch dựa trên tệp XinChao đã làm",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "3.2",
+      "desc": 0,
+      "text": "HS sửa chương trình XinChao thành chương trình nói “Tạm biệt!” và “Hẹn gặp lại!” rồi lưu thành tệp mới",
+      "acts": [
+        4
+      ]
+    },
+    {
+      "code": "3.1",
+      "desc": 0,
+      "text": "HS dùng lệnh trang phục kế tiếp xen giữa các lệnh di chuyển để tạo hiệu ứng mèo bước đi trên sân khấu",
+      "acts": [
+        2
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Giải quyết vấn đề và sáng tạo",
+      "text": "Tự tìm cách làm mèo bước chậm hơn hoặc nhanh hơn bằng cách đổi số giây trong lệnh đợi",
+      "acts": [
+        2
+      ]
+    },
+    {
+      "name": "Giao tiếp và hợp tác",
+      "text": "Đọc to cho bạn nghe lần lượt các hành động của mèo trong Hình 75 và cùng bạn sửa chỗ đọc sai",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Chăm chỉ",
+      "text": "Ghép đủ 9 lệnh của chương trình MeoDiChuyen dù các lệnh lặp đi lặp lại",
+      "acts": [
+        2
+      ]
+    },
+    {
+      "name": "Nhân ái",
+      "text": "Chọn lời chào tạm biệt lịch sự, thân thiện cho nhân vật khi viết chương trình",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Máy tính có Scratch 3, máy chiếu; tệp MeoDiChuyen mẫu.",
+      "Hình SGK đã trích: bảng lệnh Nhiệm vụ 2, Hình 74, Hình 75 (SGK Tin học 5, trang 54–55)."
+    ],
+    "hs": [
+      "SGK Tin học 5, trang 54–55.",
+      "Tệp XinChao đã lưu ở tiết trước trong thư mục của em."
+    ]
+  },
+  "methods": [
+    "Thực hành theo bảng hành động – lệnh, chạy thử – quan sát – điều chỉnh.",
+    "Đọc hiểu chương trình trước khi chạy (dự đoán – kiểm chứng).",
+    "Làm việc cặp đôi."
+  ],
+  "activities": [
+    {
+      "minutes": 4,
+      "muc_tieu": "Nhắc lại cách máy thực hiện chương trình tuần tự đã tạo ở tiết trước.",
+      "noi_dung": "Mở tệp XinChao, chạy lại và trả lời: lệnh nào chạy đầu tiên, lệnh nào chạy cuối cùng? (ôn SGK trang 53).",
+      "san_pham": "Câu trả lời của HS về thứ tự thực hiện lệnh.",
+      "danh_gia": "Hỏi – đáp nhanh, GV gọi HS chưa chắc trả lời.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV yêu cầu mở và chạy XinChao, hỏi về lệnh đầu, lệnh cuối và cách máy thực hiện."
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS chạy chương trình và quan sát."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo",
+          "lines": [
+            "- 2 HS trả lời."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận",
+          "lines": [
+            "- GV: hôm nay làm chương trình mèo bước đi nhờ ghép tuần tự nhiều lệnh."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Lệnh đầu: di chuyển 100 bước (sau khi bấm cờ); lệnh cuối: nói Rất vui được gặp các bạn; các lệnh chạy lần lượt từ trên xuống."
+      ]
+    },
+    {
+      "minutes": 14,
+      "muc_tieu": "Tạo được chương trình tuần tự điều khiển mèo di chuyển và thay đổi động tác.",
+      "noi_dung": "Nhiệm vụ 2: tạo chương trình mèo thực hiện tuần tự 9 hành động (SGK trang 54–55, Hình 74) và đọc phần Lưu ý về trang phục.",
+      "san_pham": "Tệp MeoDiChuyen chạy đúng như Hình 74.",
+      "danh_gia": "GV kiểm tra trên máy: đủ 3 nhóm lệnh × 3 lần, đúng số 10 và 1, mèo đổi dáng 3 lần.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV chiếu bảng hành động – lệnh của Nhiệm vụ 2 và Hình 74, hỏi: lệnh nào làm mèo “thay đổi động tác”?",
+            {
+              "fig": "bang_NV2"
+            },
+            {
+              "fig": "74",
+              "width_cm": 3.5
+            }
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS mở tệp mới, ghép 1 bộ 3 lệnh, dùng chuột phải → Nhân bản để có đủ 3 bộ; chạy thử; lưu MeoDiChuyen.",
+            "- *Mức cơ bản:* ghép đủ 9 lệnh dưới lệnh cờ xanh, mèo bước 3 lần.",
+            "- *Mức nâng cao:* đổi đợi 1 giây thành 0.3 giây, so sánh mèo bước nhanh hay chậm hơn."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo",
+          "lines": [
+            "- HS chạy chương trình trên máy chiếu; cả lớp đếm số lần mèo đổi dáng."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận",
+          "lines": [
+            "- GV chốt kiến thức (cột bên phải); hỏi gợi mở: ba bộ lệnh giống hệt nhau – có cách viết ngắn hơn không? (sẽ học ở Bài 11)."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Lệnh trang phục kế tiếp (nhóm Hiển thị) đổi dáng mèo; mèo Scratch có 2 trang phục nên đổi qua lại tạo cảm giác đang bước.",
+        "- Kết quả: mèo tiến 3 lần, mỗi lần 10 bước (tổng 30 bước), đổi dáng 3 lần, mỗi lần dừng 1 giây – chương trình chạy khoảng 3 giây.",
+        "- Đợi 0.3 giây thì mèo bước nhanh hơn.",
+        "**Chốt kiến thức** (theo SGK trang 55): Một nhân vật có thể có nhiều trang phục; đổi trang phục liên tiếp bằng lệnh trang phục kế tiếp tạo hiệu ứng hoạt hình; các lệnh ghép nối tiếp được thực hiện lần lượt nên mèo đi – đổi dáng – dừng đúng thứ tự."
+      ]
+    },
+    {
+      "minutes": 7,
+      "muc_tieu": "Đọc hiểu và nhận ra cấu trúc tuần tự trong một chương trình cho sẵn.",
+      "noi_dung": "Phần Luyện tập: chương trình Hình 75 (SGK trang 55), câu a) và b).",
+      "san_pham": "Câu trả lời a), b) ghi vào vở.",
+      "danh_gia": "Cặp đôi đổi vở kiểm tra chéo; GV chạy chương trình Hình 75 để cả lớp đối chiếu.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV chiếu Hình 75, nêu câu hỏi a) Chương trình có cấu trúc tuần tự không? b) Nhân vật làm lần lượt những gì?",
+            {
+              "fig": "75",
+              "width_cm": 5
+            }
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS viết câu trả lời, đọc cho bạn nghe.",
+            "- *Mức cơ bản:* kể đúng 4 hành động theo thứ tự.",
+            "- *Mức nâng cao:* cho biết lời nói nào biến mất sau 2 giây, lời nào ở lại trên màn hình."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo",
+          "lines": [
+            "- 2 cặp trả lời; GV chạy chương trình để kiểm chứng."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận",
+          "lines": [
+            "- GV nhận xét, khen các cặp dự đoán đúng trước khi chạy."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- a) Có, các lệnh ghép nối tiếp nhau.",
+        "- b) Di chuyển 50 bước → nói “Xin chào bạn!” trong 2 giây → đổi trang phục → nói “Chúc bạn vui vẻ!”.",
+        "- “Xin chào bạn!” mất sau 2 giây; “Chúc bạn vui vẻ!” ở lại vì lệnh nói không có thời gian."
+      ]
+    },
+    {
+      "minutes": 10,
+      "muc_tieu": "Mô tả ý tưởng và tự viết chương trình tuần tự mới từ chương trình đã có.",
+      "noi_dung": "Phần Vận dụng câu 1, 2 (SGK trang 55): ý tưởng và chương trình mèo nói “Tạm biệt!”, “Hẹn gặp lại!”.",
+      "san_pham": "Ý tưởng 4 bước ghi vở; tệp TamBiet chạy đúng.",
+      "danh_gia": "GV chạy thử chương trình 3–4 HS, nhận xét ý tưởng và chương trình có khớp nhau không.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV: Mô tả ý tưởng như Hoạt động mục 1 nhưng nói “Tạm biệt!” và “Hẹn gặp lại!”, rồi mở XinChao sửa thành chương trình đó, lưu tên TamBiet."
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS viết 4 bước ý tưởng, sửa lời nói trong hai lệnh nói, chạy thử, lưu tệp mới (Tệp → Lưu về máy tính, đặt tên TamBiet).",
+            "- *Mức cơ bản:* chỉ thay hai lời nói.",
+            "- *Mức nâng cao:* thêm lệnh trang phục kế tiếp và lệnh di chuyển -100 bước để mèo quay về chỗ cũ khi chào tạm biệt."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo",
+          "lines": [
+            "- 2 HS đọc ý tưởng và chạy chương trình."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, dặn dò",
+          "lines": [
+            "- GV nhận xét; dặn chuẩn bị Bài 11 Cấu trúc lặp, giữ tệp MeoDiChuyen."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Ý tưởng: 1. Di chuyển 100 bước. 2. Nói “Tạm biệt!” trong 3 giây. 3. Kêu meo. 4. Nói “Hẹn gặp lại!”.",
+        "- Chương trình: Khi bấm vào lá cờ xanh → di chuyển 100 bước → nói Tạm biệt! trong 3 giây → phát âm thanh Meow đến hết → nói Hẹn gặp lại!",
+        "- Tệp TamBiet được lưu riêng, tệp XinChao vẫn giữ nguyên."
+      ]
+    }
+  ],
+  "rubric": [
+    {
+      "tieu_chi": "Tạo chương trình MeoDiChuyen",
+      "T": "Đủ 9 lệnh đúng thứ tự, biết nhân bản lệnh, lưu đúng tên.",
+      "H": "Đủ lệnh nhưng cần GV giúp ghép hoặc lưu.",
+      "C": "Chương trình thiếu lệnh, mèo không đổi dáng."
+    },
+    {
+      "tieu_chi": "Đọc hiểu chương trình Hình 75",
+      "T": "Trả lời đúng a), b) và giải thích lời nói nào biến mất.",
+      "H": "Trả lời đúng a), b).",
+      "C": "Kể sai thứ tự hành động."
+    },
+    {
+      "tieu_chi": "Vận dụng viết chương trình chào tạm biệt",
+      "T": "Viết ý tưởng 4 bước, chương trình chạy đúng, có thêm sáng tạo.",
+      "H": "Chương trình chạy đúng sau khi sửa lời nói.",
+      "C": "Chưa viết được ý tưởng hoặc chương trình."
+    }
   ]
- },
- "methods": [
-  "Thực hành theo bảng hành động – lệnh, chạy thử – quan sát – điều chỉnh.",
-  "Đọc hiểu chương trình trước khi chạy (dự đoán – kiểm chứng).",
-  "Làm việc cặp đôi."
- ],
- "activities": [
-  {
-   "minutes": 4,
-   "muc_tieu": "Nhắc lại cách máy thực hiện chương trình tuần tự đã tạo ở tiết trước.",
-   "noi_dung": "Mở tệp XinChao, chạy lại và trả lời: lệnh nào chạy đầu tiên, lệnh nào chạy cuối cùng? (ôn SGK trang 53).",
-   "san_pham": "Câu trả lời của HS về thứ tự thực hiện lệnh.",
-   "danh_gia": "Hỏi – đáp nhanh, GV gọi HS chưa chắc trả lời.",
-   "steps": [
-    {
-     "name": "Bước 1. Giao nhiệm vụ",
-     "lines": [
-      "- GV yêu cầu mở và chạy XinChao, hỏi về lệnh đầu, lệnh cuối và cách máy thực hiện."
-     ]
-    },
-    {
-     "name": "Bước 2. HS thực hiện",
-     "lines": [
-      "- HS chạy chương trình và quan sát."
-     ]
-    },
-    {
-     "name": "Bước 3. Báo cáo",
-     "lines": [
-      "- 2 HS trả lời."
-     ]
-    },
-    {
-     "name": "Bước 4. Kết luận",
-     "lines": [
-      "- GV: hôm nay làm chương trình mèo bước đi nhờ ghép tuần tự nhiều lệnh."
-     ]
-    }
-   ],
-   "ket_qua": [
-    "- Lệnh đầu: di chuyển 100 bước (sau khi bấm cờ); lệnh cuối: nói Rất vui được gặp các bạn; các lệnh chạy lần lượt từ trên xuống."
-   ]
-  },
-  {
-   "minutes": 14,
-   "muc_tieu": "Tạo được chương trình tuần tự điều khiển mèo di chuyển và thay đổi động tác.",
-   "noi_dung": "Nhiệm vụ 2: tạo chương trình mèo thực hiện tuần tự 9 hành động (SGK trang 54–55, Hình 74) và đọc phần Lưu ý về trang phục.",
-   "san_pham": "Tệp MeoDiChuyen chạy đúng như Hình 74.",
-   "danh_gia": "GV kiểm tra trên máy: đủ 3 nhóm lệnh × 3 lần, đúng số 10 và 1, mèo đổi dáng 3 lần.",
-   "steps": [
-    {
-     "name": "Bước 1. Giao nhiệm vụ",
-     "lines": [
-      "- GV chiếu bảng hành động – lệnh của Nhiệm vụ 2 và Hình 74, hỏi: lệnh nào làm mèo “thay đổi động tác”?",
-      {
-       "fig": "bang_NV2"
-      },
-      {
-       "fig": "74",
-       "width_cm": 3.5
-      }
-     ]
-    },
-    {
-     "name": "Bước 2. HS thực hiện",
-     "lines": [
-      "- HS mở tệp mới, ghép 1 bộ 3 lệnh, dùng chuột phải → Nhân bản để có đủ 3 bộ; chạy thử; lưu MeoDiChuyen.",
-      "- *Mức cơ bản:* ghép đủ 9 lệnh dưới lệnh cờ xanh, mèo bước 3 lần.",
-      "- *Mức nâng cao:* đổi đợi 1 giây thành 0.3 giây, so sánh mèo bước nhanh hay chậm hơn."
-     ]
-    },
-    {
-     "name": "Bước 3. Báo cáo",
-     "lines": [
-      "- HS chạy chương trình trên máy chiếu; cả lớp đếm số lần mèo đổi dáng."
-     ]
-    },
-    {
-     "name": "Bước 4. Kết luận",
-     "lines": [
-      "- GV chốt kiến thức (cột bên phải); hỏi gợi mở: ba bộ lệnh giống hệt nhau – có cách viết ngắn hơn không? (sẽ học ở Bài 11)."
-     ]
-    }
-   ],
-   "ket_qua": [
-    "- Lệnh trang phục kế tiếp (nhóm Hiển thị) đổi dáng mèo; mèo Scratch có 2 trang phục nên đổi qua lại tạo cảm giác đang bước.",
-    "- Kết quả: mèo tiến 3 lần, mỗi lần 10 bước (tổng 30 bước), đổi dáng 3 lần, mỗi lần dừng 1 giây – chương trình chạy khoảng 3 giây.",
-    "- Đợi 0.3 giây thì mèo bước nhanh hơn.",
-    "**Chốt kiến thức** (theo SGK trang 55): Một nhân vật có thể có nhiều trang phục; đổi trang phục liên tiếp bằng lệnh trang phục kế tiếp tạo hiệu ứng hoạt hình; các lệnh ghép nối tiếp được thực hiện lần lượt nên mèo đi – đổi dáng – dừng đúng thứ tự."
-   ]
-  },
-  {
-   "minutes": 7,
-   "muc_tieu": "Đọc hiểu và nhận ra cấu trúc tuần tự trong một chương trình cho sẵn.",
-   "noi_dung": "Phần Luyện tập: chương trình Hình 75 (SGK trang 55), câu a) và b).",
-   "san_pham": "Câu trả lời a), b) ghi vào vở.",
-   "danh_gia": "Cặp đôi đổi vở kiểm tra chéo; GV chạy chương trình Hình 75 để cả lớp đối chiếu.",
-   "steps": [
-    {
-     "name": "Bước 1. Giao nhiệm vụ",
-     "lines": [
-      "- GV chiếu Hình 75, nêu câu hỏi a) Chương trình có cấu trúc tuần tự không? b) Nhân vật làm lần lượt những gì?",
-      {
-       "fig": "75",
-       "width_cm": 5
-      }
-     ]
-    },
-    {
-     "name": "Bước 2. HS thực hiện",
-     "lines": [
-      "- HS viết câu trả lời, đọc cho bạn nghe.",
-      "- *Mức cơ bản:* kể đúng 4 hành động theo thứ tự.",
-      "- *Mức nâng cao:* cho biết lời nói nào biến mất sau 2 giây, lời nào ở lại trên màn hình."
-     ]
-    },
-    {
-     "name": "Bước 3. Báo cáo",
-     "lines": [
-      "- 2 cặp trả lời; GV chạy chương trình để kiểm chứng."
-     ]
-    },
-    {
-     "name": "Bước 4. Kết luận",
-     "lines": [
-      "- GV nhận xét, khen các cặp dự đoán đúng trước khi chạy."
-     ]
-    }
-   ],
-   "ket_qua": [
-    "- a) Có, các lệnh ghép nối tiếp nhau.",
-    "- b) Di chuyển 50 bước → nói “Xin chào bạn!” trong 2 giây → đổi trang phục → nói “Chúc bạn vui vẻ!”.",
-    "- “Xin chào bạn!” mất sau 2 giây; “Chúc bạn vui vẻ!” ở lại vì lệnh nói không có thời gian."
-   ]
-  },
-  {
-   "minutes": 10,
-   "muc_tieu": "Mô tả ý tưởng và tự viết chương trình tuần tự mới từ chương trình đã có.",
-   "noi_dung": "Phần Vận dụng câu 1, 2 (SGK trang 55): ý tưởng và chương trình mèo nói “Tạm biệt!”, “Hẹn gặp lại!”.",
-   "san_pham": "Ý tưởng 4 bước ghi vở; tệp TamBiet chạy đúng.",
-   "danh_gia": "GV chạy thử chương trình 3–4 HS, nhận xét ý tưởng và chương trình có khớp nhau không.",
-   "steps": [
-    {
-     "name": "Bước 1. Giao nhiệm vụ",
-     "lines": [
-      "- GV: Mô tả ý tưởng như Hoạt động mục 1 nhưng nói “Tạm biệt!” và “Hẹn gặp lại!”, rồi mở XinChao sửa thành chương trình đó, lưu tên TamBiet."
-     ]
-    },
-    {
-     "name": "Bước 2. HS thực hiện",
-     "lines": [
-      "- HS viết 4 bước ý tưởng, sửa lời nói trong hai lệnh nói, chạy thử, lưu tệp mới (Tệp → Lưu về máy tính, đặt tên TamBiet).",
-      "- *Mức cơ bản:* chỉ thay hai lời nói.",
-      "- *Mức nâng cao:* thêm lệnh trang phục kế tiếp và lệnh di chuyển -100 bước để mèo quay về chỗ cũ khi chào tạm biệt."
-     ]
-    },
-    {
-     "name": "Bước 3. Báo cáo",
-     "lines": [
-      "- 2 HS đọc ý tưởng và chạy chương trình."
-     ]
-    },
-    {
-     "name": "Bước 4. Kết luận, dặn dò",
-     "lines": [
-      "- GV nhận xét; dặn chuẩn bị Bài 11 Cấu trúc lặp, giữ tệp MeoDiChuyen."
-     ]
-    }
-   ],
-   "ket_qua": [
-    "- Ý tưởng: 1. Di chuyển 100 bước. 2. Nói “Tạm biệt!” trong 3 giây. 3. Kêu meo. 4. Nói “Hẹn gặp lại!”.",
-    "- Chương trình: Khi bấm vào lá cờ xanh → di chuyển 100 bước → nói Tạm biệt! trong 3 giây → phát âm thanh Meow đến hết → nói Hẹn gặp lại!",
-    "- Tệp TamBiet được lưu riêng, tệp XinChao vẫn giữ nguyên."
-   ]
-  }
- ],
- "rubric": [
-  {
-   "tieu_chi": "Tạo chương trình MeoDiChuyen",
-   "T": "Đủ 9 lệnh đúng thứ tự, biết nhân bản lệnh, lưu đúng tên.",
-   "H": "Đủ lệnh nhưng cần GV giúp ghép hoặc lưu.",
-   "C": "Chương trình thiếu lệnh, mèo không đổi dáng."
-  },
-  {
-   "tieu_chi": "Đọc hiểu chương trình Hình 75",
-   "T": "Trả lời đúng a), b) và giải thích lời nói nào biến mất.",
-   "H": "Trả lời đúng a), b).",
-   "C": "Kể sai thứ tự hành động."
-  },
-  {
-   "tieu_chi": "Vận dụng viết chương trình chào tạm biệt",
-   "T": "Viết ý tưởng 4 bước, chương trình chạy đúng, có thêm sáng tạo.",
-   "H": "Chương trình chạy đúng sau khi sửa lời nói.",
-   "C": "Chưa viết được ý tưởng hoặc chương trình."
-  }
- ]
 }
