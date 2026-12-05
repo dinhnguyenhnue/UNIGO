@@ -7,6 +7,26 @@ description: >
   phù hợp lứa tuổi. Giữ nguyên template Unigo (chân trang, đầu trang, vùng an toàn).
 ---
 
+## ƯU TIÊN SỐ 1 — QUY TRÌNH SLIDE SPEC → PPTX (Tin học, từ 12/2026; GV đã duyệt mẫu)
+
+> [!IMPORTANT]
+> Quy trình này thay cho các hướng dẫn kĩ thuật cũ bên dưới khi có mâu thuẫn. Mẫu thật là
+> `Hệ thống mẫu văn bản/Mẫu slide UNIGO.pptx` (KHÔNG phải "Mẫu slide có chân trang.pptx").
+
+1. Đọc spec KHBD của tiết (`scripts/khbd/specs/lop<G>/...json`) và SGK bài đó; dùng hình SGK đã cắt (`figures.json` của bài).
+2. Viết spec slide `scripts/khbd/slides/lop<G>/<cùng tên spec KHBD>.json` (mẫu đã duyệt: `slides/lop7/L7_B09_T1.json` THCS,
+   `slides/lop4/L4_B09_T1.json` Tiểu học). Loại slide: cover, question, explore, steps, knowledge, quiz, truefalse, practice,
+   apply, selfcheck, summary, thanks. Trình tự bám tiến trình KHBD: bìa → khởi động → khám phá/các bước (mỗi đơn vị kiến thức
+   1–2 slide, có hình SGK) → câu hỏi nhanh → ghi nhớ → thực hành 2 mức → vận dụng → tự đánh giá → tổng kết → dặn dò.
+3. Lời trên slide dành cho HS ("Em hãy…", "Em đoán xem…"), ngắn (≤ 3–4 ý/slide). Không đưa lời điều hành GV, mã năng lực,
+   "Mục tiêu:". Đáp án lấy đúng từ cột Kết quả của KHBD.
+4. Hình: chỉ dùng hình SGK đúng bài (không ảnh trang trí vô nghĩa); một hình không dùng quá 2 lần. Slide không có hình phù hợp
+   thì để thẻ chữ lớn. Ảnh AI chỉ dùng khi đã kết nối công cụ tạo ảnh (Adobe Firefly) và GV yêu cầu.
+5. `python scripts/khbd/render_slides.py <spec>` (lo vùng an toàn logo/chân trang, tự co chữ, hình rộng xếp phủ ngang,
+   đáp án hiện theo click, chuyển trang Fade) → `python scripts/khbd/check_slides.py "<spec...>"` phải ĐẠT →
+   xem ảnh: `scripts/khbd/preview_pptx.ps1` + `scripts/khbd/contact_sheet.py`, sửa chỗ chữ nhỏ/hình nhỏ.
+6. Tên file: cùng thư mục và tên với KHBD, thay tiền tố `KHBD_` bằng `Slide_`, đuôi `.pptx`.
+
 # Skill Tạo Slide Bài Giảng (Student-Facing)
 
 > [!IMPORTANT]

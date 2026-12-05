@@ -1,0 +1,108 @@
+{
+ "book": "Tin học 3",
+ "out_dir": "KHBD_Tin_học/Lớp_3/_hinh_SGK/Bai_11",
+ "figures": {
+  "62": {
+   "src": "SGK/Lớp_3/_trang_render/p51_1140x1600.jpeg",
+   "box": [
+    96,
+    1153,
+    1027,
+    1542
+   ],
+   "printed_page": 50,
+   "caption": "Hình 62. Màn hình làm việc của phần mềm trình chiếu"
+  },
+  "63": {
+   "src": "SGK/Lớp_3/_trang_render/p52_1140x1600.jpeg",
+   "box": [
+    158,
+    343,
+    1037,
+    782
+   ],
+   "printed_page": 51,
+   "caption": "Hình 63. Nhập văn bản vào trang đầu tiên"
+  },
+  "64": {
+   "src": "SGK/Lớp_3/_trang_render/p52_1140x1600.jpeg",
+   "box": [
+    113,
+    890,
+    1037,
+    1502
+   ],
+   "printed_page": 51,
+   "caption": "Hình 64. Thêm trang chiếu mới"
+  },
+  "65": {
+   "src": "SGK/Lớp_3/_trang_render/p53_1140x1600.jpeg",
+   "box": [
+    640,
+    38,
+    1024,
+    267
+   ],
+   "printed_page": 52,
+   "caption": "Hình 65. Chọn nút lệnh để chèn hình ảnh",
+   "width_cm": 6
+  },
+  "66": {
+   "src": "SGK/Lớp_3/_trang_render/p53_1140x1600.jpeg",
+   "box": [
+    133,
+    373,
+    1027,
+    836
+   ],
+   "printed_page": 52,
+   "caption": "Hình 66. Cửa sổ Insert Picture"
+  },
+  "KT": {
+   "src": "SGK/Lớp_3/_trang_render/p53_1140x1600.jpeg",
+   "box": [
+    103,
+    1033,
+    1027,
+    1527
+   ],
+   "printed_page": 52,
+   "caption": "Điều chỉnh kích thước hình ảnh (Bước 4, mục 1–2)",
+   "width_cm": 8
+  },
+  "VT": {
+   "src": "SGK/Lớp_3/_trang_render/p54_1140x1600.jpeg",
+   "box": [
+    113,
+    90,
+    1037,
+    557
+   ],
+   "printed_page": 53,
+   "caption": "Thay đổi vị trí hình ảnh (Bước 4)",
+   "width_cm": 8
+  },
+  "67": {
+   "src": "SGK/Lớp_3/_trang_render/p54_1140x1600.jpeg",
+   "box": [
+    116,
+    643,
+    1037,
+    1182
+   ],
+   "printed_page": 53,
+   "caption": "Hình 67. Kết quả chèn hình ảnh vào trang chiếu"
+  },
+  "68": {
+   "src": "SGK/Lớp_3/_trang_render/p55_1140x1600.jpeg",
+   "box": [
+    106,
+    218,
+    1022,
+    854
+   ],
+   "printed_page": 54,
+   "caption": "Hình 68. Lưu bài trình chiếu"
+  }
+ }
+}

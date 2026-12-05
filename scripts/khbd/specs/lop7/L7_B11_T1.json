@@ -1,0 +1,372 @@
+{
+ "grade": 7,
+ "kind": "bai_hoc",
+ "classes": [
+  "7A1"
+ ],
+ "teach_dates": {
+  "7A1": "26/01/2027"
+ },
+ "subject": "Tin học",
+ "topic": "Chủ đề 4: Ứng dụng tin học",
+ "lesson_no": "11",
+ "lesson_title": "Tạo bài trình chiếu",
+ "tiet_in_lesson": 1,
+ "tiet_total": 2,
+ "ppct": 25,
+ "week": 26,
+ "prep_date": "23/01/2027",
+ "duration": 45,
+ "sgk_pages": "55–57",
+ "output": "KHBD_Tin_học/Lớp_7/Tuần_26/KHBD_Tin_hoc_Lớp_7_Tiet25_Bai_11_Tao_bai_trinh_chieu_Tiet_1.docx",
+ "figures_from": "KHBD_Tin_học/Lớp_7/_hinh_SGK/Bai_11/figures.json",
+ "yccd": [
+  "Nêu chức năng cơ bản của phần mềm trình chiếu."
+ ],
+ "knowledge": [
+  "Hai chức năng cơ bản của phần mềm trình chiếu: tạo bài trình chiếu (lưu thành tệp, gồm các trang chiếu đánh số) và trình chiếu lên màn hình, máy chiếu.",
+  "Hiệu ứng động, hiệu ứng chuyển trang và các lĩnh vực thường dùng bài trình chiếu.",
+  "Trang tiêu đề (Title Slide), trang nội dung với tiêu đề trang (Title and Content) và mẫu bố trí nội dung trang chiếu (layout).",
+  "Cấu trúc phân cấp (danh sách kí hiệu đầu dòng nhiều cấp) và tác dụng làm bố cục mạch lạc, dễ hiểu."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLc",
+   "text": "Lí giải được vì sao chọn phần mềm trình chiếu thay cho phần mềm soạn thảo văn bản để báo cáo dự án Trường học xanh trước lớp",
+   "acts": [
+    1,
+    2
+   ]
+  },
+  {
+   "code": "NLd",
+   "text": "Sắp xếp một danh sách ý rời rạc về câu lạc bộ Tin học thành dàn ý phân cấp và chọn mẫu bố trí phù hợp cho từng trang chiếu",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "code": "NLa",
+   "text": "Nhận biết trên Hình 11.3, 11.4 thành phần trang tiêu đề, tiêu đề trang và vùng nội dung của trang chiếu PowerPoint",
+   "acts": [
+    2
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "5.2",
+   "desc": 0,
+   "text": "HS chỉ ra nhu cầu trình bày kết quả dự án cho nhiều người cùng xem và xác định phần mềm trình chiếu là công cụ đáp ứng nhu cầu đó",
+   "acts": [
+    1,
+    2
+   ]
+  },
+  {
+   "code": "1.3",
+   "desc": 1,
+   "text": "HS tổ chức nội dung báo cáo dự án thành các cấp ý (1. Ý tưởng, 2. Kế hoạch, 2.1, 2.2...) như Cách 2 của Hoạt động 3 để người xem dễ theo dõi",
+   "acts": [
+    2,
+    3
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Đóng vai An, Minh, Khoa đọc đoạn hội thoại mở đầu và nêu ý kiến riêng về cách làm bài báo cáo của nhóm",
+   "acts": [
+    1
+   ]
+  },
+  {
+   "name": "Tự chủ và tự học",
+   "text": "Tự trả lời ba câu hỏi củng cố (SGK tr.56–57) trước khi nghe GV chốt và tự sửa câu sai",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "name": "Giải quyết vấn đề và sáng tạo",
+   "text": "Đề xuất một dự án thiết thực của bản thân và phác thảo dàn ý phân cấp cho bài trình chiếu giới thiệu dự án đó",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Trách nhiệm",
+   "text": "Nhận phần việc trong nhóm báo cáo dự án Trường học xanh và ghi rõ tên mình vào bảng phân công",
+   "acts": [
+    4
+   ]
+  },
+  {
+   "name": "Chăm chỉ",
+   "text": "Hoàn thành dàn ý phân cấp đủ ba cấp, viết lại gọn gàng khi được bạn góp ý",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Nhân ái",
+   "text": "Lắng nghe và góp ý nhẹ nhàng, cụ thể khi nhận xét dàn ý của bạn khác nhóm",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính có Microsoft PowerPoint, máy chiếu; một bài trình chiếu mẫu 4 trang về dự án Trường học xanh.",
+   "Hình SGK đã trích: hai cách trình bày ở Hoạt động 3, Hình 11.3–11.4 (SGK Tin học 7, trang 57, 59).",
+   "Phiếu học tập gồm 3 câu hỏi củng cố (SGK tr.56–57) và bộ thẻ 10 ý về câu lạc bộ Tin học để sắp xếp phân cấp."
+  ],
+  "hs": [
+   "SGK Tin học 7, trang 55–57.",
+   "Vở ghi, bút màu để vẽ dàn ý phân cấp."
+  ]
+ },
+ "methods": [
+  "Đóng vai theo đoạn hội thoại mở đầu của SGK.",
+  "Dạy học hợp tác theo nhóm, kĩ thuật khăn trải bàn khi so sánh phần mềm soạn thảo và phần mềm trình chiếu.",
+  "Trò chơi xếp thẻ để tạo cấu trúc phân cấp."
+ ],
+ "activities": [
+  {
+   "minutes": 6,
+   "muc_tieu": "Gợi lại hiểu biết về phần mềm trình chiếu đã học ở Lớp 3, Lớp 4 và xác định nhu cầu làm bài báo cáo dự án (SGK tr.55).",
+   "noi_dung": "Đóng vai đoạn hội thoại của An, Minh, Khoa; trả lời 2 câu hỏi Hoạt động 1 (SGK tr.55).",
+   "san_pham": "Ý kiến của từng nhóm cho hai câu hỏi, có lí do chọn phần mềm.",
+   "danh_gia": "GV nghe và ghi lại các lí do HS đưa ra; chú ý những ý đúng về trình chiếu trước đông người.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- 3 HS đóng vai An, Minh, Khoa đọc đoạn hội thoại (SGK tr.55).",
+      "- GV nêu Hoạt động 1: (1) Em đã biết gì về phần mềm trình chiếu? (2) Khi tạo bài trình bày gồm văn bản, hình ảnh và nhiều đối tượng khác, em chọn phần mềm soạn thảo văn bản hay phần mềm trình chiếu? Vì sao?"
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- Nhóm 4 HS dùng khăn trải bàn: mỗi bạn ghi ý riêng ở góc của mình, sau đó thống nhất ở ô giữa."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 nhóm báo cáo; GV mở nhanh bài trình chiếu mẫu ở chế độ trình chiếu để HS kiểm chứng."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV dẫn dắt: phần mềm trình chiếu có những chức năng nào và một bài báo cáo cần bố cục ra sao – nội dung tiết học."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- (1) Đã biết: PowerPoint, trang chiếu, chèn chữ, hình ảnh, trình chiếu bằng phím F5.",
+    "- (2) Chọn phần mềm trình chiếu vì mỗi trang chiếu trình bày ngắn gọn một ý, kết hợp được văn bản, hình ảnh, âm thanh, video, có hiệu ứng và chiếu được lên màn hình lớn cho cả lớp cùng xem; phần mềm soạn thảo phù hợp với tài liệu để đọc, in."
+   ]
+  },
+  {
+   "minutes": 22,
+   "muc_tieu": "Hình thành hiểu biết về chức năng cơ bản của phần mềm trình chiếu, trang tiêu đề, tiêu đề trang, mẫu bố trí và cấu trúc phân cấp.",
+   "noi_dung": "Nhiệm vụ 1: đọc mục 1 (SGK tr.55–56), trả lời câu hỏi đúng/sai. Nhiệm vụ 2: Hoạt động 2 và mục 2 (SGK tr.56–57), quan sát Hình 11.3, 11.4. Nhiệm vụ 3: Hoạt động 3 và mục 3 (SGK tr.57).",
+   "san_pham": "Phiếu học tập có đáp án 3 câu hỏi củng cố; câu trả lời Hoạt động 2, Hoạt động 3.",
+   "danh_gia": "Chữa phiếu học tập theo đáp án; câu hỏi kiểm tra: “Trang nào trong Hình 11.3, 11.4 là trang tiêu đề? Vì sao?”.",
+   "steps": [
+    {
+     "name": "Nhiệm vụ 1. Chức năng cơ bản của phần mềm trình chiếu (7 phút)",
+     "lines": []
+    },
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV yêu cầu HS đọc mục 1 (SGK tr.55–56) và gạch chân hai chức năng cơ bản; làm câu hỏi đúng/sai a) – d) (SGK tr.56) trên phiếu."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS làm cá nhân 3 phút, đổi phiếu với bạn bên cạnh để chấm chéo."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 1 HS đọc đáp án, giải thích câu d)."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt kiến thức mục 1 (cột bên phải)."
+     ]
+    },
+    {
+     "name": "Nhiệm vụ 2. Tiêu đề của bài trình chiếu (7 phút)",
+     "lines": []
+    },
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV nêu Hoạt động 2 (SGK tr.56): Em thường trình bày các trang như thế nào? Tiêu đề bài trình chiếu nên đặt ở trang nào? Làm sao để nổi bật nội dung mỗi trang?",
+      "- GV chiếu hai trang chiếu ví dụ:",
+      {
+       "fig": "11.3-11.4"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS đọc mục 2 (SGK tr.56), chỉ ra trên hình: trang tiêu đề, tiêu đề trang, vùng nội dung; làm câu hỏi trắc nghiệm (SGK tr.57).",
+      "- *Mức cơ bản:* gọi đúng tên hai loại trang chiếu trên hình.",
+      "- *Mức nâng cao:* đề xuất thêm thông tin nên có ở trang tiêu đề của nhóm (tên dự án, chi đội, trường, ngày trình bày)."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 HS trả lời; GV mở Home → Layout trên PowerPoint cho HS thấy các mẫu bố trí Title Slide, Title and Content."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt kiến thức mục 2."
+     ]
+    },
+    {
+     "name": "Nhiệm vụ 3. Cấu trúc phân cấp (8 phút)",
+     "lines": []
+    },
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV chiếu hai cách trình bày ở Hoạt động 3 (SGK tr.57), hỏi: Cách nào dễ hiểu hơn? Vì sao?",
+      {
+       "fig": "HD3"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS so sánh, đếm số cấp ý ở Cách 2; làm câu hỏi “câu nào sai” (SGK tr.57)."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 HS trả lời; GV hỏi thêm: ý “Thời gian” ở Cách 2 thuộc ý lớn nào?"
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt kiến thức mục 3."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "**1. Chức năng cơ bản của phần mềm trình chiếu** (SGK tr.55–56)",
+    "- Tạo bài trình chiếu (soạn thảo, chỉnh sửa, định dạng; lưu thành tệp gồm các trang chiếu đánh số) và trình chiếu lên màn hình hoặc máy chiếu.",
+    "- Đáp án đúng/sai: a) Đúng; b) Đúng; c) Đúng; d) Sai (tính toán tự động là chức năng của phần mềm bảng tính).",
+    "**Chốt kiến thức** (theo hộp kiến thức SGK tr.56): Phần mềm trình chiếu dùng để tạo bài trình chiếu và trình chiếu nó; hiệu ứng làm bài trình bày sinh động; thường dùng cho hội thảo, hội nghị, dạy học, quảng cáo.",
+    "**2. Tiêu đề của bài trình chiếu** (SGK tr.56–57)",
+    "- Hình 11.3 là trang tiêu đề (trang đầu, cho biết chủ đề DỰ ÁN TRƯỜNG HỌC XANH, người thực hiện, ngày); Hình 11.4 là trang nội dung, tiêu đề trang “Nội dung trình bày” đặt trên cùng.",
+    "- Câu hỏi trắc nghiệm: D (phần mềm trình chiếu có sẵn các mẫu bố trí).",
+    "**Chốt kiến thức** (SGK tr.56): Trang đầu tiên là trang tiêu đề nêu chủ đề bài trình chiếu, sau đó là các trang nội dung; tiêu đề trang đặt ở đầu mỗi trang nội dung để làm nổi bật nội dung; có sẵn các mẫu bố trí nội dung trang chiếu.",
+    "**3. Cấu trúc phân cấp** (SGK tr.57)",
+    "- Cách 2 dễ hiểu hơn vì ý lớn – ý nhỏ tách bậc rõ ràng (3 cấp: 2. Kế hoạch → 2.2. Thực hiện → Thời gian), người xem thấy ngay bố cục.",
+    "- Câu hỏi: C sai (cấu trúc phân cấp có nhiều cấp, không phải các dấu đầu dòng ngang cấp nhau).",
+    "**Chốt kiến thức** (SGK tr.57): Cấu trúc phân cấp là danh sách kí hiệu đầu dòng nhiều cấp, giúp nội dung có bố cục mạch lạc, dễ hiểu và dễ quản lí."
+   ]
+  },
+  {
+   "minutes": 12,
+   "muc_tieu": "Luyện tập lập dàn ý phân cấp và chọn mẫu bố trí trang chiếu; trả lời Luyện tập 1 (SGK tr.60).",
+   "noi_dung": "Trò chơi xếp thẻ: sắp xếp 10 ý về “Câu lạc bộ Tin học khối 7” thành dàn ý 3 cấp cho một bài trình chiếu; nêu ưu điểm của cấu trúc phân cấp.",
+   "san_pham": "Dàn ý phân cấp dán trên giấy A3 của từng nhóm, có ghi mẫu bố trí cho từng trang; câu trả lời Luyện tập 1.",
+   "danh_gia": "GV đối chiếu với đáp án: đúng cấp của các ý con; trang đầu là trang tiêu đề.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV phát bộ thẻ (đã xáo trộn): Câu lạc bộ Tin học khối 7; Giới thiệu chung; Mục đích; Thời gian sinh hoạt: chiều thứ Năm; Hoạt động; Lập trình Scratch; Thiết kế bài trình chiếu; Thi tin học trẻ; Đăng kí tham gia; Hạn đăng kí: 15/02.",
+      "- Yêu cầu: xếp thành dàn ý gồm trang tiêu đề và các trang nội dung, trong mỗi trang có ý cấp 1, cấp 2."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- Nhóm 4 HS xếp thẻ, dán lên giấy A3, thụt lề ý cấp 2.",
+      "- *Mức cơ bản:* xếp đúng ý cấp 1 và cấp 2.",
+      "- *Mức nâng cao:* ghi bên cạnh mỗi trang tên mẫu bố trí (Title Slide hoặc Title and Content) và đặt tiêu đề trang."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- Các nhóm treo sản phẩm; GV chọn 2 dàn ý khác nhau để lớp nhận xét; GV hỏi Luyện tập 1 (SGK tr.60): ưu điểm của cấu trúc phân cấp là gì?"
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV nhận xét; lưu ý có thể có nhiều dàn ý đúng, miễn ý con đặt dưới đúng ý lớn."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Trang tiêu đề (Title Slide): Câu lạc bộ Tin học khối 7.",
+    "- Trang nội dung (Title and Content), một phương án: Giới thiệu chung → Mục đích, Thời gian sinh hoạt: chiều thứ Năm; Hoạt động → Lập trình Scratch, Thiết kế bài trình chiếu, Thi tin học trẻ; Đăng kí tham gia → Hạn đăng kí: 15/02.",
+    "- Luyện tập 1: Cấu trúc phân cấp giúp bố cục mạch lạc, người xem nhận ra ngay ý chính và ý phụ, người trình bày dễ quản lí, sắp xếp và mở rộng nội dung."
+   ]
+  },
+  {
+   "minutes": 5,
+   "muc_tieu": "Chuẩn bị nội dung cho bài trình chiếu Vận dụng (SGK tr.60) và cho phần thực hành tiết sau.",
+   "noi_dung": "Mỗi HS chọn một dự án thiết thực (làm sạch cảnh quan nhà em, trang trí thư viện, tái chế rác thải...), lập dàn ý phân cấp cho bài trình chiếu giới thiệu dự án; nhóm phân công phần việc cho bài báo cáo Trường học xanh.",
+   "san_pham": "Dàn ý phân cấp viết tay của dự án cá nhân (trang tiêu đề + 3 trang nội dung); bảng phân công nhóm.",
+   "danh_gia": "GV xem nhanh dàn ý của 3–4 HS, nhận xét về tiêu đề trang và số cấp; dàn ý hoàn chỉnh nộp đầu tiết sau.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV nêu nhiệm vụ Vận dụng (SGK tr.60): đề xuất dự án, trình bày mục tiêu, cách làm, tác dụng để thuyết phục người liên quan; tiết này lập dàn ý, tiết sau tạo tệp Baitaptinhoc7.pptx."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS chọn dự án, viết dàn ý vào vở; nhóm ghi bảng phân công: ai làm trang tiêu đề, trang Ý tưởng, trang Kế hoạch, trang Kết luận."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 HS đọc tên dự án và các tiêu đề trang của mình."
+     ]
+    },
+    {
+     "name": "Bước 4. Giao nhiệm vụ về nhà",
+     "lines": [
+      "- Hoàn chỉnh dàn ý (ít nhất 2 cấp ở mỗi trang nội dung); đọc trước mục 4 Thực hành (SGK tr.58–60)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Ví dụ dàn ý dự án “Tái chế rác thải”: trang tiêu đề (tên dự án, họ tên, lớp 7A1); trang Mục tiêu → giảm rác nhựa, tạo đồ dùng học tập; trang Cách làm → phân loại rác, làm hộp bút từ chai nhựa; trang Tác dụng → môi trường sạch, tiết kiệm.",
+    "- Bảng phân công có tên đủ 4 thành viên, mỗi bạn phụ trách ít nhất một trang chiếu."
+   ]
+  }
+ ]
+}

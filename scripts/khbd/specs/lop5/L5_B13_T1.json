@@ -1,0 +1,303 @@
+{
+ "grade": 5,
+ "classes": [
+  "5C1"
+ ],
+ "subject": "Tin học",
+ "topic": "Chủ đề 6: Giải quyết vấn đề với sự trợ giúp của máy tính",
+ "kind": "bai_hoc",
+ "lesson_no": "13",
+ "lesson_title": "Cấu trúc rẽ nhánh",
+ "tiet_in_lesson": 1,
+ "tiet_total": 2,
+ "ppct": 29,
+ "week": 30,
+ "prep_date": "20/02/2027",
+ "teach_dates": {
+  "5C1": "25/02/2027"
+ },
+ "teach_date": "25/02/2027",
+ "duration": 35,
+ "sgk_pages": "62–63",
+ "output": "KHBD_Tin_học/Lớp_5/Tuần_30/KHBD_Tin_hoc_Lớp_5_Tiet29_Bai_13_Cau_truc_re_nhanh_Tiet_1.docx",
+ "figures_from": "KHBD_Tin_học/Lớp_5/_hinh_SGK/Bai_13/figures.json",
+ "yccd": [
+  "Nêu ví dụ mô tả cấu trúc rẽ nhánh dạng thiếu và dạng đủ.",
+  "Sử dụng lệnh rẽ nhánh (nếu... thì, nếu... thì... nếu không thì) trong Scratch."
+ ],
+ "knowledge": [
+  "Cấu trúc rẽ nhánh: công việc được thực hiện hay không tuỳ thuộc điều kiện được thoả mãn hay không (qua đường khi đèn xanh).",
+  "Điều kiện và cách nói nếu… thì… trong kịch bản Mèo đổi màu: điều kiện “chạm vào con trỏ chuột”.",
+  "Hai dạng cấu trúc rẽ nhánh: dạng thiếu nếu <điều kiện> thì <công việc>; dạng đủ nếu <điều kiện> thì <công việc 1> nếu không thì <công việc 2>."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLc",
+   "text": "Tách được điều kiện “chạm vào con trỏ chuột” và việc “đổi màu” trong kịch bản Mèo đổi màu, Mèo trở về màu vàng để nói thành câu nếu… thì…",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "code": "NLd",
+   "text": "Viết lại các tình huống ở trường, ở nhà thành câu rẽ nhánh dạng thiếu và dạng đủ",
+   "acts": [
+    3,
+    4
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "5.3",
+   "desc": 1,
+   "text": "HS cùng nhóm phân tích kịch bản mèo đổi màu khi chạm con trỏ chuột để xác định đâu là điều kiện, đâu là công việc",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "code": "3.4",
+   "desc": 0,
+   "text": "HS liệt kê các bước của một quy tắc có điều kiện (đèn đỏ – đèn xanh) để chuẩn bị chuyển thành lệnh cho máy tính",
+   "acts": [
+    3,
+    4
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Đóng vai người đi bộ và người cầm đèn tín hiệu, nói to câu nếu… thì… nếu không thì… khi bạn đổi màu đèn",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Tự chủ và tự học",
+   "text": "Tự đọc phần kiến thức SGK trang 62–63 để phân biệt rẽ nhánh dạng thiếu và dạng đủ",
+   "acts": [
+    2
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Trách nhiệm",
+   "text": "Nêu đúng quy tắc chỉ qua đường khi đèn dành cho người đi bộ màu xanh và nhắc người thân làm theo",
+   "acts": [
+    1,
+    3
+   ]
+  },
+  {
+   "name": "Nhân ái",
+   "text": "Lắng nghe và góp ý nhẹ nhàng khi bạn nói nhầm giữa dạng thiếu và dạng đủ",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính có Scratch 3, máy chiếu; tệp mẫu Mèo đổi màu và Mèo trở về màu vàng để minh hoạ.",
+   "Hai tấm thẻ màu xanh, đỏ (đèn tín hiệu) cho trò chơi đóng vai.",
+   "Hình SGK đã trích: Hình 83 và hộp kiến thức hai dạng rẽ nhánh (SGK Tin học 5, trang 62–63)."
+  ],
+  "hs": [
+   "SGK Tin học 5, trang 62–63.",
+   "Vở ghi, bảng con."
+  ]
+ },
+ "methods": [
+  "Trực quan, liên hệ thực tế giao thông.",
+  "Đóng vai (người đi bộ – đèn tín hiệu).",
+  "Thảo luận nhóm, hỏi – đáp."
+ ],
+ "activities": [
+  {
+   "minutes": 5,
+   "muc_tieu": "Nhận ra có những việc làm hay không làm tuỳ vào một điều kiện.",
+   "noi_dung": "Tình huống qua đường với đèn tín hiệu Hình 83 (SGK trang 62); kể thêm việc có cấu trúc rẽ nhánh.",
+   "san_pham": "Ví dụ việc làm phụ thuộc điều kiện do HS kể.",
+   "danh_gia": "GV hỏi lại “điều kiện ở đây là gì?” với mỗi ví dụ HS kể.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV chiếu Hình 83, hỏi: khi nào em qua đường, khi nào em dừng lại? Kể thêm việc em làm hay không làm tuỳ vào một điều gì đó.",
+      {
+       "fig": "83",
+       "width_cm": 3
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS trao đổi cặp."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- 3 HS kể."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV: việc qua đường tuỳ thuộc màu đèn – đó là công việc có cấu trúc rẽ nhánh."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Đèn xanh thì qua đường, đèn đỏ thì dừng lại.",
+    "- Ví dụ: trời mưa thì mang áo mưa; hết giờ ra chơi (trống vào lớp) thì vào lớp; nước sôi thì tắt bếp."
+   ]
+  },
+  {
+   "minutes": 14,
+   "muc_tieu": "Hiểu cấu trúc rẽ nhánh và phân biệt được dạng thiếu, dạng đủ.",
+   "noi_dung": "Hoạt động 1 “Mèo đổi màu” (SGK trang 62), Hoạt động 2 “Mèo trở về màu vàng” và hộp kiến thức (SGK trang 63).",
+   "san_pham": "Câu trả lời 2 câu hỏi của mỗi hoạt động; bảng hai dạng rẽ nhánh trong vở.",
+   "danh_gia": "Bảng con: GV đọc câu, HS ghi T (thiếu) hoặc Đ (đủ); GV đếm số bảng đúng.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV chạy chương trình mẫu: mèo đổi màu khi chuột chạm vào. Hỏi Hoạt động 1: điều kiện để mèo đổi màu là gì? Mô tả bằng câu nếu… thì…",
+      "- GV chạy chương trình thứ hai: rời chuột thì mèo trở về màu vàng. Hỏi Hoạt động 2: nhân vật thay đổi thế nào khi chuột không chạm? Mô tả bằng nếu… thì…"
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- Nhóm 4 đọc SGK trang 62–63, ghi câu trả lời.",
+      "- *Mức cơ bản:* nói được câu nếu… thì… cho Hoạt động 1.",
+      "- *Mức nâng cao:* nói Hoạt động 2 bằng hai câu (dạng thiếu) rồi gộp thành một câu (dạng đủ)."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- Đại diện nhóm trình bày; cả lớp làm bảng con T/Đ với 3 câu GV đọc."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV chiếu hộp kiến thức và chốt (cột bên phải).",
+      {
+       "fig": "hai_dang"
+      }
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- HĐ1: điều kiện là “chạm vào con trỏ chuột”; câu: Nếu chạm con trỏ chuột thì mèo đổi màu.",
+    "- HĐ2: chuột không chạm thì mèo trở về màu vàng ban đầu; hai câu: Nếu chạm con trỏ chuột thì mèo đổi màu. Nếu không chạm con trỏ chuột thì mèo trở về màu ban đầu (dạng thiếu, dùng hai lần).",
+    "- Gộp một câu: Nếu chạm con trỏ chuột thì mèo đổi màu, nếu không thì mèo trở về màu ban đầu (dạng đủ).",
+    "**Chốt kiến thức** (theo SGK trang 62–63): Công việc làm hay không làm tuỳ vào điều kiện đúng hay sai là công việc có cấu trúc rẽ nhánh; rẽ nhánh có dạng thiếu (nếu… thì…) và dạng đủ (nếu… thì… nếu không thì…)."
+   ]
+  },
+  {
+   "minutes": 10,
+   "muc_tieu": "Luyện tập diễn đạt tình huống bằng cấu trúc rẽ nhánh dạng đủ và dạng thiếu.",
+   "noi_dung": "Câu hỏi SGK trang 63: dùng dạng đủ với điều kiện “đèn tín hiệu cho người đi bộ màu đỏ”; trò chơi đóng vai đèn tín hiệu; phân loại 4 câu cho sẵn.",
+   "san_pham": "Câu trả lời câu hỏi SGK; kết quả phân loại 4 câu.",
+   "danh_gia": "GV quan sát trò chơi, sửa ngay câu nói sai; chấm phần phân loại bằng giơ tay.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV nêu câu hỏi SGK trang 63; sau đó tổ chức trò chơi: 1 HS giơ thẻ đỏ/xanh, HS khác nói câu dạng đủ tương ứng.",
+      "- Phân loại thiếu/đủ: (1) Nếu trời mưa thì em mang áo mưa. (2) Nếu làm đúng thì được khen, nếu không thì làm lại. (3) Nếu hết giờ ra chơi thì vào lớp. (4) Nếu điểm từ 9 trở lên thì xếp loại Hoàn thành tốt, nếu không thì xếp loại Hoàn thành."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS chơi theo cặp, ghi phân loại vào vở.",
+      "- *Mức cơ bản:* trả lời đúng câu hỏi SGK và phân loại được 3/4 câu.",
+      "- *Mức nâng cao:* chuyển câu (1) thành dạng đủ bằng cách thêm vế nếu không thì."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- 2 cặp trình bày; cả lớp giơ tay cho từng câu."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV nhận xét: dạng đủ luôn có hai công việc, chỉ một trong hai được làm."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Câu hỏi SGK trang 63: Nếu đèn tín hiệu cho người đi bộ màu đỏ thì em dừng lại chờ, nếu không thì em đi qua đường.",
+    "- Phân loại: (1) thiếu; (2) đủ; (3) thiếu; (4) đủ.",
+    "- (1) dạng đủ: Nếu trời mưa thì em mang áo mưa, nếu không thì em đội mũ."
+   ]
+  },
+  {
+   "minutes": 6,
+   "muc_tieu": "Tự nêu được ví dụ rẽ nhánh gần gũi và mô tả theo cả hai dạng.",
+   "noi_dung": "Mỗi HS viết một ví dụ rẽ nhánh ở nhà hoặc ở trường theo dạng thiếu và dạng đủ; dự đoán lệnh Scratch sẽ học ở tiết sau (SGK trang 64).",
+   "san_pham": "Hai câu rẽ nhánh của mỗi HS.",
+   "danh_gia": "GV chọn 3 bài đọc to, cả lớp chỉ ra điều kiện và công việc.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV: viết một tình huống của em bằng hai cách nói (thiếu và đủ)."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS viết vào vở 2 phút."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- 3 HS đọc."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, dặn dò",
+     "lines": [
+      "- GV: tiết sau dùng lệnh nếu… thì… của Scratch để viết chương trình Mèo đổi màu."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Ví dụ: Nếu làm xong bài tập thì em được xem ti vi (thiếu); Nếu làm xong bài tập thì em xem ti vi, nếu không thì em tiếp tục làm bài (đủ)."
+   ]
+  }
+ ],
+ "rubric": [
+  {
+   "tieu_chi": "Nhận biết cấu trúc rẽ nhánh",
+   "T": "Chỉ đúng điều kiện và công việc trong HĐ1, HĐ2 và ví dụ đèn tín hiệu.",
+   "H": "Chỉ đúng điều kiện trong HĐ1.",
+   "C": "Chưa tách được điều kiện."
+  },
+  {
+   "tieu_chi": "Phân biệt dạng thiếu – dạng đủ",
+   "T": "Phân loại đúng 4/4 câu và chuyển được câu thiếu thành câu đủ.",
+   "H": "Phân loại đúng 3/4 câu.",
+   "C": "Phân loại đúng dưới 3 câu."
+  },
+  {
+   "tieu_chi": "Nêu ví dụ của bản thân",
+   "T": "Viết đúng một tình huống ở cả hai dạng.",
+   "H": "Viết đúng một dạng.",
+   "C": "Câu viết chưa có điều kiện rõ ràng."
+  }
+ ]
+}

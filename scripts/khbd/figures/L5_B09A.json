@@ -1,0 +1,72 @@
+{
+ "book": "Tin học 5",
+ "out_dir": "KHBD_Tin_học/Lớp_5/_hinh_SGK/Bai_09A",
+ "figures": {
+  "55": {
+   "src": "SGK/Lớp_5/all_extracted_images/p43_img1_2280x3201.jpeg",
+   "box": [
+    232,
+    1300,
+    2070,
+    1780
+   ],
+   "printed_page": 43,
+   "caption": "Hình 55. Thiệp chúc mừng"
+  },
+  "56": {
+   "src": "SGK/Lớp_5/all_extracted_images/p44_img1_2280x3201.jpeg",
+   "box": [
+    350,
+    1100,
+    2062,
+    1612
+   ],
+   "printed_page": 44,
+   "caption": "Hình 56. Thiệp chúc mừng (ghép chủ đề)"
+  },
+  "57-59": {
+   "src": "SGK/Lớp_5/all_extracted_images/p45_img1_2280x3201.jpeg",
+   "box": [
+    225,
+    205,
+    2070,
+    645
+   ],
+   "printed_page": 45,
+   "caption": "Hình 57, 58, 59. Ba bước tạo khung cho tấm thiệp"
+  },
+  "60": {
+   "src": "SGK/Lớp_5/all_extracted_images/p45_img1_2280x3201.jpeg",
+   "box": [
+    1462,
+    1225,
+    2075,
+    1680
+   ],
+   "printed_page": 45,
+   "caption": "Hình 60. Tấm thiệp kết quả"
+  },
+  "61a": {
+   "src": "SGK/Lớp_5/all_extracted_images/p45_img1_2280x3201.jpeg",
+   "box": [
+    1462,
+    1812,
+    2075,
+    2330
+   ],
+   "printed_page": 45,
+   "caption": "Hình 61a. Gợi ý thiệp phần Luyện tập"
+  },
+  "61b": {
+   "src": "SGK/Lớp_5/all_extracted_images/p45_img1_2280x3201.jpeg",
+   "box": [
+    1462,
+    2412,
+    2075,
+    2938
+   ],
+   "printed_page": 45,
+   "caption": "Hình 61b. Gợi ý thiệp phần Vận dụng"
+  }
+ }
+}

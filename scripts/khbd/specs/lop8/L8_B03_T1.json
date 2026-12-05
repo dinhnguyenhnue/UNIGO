@@ -1,0 +1,254 @@
+{
+  "grade": 8,
+  "kind": "bai_hoc",
+  "classes": [
+    "8A1"
+  ],
+  "teach_dates": {
+    "8A1": "11/09/2026"
+  },
+  "teach_date": "11/09/2026",
+  "prep_date": "05/09/2026",
+  "subject": "Tin học",
+  "topic": "Khai thác thông tin số",
+  "lesson_no": "3",
+  "lesson_title": "Thực hành: Khai thác thông tin số",
+  "tiet_in_lesson": 1,
+  "tiet_total": 2,
+  "ppct": 5,
+  "week": 6,
+  "duration": 45,
+  "sgk_pages": "14–15",
+  "output": "KHBD_Tin_học/Lớp_8/Tuần_06/KHBD_Tin_hoc_Lớp_8_Tiet05_Bai_3_Thuc_hanh_khai_thac_thong_tin_so_Tiet_1.docx",
+  "knowledge": [
+    "Từ khoá tìm kiếm, tiêu chí chọn nguồn và cách ghi dữ liệu cho bài trình chiếu về năng lượng tái tạo (SGK tr. 14–15)."
+  ],
+  "yccd": [
+    "Điều chỉnh truy vấn và lưu nguồn trả lời đúng câu hỏi nghiên cứu."
+  ],
+  "figures": {
+    "bd52615f709858c3f607cd5e2e6b7d5d5b3e1bf4597835699191d6b47d107d32": {
+      "file": "KHBD_Tin_học/Lớp_8/_hinh_SGK/Bai_03/t1_bd52615f7098.png",
+      "caption": "Nhiệm vụ tìm thông tin về năng lượng tái tạo (SGK Tin học 8, tr. 14–15)."
+    }
+  },
+  "batch_version": 1,
+  "sources": {
+    "sgk": "SGK/SGK_json/thcs-full/08-sgk-tin-hoc-8_full.json",
+    "lesson_id": "VN_GDPT2018_G08_TINHOC_BAI03",
+    "exercise": "Tình huống và đáp án do giáo viên thiết kế theo nội dung bài."
+  },
+  "nl_dac_thu": [
+    {
+      "code": "NLc",
+      "text": "Điều chỉnh truy vấn và lưu nguồn trả lời đúng câu hỏi nghiên cứu",
+      "acts": [
+        3,
+        4
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "1.1",
+      "desc": 1,
+      "text": "Điều chỉnh truy vấn và lưu nguồn trả lời đúng câu hỏi nghiên cứu; minh chứng là hai truy vấn và một thẻ nguồn về pin mặt trời",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Tự hoàn thiện và kiểm tra sản phẩm: Hai truy vấn và một thẻ nguồn về pin mặt trời",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Giao tiếp và hợp tác",
+      "text": "Trao đổi với bạn về tình huống “Nguồn tìm thấy mô tả giá bán chứ không giải thích nguyên lí. Có nên dùng làm căn cứ cho câu hỏi ban đầu” và bảo vệ kết luận bằng dữ kiện",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trung thực",
+      "text": "Ghi kết quả quan sát của bản thân khi thực hiện nhiệm vụ “Điều chỉnh truy vấn và lưu nguồn trả lời đúng câu hỏi nghiên cứu”, đánh dấu chỗ đã sửa sau khi đối chiếu",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Trách nhiệm",
+      "text": "Kiểm tra đủ các chi tiết trước khi nộp sản phẩm: Hai truy vấn và một thẻ nguồn về pin mặt trời",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Máy tính giáo viên, máy chiếu và máy tính cho học sinh thực hành theo cặp."
+    ],
+    "hs": [
+      "SGK Tin học 8, tr. 14–15. Hình trích theo bài, phiếu ghi kết quả và vở học sinh."
+    ]
+  },
+  "activities": [
+    {
+      "minutes": 5,
+      "muc_tieu": "Nêu được nhận xét ban đầu về từ khoá tìm kiếm, tiêu chí chọn nguồn và cách ghi dữ liệu cho bài trình chiếu về năng lượng tái tạo (SGK tr. 14–15).",
+      "noi_dung": "Từ tình huống SGK tr.14, xác định câu hỏi về nguồn năng lượng, ưu/nhược điểm và tình hình tại địa phương. (SGK Tin học 8, tr. 14–15).",
+      "san_pham": "Danh sách 2–3 câu hỏi nghiên cứu có thể tìm bằng nguồn số.",
+      "danh_gia": "GV nghe lí do và ghi lại điểm HS còn phân vân.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Từ tình huống SGK tr.14, xác định câu hỏi về nguồn năng lượng, ưu/nhược điểm và tình hình tại địa phương."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS ghi dự đoán trước khi trao đổi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai HS so sánh căn cứ đã dùng."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV liên hệ dự đoán với nội dung cần khám phá: Từ khoá tìm kiếm, tiêu chí chọn nguồn và cách ghi dữ liệu cho bài trình chiếu về năng lượng tái tạo (SGK tr. 14–15)."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Danh sách 2–3 câu hỏi nghiên cứu có thể tìm bằng nguồn số.",
+        "Căn cứ thảo luận: Từ khoá tìm kiếm, tiêu chí chọn nguồn và cách ghi dữ liệu cho bài trình chiếu về năng lượng tái tạo (SGK tr. 14–15)."
+      ]
+    },
+    {
+      "minutes": 17,
+      "muc_tieu": "Giải thích được từ khoá tìm kiếm, tiêu chí chọn nguồn và cách ghi dữ liệu cho bài trình chiếu về năng lượng tái tạo (SGK tr. 14–15).",
+      "noi_dung": "Dùng từ khóa theo câu hỏi; đối chiếu nguồn của cơ quan/tổ chức với nguồn khác; ghi tác giả/tổ chức, đường dẫn, năm và nội dung liên quan (SGK tr.15, Bảng 3.1). (SGK Tin học 8, tr. 14–15).",
+      "san_pham": "Bảng tìm kiếm gồm thông tin, địa chỉ nguồn, nguồn gốc và thời gian.",
+      "danh_gia": "GV đối chiếu câu trả lời với kiến thức cần chốt và yêu cầu HS giải thích bằng ví dụ của tiết học.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "GV giao nhiệm vụ. Dùng từ khóa theo câu hỏi; đối chiếu nguồn của cơ quan/tổ chức với nguồn khác; ghi tác giả/tổ chức, đường dẫn, năm và nội dung liên quan (SGK tr.15, Bảng 3.1)."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            {
+              "fig": "bd52615f709858c3f607cd5e2e6b7d5d5b3e1bf4597835699191d6b47d107d32",
+              "width_cm": 7.4
+            },
+            "HS đối chiếu hình với nội dung đang học; ghi lại một chi tiết giúp giải thích kết quả."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Muốn biết nguyên lí hoạt động của pin mặt trời, cần lưu những gì ngoài đường dẫn?",
+            "HS chỉ vào chi tiết của hình hoặc kết quả thao tác làm căn cứ cho câu trả lời."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV đối chiếu câu trả lời với SGK và chốt ý chính."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Câu hỏi đối chiếu: Muốn biết nguyên lí hoạt động của pin mặt trời, cần lưu những gì ngoài đường dẫn?",
+        "Chốt kiến thức: Ghi câu hỏi nghiên cứu, từ khoá, tên nguồn, tác giả hoặc đơn vị, thời điểm nếu có và dữ kiện trả lời trực tiếp cho câu hỏi."
+      ]
+    },
+    {
+      "minutes": 15,
+      "muc_tieu": "Điều chỉnh truy vấn và lưu nguồn trả lời đúng câu hỏi nghiên cứu.",
+      "noi_dung": "Tìm một nguồn giải thích cách pin mặt trời tạo điện. Ghi truy vấn ban đầu, truy vấn đã thu hẹp, tên nguồn và một dữ kiện dùng được. (Vận dụng nội dung SGK Tin học 8, tr. 14–15).",
+      "san_pham": "Hai truy vấn và một thẻ nguồn về pin mặt trời.",
+      "danh_gia": "Đối chiếu bài làm với đáp án và yêu cầu HS giải thích một quyết định.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Tìm một nguồn giải thích cách pin mặt trời tạo điện. Ghi truy vấn ban đầu, truy vấn đã thu hẹp, tên nguồn và một dữ kiện dùng được."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "Mức cơ bản: HS thực hiện nhiệm vụ, ghi kết quả và căn cứ."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Các cặp kiểm tra chéo sản phẩm. Mức nâng cao: dự đoán kết quả trong tình huống tiếp theo. Nguồn tìm thấy mô tả giá bán chứ không giải thích nguyên lí. Có nên dùng làm căn cứ cho câu hỏi ban đầu?"
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV đối chiếu kết quả; HS chỉ rõ điểm đã sửa nếu có."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Ví dụ thu hẹp từ “năng lượng” xuống “nguyên lí pin mặt trời tạo điện”. Dữ kiện phải trả lời câu hỏi, có đường dẫn hoặc thông tin đủ để người khác tìm lại."
+      ]
+    },
+    {
+      "minutes": 8,
+      "muc_tieu": "Vận dụng quy tắc đã học để giải thích một trường hợp mới.",
+      "noi_dung": "Nguồn tìm thấy mô tả giá bán chứ không giải thích nguyên lí. Có nên dùng làm căn cứ cho câu hỏi ban đầu? (Liên hệ SGK Tin học 8, tr. 14–15).",
+      "san_pham": "Câu trả lời cá nhân có căn cứ cho trường hợp thay đổi.",
+      "danh_gia": "Đạt khi kết luận phù hợp với tình huống và có căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Nguồn tìm thấy mô tả giá bán chứ không giải thích nguyên lí. Có nên dùng làm căn cứ cho câu hỏi ban đầu?"
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS suy nghĩ độc lập, đánh dấu dữ kiện thay đổi so với bài luyện tập."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Một HS trình bày; bạn khác kiểm tra bằng ví dụ hoặc thao tác."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV xác nhận đáp án, yêu cầu HS ghi điều kiện để kết luận đúng."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Không phù hợp; cần đổi truy vấn và tìm nguồn giải thích quá trình chuyển đổi năng lượng."
+      ]
+    }
+  ]
+}

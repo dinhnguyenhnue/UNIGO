@@ -1,0 +1,16 @@
+{
+ "book": "Tin học 4",
+ "out_dir": "KHBD_Tin_học/Lớp_4/_hinh_SGK/Bai_14",
+ "figures": {
+  "B4": {"src": "SGK/Lớp_4/_trang_render/p66.jpg", "box": [100, 138, 984, 724], "printed_page": 64, "width_cm": 12, "caption": "Bảng 4. Một số lệnh cơ bản sử dụng trong chương trình “Điều khiển rô-bốt”"},
+  "64": {"src": "SGK/Lớp_4/_trang_render/p66.jpg", "box": [174, 797, 986, 1386], "printed_page": 64, "width_cm": 12, "caption": "Hình 64. Các thao tác để tạo chương trình"},
+  "65": {"src": "SGK/Lớp_4/_trang_render/p67.jpg", "box": [768, 86, 977, 256], "printed_page": 65, "width_cm": 4.5, "caption": "Hình 65. Khối lệnh"},
+  "CH": {"src": "SGK/Lớp_4/_trang_render/p67.jpg", "box": [112, 549, 628, 848], "printed_page": 65, "width_cm": 8, "caption": "Câu hỏi ghép lệnh với nhóm lệnh"},
+  "66": {"src": "SGK/Lớp_4/_trang_render/p67.jpg", "box": [808, 486, 972, 1150], "printed_page": 65, "width_cm": 4, "caption": "Hình 66. Chương trình “Điều khiển rô-bốt”"},
+  "67": {"src": "SGK/Lớp_4/_trang_render/p67.jpg", "box": [538, 1228, 996, 1400], "printed_page": 65, "caption": "Hình 67. Danh sách nhóm lệnh mở rộng"},
+  "68": {"src": "SGK/Lớp_4/_trang_render/p68.jpg", "box": [243, 493, 842, 612], "printed_page": 66, "caption": "Hình 68. Thay đổi số bước"},
+  "LT1": {"src": "SGK/Lớp_4/_trang_render/p69.jpg", "box": [113, 512, 982, 758], "printed_page": 67, "width_cm": 12, "caption": "Bốn chương trình ở câu Luyện tập 1"},
+  "VD1": {"src": "SGK/Lớp_4/_trang_render/p69.jpg", "box": [712, 962, 988, 1078], "printed_page": 67, "width_cm": 5, "caption": "Nhân vật mèo bị lộn ngược và sau khi đặt kiểu xoay"},
+  "69": {"src": "SGK/Lớp_4/_trang_render/p69.jpg", "box": [684, 1172, 982, 1340], "printed_page": 67, "width_cm": 6, "caption": "Hình 69. Mô phỏng đường đi của mèo"}
+ }
+}

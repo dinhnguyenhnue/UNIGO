@@ -1,0 +1,301 @@
+{
+ "grade": 5,
+ "classes": [
+  "5C1"
+ ],
+ "subject": "Tin học",
+ "topic": "Chủ đề 6: Giải quyết vấn đề với sự trợ giúp của máy tính",
+ "kind": "bai_hoc",
+ "lesson_no": "11",
+ "lesson_title": "Cấu trúc lặp",
+ "tiet_in_lesson": 1,
+ "tiet_total": 2,
+ "ppct": 23,
+ "week": 24,
+ "prep_date": "09/01/2027",
+ "teach_dates": {
+  "5C1": "14/01/2027"
+ },
+ "teach_date": "14/01/2027",
+ "duration": 35,
+ "sgk_pages": "56–57",
+ "output": "KHBD_Tin_học/Lớp_5/Tuần_24/KHBD_Tin_hoc_Lớp_5_Tiet23_Bai_11_Cau_truc_lap_Tiet_1.docx",
+ "figures_from": "KHBD_Tin_học/Lớp_5/_hinh_SGK/Bai_11/figures.json",
+ "yccd": [
+  "Nêu được ví dụ cụ thể mô tả cấu trúc lặp.",
+  "Phân biệt các lệnh lặp trong Scratch (lặp số lần biết trước, lặp liên tục, lặp có điều kiện)."
+ ],
+ "knowledge": [
+  "Cấu trúc lặp: công việc được thực hiện lặp lại nhiều lần (ví dụ bài tập nhảy đập bóng 20 lần).",
+  "Chương trình có cấu trúc lặp: lệnh hoặc khối lệnh được thực hiện lặp lại; khối 3 lệnh lặp 3 lần ở Hình 77a viết gọn bằng lệnh lặp lại 3 ở Hình 77b.",
+  "Thành phần của lệnh lặp lại: số lần lặp và khối lệnh được lặp đặt bên trong."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLc",
+   "text": "Tìm ra khối 3 lệnh di chuyển 10 bước – trang phục kế tiếp – đợi 1 giây xuất hiện 3 lần trong chương trình MeoDiChuyen và thay bằng một lệnh lặp lại 3",
+   "acts": [
+    2,
+    3
+   ]
+  },
+  {
+   "code": "NLa",
+   "text": "Kéo lệnh lặp lại từ nhóm Điều khiển, đặt bao quanh khối lệnh cần lặp và xoá hai bộ lệnh thừa trong tệp MeoDiChuyen",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "3.4",
+   "desc": 0,
+   "text": "HS viết lại chương trình 10 lệnh của Hình 77a thành chương trình 5 lệnh dùng lặp lại 3 mà mèo vẫn hoạt động như cũ",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "code": "3.2",
+   "desc": 0,
+   "text": "HS chỉnh số lần lặp trong chương trình MeoDiChuyen từ 3 lên 6 để mèo đi xa hơn và lưu thành tệp MeoDiChuyenLap",
+   "acts": [
+    3,
+    4
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Tự chủ và tự học",
+   "text": "Tự đếm số lần lặp và số lệnh trong Hình 77a, 77b để thấy chương trình dùng lệnh lặp ngắn hơn bao nhiêu lệnh",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Kể cho nhóm nghe các việc ở trường, ở nhà em làm lặp lại nhiều lần và nghe bạn bổ sung",
+   "acts": [
+    1,
+    4
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Chăm chỉ",
+   "text": "Thử nhiều số lần lặp khác nhau và ghi lại quãng đường mèo đi được với mỗi số",
+   "acts": [
+    4
+   ]
+  },
+  {
+   "name": "Trung thực",
+   "text": "Tự nhận lỗi khi đặt lệnh lặp sai chỗ làm mèo không bước và nhờ bạn kiểm tra lại",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính có Scratch 3, máy chiếu; tệp MeoDiChuyen mẫu (Bài 10).",
+   "Hình SGK đã trích: Hình 76, 77 (SGK Tin học 5, trang 56)."
+  ],
+  "hs": [
+   "SGK Tin học 5, trang 56–57.",
+   "Tệp MeoDiChuyen đã lưu ở Bài 10."
+  ]
+ },
+ "methods": [
+  "Trực quan: so sánh chương trình dài và chương trình dùng lệnh lặp.",
+  "Thực hành cải tiến chương trình đã có.",
+  "Kĩ thuật động não, thảo luận nhóm nhỏ."
+ ],
+ "activities": [
+  {
+   "minutes": 5,
+   "muc_tieu": "Nhận ra những việc phải làm lặp lại nhiều lần trong học tập, sinh hoạt.",
+   "noi_dung": "Tình huống bài tập nhảy đập bóng ở Hình 76 (SGK trang 56); kể thêm việc làm lặp lại.",
+   "san_pham": "Danh sách việc lặp lại nhiều lần do nhóm kể.",
+   "danh_gia": "GV ghi nhận ví dụ đúng, hỏi thêm “lặp mấy lần?” để chuẩn bị cho phân biệt số lần lặp.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV chiếu Hình 76: bạn nhỏ nhảy lên đập bóng 20 lần. Hỏi: động tác này có gì đặc biệt? Kể thêm việc em làm lặp lại nhiều lần.",
+      {
+       "fig": "76",
+       "width_cm": 5
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- Nhóm 4 động não 1 phút."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- Mỗi nhóm nêu 2 ví dụ, không trùng nhóm trước."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV: những việc làm đi làm lại như vậy có cấu trúc lặp."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Động tác nhảy – đập bóng được làm lặp lại 20 lần.",
+    "- Ví dụ khác: nhảy dây 50 cái, chạy 3 vòng sân, đánh răng mỗi sáng, chép mỗi từ mới 3 lần."
+   ]
+  },
+  {
+   "minutes": 12,
+   "muc_tieu": "Hiểu cấu trúc lặp và nhận biết lệnh lặp trong chương trình Scratch.",
+   "noi_dung": "Hoạt động “Cấu trúc lặp” với chương trình Hình 74 (Bài 10), đọc kiến thức và Hình 77 (SGK trang 56–57), câu hỏi chỉ ra lệnh lặp ở Hình 77b (SGK trang 57).",
+   "san_pham": "Câu trả lời: khối 3 lệnh lặp 3 lần; lệnh lặp là lặp lại 3.",
+   "danh_gia": "Hỏi – đáp, HS lên chỉ trên hình chiếu; GV kiểm tra hiểu “khối lệnh được lặp” là phần nằm bên trong.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV chiếu lại chương trình MeoDiChuyen (Bài 10) và hỏi: khối lệnh nào được lặp lại, mấy lần? Có cách nào viết ngắn hơn?",
+      "- GV chiếu Hình 77, yêu cầu so sánh a) và b):",
+      {
+       "fig": "77"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS đọc SGK trang 56, đếm số lệnh ở hai chương trình.",
+      "- *Mức cơ bản:* chỉ ra khối lệnh được lặp và số lần lặp.",
+      "- *Mức nâng cao:* nói chương trình b) ít hơn a) mấy lệnh và muốn mèo bước 10 lần thì sửa chỗ nào."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- HS trả lời; 1 HS lên bảng khoanh lệnh lặp ở Hình 77b (câu hỏi SGK trang 57)."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV chốt kiến thức (cột bên phải)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Khối lệnh di chuyển 10 bước – trang phục kế tiếp – đợi 1 giây được lặp 3 lần.",
+    "- Hình 77a có 10 lệnh, Hình 77b chỉ có 5 lệnh (cờ xanh, lặp lại 3 và 3 lệnh bên trong) – ngắn hơn 5 lệnh.",
+    "- Lệnh lặp ở Hình 77b là lệnh lặp lại 3; muốn bước 10 lần chỉ cần sửa số 3 thành 10.",
+    "**Chốt kiến thức** (theo SGK trang 57): Trong cấu trúc lặp, công việc được làm lặp lại; trong chương trình có cấu trúc lặp, một lệnh hoặc một khối lệnh được thực hiện lặp lại."
+   ]
+  },
+  {
+   "minutes": 12,
+   "muc_tieu": "Dùng được lệnh lặp lại để viết gọn chương trình đã có.",
+   "noi_dung": "Sửa tệp MeoDiChuyen (Bài 10) thành chương trình như Hình 77b (SGK trang 56), chạy thử, so sánh với chương trình cũ.",
+   "san_pham": "Tệp MeoDiChuyenLap dùng lệnh lặp lại 3, mèo hoạt động giống Hình 77a.",
+   "danh_gia": "GV kiểm tra trên máy: lệnh lặp bao đúng 3 lệnh, đã xoá 2 bộ lệnh thừa, chạy giống cũ, lưu tên mới.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV làm mẫu: kéo lệnh lặp lại (nhóm Điều khiển) đặt dưới lệnh cờ xanh sao cho nó “ôm” bộ lệnh đầu tiên; kéo hai bộ lệnh còn lại ra vùng lệnh để xoá; sửa số 10 thành 3."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS sửa trên máy, bấm cờ xanh, so sánh với tệp cũ; lưu với tên MeoDiChuyenLap.",
+      "- *Mức cơ bản:* chương trình chạy giống Hình 77b.",
+      "- *Mức nâng cao:* đổi số lần lặp thành 6 và cho biết mèo đi tổng bao nhiêu bước, mất khoảng bao nhiêu giây."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- 2 HS trình bày; một HS cố ý để lệnh lặp rời khỏi cờ xanh để cả lớp thấy chương trình không chạy."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV nhắc: khối lệnh cần lặp phải nằm trong “miệng” lệnh lặp; lệnh lặp phải gắn dưới lệnh sự kiện."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Chương trình: Khi bấm vào lá cờ xanh → lặp lại 3 { di chuyển 10 bước; trang phục kế tiếp; đợi 1 giây }.",
+    "- Mèo bước 3 lần, tổng 30 bước, khoảng 3 giây – giống hệt chương trình 10 lệnh.",
+    "- Lặp lại 6: mèo đi 60 bước, khoảng 6 giây."
+   ]
+  },
+  {
+   "minutes": 6,
+   "muc_tieu": "Mô tả được một việc trong đời sống bằng cấu trúc lặp có số lần cụ thể.",
+   "noi_dung": "Chọn một việc lặp lại (ví dụ tưới 5 chậu cây) và mô tả: lặp lại mấy lần, mỗi lần làm gì.",
+   "san_pham": "Câu mô tả dạng “Lặp lại … lần: …”.",
+   "danh_gia": "GV nhận xét mô tả đã nêu đủ số lần và việc được lặp chưa.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV nêu mẫu: “Lặp lại 3 lần: chép từ mới vào vở”. HS tự viết một câu tương tự."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS viết vào vở."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- 3 HS đọc; cả lớp chỉ ra phần “số lần” và phần “việc được lặp”."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, dặn dò",
+     "lines": [
+      "- GV dặn: tiết sau tìm hiểu đủ ba loại lệnh lặp của Scratch (SGK trang 57–58)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Ví dụ: “Lặp lại 5 lần: múc nước, tưới một chậu cây”; số lần = 5, việc được lặp = múc nước và tưới."
+   ]
+  }
+ ],
+ "rubric": [
+  {
+   "tieu_chi": "Nêu ví dụ cấu trúc lặp",
+   "T": "Nêu 2 ví dụ có số lần lặp và việc được lặp rõ ràng.",
+   "H": "Nêu 1 ví dụ đúng.",
+   "C": "Ví dụ chưa có yếu tố lặp lại."
+  },
+  {
+   "tieu_chi": "Nhận biết lệnh lặp ở Hình 77",
+   "T": "Chỉ đúng lệnh lặp, khối lệnh lặp, số lần và so sánh số lệnh.",
+   "H": "Chỉ đúng lệnh lặp và số lần.",
+   "C": "Chưa chỉ được lệnh lặp."
+  },
+  {
+   "tieu_chi": "Sửa chương trình dùng lệnh lặp",
+   "T": "Tự sửa đúng, thử số lần khác, lưu tên mới.",
+   "H": "Sửa đúng khi có GV hướng dẫn.",
+   "C": "Lệnh lặp đặt sai, chương trình không chạy như cũ."
+  }
+ ]
+}

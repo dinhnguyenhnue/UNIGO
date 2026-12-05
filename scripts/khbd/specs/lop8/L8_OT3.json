@@ -1,0 +1,279 @@
+{
+ "grade": 8,
+ "classes": [
+  "8A1"
+ ],
+ "subject": "Tin học",
+ "kind": "on_tap",
+ "topic": "Chủ đề 4: Ứng dụng tin học; Chủ đề 5: Giải quyết vấn đề với sự trợ giúp của máy tính",
+ "lesson_no": "ÔN TẬP",
+ "lesson_title": "Đánh giá định kỳ 3",
+ "tiet_in_lesson": 1,
+ "tiet_total": 1,
+ "ppct": 27,
+ "week": 28,
+ "prep_date": "06/02/2027",
+ "teach_date": "12/02/2027",
+ "teach_dates": {
+  "8A1": "12/02/2027"
+ },
+ "duration": 45,
+ "sgk_pages": "42–55, 73–75",
+ "output": "KHBD_Tin_học/Lớp_8/Tuần_28/KHBD_Tin_hoc_Lớp_8_Tiet27_On_tap_Danh_gia_dinh_ky_3.docx",
+ "yccd": [
+  "Hệ thống hóa kiến thức chuẩn bị Đánh giá định kỳ 3 (Bài 9a, 10a, 11a và tiết 1 Bài 12)."
+ ],
+ "knowledge": [
+  "Đầu trang, chân trang, số trang trong văn bản: vị trí, tác dụng, nhóm lệnh Insert → Header & Footer (Bài 9a).",
+  "Văn bản và màu sắc trên trang chiếu; số trang, chân trang trên trang chiếu qua cửa sổ Header and Footer (Bài 10a).",
+  "Bản mẫu và mẫu định dạng; chỉnh sửa bản mẫu; đường dẫn đến video, tài liệu khác; tệp .potx (Bài 11a).",
+  "Thuật toán điều khiển nhân vật đi theo tam giác đều, sơ đồ khối và chương trình Scratch tương ứng (Bài 12, tiết 1)."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLc",
+   "text": "Lập bảng so sánh đầu trang, chân trang trong văn bản Word và trong bài trình chiếu PowerPoint (lệnh, vị trí, tuỳ chọn riêng)",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "code": "NLa",
+   "text": "Thực hiện liền mạch trên máy các thao tác đánh số trang văn bản, thêm chân trang trang chiếu và tạo liên kết đến tệp trong một bài luyện kiểu đề đánh giá",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "code": "NLd",
+   "text": "Chuyển sơ đồ khối của thuật toán tam giác đều thành chương trình Scratch hình vuông trong phần luyện tập thực hành",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "1.3",
+   "desc": 1,
+   "text": "HS tổ chức kiến thức bốn bài 9a, 10a, 11a, 12 thành bảng hệ thống có cột lệnh – thao tác – lỗi thường gặp để dễ tra cứu khi ôn tập",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "code": "5.4",
+   "desc": 0,
+   "text": "HS tự đánh giá kĩ năng soạn thảo, trình chiếu, lập trình của bản thân sau bài luyện tập và chỉ ra phần cần luyện thêm",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Tự chủ và tự học",
+   "text": "Lập kế hoạch ôn tập ba ngày trước buổi đánh giá dựa trên phiếu tự đánh giá của mình",
+   "acts": [
+    4
+   ]
+  },
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Trong nhóm, mỗi bạn phụ trách hệ thống một bài rồi ghép thành bảng chung và giải thích cho cả nhóm",
+   "acts": [
+    2
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Trung thực",
+   "text": "Tự chấm bài trắc nghiệm theo đáp án và ghi đúng số câu sai để biết phần cần ôn lại",
+   "acts": [
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Chăm chỉ",
+   "text": "Làm hết các bài thực hành luyện tập trên máy, bài nào chưa xong thì ghi lại để luyện ở nhà",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính có Word, PowerPoint, Scratch 3.0; máy chiếu; tệp luyện tập OnTap3.docx (văn bản 3 trang) và thư mục OnTap3 gồm TrinhChieu.pptx (4 trang) và TaiLieu.pdf.",
+   "Phiếu trắc nghiệm 8 câu và phiếu tự đánh giá; bảng nhóm khổ A3."
+  ],
+  "hs": [
+   "SGK Tin học 8, trang 42–55 và 73–75; vở ghi các bài 9a, 10a, 11a, 12.",
+   "Các tệp đã làm: CLBTinhoc.docx, LeRaMatCLBTinhoc.pptx, AnToanPhongThucHanh.pptx, TamGiac.sb3."
+  ]
+ },
+ "methods": [
+  "Hệ thống hoá bằng bảng nhóm (kĩ thuật mảnh ghép).",
+  "Luyện tập theo dạng câu hỏi đánh giá: trắc nghiệm và thực hành trên máy.",
+  "Tự đánh giá theo phiếu."
+ ],
+ "activities": [
+  {
+   "minutes": 5,
+   "muc_tieu": "Gợi lại nhanh các lệnh chính của bốn bài đã học trong giai đoạn.",
+   "noi_dung": "Trò chơi “Ai nhanh hơn”: 6 câu hỏi miệng về lệnh và thao tác của Bài 9a, 10a, 11a, 12.",
+   "san_pham": "Câu trả lời của HS; điểm cộng cho đội trả lời đúng.",
+   "danh_gia": "GV ghi nhận số câu đúng của từng đội.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV chia lớp 2 đội; lần lượt hỏi: (1) Lệnh đánh số trang trong Word nằm ở nhóm nào? (2) Muốn trang tiêu đề không có chân trang thì tích ô nào? (3) Đuôi tệp của bản mẫu? (4) Lệnh tạo liên kết đến tệp video? (5) Góc quay khi đi theo tam giác đều? (6) Chương trình là gì?"
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- Đội giơ tay nhanh được trả lời."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- GV công bố đáp án sau mỗi câu."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV tổng kết điểm, nêu mục tiêu tiết ôn tập."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- (1) Insert → Header & Footer → Page Number. (2) Don't show on title slide. (3) .potx. (4) Insert → Links → Link. (5) 120 độ. (6) Dãy lệnh điều khiển máy tính thực hiện một thuật toán."
+   ]
+  },
+  {
+   "minutes": 13,
+   "muc_tieu": "Hệ thống hoá kiến thức, kĩ năng trọng tâm của Bài 9a, 10a, 11a và tiết 1 Bài 12.",
+   "noi_dung": "Mỗi nhóm 4 HS lập bảng hệ thống: Bài – Nội dung chính – Lệnh/thao tác – Lỗi thường gặp; mỗi thành viên phụ trách một bài.",
+   "san_pham": "Bảng hệ thống của nhóm trên giấy A3.",
+   "danh_gia": "GV đối chiếu bảng của nhóm với bảng chốt; nhóm khác góp ý.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV phát bảng A3 kẻ sẵn 4 cột, phân công thành viên 1 – Bài 9a, 2 – Bài 10a, 3 – Bài 11a, 4 – Bài 12."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS xem lại vở, SGK và tệp đã làm, điền phần của mình rồi giải thích cho nhóm."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 nhóm treo bảng, trình bày; nhóm khác bổ sung lỗi thường gặp.",
+      "- GV yêu cầu cả lớp so sánh nhanh đầu trang, chân trang trong Word và trong PowerPoint theo 3 tiêu chí: lệnh mở, nơi hiển thị, tuỳ chọn riêng."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt kiến thức (cột bên phải)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Bài 9a (SGK tr.42–45): đầu trang ở lề trên, chân trang ở lề dưới, tự động lặp ở mọi trang; Insert → Header/Footer/Page Number; Close Header and Footer. Lỗi: gõ nội dung đầu trang vào phần thân văn bản; chọn mẫu Footer làm mất số trang.",
+    "- Bài 10a (SGK tr.46–50): văn bản trang chiếu ngắn gọn; màu nóng – lễ hội, trung tính – học tập, lạnh – tri ân/nghệ thuật; chữ tương phản với nền; Insert → Text → Header & Footer: Date and time, Slide number, Footer, Don't show on title slide, Apply to All. Lỗi: chỉ nháy Apply.",
+    "- Bài 11a (SGK tr.51–55): bản mẫu gồm bố cục, màu, phông, hiệu ứng, nền và nội dung gợi ý, tệp .potx; File → New → chọn bản mẫu; Insert → Links → Link để mở video/tệp. Lỗi: di chuyển tệp video làm hỏng liên kết.",
+    "- Bài 12 (SGK tr.73–75): tam giác đều – lặp 3 lần [di chuyển 60 bước, quay trái 120 độ]; sơ đồ khối ↔ lệnh Scratch. Lỗi: đặt lệnh xoay ngoài khối lặp.",
+    "- So sánh Word – PowerPoint: Word dùng Insert → Header/Footer/Page Number, đầu trang có ở thân văn bản in; PowerPoint dùng Insert → Text → Header & Footer, thẻ Slide chỉ có ngày, số trang, chân trang (đầu trang chỉ có ở Notes and Handouts), có tuỳ chọn Don't show on title slide và Apply to All.",
+    "**Chốt kiến thức:** Đầu trang, chân trang, số trang dùng được cả trong văn bản và trang chiếu; bản mẫu giúp tạo nhanh bài trình chiếu đẹp; liên kết giúp mở tài liệu khác khi trình chiếu; chương trình là cách viết thuật toán bằng lệnh của ngôn ngữ lập trình."
+   ]
+  },
+  {
+   "minutes": 20,
+   "muc_tieu": "Luyện tập dạng câu hỏi của bài Đánh giá định kỳ 3: trắc nghiệm và thực hành trên máy.",
+   "noi_dung": "Phần A: 8 câu trắc nghiệm (10 phút). Phần B: 2 bài thực hành trên máy (10 phút).",
+   "san_pham": "Phiếu trắc nghiệm đã tự chấm; tệp OnTap3.docx, TrinhChieu.pptx, HinhVuong.sb3 đã làm.",
+   "danh_gia": "Tự chấm trắc nghiệm theo đáp án; GV kiểm tra kết quả thực hành của 6–8 HS theo tiêu chí ở cột bên phải.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- Phần A – trắc nghiệm: (1) Đầu trang nằm ở: A. lề trái; B. lề trên; C. lề dưới; D. giữa trang. (2) Plain Number 3 đặt số trang ở: A. trái; B. giữa; C. phải; D. đầu trang. (3) Văn bản trên trang chiếu nên: A. viết đầy đủ câu; B. ngắn gọn, nêu ý chính; C. dùng nhiều phông; D. dùng nhiều màu. (4) Bài trình chiếu chủ đề học tập nên dùng gam màu: A. nóng; B. trung tính; C. càng nhiều màu càng tốt; D. chữ vàng nhạt nền trắng. (5) Nút áp dụng thiết lập Header and Footer cho tất cả trang chiếu: A. Apply; B. Cancel; C. Apply to All; D. OK. (6) Tệp bản mẫu PowerPoint có đuôi: A. .pptx; B. .potx; C. .docx; D. .sb3. (7) Trong cửa sổ Insert Hyperlink, để liên kết đến tệp video chọn: A. Place in This Document; B. Existing File or Web Page; C. E-mail Address; D. Create New Document. (8) Để nhân vật đi theo tam giác đều, mỗi lần lặp nhân vật quay: A. 60 độ; B. 90 độ; C. 120 độ; D. 180 độ.",
+      "- Phần B – thực hành: Bài 1: mở OnTap3.docx, đánh số trang ở giữa chân trang, đầu trang ghi “Ôn tập Tin học 8 – Họ tên” căn phải. Bài 2: mở TrinhChieu.pptx, thêm số trang và chân trang “Lớp 8A1” cho mọi trang trừ trang tiêu đề; tạo liên kết từ trang 2 đến TaiLieu.pdf.",
+      "- *Mức cơ bản:* làm Phần A và Bài 1, Bài 2.",
+      "- *Mức nâng cao:* làm thêm Bài 3: sửa TamGiac.sb3 để nhân vật đi theo hình vuông, lưu HinhVuong.sb3."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS làm cá nhân; GV quan sát, không gợi ý trực tiếp đáp án."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- GV chiếu đáp án Phần A, HS đổi phiếu chấm chéo; 2 HS thao tác Bài 2 trên máy GV."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV nhận xét lỗi phổ biến ở từng câu."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Đáp án Phần A: 1–B; 2–C; 3–B; 4–B; 5–C; 6–B; 7–B; 8–C.",
+    "- Bài 1 đạt: số trang giữa chân trang ở mọi trang (Page Number → Bottom of Page → Plain Number 2); đầu trang căn phải đúng nội dung; đóng chế độ Header & Footer, lưu tệp.",
+    "- Bài 2 đạt: Insert → Header & Footer → tích Slide number, Footer (gõ “Lớp 8A1”), Don't show on title slide → Apply to All; trang 2 có đối tượng liên kết (Insert → Links → Link → Existing File or Web Page → TaiLieu.pdf) mở được khi trình chiếu.",
+    "- Bài 3: lặp lại 4 [di chuyển 60 bước; xoay ↺ 90 độ]."
+   ]
+  },
+  {
+   "minutes": 7,
+   "muc_tieu": "Tự đánh giá mức độ nắm vững và lập kế hoạch ôn tập trước buổi đánh giá.",
+   "noi_dung": "Phiếu tự đánh giá 6 kĩ năng (mức: làm thành thạo / làm được khi xem SGK / chưa làm được) và kế hoạch ôn tập 3 ngày.",
+   "san_pham": "Phiếu tự đánh giá và kế hoạch ôn tập của từng HS.",
+   "danh_gia": "GV đọc nhanh phiếu, ghi lại kĩ năng nhiều HS còn yếu để nhắc lại.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV phát phiếu: (1) đánh số trang văn bản; (2) thêm đầu trang, chân trang văn bản; (3) chọn màu, cỡ chữ trang chiếu; (4) số trang, chân trang trang chiếu; (5) dùng bản mẫu, tạo liên kết; (6) viết chương trình Scratch theo sơ đồ khối."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS tự đánh giá, viết kế hoạch: ngày – nội dung – tệp luyện."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 HS chia sẻ kế hoạch."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, giao nhiệm vụ về nhà",
+     "lines": [
+      "- Ôn theo kế hoạch; mang đủ tệp đã làm cho tiết Đánh giá định kỳ 3 (PPCT 28)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Ví dụ kế hoạch: Ngày 1 – làm lại CLBTinhoc.docx (Bài 9a); Ngày 2 – làm lại LeRaMatCLBTinhoc.pptx và liên kết ở AnToanPhongThucHanh.pptx; Ngày 3 – viết lại chương trình tam giác, hình vuông, lục giác đều."
+   ]
+  }
+ ]
+}

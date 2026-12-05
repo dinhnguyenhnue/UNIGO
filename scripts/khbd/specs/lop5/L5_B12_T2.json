@@ -1,0 +1,309 @@
+{
+  "grade": 5,
+  "classes": [
+    "5C1"
+  ],
+  "subject": "Tin học",
+  "topic": "Chủ đề 6: Giải quyết vấn đề với sự trợ giúp của máy tính",
+  "kind": "bai_hoc",
+  "lesson_no": "12",
+  "lesson_title": "Thực hành sử dụng lệnh lặp",
+  "tiet_in_lesson": 2,
+  "tiet_total": 2,
+  "ppct": 28,
+  "week": 29,
+  "prep_date": "13/02/2027",
+  "teach_dates": {
+    "5C1": "18/02/2027"
+  },
+  "teach_date": "18/02/2027",
+  "duration": 35,
+  "sgk_pages": "60–61",
+  "output": "KHBD_Tin_học/Lớp_5/Tuần_29/KHBD_Tin_hoc_Lớp_5_Tiet28_Bai_12_Thuc_hanh_su_dung_lenh_lap_Tiet_2.docx",
+  "figures_from": "KHBD_Tin_học/Lớp_5/_hinh_SGK/Bai_12/figures.json",
+  "yccd": [
+    "Sử dụng thuần thục lệnh lặp trong chương trình đơn giản, chạy thử chương trình."
+  ],
+  "knowledge": [
+    "Lệnh lặp có điều kiện lặp lại cho đến khi kết hợp điều kiện chuột được nhấn? (nhóm Cảm biến): vẹt bay đến khi nháy chuột thì dừng (Hình 82).",
+    "Cách thay đổi số bước, số lần lặp trong chương trình theo yêu cầu (khối lệnh di chuyển 20 bước, lặp 15 lần).",
+    "Cách dùng lệnh lặp với số lần biết trước và nhóm lệnh Bút vẽ để vẽ hình vuông."
+  ],
+  "nl_dac_thu": [
+    {
+      "code": "NLc",
+      "text": "Ghép điều kiện chuột được nhấn? vào lệnh lặp lại cho đến khi để vẹt dừng bay đúng lúc người dùng nháy chuột",
+      "acts": [
+        2
+      ]
+    },
+    {
+      "code": "NLa",
+      "text": "Thêm phần mở rộng Bút vẽ và dùng các lệnh xoá tất cả, đặt bút, nhấc bút để nhân vật vẽ hình trên sân khấu",
+      "acts": [
+        4
+      ]
+    },
+    {
+      "code": "NLd",
+      "text": "Tự tạo ba chương trình lặp 15 lần, lặp liên tục, lặp đến khi nháy chuột cho cùng một khối lệnh mới",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "3.2",
+      "desc": 0,
+      "text": "HS dùng lại tệp HanhDongCuaVet làm gốc, thay lệnh lặp để có chương trình VetBay3 dừng khi nháy chuột",
+      "acts": [
+        2
+      ]
+    },
+    {
+      "code": "3.4",
+      "desc": 0,
+      "text": "HS liệt kê các lệnh cần thiết để nhân vật vẽ một hình vuông cạnh 100 bước bằng lệnh lặp lại 4 trước khi ghép lệnh",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Mở lại ba tệp đã làm ở tiết 1 và tự nhớ lại công dụng của từng lệnh lặp sau thời gian ôn tập, đánh giá",
+      "acts": [
+        1
+      ]
+    },
+    {
+      "name": "Giải quyết vấn đề và sáng tạo",
+      "text": "Tìm ra số lần lặp 4 và góc xoay 90 độ để nhân vật vẽ khép kín hình vuông",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trung thực",
+      "text": "Tự đánh giá đúng số chương trình mình đã làm được trong phần Luyện tập",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Chăm chỉ",
+      "text": "Hoàn thành đủ ba yêu cầu a), b), c) của Luyện tập câu 2 và lưu từng tệp",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Máy tính có Scratch 3, máy chiếu; tệp mẫu VetBay3 và chương trình vẽ hình vuông.",
+      "Hình SGK đã trích: Hình 78, 82 (SGK Tin học 5, trang 59, 61)."
+    ],
+    "hs": [
+      "SGK Tin học 5, trang 60–61.",
+      "Các tệp HanhDongCuaVet, VetBay1, VetBay2 đã lưu ở tiết 1 (tuần 26)."
+    ]
+  },
+  "methods": [
+    "Ôn tập đầu giờ bằng chạy lại sản phẩm cũ (tiết 1 cách hai tuần do ôn tập và Đánh giá định kỳ 3).",
+    "Thực hành theo nhiệm vụ, luyện tập có phân hoá.",
+    "Kĩ thuật hỏi – đáp, cặp đôi kiểm tra chéo."
+  ],
+  "activities": [
+    {
+      "minutes": 5,
+      "muc_tieu": "Nhớ lại các bước và kết quả của tiết 1 trước khi học tiếp lệnh lặp có điều kiện.",
+      "noi_dung": "Ôn tiết 1 (SGK trang 59–60): mở VetBay1, VetBay2, trả lời ba câu hỏi nhanh về khối lệnh Hình 78, lệnh lặp đã dùng và lệnh đặt kiểu xoay.",
+      "san_pham": "Câu trả lời ba câu hỏi ôn tập.",
+      "danh_gia": "GV gọi HS bất kì, đặc biệt HS vắng hoặc chưa hoàn thành ở tiết 1; ghi nhận ai cần hỗ trợ.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV chiếu Hình 78 và hỏi: (1) Khối lệnh này làm vẹt làm gì? (2) VetBay1 và VetBay2 dùng lệnh lặp nào, khác nhau thế nào khi chạy? (3) Lệnh nào giữ vẹt không lộn ngược?",
+            {
+              "fig": "78",
+              "width_cm": 3.5
+            }
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS mở và chạy lại hai tệp để trả lời."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo",
+          "lines": [
+            "- 3 HS trả lời 3 câu."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận",
+          "lines": [
+            "- GV nêu vấn đề: muốn vẹt bay liên tục nhưng tự dừng khi ta nháy chuột thì làm thế nào?"
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- (1) Bay 10 bước, vỗ cánh, đợi 1 giây, chạm cạnh thì bật lại.",
+        "- (2) VetBay1: lặp lại 10 – tự dừng sau 10 lần; VetBay2: liên tục – bấm nút đỏ mới dừng.",
+        "- (3) Đặt kiểu xoay trái - phải."
+      ]
+    },
+    {
+      "minutes": 10,
+      "muc_tieu": "Sử dụng được lệnh lặp có điều kiện để dừng chương trình theo thao tác của người dùng.",
+      "noi_dung": "Nhiệm vụ 2c: vẹt bay liên tục cho đến khi nháy chuột, lưu VetBay3 (SGK trang 61, Hình 82).",
+      "san_pham": "Tệp VetBay3 chạy đúng: vẹt dừng khi nháy chuột.",
+      "danh_gia": "GV thử trên máy HS: bấm cờ, chờ vài lần bay rồi nháy chuột – vẹt phải dừng.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV làm mẫu: kéo lệnh lặp lại cho đến khi (Điều khiển), kéo điều kiện chuột được nhấn? (Cảm biến) thả vào ô hình lục giác.",
+            {
+              "fig": "82",
+              "width_cm": 5.5
+            }
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS mở HanhDongCuaVet, làm theo Hình 82, chạy thử, nháy chuột quan sát; lưu VetBay3.",
+            "- *Mức cơ bản:* chương trình chạy đúng Hình 82.",
+            "- *Mức nâng cao:* thêm lệnh nói Tạm biệt! trong 2 giây ngay sau (bên ngoài) lệnh lặp để vẹt chào khi dừng."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo",
+          "lines": [
+            "- 2 HS trình bày; một HS đặt lệnh nói vào trong lệnh lặp để cả lớp so sánh."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận",
+          "lines": [
+            "- GV chốt kiến thức (cột bên phải)."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Chương trình: Khi bấm cờ xanh → đặt kiểu xoay trái - phải → lặp lại cho đến khi <chuột được nhấn?> { 4 lệnh Hình 78 }.",
+        "- Vẹt bay qua lại; khi nháy chuột, vẹt dừng sau khi làm xong lượt đang chạy (có thể trễ tối đa khoảng 1 giây do lệnh đợi).",
+        "- Lệnh nói đặt sau lệnh lặp chỉ chạy một lần khi vẹt dừng; đặt bên trong thì vẹt nói ở mọi lượt bay.",
+        "**Chốt kiến thức** (theo SGK trang 57–61): Ba lệnh lặp dùng cho ba yêu cầu: biết trước số lần → lặp lại n; lặp mãi → liên tục; lặp tới khi điều kiện đúng → lặp lại cho đến khi."
+      ]
+    },
+    {
+      "minutes": 12,
+      "muc_tieu": "Luyện tập tạo khối lệnh mới và lồng vào ba loại lệnh lặp.",
+      "noi_dung": "Phần Luyện tập câu 1, 2 (SGK trang 61): khối lệnh di chuyển 20 bước – thay đổi động tác – đợi 1 giây; ba chương trình lặp 15 lần, liên tục, đến khi nháy chuột.",
+      "san_pham": "Ba tệp chương trình (đặt tên LT1, LT2, LT3) chạy đúng yêu cầu a), b), c).",
+      "danh_gia": "Cặp đôi kiểm tra chéo bằng bảng kiểm 3 ô; GV chấm nhanh một số máy.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV nêu hai câu Luyện tập, nhắc dùng nhân vật bất kì có nhiều trang phục."
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS tạo khối lệnh (câu 1) rồi nhân bản khối để lồng vào ba lệnh lặp (câu 2).",
+            "- *Mức cơ bản:* làm câu 1 và câu 2a, 2b.",
+            "- *Mức nâng cao:* làm đủ 2c và cho biết ở câu 2a nhân vật đi tổng bao nhiêu bước."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo",
+          "lines": [
+            "- Cặp đôi chạy chương trình cho nhau xem và đánh dấu bảng kiểm."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận",
+          "lines": [
+            "- GV nhận xét lỗi: quên lệnh cờ xanh, đặt khối lệnh ra ngoài lệnh lặp."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Câu 1: di chuyển 20 bước → trang phục kế tiếp → đợi 1 giây.",
+        "- 2a) lặp lại 15 { khối câu 1 }: nhân vật đi 15 × 20 = 300 bước, khoảng 15 giây (có thể ra khỏi mép nếu không có bật lại).",
+        "- 2b) liên tục { khối câu 1 }; 2c) lặp lại cho đến khi <chuột được nhấn?> { khối câu 1 }."
+      ]
+    },
+    {
+      "minutes": 8,
+      "muc_tieu": "Vận dụng lệnh lặp với số lần biết trước để vẽ hình vuông.",
+      "noi_dung": "Phần Vận dụng: tạo chương trình dùng lệnh lặp với số lần biết trước để vẽ hình vuông (SGK trang 61).",
+      "san_pham": "Tệp VeHinhVuong vẽ được hình vuông khép kín.",
+      "danh_gia": "GV quan sát hình vẽ trên sân khấu: đủ 4 cạnh bằng nhau, khép kín.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV gợi ý: vẽ hình vuông = vẽ cạnh rồi quay góc vuông, làm 4 lần; cần thêm phần mở rộng Bút vẽ (nút góc dưới bên trái)."
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS liệt kê lệnh vào vở trước rồi ghép trên máy.",
+            "- *Mức cơ bản:* vẽ được hình vuông theo gợi ý của GV.",
+            "- *Mức nâng cao:* đổi số lần lặp và góc xoay để vẽ tam giác đều (lặp 3 lần, xoay 120 độ)."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo",
+          "lines": [
+            "- 2 HS trình chiếu hình vẽ."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, dặn dò",
+          "lines": [
+            "- GV nhận xét; dặn chuẩn bị Bài 13 Cấu trúc rẽ nhánh: quan sát đèn tín hiệu giao thông khi qua đường."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Chương trình: Khi bấm cờ xanh → xoá tất cả → đặt bút → lặp lại 4 { di chuyển 100 bước; xoay phải 90 độ } → nhấc bút.",
+        "- Nhân vật vẽ hình vuông cạnh 100 bước; có thể thêm đợi 0.5 giây trong lệnh lặp để thấy từng cạnh được vẽ.",
+        "- Tam giác đều: lặp lại 3, xoay phải 120 độ."
+      ]
+    }
+  ],
+  "rubric": [
+    {
+      "tieu_chi": "Lệnh lặp có điều kiện (VetBay3)",
+      "T": "Ghép đúng điều kiện, chương trình dừng khi nháy chuột, có thêm lời chào.",
+      "H": "Chương trình chạy đúng Hình 82.",
+      "C": "Chưa ghép được điều kiện vào lệnh lặp."
+    },
+    {
+      "tieu_chi": "Luyện tập ba loại lặp",
+      "T": "Đủ 3 chương trình 2a, 2b, 2c chạy đúng, tính đúng 300 bước.",
+      "H": "Làm đúng 2 chương trình.",
+      "C": "Làm đúng dưới 2 chương trình."
+    },
+    {
+      "tieu_chi": "Vận dụng vẽ hình vuông",
+      "T": "Vẽ đúng hình vuông và tự đổi thành tam giác đều.",
+      "H": "Vẽ đúng hình vuông.",
+      "C": "Hình chưa khép kín hoặc chưa dùng lệnh lặp."
+    }
+  ]
+}

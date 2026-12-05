@@ -1,0 +1,28 @@
+{
+ "grade": 6,
+ "grade_label": "lớp 6",
+ "subject": "Tin học",
+ "topic": "Chủ đề 5: Ứng dụng tin học",
+ "lesson_no": "11",
+ "kind": "bai_hoc",
+ "khbd_spec": "scripts/khbd/specs/lop6/L6_B11_T1.json",
+ "figures_from": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_11/figures.json",
+ "output": "KHBD_Tin_học/Lớp_6/Tuần_26/Slide_Tin_hoc_Lớp_6_Tiet25_Bai_11_Dinh_dang_van_ban_Tiet_1.pptx",
+ "slides": [
+  {"type": "cover", "title": "Bài 11. Định dạng văn bản", "lines": ["Tiết 1 – Định dạng đoạn, trang và in", "SGK Tin học 6, trang 54–56"], "fig": "5.5"},
+  {"type": "question", "badge": "Khởi động", "title": "Làm sổ lưu niệm bằng phần mềm nào?", "question": "Dựa vào sơ đồ **Sổ lưu niệm** ở Bài 10: em cần những **phần mềm** nào để tạo nội dung cho từng nhánh? Phần mềm đó cần có **chức năng** gì?", "hints": ["Bài viết, danh sách thành viên: **phần mềm soạn thảo văn bản**", "Dàn ý: phần mềm sơ đồ tư duy; ảnh: phần mềm xem, sửa ảnh", "Cần: nhập, sửa chữ, chèn ảnh, định dạng, lưu, in, gửi góp ý"]},
+  {"type": "question", "badge": "1. Phần mềm soạn thảo", "title": "Phần mềm soạn thảo làm được gì?", "question": "Em hãy đọc mục 1 (SGK tr.54), gạch chân **4 chức năng cơ bản** và **3 chức năng nâng cao**. Em dùng chức năng nào để làm sổ lưu niệm?", "hints": ["Cơ bản: **tạo và định dạng**; **chỉnh sửa**; **lưu trữ**; **in**", "Nâng cao: theo dõi thay đổi; lưu **đám mây**; **cộng tác** cùng tài liệu", "Sổ lưu niệm: nhập, định dạng bài, lưu tệp, in, gửi thầy cô góp ý"]},
+  {"type": "explore", "badge": "2. Định dạng đoạn", "title": "Lệnh định dạng đoạn: Home → Paragraph", "fig": "5.4", "tasks": ["Đoạn văn bản kết thúc khi nhấn **Enter** (dấu ¶)", "Căn **trái – giữa – phải – hai lề**", "Thụt lề; khoảng cách giữa các dòng, các đoạn"]},
+  {"type": "explore", "badge": "2. Định dạng đoạn", "title": "Đoạn văn bản sau khi được định dạng", "fig": "5.5", "tasks": ["Phần nào được **căn giữa**?", "Phần nào **căn thẳng hai lề**?", "Khoảng cách nào đã được điều chỉnh?"]},
+  {"type": "truefalse", "title": "Em quan sát Hình 5.5 đúng chưa?", "items": [["Tiêu đề, ảnh và dòng “Tớ là An” được căn giữa", true, ""], ["Các đoạn nội dung được căn thẳng lề phải", false, "Căn thẳng hai lề"], ["Khoảng cách giữa các dòng và giữa hai đoạn đã được chỉnh", true, ""], ["Đoạn văn bản là phần nằm giữa hai dấu ngắt đoạn (Enter)", true, ""]]},
+  {"type": "explore", "badge": "2. Định dạng trang", "title": "Trình bày trang: Page Layout → Page Setup", "fig": "5.6", "tasks": ["**Orientation**: trang đứng (Portrait) hay trang ngang (Landscape)", "**Margins**: lề trái, phải, trên, dưới", "**Size**: khổ giấy, phổ biến là **A4**"]},
+  {"type": "explore", "badge": "2. In văn bản", "title": "In văn bản: File → Print", "fig": "5.7", "tasks": ["**Chọn máy in**", "**Nhập trang** cần in", "**Xem trước** ở khung bên phải rồi mới nháy Print"]},
+  {"type": "knowledge", "title": "Em ghi nhớ: Định dạng văn bản và in", "points": ["Phần mềm soạn thảo: **tạo, định dạng, chỉnh sửa, lưu, in** văn bản; nhiều phần mềm cho lưu **đám mây**, **cùng soạn**", "Định dạng đoạn: **Home → Paragraph** (căn lề, thụt lề, giãn dòng, giãn đoạn)", "Định dạng trang: **Page Layout → Page Setup** (hướng, lề, khổ giấy)", "In: **File → Print** – luôn **xem trước** khi in"]},
+  {"type": "practice", "title": "Luyện tập", "basic": ["Chọn hướng trang cho: đơn xin nghỉ học, báo cáo tổng kết, sổ lưu niệm, sách ảnh phong cảnh", "Bài thơ lục bát: em căn lề kiểu nào? Vì sao?"], "advanced": ["Mở **DoanVanMau.docx**, tìm **3 lỗi** trình bày", "Sửa mỗi lỗi bằng lệnh phù hợp"]},
+  {"type": "truefalse", "title": "Chọn hướng trang, căn lề đúng chưa?", "items": [["Đơn xin nghỉ học → trang **đứng**", true, ""], ["Báo cáo tổng kết năm học → trang **đứng**", true, "Bảng quá rộng: trang ngang"], ["Sách ảnh phong cảnh → trang **đứng**", false, "Trang ngang"], ["Bài thơ lục bát → căn **thẳng lề trái**", false, "Căn giữa"]]},
+  {"type": "apply", "title": "Trang sách em đang học", "situation": "Em hãy mở **SGK trang 55**: trang sách dùng hướng trang nào? Các đoạn văn, tiêu đề mục, chú thích hình được căn lề kiểu gì?", "tip": "Trang đứng; đoạn văn căn thẳng hai lề; tiêu đề mục căn trái; chú thích hình căn giữa."},
+  {"type": "selfcheck", "levels": [["Gọi đúng tên, vị trí các lệnh định dạng", "Chọn hướng trang hợp lí và giải thích được"], ["Biết các lệnh căn lề, hướng trang", "Cần xem lại hình SGK khi làm"], ["Còn nhầm định dạng đoạn và trang", "Chưa tìm được lệnh in"]]},
+  {"type": "summary", "center": "Định dạng văn bản", "branches": ["Chức năng phần mềm soạn thảo", "Đoạn: kết thúc bằng Enter", "Home → Paragraph", "Page Layout → Page Setup", "Hướng, lề, khổ giấy", "File → Print, xem trước"]},
+  {"type": "thanks", "title": "Các em đã học rất tốt!", "homework": ["Viết dàn ý bài cảm nghĩ (khoảng 150 chữ) về bạn bè, thầy cô hoặc mái trường", "Chuẩn bị một ảnh để chèn vào bài ở tiết sau", "Hoàn thành phiếu Lệnh – Thẻ, nhóm lệnh – Tác dụng"]}
+ ]
+}

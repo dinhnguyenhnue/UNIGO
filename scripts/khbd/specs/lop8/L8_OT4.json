@@ -1,0 +1,274 @@
+{
+ "grade": 8,
+ "classes": [
+  "8A1"
+ ],
+ "subject": "Tin học",
+ "kind": "on_tap",
+ "topic": "Chủ đề 5: Giải quyết vấn đề với sự trợ giúp của máy tính; Chủ đề 6: Hướng nghiệp với tin học",
+ "lesson_no": "ÔN TẬP",
+ "lesson_title": "Đánh giá định kỳ 4",
+ "tiet_in_lesson": 1,
+ "tiet_total": 1,
+ "ppct": 33,
+ "week": 34,
+ "prep_date": "20/03/2027",
+ "teach_date": "26/03/2027",
+ "teach_dates": {
+  "8A1": "26/03/2027"
+ },
+ "duration": 45,
+ "sgk_pages": "73–79, 91–94",
+ "output": "KHBD_Tin_học/Lớp_8/Tuần_34/KHBD_Tin_hoc_Lớp_8_Tiet33_On_tap_Danh_gia_dinh_ky_4.docx",
+ "yccd": [
+  "Hệ thống hóa kiến thức chuẩn bị Đánh giá định kỳ 4 (Bài 12, Bài 13, Bài 16)."
+ ],
+ "knowledge": [
+  "Thuật toán, sơ đồ khối và chương trình Scratch; nhóm lệnh Bút vẽ; cấu trúc lặp có điều kiện (Bài 12).",
+  "Kiểu dữ liệu số, xâu kí tự, lôgic và các phép toán; hằng, biến, biểu thức; chương trình dùng biến nhập từ bàn phím (Bài 13).",
+  "Ứng dụng tin học làm tăng hiệu quả công việc; nghề thuộc lĩnh vực tin học và liên quan; bình đẳng giới trong tin học (Bài 16)."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLc",
+   "text": "Xác định giá trị và kiểu dữ liệu của các biểu thức Scratch trong đề luyện tập với giá trị biến cho trước",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "code": "NLa",
+   "text": "Viết chương trình Scratch dùng biến nhập từ bàn phím để vẽ đa giác đều hoặc tính toán theo yêu cầu của bài luyện thực hành",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "code": "NLb",
+   "text": "Nêu ví dụ thể hiện bình đẳng giới và cách ứng xử tôn trọng bạn khác giới khi làm việc nhóm với máy tính",
+   "acts": [
+    2,
+    3
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "1.3",
+   "desc": 0,
+   "text": "HS sắp xếp kiến thức Bài 12, 13, 16 vào sơ đồ tư duy ba nhánh để lưu lại và tra cứu nhanh khi ôn tập",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "code": "5.4",
+   "desc": 1,
+   "text": "HS hướng dẫn lại cho bạn cùng nhóm phần lập trình còn lúng túng (tạo biến, lệnh hỏi và đợi) sau khi tự đánh giá",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Giải quyết vấn đề và sáng tạo",
+   "text": "Tìm và sửa lỗi trong một chương trình Scratch cho sẵn (đặt bút sai chỗ, chia cho biến bằng 0) trong bài luyện tập",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Kết đôi “bạn học tập” để kèm nhau ôn phần còn yếu theo phiếu tự đánh giá",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Trung thực",
+   "text": "Làm bài trắc nghiệm luyện tập độc lập, không trao đổi đáp án trước khi GV công bố",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Trách nhiệm",
+   "text": "Hoàn thành phần ôn tập được phân công trong sơ đồ tư duy của nhóm đúng thời gian",
+   "acts": [
+    2
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính có Scratch 3.0, máy chiếu; tệp SuaLoi.sb3 (chương trình vẽ hình có 2 lỗi cài sẵn).",
+   "Phiếu trắc nghiệm 8 câu; phiếu tự đánh giá; giấy A3 vẽ sơ đồ tư duy."
+  ],
+  "hs": [
+   "SGK Tin học 8, trang 73–79 và 91–94; vở ghi.",
+   "Các tệp VeHinh.sb3, DuongDi.sb3 đã làm."
+  ]
+ },
+ "methods": [
+  "Sơ đồ tư duy nhóm.",
+  "Luyện tập theo dạng câu hỏi đánh giá: trắc nghiệm, sửa lỗi chương trình, viết chương trình.",
+  "Tự đánh giá và học tập cặp đôi."
+ ],
+ "activities": [
+  {
+   "minutes": 5,
+   "muc_tieu": "Khởi động lại kiến thức lập trình và hướng nghiệp bằng câu hỏi nhanh.",
+   "noi_dung": "Trò chơi “Đúng hay sai” với 5 phát biểu về Bài 12, 13, 16.",
+   "san_pham": "Câu trả lời giơ thẻ Đ/S của HS.",
+   "danh_gia": "GV quan sát tỉ lệ thẻ đúng của lớp.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV đọc: (1) Chương trình là dãy lệnh điều khiển máy tính thực hiện thuật toán. (2) Kết quả của 70 > 50 là kiểu số. (3) Hằng là giá trị không đổi khi chương trình chạy. (4) Kết hợp “3” và “5” cho 8. (5) Nghề nghiệp trong lĩnh vực tin học chỉ phù hợp với nam giới."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS giơ thẻ Đ/S."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- GV gọi HS giải thích các câu sai."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV nêu mục tiêu tiết ôn tập."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- (1) Đ; (2) S – kiểu lôgic; (3) Đ; (4) S – cho xâu “35”; (5) S – nghề tin học bình đẳng cho mọi người."
+   ]
+  },
+  {
+   "minutes": 12,
+   "muc_tieu": "Hệ thống hoá kiến thức trọng tâm của Bài 12, 13, 16.",
+   "noi_dung": "Nhóm 3 HS vẽ sơ đồ tư duy 3 nhánh: “Từ thuật toán đến chương trình”, “Biểu diễn dữ liệu”, “Tin học với nghề nghiệp”; mỗi bạn phụ trách một nhánh.",
+   "san_pham": "Sơ đồ tư duy của nhóm trên giấy A3.",
+   "danh_gia": "GV đối chiếu với nội dung chốt; nhóm khác nhận xét.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV phát giấy A3, nêu yêu cầu mỗi nhánh có: khái niệm chính, một ví dụ Scratch hoặc ví dụ nghề, một lỗi/hiểu lầm hay gặp."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS xem lại SGK, vở, tệp đã làm; hoàn thành nhánh của mình rồi ghép."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 nhóm trình bày; GV bổ sung."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt kiến thức (cột bên phải)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Bài 12 (SGK tr.73–75): chương trình là dãy lệnh thực hiện thuật toán; sơ đồ khối ↔ lệnh Scratch; Bút vẽ: xoá tất cả, đặt bút, chọn bút màu, nhấc bút; đa giác đều n cạnh: lặp n lần, quay 360/n độ; lặp có điều kiện “lặp lại cho đến khi”.",
+    "- Bài 13 (SGK tr.76–79): kiểu số, xâu kí tự, lôgic và phép toán của mỗi kiểu; biến lưu giá trị thay đổi, hằng không đổi, biểu thức trả lại giá trị thuộc một kiểu; ví dụ DuongDi.sb3 dùng n, số bước = 900/n, góc quay = 360/n.",
+    "- Bài 16 (SGK tr.91–94): 4 cách tin học tăng hiệu quả công việc; nghề thuộc lĩnh vực tin học (phát triển phần mềm, quản trị mạng, thiết kế website) và nghề liên quan (bán hàng online, streamer, vlogger); nghề tin học bình đẳng cho mọi người (Ada Lovelace, Ngày Quốc tế trẻ em gái với CNTT, DigiGirlZ).",
+    "**Chốt kiến thức:** Muốn máy tính giải quyết vấn đề, cần mô tả thuật toán rồi viết thành chương trình; dữ liệu trong chương trình thuộc các kiểu xác định và được lưu bằng biến, hằng, xử lí bằng biểu thức; tin học mở ra cơ hội nghề nghiệp bình đẳng cho tất cả mọi người."
+   ]
+  },
+  {
+   "minutes": 21,
+   "muc_tieu": "Luyện tập dạng câu hỏi của bài Đánh giá định kỳ 4: trắc nghiệm, sửa lỗi và viết chương trình.",
+   "noi_dung": "Phần A: 8 câu trắc nghiệm (8 phút). Phần B: sửa lỗi tệp SuaLoi.sb3 và viết chương trình (13 phút).",
+   "san_pham": "Phiếu trắc nghiệm đã chấm; tệp SuaLoi.sb3 đã sửa; chương trình Phần B.",
+   "danh_gia": "Chấm chéo trắc nghiệm; GV kiểm tra chương trình trên máy theo đáp án.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- Phần A: (1) Kết quả của 17 chia lấy dư 5 là: A. 2; B. 3; C. 3.4; D. 12. (2) Kết hợp “Tin” và “học” cho: A. Tin học; B. Tinhọc; C. 2; D. true. (3) (8 > 3) và (2 > 5) cho: A. true; B. false; C. 8; D. 5. (4) Giá trị nào thuộc kiểu lôgic: A. 15; B. “@”; C. false; D. 3.14. (5) Trong DuongDi.sb3, n là: A. hằng; B. biến; C. biểu thức kiểu xâu; D. lệnh. (6) Để vẽ lục giác đều, mỗi lần lặp nhân vật quay: A. 45 độ; B. 60 độ; C. 90 độ; D. 120 độ. (7) Nghề thuộc lĩnh vực tin học: A. kế toán; B. quản trị mạng; C. bác sĩ; D. kiến trúc sư. (8) Phát biểu không đúng: A. tin học giúp liên lạc hiệu quả; B. phụ nữ và trẻ em gái không cần đến máy tính; C. tin học hỗ trợ làm việc nhóm; D. tin học giúp nâng cao tay nghề.",
+      "- Phần B: Bài 1: mở SuaLoi.sb3 (lệnh “đặt bút” nằm sau khối lặp; góc quay đặt thành 360 × n), tìm và sửa lỗi để vẽ đúng đa giác đều n cạnh. Bài 2: viết chương trình hỏi cạnh a của hình vuông, thông báo chu vi 4 × a và diện tích a × a.",
+      "- *Mức cơ bản:* Phần A và Bài 1.",
+      "- *Mức nâng cao:* thêm Bài 2 và kiểm tra trường hợp a = 0."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS làm cá nhân."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- GV chiếu đáp án Phần A; 1 HS sửa lỗi Bài 1 trên máy GV; 1 HS chạy Bài 2 với a = 6."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV nhận xét, nhắc lỗi gõ chữ thay vì kéo khối biến."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Đáp án Phần A: 1–A; 2–B; 3–B; 4–C; 5–B; 6–B; 7–B; 8–B.",
+    "- Bài 1: chuyển “đặt bút” lên trước khối lặp; sửa góc quay thành 360 / n. Nhập n = 5 → ngũ giác đều, số bước 180, góc quay 72.",
+    "- Bài 2: hỏi “Nhập cạnh:” → đặt a thành trả lời → nói kết hợp “Chu vi: ” (4 × a), đợi 2 giây → nói kết hợp “Diện tích: ” (a × a). Với a = 6: chu vi 24, diện tích 36."
+   ]
+  },
+  {
+   "minutes": 7,
+   "muc_tieu": "Tự đánh giá và lập kế hoạch ôn tập trước bài Đánh giá định kỳ 4.",
+   "noi_dung": "Phiếu tự đánh giá 5 nội dung; kết đôi bạn học tập.",
+   "san_pham": "Phiếu tự đánh giá và tên bạn học tập đã kết đôi.",
+   "danh_gia": "GV ghi nhận nội dung nhiều HS chưa vững.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV phát phiếu: (1) mô tả thuật toán bằng sơ đồ khối; (2) dùng lệnh Bút vẽ; (3) xác định kiểu dữ liệu, giá trị biểu thức; (4) tạo, dùng biến; (5) nêu ví dụ nghề và bình đẳng giới trong tin học."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS tự đánh giá; HS vững nội dung nào ghép đôi với bạn chưa vững nội dung đó."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 cặp chia sẻ kế hoạch kèm nhau."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, giao nhiệm vụ về nhà",
+     "lines": [
+      "- Ôn theo kế hoạch; làm lại DuongDi.sb3 và chương trình chu vi, diện tích hình tròn; chuẩn bị cho tiết Đánh giá định kỳ 4 (PPCT 34)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Kế hoạch đạt khi ghi rõ nội dung, tệp luyện, thời gian và bạn hỗ trợ."
+   ]
+  }
+ ]
+}

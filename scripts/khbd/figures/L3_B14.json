@@ -1,0 +1,102 @@
+{
+ "book": "Tin học 3",
+ "out_dir": "KHBD_Tin_học/Lớp_3/_hinh_SGK/Bai_14",
+ "figures": {
+  "80": {
+   "src": "SGK/Lớp_3/_trang_render/p64_1140x1600.jpeg",
+   "box": [
+    678,
+    850,
+    1014,
+    1045
+   ],
+   "printed_page": 63,
+   "caption": "Hình 80. Những việc thường làm trước khi đi học",
+   "width_cm": 6
+  },
+  "nha": {
+   "src": "SGK/Lớp_3/_trang_render/p65_1140x1600.jpeg",
+   "box": [
+    178,
+    573,
+    1030,
+    780
+   ],
+   "printed_page": 64,
+   "caption": "Câu hỏi 1, mục 1: Bốn bước vẽ ngôi nhà",
+   "width_cm": 8
+  },
+  "maybay": {
+   "src": "SGK/Lớp_3/_trang_render/p65_1140x1600.jpeg",
+   "box": [
+    178,
+    938,
+    1007,
+    1192
+   ],
+   "printed_page": 64,
+   "caption": "Câu hỏi 2, mục 1: Các hình vẽ máy bay a), b), c), d)",
+   "width_cm": 8
+  },
+  "81": {
+   "src": "SGK/Lớp_3/_trang_render/p66_1140x1600.jpeg",
+   "box": [
+    118,
+    278,
+    1037,
+    617
+   ],
+   "printed_page": 65,
+   "caption": "Hình 81. Việc đánh răng",
+   "width_cm": 8.5
+  },
+  "82": {
+   "src": "SGK/Lớp_3/_trang_render/p66_1140x1600.jpeg",
+   "box": [
+    158,
+    748,
+    987,
+    1007
+   ],
+   "printed_page": 65,
+   "caption": "Hình 82. Việc chải răng",
+   "width_cm": 7.5
+  },
+  "bommuc": {
+   "src": "SGK/Lớp_3/_trang_render/p67_1140x1600.jpeg",
+   "box": [
+    118,
+    210,
+    1022,
+    394
+   ],
+   "printed_page": 66,
+   "caption": "Luyện tập 1: Các bước của một công việc",
+   "width_cm": 8
+  },
+  "83a": {
+   "src": "SGK/Lớp_3/_trang_render/p67_1140x1600.jpeg",
+   "box": [
+    663,
+    416,
+    1017,
+    607
+   ],
+   "printed_page": 66,
+   "caption": "Hình 83a. Rô-bốt về đích",
+   "width_cm": 6
+  },
+  "83b": {
+   "src": "SGK/Lớp_3/_trang_render/p67_1140x1600.jpeg",
+   "box": [
+    663,
+    683,
+    1022,
+    864
+   ],
+   "printed_page": 66,
+   "caption": "Hình 83b. Rô-bốt đến ô có quyển sách, rồi về đích",
+   "width_cm": 6
+  }
+ }
+}

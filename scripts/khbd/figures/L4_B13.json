@@ -1,0 +1,10 @@
+{
+ "book": "Tin học 4",
+ "out_dir": "KHBD_Tin_học/Lớp_4/_hinh_SGK/Bai_13",
+ "figures": {
+  "61": {"src": "SGK/Lớp_4/_trang_render/p61.jpg", "box": [108, 1022, 995, 1278], "printed_page": 59, "width_cm": 12, "caption": "Hình 61. Trò chơi “Điều khiển rô-bốt”"},
+  "62": {"src": "SGK/Lớp_4/_trang_render/p62.jpg", "box": [96, 592, 985, 1186], "printed_page": 60, "width_cm": 12, "caption": "Hình 62. Chương trình máy tính"},
+  "63": {"src": "SGK/Lớp_4/_trang_render/p63.jpg", "box": [128, 742, 997, 1400], "printed_page": 61, "width_cm": 13, "caption": "Hình 63. Màn hình của phần mềm Scratch"},
+  "LT2": {"src": "SGK/Lớp_4/_trang_render/p64.jpg", "box": [143, 870, 940, 1096], "printed_page": 62, "width_cm": 10, "caption": "Bảng ghép biểu tượng ở câu Luyện tập 2"}
+ }
+}

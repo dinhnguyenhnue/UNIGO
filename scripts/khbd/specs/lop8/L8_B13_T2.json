@@ -1,0 +1,290 @@
+{
+ "grade": 8,
+ "classes": [
+  "8A1"
+ ],
+ "subject": "Tin học",
+ "kind": "bai_hoc",
+ "topic": "Chủ đề 5: Giải quyết vấn đề với sự trợ giúp của máy tính",
+ "lesson_no": "13",
+ "lesson_title": "Biểu diễn dữ liệu",
+ "tiet_in_lesson": 2,
+ "tiet_total": 2,
+ "ppct": 31,
+ "week": 32,
+ "prep_date": "06/03/2027",
+ "teach_date": "12/03/2027",
+ "teach_dates": {
+  "8A1": "12/03/2027"
+ },
+ "duration": 45,
+ "sgk_pages": "78–79",
+ "output": "KHBD_Tin_học/Lớp_8/Tuần_32/KHBD_Tin_hoc_Lớp_8_Tiet31_Bai_13_Bieu_dien_du_lieu_Tiet_2.docx",
+ "figures_from": "KHBD_Tin_học/Lớp_8/_hinh_SGK/Bai_13/figures.json",
+ "yccd": [
+  "Nêu được khái niệm hằng, biến, kiểu dữ liệu, biểu thức và sử dụng được các khái niệm này ở các chương trình đơn giản trong môi trường lập trình trực quan (theo mục tiêu Bài 13, SGK tr.76; bài không có trong dữ liệu YCCĐ của KHDH)."
+ ],
+ "knowledge": [
+  "Biến: dùng để lưu trữ giá trị có thể thay đổi khi thực hiện chương trình, nhận biết qua tên và thuộc một kiểu dữ liệu.",
+  "Hằng: giá trị không đổi trong quá trình thực hiện chương trình (hằng số, hằng xâu kí tự, hằng lôgic).",
+  "Biểu thức: kết hợp của biến, hằng, dấu ngoặc, phép toán và hàm, trả lại giá trị thuộc một kiểu dữ liệu.",
+  "Chương trình DuongDi.sb3 điều khiển nhân vật đi theo đa giác đều có số cạnh n nhập từ bàn phím, dùng biến n, số bước, góc quay và biểu thức 900/n, 360/n (Hình 13.4)."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLa",
+   "text": "Tạo các biến n, số bước, góc quay và dùng lệnh hỏi, đặt, nói để hoàn thành chương trình DuongDi.sb3 theo Hình 13.4",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "code": "NLc",
+   "text": "Chỉ ra hằng, biến, biểu thức và kiểu dữ liệu của từng thành phần trong chương trình Hình 13.4",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "code": "NLd",
+   "text": "Viết chương trình Scratch nhập bán kính từ bàn phím, tính và thông báo chu vi đường tròn, diện tích hình tròn",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "5.3",
+   "desc": 1,
+   "text": "HS cùng nhóm tổng quát hoá bài toán tam giác đều ở Bài 12 thành bài toán đa giác đều n cạnh và dùng biến để giải trên Scratch",
+   "acts": [
+    1,
+    3
+   ]
+  },
+  {
+   "code": "5.1",
+   "desc": 0,
+   "text": "HS phát hiện chương trình chạy sai khi nhập số cạnh 0, 1 hoặc 2 và đề xuất cách kiểm tra dữ liệu nhập trước khi vẽ",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Giải quyết vấn đề và sáng tạo",
+   "text": "Đề xuất bài toán của môn học khác (tính quãng đường, tính chỉ số khối cơ thể) có thể giải bằng chương trình dùng biến và biểu thức",
+   "acts": [
+    4
+   ]
+  },
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Cùng bạn chạy thử DuongDi.sb3 với các giá trị n khác nhau, ghi bảng số bước và góc quay rồi đối chiếu kết quả tính tay",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Chăm chỉ",
+   "text": "Hoàn thành đủ 8 lệnh của chương trình DuongDi.sb3 và chạy thử ít nhất ba giá trị số cạnh",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Trách nhiệm",
+   "text": "Lưu chương trình với tên mới DuongDi.sb3, giữ nguyên tệp VeHinh.sb3 cũ để không làm mất sản phẩm trước",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính có Scratch 3.0 tiếng Việt, máy chiếu; tệp VeHinh.sb3 dự phòng.",
+   "Hình SGK đã trích: Hình 13.4 và các biểu thức của câu Luyện tập 1 (trang 79) – SGK Tin học 8."
+  ],
+  "hs": [
+   "SGK Tin học 8, trang 78–79.",
+   "Tệp VeHinh.sb3 đã lưu ở Bài 12."
+  ]
+ },
+ "methods": [
+  "Dạy học giải quyết vấn đề: tổng quát hoá từ bài toán cụ thể.",
+  "Thực hành lập trình theo các bước; thử với nhiều bộ dữ liệu.",
+  "Học tập cặp đôi."
+ ],
+ "activities": [
+  {
+   "minutes": 5,
+   "muc_tieu": "Nêu được nhu cầu dùng một đại lượng thay đổi được (số cạnh) để tổng quát hoá bài toán vẽ hình.",
+   "noi_dung": "Hoạt động 2 (SGK tr.78): làm thế nào để tổng quát bài toán đường đi là đa giác đều có số cạnh bất kì nhập từ bàn phím?",
+   "san_pham": "Ý kiến của HS về những số trong chương trình VeHinh.sb3 phải thay đổi theo số cạnh.",
+   "danh_gia": "Hỏi – đáp.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV mở VeHinh.sb3 (tam giác đều) và nêu Hoạt động 2; hỏi: khi số cạnh thay đổi, những số nào trong chương trình phải đổi theo và đổi theo quy luật nào?"
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS nhớ lại phần Vận dụng của Bài 12, trao đổi cặp."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 cặp trả lời."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV dẫn dắt: cần một “hộp” chứa số cạnh do người dùng nhập – đó là biến."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Số lần lặp = số cạnh; góc quay = 360 : số cạnh; nếu muốn tổng độ dài đường đi không đổi thì số bước = độ dài cả đường : số cạnh.",
+    "- Số cạnh do người dùng nhập nên phải lưu ở một tên chung, ví dụ n."
+   ]
+  },
+  {
+   "minutes": 12,
+   "muc_tieu": "Nêu được khái niệm biến, hằng, biểu thức và nhận ra chúng trong chương trình.",
+   "noi_dung": "Đọc mục 2 (SGK tr.78), hộp kiến thức; câu hỏi tr.78: chỉ ra hằng, biến, biểu thức và kiểu dữ liệu trong chương trình Hình 13.4.",
+   "san_pham": "Bảng phân loại hằng – biến – biểu thức trong Hình 13.4 kèm kiểu dữ liệu.",
+   "danh_gia": "Chấm bảng của 3 cặp theo đáp án; câu hỏi kiểm tra: “900/n là hằng hay biểu thức?”.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV giao đọc mục 2 và lấy ví dụ: biến n lưu số cạnh; 3.14 là hằng số; “Xin chào!” là hằng xâu; 2 × 3.14 × r là biểu thức kiểu số.",
+      "- GV chiếu Hình 13.4, giao câu hỏi tr.78.",
+      {
+       "fig": "13.4",
+       "width_cm": 7
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS lập bảng 3 cột theo cặp.",
+      "- *Mức cơ bản:* tìm đủ 3 biến và 2 biểu thức chia.",
+      "- *Mức nâng cao:* tìm thêm biểu thức kiểu xâu kí tự ở lệnh 3 và các hằng xâu kí tự."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 1 cặp trình bày; lớp bổ sung."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt kiến thức (cột bên phải)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Biến (kiểu số): n (số cạnh), số bước, góc quay; “trả lời” là biến có sẵn lưu câu người dùng nhập.",
+    "- Hằng: 900, 360, 1 (giây) – hằng số; “Hãy nhập số cạnh:”, “Đường đi là hình có”, “cạnh bằng nhau” – hằng xâu kí tự.",
+    "- Biểu thức: 900/n, 360/n – kiểu số; kết hợp “Đường đi là hình có” (kết hợp n “cạnh bằng nhau”) – kiểu xâu kí tự.",
+    "**Chốt kiến thức** (hộp kiến thức SGK tr.78): Biến lưu giá trị có thể thay đổi khi chương trình chạy, có tên và thuộc một kiểu dữ liệu; hằng là giá trị không đổi, cũng thuộc một kiểu dữ liệu; biểu thức kết hợp biến, hằng, dấu ngoặc, phép toán, hàm và trả lại giá trị thuộc một kiểu dữ liệu."
+   ]
+  },
+  {
+   "minutes": 20,
+   "muc_tieu": "Sử dụng hằng, biến, biểu thức để nâng cấp chương trình vẽ hình theo số cạnh nhập từ bàn phím.",
+   "noi_dung": "Thực hành mục 3 (SGK tr.78–79), Bước 1–7: mở VeHinh.sb3, lưu thành DuongDi.sb3, tạo biến, hoàn thành 8 lệnh như Hình 13.4, chạy thử; Luyện tập 1 (tr.79) với r = 5.",
+   "san_pham": "Tệp DuongDi.sb3 chạy đúng; bảng thử với n = 3, 4, 6; đáp án Luyện tập 1.",
+   "danh_gia": "GV kiểm tra trên máy: nhân vật hỏi số cạnh, thông báo đúng, vẽ đúng đa giác; bảng thử đúng số liệu.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV nêu nhiệm vụ và lưu ý lệnh “hỏi … và đợi” ở nhóm Cảm biến, lệnh “nói” ở nhóm Hiển thị, phép chia ở nhóm Các phép toán.",
+      "- *Mức cơ bản:* hoàn thành chương trình, thử n = 3, 4, 6 và ghi số bước, góc quay.",
+      "- *Mức nâng cao:* thử n = 0 và n = 2, giải thích hiện tượng; thêm lệnh “nếu n < 3 thì nói ‘Số cạnh phải từ 3 trở lên’ ” trước khi vẽ."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS thực hành theo Bước 1–7; GV hỗ trợ lỗi hay gặp: kéo biến “n” vào ô chưa đúng, gõ chữ n thay vì kéo khối biến."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 HS chạy chương trình trên máy GV với n do lớp chọn.",
+      "- Cả lớp làm Luyện tập 1: với r = 5, cho biết giá trị và kiểu dữ liệu của ba biểu thức.",
+      {
+       "fig": "LT13",
+       "width_cm": 7
+      }
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV nhận xét, khẳng định: chỉ một chương trình nhưng vẽ được mọi đa giác đều nhờ biến n."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Thử chương trình: n = 3 → số bước 300, góc quay 120; n = 4 → 225, 90; n = 6 → 150, 60.",
+    "- Mức nâng cao: n = 0 → phép chia cho 0, Scratch cho giá trị vô cùng (Infinity), không vẽ được; n = 2 → nhân vật đi ra rồi quay 180 độ đi về, không thành hình. Cần kiểm tra n ≥ 3.",
+    "- Luyện tập 1 (r = 5): a) r > 0 → true, kiểu lôgic; b) 2 × 3.14 × r → 31.4, kiểu số; c) kết hợp “Chu vi đường tròn là” và 2 × 3.14 × r → “Chu vi đường tròn là31.4”, kiểu xâu kí tự (nên thêm dấu cách ở cuối hằng xâu)."
+   ]
+  },
+  {
+   "minutes": 8,
+   "muc_tieu": "Vận dụng biến và biểu thức để viết chương trình giải một bài toán của môn học khác.",
+   "noi_dung": "Luyện tập 2 (SGK tr.79): chương trình tính chu vi đường tròn, diện tích hình tròn với bán kính nhập từ bàn phím; giao phần Vận dụng (tr.79) về nhà.",
+   "san_pham": "Kịch bản chương trình Luyện tập 2 (viết trên máy hoặc trong vở); đề bài Vận dụng HS tự chọn.",
+   "danh_gia": "GV chạy thử chương trình của 1–2 HS với r = 5.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV nêu Luyện tập 2, gợi ý dùng biến r, C, S và lệnh hỏi, đặt, nói."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS viết chương trình; HS chưa kịp làm trên máy viết kịch bản vào vở."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 1 HS chạy chương trình với r = 5."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, giao nhiệm vụ về nhà",
+     "lines": [
+      "- Vận dụng: tự chọn một bài toán của môn Toán hoặc Khoa học tự nhiên (ví dụ tính vận tốc v = s : t) và viết chương trình Scratch có dùng hằng, biến, biểu thức.",
+      "- Đọc trước Bài 16. Tin học với nghề nghiệp (SGK tr.91–94)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Chương trình: hỏi “Nhập bán kính:” và đợi → đặt r thành trả lời → đặt C thành 2 × 3.14 × r → đặt S thành 3.14 × r × r → nói kết hợp “Chu vi: ” C, đợi 2 giây → nói kết hợp “Diện tích: ” S.",
+    "- Với r = 5: chu vi 31.4, diện tích 78.5."
+   ]
+  }
+ ]
+}

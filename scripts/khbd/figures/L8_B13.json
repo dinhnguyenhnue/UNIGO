@@ -1,0 +1,13 @@
+{
+ "book": "Tin học 8",
+ "out_dir": "KHBD_Tin_học/Lớp_8/_hinh_SGK/Bai_13",
+ "figures": {
+  "13.1-13.2": {"src": "SGK/Lớp_8/all_extracted_images/p77_img1_1141x1613.jpeg", "box": [234, 795, 880, 907], "printed_page": 76, "caption": "Hình 13.1. Dữ liệu và kiểu dữ liệu; Hình 13.2. Các phép toán"},
+  "13.3": {"src": "SGK/Lớp_8/all_extracted_images/p77_img1_1141x1613.jpeg", "box": [840, 1015, 1047, 1167], "printed_page": 76, "caption": "Hình 13.3. Kết quả các phép toán", "width_cm": 5},
+  "B13.1": {"src": "SGK/Lớp_8/all_extracted_images/p78_img1_1141x1613.jpeg", "box": [135, 160, 1047, 314], "printed_page": 77, "caption": "Bảng 13.1. Tập hợp giá trị của các kiểu dữ liệu trong ngôn ngữ lập trình Scratch"},
+  "B13.2": {"src": "SGK/Lớp_8/all_extracted_images/p78_img1_1141x1613.jpeg", "box": [135, 474, 1047, 1174], "printed_page": 77, "caption": "Bảng 13.2. Các phép toán cơ bản trong ngôn ngữ lập trình Scratch"},
+  "CH13": {"src": "SGK/Lớp_8/all_extracted_images/p78_img1_1141x1613.jpeg", "box": [550, 1283, 997, 1510], "printed_page": 77, "caption": "Câu hỏi ghép phép toán với kiểu dữ liệu kết quả", "width_cm": 7},
+  "13.4": {"src": "SGK/Lớp_8/all_extracted_images/p80_img1_1141x1613.jpeg", "box": [638, 120, 1054, 662], "printed_page": 79, "caption": "Hình 13.4. Chương trình điều khiển nhân vật di chuyển theo hình có số cạnh được nhập vào từ bàn phím"},
+  "LT13": {"src": "SGK/Lớp_8/all_extracted_images/p80_img1_1141x1613.jpeg", "box": [130, 915, 570, 1107], "printed_page": 79, "caption": "Các biểu thức a), b), c) ở câu Luyện tập 1", "width_cm": 7}
+ }
+}

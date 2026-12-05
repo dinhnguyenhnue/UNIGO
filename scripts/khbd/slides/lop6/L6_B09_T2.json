@@ -1,0 +1,29 @@
+{
+ "grade": 6,
+ "grade_label": "lớp 6",
+ "subject": "Tin học",
+ "topic": "Chủ đề 4: Đạo đức, pháp luật và văn hoá trong môi trường số",
+ "lesson_no": "9",
+ "kind": "bai_hoc",
+ "khbd_spec": "scripts/khbd/specs/lop6/L6_B09_T2.json",
+ "figures_from": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_09/figures.json",
+ "output": "KHBD_Tin_học/Lớp_6/Tuần_22/Slide_Tin_hoc_Lớp_6_Tiet22_Bai_9_An_toan_thong_tin_tren_Internet_Tiet_2.pptx",
+ "slides": [
+  {"type": "cover", "title": "Bài 9. An toàn thông tin trên Internet", "lines": ["Tiết 2 – Bảo vệ tài khoản, chia sẻ an toàn", "SGK trang 44–46"], "fig": "9.e"},
+  {"type": "question", "badge": "Khởi động", "title": "Minh quên đăng xuất thư điện tử", "question": "Sau giờ thực hành ở phòng máy, Minh **quên đăng xuất** tài khoản thư điện tử. Ai đó đã dùng nó gửi nội dung không hay cho người khác. **Điều gì có thể xảy ra với Minh?**", "hints": ["Người nhận thư hiểu lầm, giận Minh; Minh bị mất uy tín", "Kẻ xấu đọc thư, lấy danh bạ, đổi mật khẩu chiếm tài khoản", "Nguyên nhân: **không đăng xuất** sau khi dùng máy chung"]},
+  {"type": "question", "badge": "3. An toàn thông tin", "title": "Thư lạ, liên kết gây tò mò?", "question": "Nhận được thư hoặc đường liên kết có chủ đề gây tò mò từ **người không quen**, em sẽ làm gì? Em bảo vệ tài khoản thư điện tử bằng cách nào?", "hints": ["Không nhấn liên kết, không mở thư, tệp đính kèm; xoá thư hoặc báo người lớn", "Đăng xuất khi dùng xong; đặt **mật khẩu mạnh** và giữ kín; che khi nhập", "Không đăng nhập ở máy lạ, mạng công cộng"]},
+  {"type": "steps", "badge": "Mật khẩu mạnh", "title": "Mật khẩu mạnh cần có gì?", "steps": ["Đủ dài: từ **8 kí tự** trở lên", "Có **chữ hoa** và **chữ thường**", "Có **chữ số**", "Có **kí tự đặc biệt** như ! @ # _"]},
+  {"type": "truefalse", "title": "Mật khẩu này đã mạnh chưa?", "items": [["**123456** là mật khẩu mạnh", false, "Chỉ có chữ số, dễ đoán"], ["**Ngay1/1** là mật khẩu mạnh", false, "Chỉ có 7 kí tự"], ["**Minh@6A1** là mật khẩu mạnh", false, "Chứa tên, lớp – dễ đoán"], ["**M!nh_Lop6A1#2026** là mật khẩu mạnh", true, "16 kí tự, đủ 4 loại"]]},
+  {"type": "question", "badge": "4. Chia sẻ thông tin", "title": "Có nên cho không?", "question": "Một bạn quen **trên mạng** xin số điện thoại và địa chỉ của em để gặp nhau nói chuyện. Em có nên cho không? Tại sao?", "hints": ["**Không cho** – trên mạng không biết chắc ai đứng sau tài khoản (tính ẩn danh)", "Chặn tài khoản, báo bố mẹ hoặc thầy cô", "Đóng vai: nói lời từ chối **dứt khoát, lịch sự**"]},
+  {"type": "question", "badge": "4. Chia sẻ thông tin", "title": "Tin không tốt về bạn cùng lớp", "question": "Em nhận được qua mạng một số thông tin không tốt về một bạn cùng lớp. Em có nên **đăng lên mạng** để mọi người cùng biết không?", "hints": ["**Không đăng** – tin chưa kiểm chứng, có thể làm tổn thương bạn", "Báo thầy cô chủ nhiệm", "Chỉ chia sẻ tin từ cơ quan, tổ chức chính thống"]},
+  {"type": "explore", "badge": "Đọc SGK trang 46", "title": "Biện pháp bảo vệ thông tin, tài khoản", "fig": "9.e", "tasks": ["Chống virus · mật khẩu mạnh · đăng xuất", "Tránh mạng công cộng, liên kết, thư, tệp lạ", "Không lan truyền tin chưa kiểm chứng, tin giả"]},
+  {"type": "knowledge", "title": "Em ghi nhớ: Bảo vệ thông tin cá nhân", "points": ["Thông tin cá nhân, tập thể rơi vào tay kẻ xấu có thể bị lợi dụng; thông tin đó **được pháp luật bảo vệ**", "Bảo vệ tài khoản: **mật khẩu mạnh**, giữ kín, **đăng xuất**, phần mềm chống virus, tránh mạng công cộng", "Thông điệp lừa đảo: thư, tin nhắn giả mạo, lời mời kết bạn lạ nhằm lấy thông tin, mật khẩu", "Chỉ chia sẻ với người biết rõ ngoài đời, **xác minh** lại; không lan truyền tin giả"]},
+  {"type": "quiz", "title": "Lời khuyên nào sai?", "question": "Lời khuyên nào **sai** khi em muốn bảo vệ máy tính của mình?", "options": ["Không mở thư, tệp của người lạ", "Đăng xuất khi dùng xong", "Không cần làm gì – máy có sẵn bảo vệ", "Cài, cập nhật phần mềm chống virus"], "answer": 2},
+  {"type": "practice", "title": "Luyện tập", "basic": ["Đăng xuất tài khoản thư dùng thử, **tải lại trang** để kiểm tra", "Luyện tập 1 (SGK tr.46): việc làm nào khiến em gặp nguy cơ bị hại?", "Luyện tập 2: tình huống nào là rủi ro khi dùng Internet?"], "advanced": ["Đọc 4 thông điệp mẫu, **gạch chân** từ ngữ là dấu hiệu lừa đảo", "Nêu cách xử lí cho từng thông điệp"]},
+  {"type": "truefalse", "title": "Đây có phải thông điệp lừa đảo?", "items": [["(a) “Chúc mừng bạn trúng điện thoại! Bấm liên kết, nhập mật khẩu để nhận quà”", true, "Đòi mật khẩu"], ["(b) Thư của cô chủ nhiệm gửi nhóm lớp nhắc lịch kiểm tra, không kèm liên kết", false, "Đáng tin"], ["(c) “Tài khoản sẽ bị khoá sau 24 giờ, hãy gửi mã OTP vừa nhận”", true, "Đòi mã OTP"], ["(d) Tài khoản bạn thân nhắn: “Chuyển gấp 200 nghìn vào số tài khoản này”", true, "Gọi hỏi bạn trước"]]},
+  {"type": "apply", "title": "Em gái gặp người lạ trên mạng", "situation": "Em gái em đang được một người lạ trên mạng **hứa tặng quà** và hỏi **địa chỉ nhà**. Em sẽ làm gì? Hãy sắp xếp các bước xử lí theo thứ tự.", "tip": "Khuyên em dừng trò chuyện, không gửi địa chỉ → chụp lại tin nhắn → chặn tài khoản lạ → báo bố mẹ hoặc thầy cô."},
+  {"type": "selfcheck", "levels": [["Tự đặt được mật khẩu mạnh, dễ nhớ", "Nhận ra đúng cả 4 thông điệp"], ["Biết các tiêu chí mật khẩu mạnh", "Nhận ra 2–3 thông điệp lừa đảo"], ["Còn dùng mật khẩu dễ đoán", "Còn quên đăng xuất"]]},
+  {"type": "summary", "center": "An toàn thông tin", "branches": ["Mật khẩu mạnh, giữ kín", "Đăng xuất sau khi dùng", "Chống virus, tránh mạng công cộng", "Nhận diện tin lừa đảo", "Chia sẻ có chọn lọc", "Được pháp luật bảo vệ"]},
+  {"type": "thanks", "title": "Các em đã học rất tốt!", "homework": ["Viết bản cam kết 5 việc bảo vệ thông tin, tài khoản", "Cùng bố mẹ đổi mật khẩu thư điện tử thành mật khẩu mạnh", "Ghi các ý chính của Bài 9 để tiết sau vẽ sơ đồ tư duy"]}
+ ]
+}

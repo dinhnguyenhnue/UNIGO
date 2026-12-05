@@ -1,0 +1,262 @@
+{
+  "grade": 7,
+  "kind": "bai_hoc",
+  "classes": [
+    "7A1"
+  ],
+  "teach_dates": {
+    "7A1": "15/12/2026"
+  },
+  "teach_date": "15/12/2026",
+  "prep_date": "12/12/2026",
+  "subject": "Tin học",
+  "topic": "Chủ đề 4: Ứng dụng tin học",
+  "lesson_no": "8",
+  "lesson_title": "Công cụ hỗ trợ tính toán",
+  "tiet_in_lesson": 2,
+  "tiet_total": 2,
+  "ppct": 20,
+  "week": 20,
+  "duration": 45,
+  "sgk_pages": "39–43",
+  "output": "KHBD_Tin_học/Lớp_7/Tuần_20/KHBD_Tin_hoc_Lớp_7_Tiet20_Bai_8_Cong_cu_ho_tro_tinh_toan_Tiet_2.docx",
+  "knowledge": [
+    "Công dụng của các hàm SUM, AVERAGE, MAX và MIN trong thống kê điểm hoặc chi tiêu gia đình."
+  ],
+  "yccd": [
+    "Kiểm tra phạm vi tham chiếu khi dùng hàm thống kê chi tiêu."
+  ],
+  "figures": {
+    "3b86ca9ebf206d3dcf5cf0cfd5154346fb5820e6501153dff348bc2abc1ae11e": {
+      "file": "KHBD_Tin_học/Lớp_7/_hinh_SGK/Bai_08/t2_3b86ca9ebf20.jpg",
+      "caption": "Công cụ hỗ trợ tính toán – học liệu dùng để đối chiếu trong hoạt động khám phá."
+    },
+    "c4428be6d1ba5367380eb6b484d802316478beaa91be9ba262410d19c9922260": {
+      "file": "KHBD_Tin_học/Lớp_7/_hinh_SGK/Bai_08/t2_c4428be6d1ba.jpg",
+      "caption": "Công cụ hỗ trợ tính toán – học liệu dùng để đối chiếu trong hoạt động khám phá."
+    }
+  },
+  "batch_version": 1,
+  "sources": {
+    "sgk": "SGK/SGK_json/thcs-full/07-sgk-tin-hoc-7_full.json",
+    "lesson_id": "VN_GDPT2018_G7_TINHOC_BAI08",
+    "exercise": "Tình huống và đáp án do giáo viên thiết kế theo nội dung bài."
+  },
+  "nl_dac_thu": [
+    {
+      "code": "NLc",
+      "text": "Kiểm tra phạm vi tham chiếu khi dùng hàm thống kê chi tiêu",
+      "acts": [
+        3,
+        4
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "1.2",
+      "desc": 1,
+      "text": "Kiểm tra phạm vi tham chiếu khi dùng hàm thống kê chi tiêu; minh chứng là bảng chi có tổng, trung bình và phép thử phát hiện ô bị bỏ sót",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Tự hoàn thiện và kiểm tra sản phẩm: Bảng chi có tổng, trung bình và phép thử phát hiện ô bị bỏ sót",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Giao tiếp và hợp tác",
+      "text": "Trao đổi với bạn về tình huống “Nếu có thêm khoản 50 ở dòng kế tiếp, tổng và trung bình mới là bao nhiêu” và bảo vệ kết luận bằng dữ kiện",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trung thực",
+      "text": "Ghi kết quả quan sát của bản thân khi thực hiện nhiệm vụ “Kiểm tra phạm vi tham chiếu khi dùng hàm thống kê chi tiêu”, đánh dấu chỗ đã sửa sau khi đối chiếu",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Trách nhiệm",
+      "text": "Kiểm tra đủ các chi tiết trước khi nộp sản phẩm: Bảng chi có tổng, trung bình và phép thử phát hiện ô bị bỏ sót",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Máy tính giáo viên, máy chiếu và máy tính cho học sinh thực hành theo cặp."
+    ],
+    "hs": [
+      "SGK Tin học 7, tr. 39–43. Hình trích theo bài, phiếu ghi kết quả và vở học sinh."
+    ]
+  },
+  "activities": [
+    {
+      "minutes": 5,
+      "muc_tieu": "Nêu được nhận xét ban đầu về công dụng của các hàm SUM, AVERAGE, MAX và MIN trong thống kê điểm hoặc chi tiêu gia đình.",
+      "noi_dung": "Quan sát bốn khoản chi bằng nhau. Để tìm số tiền chi trung bình, có cần cộng từng khoản rồi chia bằng tay không? (SGK Tin học 7, tr. 39–43).",
+      "san_pham": "Dự đoán của học sinh kèm một lí do.",
+      "danh_gia": "GV nghe lí do và ghi lại điểm HS còn phân vân.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Quan sát bốn khoản chi bằng nhau. Để tìm số tiền chi trung bình, có cần cộng từng khoản rồi chia bằng tay không?"
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS ghi dự đoán trước khi trao đổi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai HS so sánh căn cứ đã dùng."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV liên hệ dự đoán với nội dung cần khám phá: Công dụng của các hàm SUM, AVERAGE, MAX và MIN trong thống kê điểm hoặc chi tiêu gia đình."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Dự đoán của học sinh kèm một lí do.",
+        "Căn cứ thảo luận: Công dụng của các hàm SUM, AVERAGE, MAX và MIN trong thống kê điểm hoặc chi tiêu gia đình."
+      ]
+    },
+    {
+      "minutes": 17,
+      "muc_tieu": "Giải thích được công dụng của các hàm SUM, AVERAGE, MAX và MIN trong thống kê điểm hoặc chi tiêu gia đình.",
+      "noi_dung": "Đối chiếu SUM và AVERAGE trên cùng một vùng giá trị; sửa địa chỉ ô cuối của vùng rồi quan sát kết quả. (SGK Tin học 7, tr. 39–43).",
+      "san_pham": "Bảng đối chiếu chức năng, phạm vi tham chiếu và kết quả của hai hàm.",
+      "danh_gia": "GV đối chiếu câu trả lời với kiến thức cần chốt và yêu cầu HS giải thích bằng ví dụ của tiết học.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "GV giao nhiệm vụ. Đối chiếu SUM và AVERAGE trên cùng một vùng giá trị; sửa địa chỉ ô cuối của vùng rồi quan sát kết quả."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            {
+              "fig": "3b86ca9ebf206d3dcf5cf0cfd5154346fb5820e6501153dff348bc2abc1ae11e",
+              "width_cm": 7.4
+            },
+            {
+              "fig": "c4428be6d1ba5367380eb6b484d802316478beaa91be9ba262410d19c9922260",
+              "width_cm": 7.4
+            },
+            "HS đối chiếu hình với nội dung đang học; ghi lại một chi tiết giúp giải thích kết quả."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Nếu còn thiếu một khoản chi trong phạm vi hàm, kết quả nào có thể sai dù cú pháp hợp lệ?",
+            "HS chỉ vào chi tiết của hình hoặc kết quả thao tác làm căn cứ cho câu trả lời."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV đối chiếu câu trả lời với SGK và chốt ý chính."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Câu hỏi đối chiếu: Nếu còn thiếu một khoản chi trong phạm vi hàm, kết quả nào có thể sai dù cú pháp hợp lệ?",
+        "Chốt kiến thức: Tổng và trung bình chỉ tính trên vùng tham chiếu đã chọn. Phải đối chiếu địa chỉ ô đầu, ô cuối và kiểm tra kết quả bằng dữ liệu gốc."
+      ]
+    },
+    {
+      "minutes": 15,
+      "muc_tieu": "Kiểm tra phạm vi tham chiếu khi dùng hàm thống kê chi tiêu.",
+      "noi_dung": "Bảng chi tuần có ba khoản 20, 30 và 40 nghìn đồng. Tính tổng và trung bình bằng hàm. Nếu quên khoản cuối, chỉ ra cách phát hiện lỗi. (Vận dụng nội dung SGK Tin học 7, tr. 39–43).",
+      "san_pham": "Bảng chi có tổng, trung bình và phép thử phát hiện ô bị bỏ sót.",
+      "danh_gia": "Đối chiếu bài làm với đáp án và yêu cầu HS giải thích một quyết định.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Bảng chi tuần có ba khoản 20, 30 và 40 nghìn đồng. Tính tổng và trung bình bằng hàm. Nếu quên khoản cuối, chỉ ra cách phát hiện lỗi."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "Mức cơ bản: HS thực hiện nhiệm vụ, ghi kết quả và căn cứ."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Các cặp kiểm tra chéo sản phẩm. Mức nâng cao: dự đoán kết quả trong tình huống tiếp theo. Nếu có thêm khoản 50 ở dòng kế tiếp, tổng và trung bình mới là bao nhiêu?"
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV đối chiếu kết quả; HS chỉ rõ điểm đã sửa nếu có."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Tổng bằng 90, trung bình bằng 30 nghìn đồng. Công thức thiếu ô cuối cho tổng 50 và trung bình 25; cần kiểm tra phạm vi tham chiếu."
+      ]
+    },
+    {
+      "minutes": 8,
+      "muc_tieu": "Vận dụng quy tắc đã học để giải thích một trường hợp mới.",
+      "noi_dung": "Nếu có thêm khoản 50 ở dòng kế tiếp, tổng và trung bình mới là bao nhiêu? (Liên hệ SGK Tin học 7, tr. 39–43).",
+      "san_pham": "Câu trả lời cá nhân có căn cứ cho trường hợp thay đổi.",
+      "danh_gia": "Đạt khi kết luận phù hợp với tình huống và có căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Nếu có thêm khoản 50 ở dòng kế tiếp, tổng và trung bình mới là bao nhiêu?"
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS suy nghĩ độc lập, đánh dấu dữ kiện thay đổi so với bài luyện tập."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Một HS trình bày; bạn khác kiểm tra bằng ví dụ hoặc thao tác."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV xác nhận đáp án, yêu cầu HS ghi điều kiện để kết luận đúng."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Tổng 140, trung bình 35 nghìn đồng; phạm vi hàm phải gồm đủ bốn ô."
+      ]
+    }
+  ]
+}

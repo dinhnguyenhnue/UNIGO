@@ -1,0 +1,320 @@
+{
+ "grade": 3,
+ "classes": [
+  "3A1",
+  "3C1"
+ ],
+ "subject": "Tin học",
+ "duration": 35,
+ "kind": "tong_ket",
+ "topic": "Tổng kết Tin học 3 (Chủ đề 1 – Chủ đề 6)",
+ "lesson_no": "TỔNG KẾT",
+ "lesson_title": "Em đã học được gì trong năm học?",
+ "tiet_in_lesson": 1,
+ "tiet_total": 1,
+ "ppct": 34,
+ "week": 35,
+ "prep_date": "27/03/2027",
+ "teach_dates": {
+  "3A1": "29/03/2027",
+  "3C1": "02/04/2027"
+ },
+ "sgk_pages": "5–66",
+ "output": "KHBD_Tin_học/Lớp_3/Tuần_35/KHBD_Tin_hoc_Lớp_3_Tiet34_Tong_ket_nam_hoc.docx",
+ "yccd": [
+  "Tổng kết, đánh giá kết quả học tập cả năm: thông tin và xử lí thông tin; máy tính, chuột, bàn phím; Internet; sắp xếp, cây thư mục; bảo vệ thông tin; bài trình chiếu, phần mềm khám phá; thực hiện công việc theo từng bước."
+ ],
+ "knowledge": [
+  "Chủ đề 1: thông tin và quyết định, ba dạng thông tin; xử lí thông tin; các bộ phận máy tính; tư thế ngồi, thao tác chuột; khu vực chính của bàn phím (Bài 1 – Bài 5).",
+  "Chủ đề 2: tin tức, giải trí trên Internet; không phải thông tin nào trên Internet cũng phù hợp (Bài 6).",
+  "Chủ đề 3: sắp xếp để dễ tìm; sơ đồ hình cây; tệp, thư mục, ổ đĩa; tạo, đổi tên, xoá thư mục, tìm tệp (Bài 7 – Bài 9).",
+  "Chủ đề 4: bảo vệ thông tin cá nhân và gia đình (Bài 10).",
+  "Chủ đề 5, 6: bài trình chiếu; phần mềm khám phá thế giới tự nhiên; luyện chuột; công việc theo từng bước, chia việc nhỏ (Bài 11 – Bài 14)."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLd",
+   "text": "Tạo bài trình chiếu 2 trang “Dieu em thich nhat o mon Tin hoc 3” và lưu vào thư mục Tong ket trong thư mục tên em",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "code": "NLb",
+   "text": "Nêu được ba quy tắc an toàn khi dùng máy tính, Internet trong kì nghỉ hè (an toàn điện, giữ thông tin cá nhân, chọn nội dung phù hợp lứa tuổi)",
+   "acts": [
+    2,
+    4
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "5.4",
+   "desc": 0,
+   "text": "HS tự đối chiếu kết quả cả năm theo sáu chủ đề và chỉ ra kĩ năng số mình cần luyện thêm (gõ phím đúng ngón, kéo thả chuột...)",
+   "acts": [
+    4
+   ]
+  },
+  {
+   "code": "5.4",
+   "desc": 1,
+   "text": "HS biết hỏi thầy cô, bố mẹ để tìm phần mềm luyện gõ phím, luyện chuột phù hợp cho kì nghỉ hè",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Mỗi nhóm phụ trách một chủ đề, trình bày nhánh của mình trên sơ đồ “Tin học 3” cho cả lớp",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "name": "Tự chủ và tự học",
+   "text": "Tự viết kế hoạch luyện tập Tin học trong hè gồm ba việc cụ thể và thời gian thực hiện",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Chăm chỉ",
+   "text": "Hoàn thành bài trình chiếu tổng kết và câu hỏi Rung chuông vàng đến câu cuối",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Nhân ái",
+   "text": "Viết một lời cảm ơn hoặc lời khen gửi bạn đã giúp mình trong giờ thực hành suốt năm học",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính có PowerPoint, máy chiếu; giấy A0 vẽ sẵn gốc sơ đồ “Tin học 3” với 6 nhánh chủ đề.",
+   "Bộ câu hỏi Rung chuông vàng 8 câu; bảng con cho HS; phiếu tự đánh giá cả năm."
+  ],
+  "hs": [
+   "SGK Tin học 3 (Kết nối tri thức với cuộc sống), cả cuốn (trang 5–66); vở ghi.",
+   "Thư mục tên em trên ổ D: với các sản phẩm đã làm (Hoa mai, Truong em, Ban than)."
+  ]
+ },
+ "methods": [
+  "Hệ thống hoá cả năm bằng sơ đồ hình cây nhóm (mỗi nhóm một chủ đề).",
+  "Trò chơi Rung chuông vàng; thực hành tạo sản phẩm tổng kết.",
+  "Tự đánh giá, lập kế hoạch học tập hè."
+ ],
+ "activities": [
+  {
+   "minutes": 4,
+   "muc_tieu": "Gợi nhớ những điều đã học trong năm qua.",
+   "noi_dung": "Trò chơi “Chiếc hộp kỉ niệm”: mỗi HS bốc một thẻ tên bài (Bài 1 – Bài 14, SGK tr.5–66) và nói một điều nhớ nhất của bài đó.",
+   "san_pham": "Lời chia sẻ ngắn của HS.",
+   "danh_gia": "GV ghi nhận bài nào HS nhớ ít để nhấn mạnh ở Hoạt động 2.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV giới thiệu trò chơi, cho 5–6 HS bốc thẻ."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS suy nghĩ 10 giây rồi nói."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- HS khác bổ sung."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV dẫn vào việc tổng kết sáu chủ đề của Tin học 3."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Ví dụ: Bài 5 – đặt ngón trỏ lên phím F và J; Bài 10 – không nói mật khẩu cho người lạ; Bài 12 – vòng đời bướm có bốn giai đoạn."
+   ]
+  },
+  {
+   "minutes": 12,
+   "muc_tieu": "Hệ thống hoá kiến thức, kĩ năng cả năm theo sáu chủ đề.",
+   "noi_dung": "Nhóm hoàn thành sơ đồ hình cây “Tin học 3” (6 nhánh chủ đề, mỗi nhánh tên bài và một kĩ năng chính), dựa vào SGK tr.5–66.",
+   "san_pham": "Sơ đồ hình cây “Tin học 3” hoàn chỉnh trên giấy A0.",
+   "danh_gia": "GV nhận xét từng nhánh theo cột Kết quả; các nhóm bổ sung chéo.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV chia 6 nhóm, mỗi nhóm một chủ đề; yêu cầu viết lên nhánh: tên các bài và một việc em làm được sau mỗi bài."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- Nhóm xem lại SGK, viết và dán nhánh lên giấy A0.",
+      "- *Mức cơ bản:* nhánh có đủ tên bài và một kĩ năng.",
+      "- *Mức nâng cao:* thêm một hình vẽ hoặc ví dụ cho mỗi bài."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- Đại diện nhóm trình bày nhánh của mình."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt kiến thức (cột bên phải)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Chủ đề 1 (Bài 1–5): thông tin có ba dạng chữ, hình ảnh, âm thanh; bộ não xử lí thông tin; máy tính gồm thân máy, màn hình, bàn phím, chuột; ngồi đúng tư thế; gõ phím đúng ngón trên hàng phím cơ sở.",
+    "- Chủ đề 2 (Bài 6): xem tin tức, phim hoạt hình trên Internet; không phải thông tin nào trên Internet cũng phù hợp.",
+    "- Chủ đề 3 (Bài 7–9): sắp xếp hợp lí để tìm nhanh; sơ đồ hình cây, cây thư mục; New folder, Rename, Delete; tìm tệp theo đường đi.",
+    "- Chủ đề 4 (Bài 10): không cho người lạ biết tên, địa chỉ; không nhận tệp người lạ; giữ kín mật khẩu.",
+    "- Chủ đề 5 (Bài 11–13): tạo bài trình chiếu có chữ, ảnh, lưu tệp; khám phá Hệ Mặt Trời, vòng đời bướm; luyện năm thao tác chuột.",
+    "- Chủ đề 6 (Bài 14): làm việc theo từng bước có thứ tự; chia việc lớn thành việc nhỏ; ra lệnh cho rô-bốt.",
+    "**Chốt kiến thức:** Năm học lớp 3, em đã biết thông tin là gì, sử dụng máy tính đúng cách và an toàn, sắp xếp thông tin trong máy, tạo bài trình chiếu, dùng phần mềm học tập và làm việc theo từng bước."
+   ]
+  },
+  {
+   "minutes": 14,
+   "muc_tieu": "Luyện tập tổng hợp kiến thức cả năm và tạo sản phẩm tổng kết.",
+   "noi_dung": "Rung chuông vàng 8 câu (kiến thức SGK tr.5–66); thực hành tạo bài trình chiếu tổng kết.",
+   "san_pham": "Đáp án trên bảng con; tệp “Tong ket” trong thư mục Tong ket.",
+   "danh_gia": "GV đếm số HS trụ lại mỗi câu; bảng kiểm sản phẩm: 2 trang, có ảnh, lưu đúng.",
+   "steps": [
+    {
+     "name": "Phần 1. Rung chuông vàng (7 phút)",
+     "lines": []
+    },
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV đọc từng câu, HS ghi đáp án lên bảng con: (1) Ba dạng thông tin thường gặp là gì? (2) Bộ phận nào của con người xử lí thông tin? (3) Hai phím có gờ trên hàng phím cơ sở là phím nào? (4) Ổ đĩa còn gọi là gì? (5) Lệnh xoá thư mục trên dải lệnh Home? (6) Có nên mở tệp người lạ gửi không? (7) Nút lệnh chèn ảnh vào trang chiếu nằm ở dải lệnh nào? (8) Vòng đời của bướm gồm những giai đoạn nào?"
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS trả lời; HS sai ngồi xuống, được “cứu” khi cả lớp trả lời đúng câu tiếp theo."
+     ]
+    },
+    {
+     "name": "Phần 2. Sản phẩm tổng kết (7 phút)",
+     "lines": []
+    },
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV giao: tạo thư mục Tong ket trong thư mục tên em; tạo bài trình chiếu 2 trang: trang 1 DIEU EM THICH NHAT O MON TIN HOC 3 và tên em; trang 2 một câu nêu điều em thích kèm một ảnh từ D:\\Anh mau; lưu tên Tong ket vào thư mục Tong ket."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS thực hành.",
+      "- *Mức cơ bản:* hoàn thành 2 trang và lưu đúng.",
+      "- *Mức nâng cao:* thêm trang 3 “Ke hoach he cua em”, trình chiếu bằng F5."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 HS trình chiếu sản phẩm."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV khen thưởng HS trụ lại cuối cùng và sản phẩm đẹp."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Rung chuông vàng: (1) chữ, hình ảnh, âm thanh; (2) bộ não; (3) F và J; (4) thư mục gốc; (5) Delete; (6) Không, báo người lớn; (7) Insert (nút Picture); (8) trứng, sâu bướm, nhộng, bướm.",
+    "- Sản phẩm đạt: thư mục Tong ket chứa tệp Tong ket gồm 2 trang, trang 2 có ảnh không che chữ."
+   ]
+  },
+  {
+   "minutes": 5,
+   "muc_tieu": "Tự đánh giá cả năm và lập kế hoạch dùng máy tính an toàn, có ích trong hè.",
+   "noi_dung": "Phiếu tự đánh giá cả năm theo sáu chủ đề; kế hoạch hè 3 việc; lời cảm ơn gửi bạn.",
+   "san_pham": "Phiếu tự đánh giá, kế hoạch hè và thẻ cảm ơn.",
+   "danh_gia": "GV đọc nhanh một số kế hoạch, nhận xét tính cụ thể và an toàn.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV phát phiếu, gợi ý kế hoạch hè: luyện gõ phím 15 phút mỗi ngày cùng bố mẹ, làm bài trình chiếu về chuyến đi chơi, sắp xếp ảnh gia đình vào thư mục."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS tự đánh giá, viết kế hoạch và thẻ cảm ơn bạn."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2–3 HS đọc kế hoạch; HS trao thẻ cảm ơn cho bạn."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV tổng kết năm học, nhắc ba quy tắc an toàn khi dùng máy tính, Internet trong hè."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Kế hoạch hè cụ thể, có thời gian, có người lớn đi cùng khi dùng Internet.",
+    "- Ba quy tắc an toàn: không chạm vào ổ điện, dây điện khi dùng máy; không cho người lạ biết thông tin cá nhân; chỉ xem nội dung phù hợp lứa tuổi, hỏi bố mẹ khi gặp nội dung lạ."
+   ]
+  }
+ ],
+ "rubric": [
+  {
+   "tieu_chi": "Hệ thống hoá kiến thức cả năm",
+   "T": "Nhánh chủ đề đầy đủ tên bài, kĩ năng và ví dụ.",
+   "H": "Nhánh có đủ tên bài và kĩ năng.",
+   "C": "Nhánh thiếu bài hoặc sai kĩ năng."
+  },
+  {
+   "tieu_chi": "Rung chuông vàng",
+   "T": "Đúng 7–8 câu.",
+   "H": "Đúng 5–6 câu.",
+   "C": "Đúng dưới 5 câu."
+  },
+  {
+   "tieu_chi": "Sản phẩm tổng kết",
+   "T": "2–3 trang có chữ, ảnh, lưu đúng thư mục, trình chiếu được.",
+   "H": "2 trang, lưu đúng.",
+   "C": "Chưa hoàn thành hoặc chưa lưu."
+  },
+  {
+   "tieu_chi": "Tự đánh giá và kế hoạch hè",
+   "T": "Kế hoạch 3 việc cụ thể, an toàn.",
+   "H": "Kế hoạch 2 việc.",
+   "C": "Chưa có kế hoạch."
+  }
+ ]
+}

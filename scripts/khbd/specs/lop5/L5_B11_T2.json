@@ -1,0 +1,304 @@
+{
+  "grade": 5,
+  "classes": [
+    "5C1"
+  ],
+  "subject": "Tin học",
+  "topic": "Chủ đề 6: Giải quyết vấn đề với sự trợ giúp của máy tính",
+  "kind": "bai_hoc",
+  "lesson_no": "11",
+  "lesson_title": "Cấu trúc lặp",
+  "tiet_in_lesson": 2,
+  "tiet_total": 2,
+  "ppct": 24,
+  "week": 25,
+  "prep_date": "16/01/2027",
+  "teach_dates": {
+    "5C1": "21/01/2027"
+  },
+  "teach_date": "21/01/2027",
+  "duration": 35,
+  "sgk_pages": "57–58",
+  "output": "KHBD_Tin_học/Lớp_5/Tuần_25/KHBD_Tin_hoc_Lớp_5_Tiet24_Bai_11_Cau_truc_lap_Tiet_2.docx",
+  "figures_from": "KHBD_Tin_học/Lớp_5/_hinh_SGK/Bai_11/figures.json",
+  "yccd": [
+    "Nêu được ví dụ cụ thể mô tả cấu trúc lặp.",
+    "Phân biệt các lệnh lặp trong Scratch (lặp số lần biết trước, lặp liên tục, lặp có điều kiện)."
+  ],
+  "knowledge": [
+    "Ba lệnh lặp trong nhóm lệnh Điều khiển của Scratch: lặp với số lần biết trước (lặp lại 10), lặp liên tục (liên tục), lặp có điều kiện (lặp lại cho đến khi).",
+    "Hoạt động của từng lệnh lặp: lặp đúng số lần; lặp không dừng; lặp cho đến khi điều kiện được thoả mãn (ví dụ chuột được nhấn).",
+    "Cách chọn lệnh lặp phù hợp với yêu cầu: biết trước số lần, không dừng, hay dừng theo điều kiện."
+  ],
+  "nl_dac_thu": [
+    {
+      "code": "NLc",
+      "text": "Chọn đúng lệnh lặp cho từng yêu cầu: lặp 10 lần, lặp mãi, lặp đến khi nhấn phím trắng hoặc nháy chuột",
+      "acts": [
+        2,
+        3
+      ]
+    },
+    {
+      "code": "NLa",
+      "text": "Tìm ba lệnh lặp lại, liên tục, lặp lại cho đến khi trong nhóm Điều khiển và chạy thử từng lệnh với khối lệnh đổi trang phục",
+      "acts": [
+        2
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "5.2",
+      "desc": 1,
+      "text": "HS chỉ ra lệnh lặp liên tục là giải pháp phù hợp cho yêu cầu chú cá bơi mãi trong bể và giải thích vì sao",
+      "acts": [
+        4
+      ]
+    },
+    {
+      "code": "5.3",
+      "desc": 1,
+      "text": "HS cùng nhóm thử lần lượt ba lệnh lặp trên cùng một khối lệnh để rút ra điểm khác nhau khi dừng chương trình",
+      "acts": [
+        2
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Giao tiếp và hợp tác",
+      "text": "Thảo luận nhóm để ghép ba khối lệnh 1), 2), 3) với ba ý nghĩa a), b), c) và thống nhất đáp án",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Giải quyết vấn đề và sáng tạo",
+      "text": "Mô tả các bước của chương trình chú cá bơi trong bể khi chưa có hướng dẫn cụ thể",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trách nhiệm",
+      "text": "Bấm nút dừng màu đỏ để tắt chương trình lặp liên tục sau khi thử, không để máy chạy mãi",
+      "acts": [
+        2
+      ]
+    },
+    {
+      "name": "Chăm chỉ",
+      "text": "Ghi đầy đủ vào vở bảng so sánh ba lệnh lặp sau khi chạy thử",
+      "acts": [
+        2
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Máy tính có Scratch 3, máy chiếu.",
+      "Hình SGK đã trích: bảng ba lệnh lặp, hộp kiến thức ba lệnh lặp, bảng ghép Luyện tập (SGK Tin học 5, trang 57–58).",
+      "Phiếu ghép (in bảng Luyện tập) cho các nhóm."
+    ],
+    "hs": [
+      "SGK Tin học 5, trang 57–58.",
+      "Tệp MeoDiChuyenLap đã lưu ở tiết trước."
+    ]
+  },
+  "methods": [
+    "Thực nghiệm: chạy thử từng lệnh lặp và so sánh.",
+    "Thảo luận nhóm, phiếu học tập ghép nối.",
+    "Kĩ thuật giơ thẻ chọn đáp án A, B, C."
+  ],
+  "activities": [
+    {
+      "minutes": 4,
+      "muc_tieu": "Gợi nhu cầu cần những kiểu lặp khác ngoài lặp số lần biết trước.",
+      "noi_dung": "Câu hỏi tình huống: muốn mèo bước mãi đến khi tắt máy, hoặc bước đến khi bạn bấm chuột thì lệnh lặp lại 3 có làm được không? (dẫn vào mục 2 SGK trang 57).",
+      "san_pham": "Ý kiến dự đoán của HS.",
+      "danh_gia": "GV ghi các dự đoán lên bảng để kiểm chứng ở Hoạt động 2.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV chạy tệp MeoDiChuyenLap, nêu hai mong muốn mới và hỏi lệnh lặp lại 3 có đáp ứng được không."
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS suy nghĩ, trao đổi cặp."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo",
+          "lines": [
+            "- 2–3 HS nêu dự đoán (đặt số thật lớn, hoặc cần lệnh khác)."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận",
+          "lines": [
+            "- GV: Scratch có ba lệnh lặp để đáp ứng các yêu cầu này."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Lặp lại 3 chỉ chạy đúng 3 lần rồi dừng; muốn lặp mãi hoặc dừng khi bấm chuột cần lệnh lặp khác."
+      ]
+    },
+    {
+      "minutes": 13,
+      "muc_tieu": "Phân biệt ba lệnh lặp của Scratch và cách mỗi lệnh dừng.",
+      "noi_dung": "Mục 2 “Các lệnh lặp”: bảng lệnh lặp, ví dụ minh hoạ, hộp kiến thức (SGK trang 57–58); câu hỏi chọn lệnh để lặp 10 lần (SGK trang 58).",
+      "san_pham": "Bảng so sánh ba lệnh lặp trong vở; đáp án câu hỏi: A.",
+      "danh_gia": "Giơ thẻ A/B/C cho câu hỏi; GV kiểm tra bảng so sánh trong vở 3–4 HS.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV chiếu bảng các lệnh lặp, giao mỗi nhóm thử một lệnh với khối di chuyển 10 bước – trang phục kế tiếp – đợi 1 giây:",
+            {
+              "fig": "bang_lenh_lap"
+            }
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- Nhóm 1 dùng lặp lại 3; nhóm 2 dùng liên tục; nhóm 3 dùng lặp lại cho đến khi + điều kiện chuột được nhấn? (nhóm Cảm biến).",
+            "- *Mức cơ bản:* chạy thử lệnh của nhóm và nói khi nào mèo dừng.",
+            "- *Mức nâng cao:* thử cả ba lệnh và điền bảng: Lệnh – Số lần lặp – Khi nào dừng."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo",
+          "lines": [
+            "- Đại diện nhóm trình bày; cả lớp giơ thẻ câu hỏi “lặp lại một việc 10 lần dùng lệnh nào?”."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận",
+          "lines": [
+            "- GV chiếu hộp kiến thức và chốt (cột bên phải).",
+            {
+              "fig": "ba_lenh_lap"
+            }
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Lặp lại 3: khối lệnh chạy đúng 3 lần rồi dừng.",
+        "- Liên tục: chạy mãi, chỉ dừng khi bấm nút dừng đỏ; mèo đi ra tới mép sân khấu.",
+        "- Lặp lại cho đến khi chuột được nhấn?: chạy cho tới khi nháy chuột thì dừng.",
+        "- Câu hỏi SGK trang 58: A – lệnh lặp với số lần biết trước.",
+        "**Chốt kiến thức** (theo SGK trang 58): Scratch có ba lệnh lặp trong nhóm Điều khiển: lặp với số lần biết trước, lặp liên tục và lặp có điều kiện; khối lệnh đặt bên trong lệnh lặp là phần được lặp."
+      ]
+    },
+    {
+      "minutes": 10,
+      "muc_tieu": "Đọc được khối lệnh lặp và nêu đúng ý nghĩa hoạt động của nhân vật.",
+      "noi_dung": "Phần Luyện tập: ghép ba khối lệnh với ba ý nghĩa (SGK trang 58).",
+      "san_pham": "Phiếu ghép: 1) – b; 2) – c; 3) – a.",
+      "danh_gia": "Nhóm đổi phiếu chấm chéo theo đáp án GV chiếu; nhóm sai giải thích lại sau khi chạy thử.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV phát phiếu và chiếu bảng ghép:",
+            {
+              "fig": "LT_ghep"
+            }
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- Nhóm đôi đọc từng khối, nối với ý nghĩa.",
+            "- *Mức cơ bản:* ghép đúng nhờ nhận ra tên lệnh lặp.",
+            "- *Mức nâng cao:* tạo lại khối 1) trên máy, nhấn phím dấu cách để kiểm chứng."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo",
+          "lines": [
+            "- 3 nhóm lần lượt nêu kết quả một khối."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận",
+          "lines": [
+            "- GV chạy khối 1) trên máy chiếu, nhấn phím dấu cách cho cả lớp thấy nhân vật dừng."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- 1) lặp lại cho đến khi phím trắng được bấm → b) đổi trang phục liên tục cho đến khi nhấn phím dấu cách.",
+        "- 2) lặp lại 10 → c) đổi trang phục 10 lần.",
+        "- 3) liên tục → a) đổi trang phục liên tục không dừng."
+      ]
+    },
+    {
+      "minutes": 8,
+      "muc_tieu": "Vận dụng hiểu biết về lệnh lặp để mô tả một chương trình mới.",
+      "noi_dung": "Phần Vận dụng: mô tả các bước chương trình chú cá bơi liên tục trong bể, chạm cạnh thì bật lại; chọn lệnh lặp (SGK trang 58).",
+      "san_pham": "Bản mô tả các bước và tên lệnh lặp được chọn; HS khá tạo thử trên máy.",
+      "danh_gia": "GV nhận xét mô tả có đủ: nhân vật, sân khấu, hành động lặp, lệnh lặp liên tục.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV nêu yêu cầu Vận dụng, gợi ý: chọn nhân vật cá, phông nền dưới nước."
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS viết các bước vào vở.",
+            "- *Mức cơ bản:* nêu được hành động lặp và chọn lệnh liên tục.",
+            "- *Mức nâng cao:* tạo chương trình trên máy và lưu tên CaBoi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo",
+          "lines": [
+            "- 2 HS đọc mô tả; 1 HS chạy chương trình (nếu có)."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, dặn dò",
+          "lines": [
+            "- GV nhận xét; dặn: tiết sau thực hành dùng lệnh lặp với nhân vật vẹt (Bài 12)."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Các bước: chọn nhân vật cá và phông nền dưới nước → khi bấm cờ xanh → lặp liên tục: di chuyển 10 bước, bật lại nếu chạm cạnh.",
+        "- Dùng lệnh lặp liên tục vì cá bơi mãi, không biết trước số lần."
+      ]
+    }
+  ],
+  "rubric": [
+    {
+      "tieu_chi": "Phân biệt ba lệnh lặp",
+      "T": "Nêu đúng cách dừng của cả ba lệnh và chọn đúng đáp án A.",
+      "H": "Phân biệt được 2 lệnh.",
+      "C": "Chưa phân biệt được các lệnh lặp."
+    },
+    {
+      "tieu_chi": "Đọc khối lệnh lặp (Luyện tập)",
+      "T": "Ghép đúng cả 3 và kiểm chứng trên máy.",
+      "H": "Ghép đúng 2 khối.",
+      "C": "Ghép đúng dưới 2 khối."
+    },
+    {
+      "tieu_chi": "Vận dụng: chương trình chú cá",
+      "T": "Mô tả đủ bước, chọn đúng lệnh liên tục và tạo được chương trình.",
+      "H": "Mô tả đủ bước và chọn đúng lệnh.",
+      "C": "Mô tả thiếu hành động lặp hoặc chọn sai lệnh."
+    }
+  ]
+}

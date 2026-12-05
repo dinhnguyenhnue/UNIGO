@@ -1,0 +1,311 @@
+{
+ "grade": 5,
+ "classes": [
+  "5C1"
+ ],
+ "subject": "Tin học",
+ "topic": "Chủ đề 6: Giải quyết vấn đề với sự trợ giúp của máy tính",
+ "kind": "bai_hoc",
+ "lesson_no": "13",
+ "lesson_title": "Cấu trúc rẽ nhánh",
+ "tiet_in_lesson": 2,
+ "tiet_total": 2,
+ "ppct": 30,
+ "week": 31,
+ "prep_date": "27/02/2027",
+ "teach_dates": {
+  "5C1": "04/03/2027"
+ },
+ "teach_date": "04/03/2027",
+ "duration": 35,
+ "sgk_pages": "64–66",
+ "output": "KHBD_Tin_học/Lớp_5/Tuần_31/KHBD_Tin_hoc_Lớp_5_Tiet30_Bai_13_Cau_truc_re_nhanh_Tiet_2.docx",
+ "figures_from": "KHBD_Tin_học/Lớp_5/_hinh_SGK/Bai_13/figures.json",
+ "yccd": [
+  "Nêu ví dụ mô tả cấu trúc rẽ nhánh dạng thiếu và dạng đủ.",
+  "Sử dụng lệnh rẽ nhánh (nếu... thì, nếu... thì... nếu không thì) trong Scratch."
+ ],
+ "knowledge": [
+  "Hai lệnh rẽ nhánh trong nhóm lệnh Điều khiển: nếu… thì… và nếu… thì… nếu không thì… (ô điều kiện, nơi đặt khối lệnh).",
+  "Điều kiện đang chạm con trỏ chuột? (nhóm Cảm biến); lệnh thay đổi hiệu ứng màu một lượng và lệnh bỏ các hiệu ứng đồ hoạ (nhóm Hiển thị).",
+  "Chương trình có cấu trúc rẽ nhánh: lệnh hoặc khối lệnh được thực hiện hay không tuỳ điều kiện đúng hay sai; kết hợp lệnh lặp liên tục để kiểm tra điều kiện liên tục."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLa",
+   "text": "Lấy đúng lệnh nếu… thì… (Điều khiển), điều kiện đang chạm con trỏ chuột? (Cảm biến), lệnh thay đổi hiệu ứng màu (Hiển thị) để ghép chương trình MeoDoiMau",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "code": "NLc",
+   "text": "Chọn lệnh nếu… thì… nếu không thì… và đặt đúng hai khối lệnh để mèo trở về màu vàng khi con trỏ chuột rời đi",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "5.1",
+   "desc": 0,
+   "text": "HS nhận ra lỗi chương trình chỉ kiểm tra điều kiện một lần khi thiếu lệnh liên tục và bổ sung để mèo đổi màu mỗi khi chạm chuột",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "code": "3.2",
+   "desc": 0,
+   "text": "HS cải tiến tệp MeoDoiMau thành tệp MeoTroVeMauVang bằng cách thay lệnh rẽ nhánh dạng thiếu bằng dạng đủ",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Tự chủ và tự học",
+   "text": "Tự đọc bảng lệnh rẽ nhánh và phần Lưu ý SGK trang 64 để tìm ba lệnh cần dùng trong các nhóm lệnh",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "name": "Giải quyết vấn đề và sáng tạo",
+   "text": "Thử thay số 3 trong lệnh thay đổi hiệu ứng màu bằng số khác để tìm tốc độ đổi màu mình thích",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Trung thực",
+   "text": "Chọn đáp án câu hỏi A, B, C theo hiểu biết của mình rồi mới chạy thử để kiểm tra, không chép đáp án của bạn",
+   "acts": [
+    2,
+    3
+   ]
+  },
+  {
+   "name": "Chăm chỉ",
+   "text": "Làm thêm chương trình MeoTroVeMauVang sau khi đã hoàn thành MeoDoiMau",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính có Scratch 3, máy chiếu; tệp mẫu MeoDoiMau, MeoTroVeMauVang.",
+   "Hình SGK đã trích: bảng lệnh rẽ nhánh, ba đoạn chương trình A–B–C, các lệnh cần ghép, chương trình Mèo đổi màu, ba khối lệnh Luyện tập (SGK Tin học 5, trang 64–66)."
+  ],
+  "hs": [
+   "SGK Tin học 5, trang 64–66.",
+   "Vở ghi các câu nếu… thì… đã viết ở tiết 1."
+  ]
+ },
+ "methods": [
+  "Trực quan: đối chiếu cách nói nếu… thì… với khối lệnh Scratch.",
+  "Thực hành có hướng dẫn, dự đoán – chạy thử – kiểm chứng.",
+  "Kĩ thuật giơ thẻ A/B/C."
+ ],
+ "activities": [
+  {
+   "minutes": 4,
+   "muc_tieu": "Ôn lại hai dạng rẽ nhánh và gợi nhu cầu đưa rẽ nhánh vào chương trình.",
+   "noi_dung": "Trò chơi “Thiếu hay đủ?” với 3 câu GV đọc; câu hỏi dẫn: trong Scratch, lệnh nào giúp mèo tự đổi màu khi chạm chuột? (ôn SGK trang 63).",
+   "san_pham": "Kết quả bảng con T/Đ của HS.",
+   "danh_gia": "GV quan sát bảng con cả lớp.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV đọc: (1) Nếu đói thì ăn cơm. (2) Nếu trời nắng thì đội mũ, nếu không thì mang áo mưa. (3) Nếu bạn ngã thì em đỡ bạn dậy."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS ghi T hoặc Đ."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- HS giơ bảng."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV: Scratch có hai lệnh tương ứng với hai dạng này."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- (1) thiếu; (2) đủ; (3) thiếu."
+   ]
+  },
+  {
+   "minutes": 10,
+   "muc_tieu": "Nhận biết hai lệnh rẽ nhánh và cách đặt điều kiện, khối lệnh trong Scratch.",
+   "noi_dung": "Mục 2 “Các lệnh rẽ nhánh”: bảng lệnh, phần Lưu ý, hộp kiến thức (SGK trang 64); câu hỏi chọn đoạn chương trình có cấu trúc rẽ nhánh (SGK trang 65).",
+   "san_pham": "HS chỉ đúng ô điều kiện, nơi đặt khối lệnh; đáp án câu hỏi: B.",
+   "danh_gia": "Giơ thẻ A/B/C; GV gọi HS chọn A hoặc C giải thích vì sao không phải rẽ nhánh.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV chiếu bảng lệnh rẽ nhánh, yêu cầu tìm ô điều kiện và nơi đặt khối lệnh của mỗi lệnh:",
+      {
+       "fig": "bang_re_nhanh"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS đọc SGK, chỉ trên hình; mở Scratch tìm lệnh nếu… thì… trong nhóm Điều khiển, đang chạm con trỏ chuột? trong Cảm biến.",
+      "- *Mức cơ bản:* nói được lệnh nếu… thì… có 1 chỗ đặt khối lệnh, lệnh nếu… thì… nếu không thì… có 2 chỗ.",
+      "- *Mức nâng cao:* nói khối lệnh nào chạy khi điều kiện sai ở ví dụ b).",
+      "- GV chiếu câu hỏi SGK trang 65:",
+      {
+       "fig": "CH_ABC"
+      }
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- HS giơ thẻ; 1 HS giải thích."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV chốt kiến thức (cột bên phải)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Lệnh nếu… thì…: 1 ô điều kiện hình lục giác, 1 chỗ đặt khối lệnh (chạy khi điều kiện đúng).",
+    "- Lệnh nếu… thì… nếu không thì…: 1 ô điều kiện, 2 chỗ đặt khối lệnh; điều kiện sai thì chạy khối thứ hai (bỏ các hiệu ứng đồ hoạ).",
+    "- Câu hỏi SGK trang 65: B (có lệnh nếu… thì…); A là tuần tự, C là lặp.",
+    "**Chốt kiến thức** (theo SGK trang 64): Trong chương trình có cấu trúc rẽ nhánh, lệnh hoặc khối lệnh được thực hiện hay không là tuỳ vào điều kiện đúng hay sai."
+   ]
+  },
+  {
+   "minutes": 12,
+   "muc_tieu": "Viết được chương trình Scratch có lệnh rẽ nhánh dạng thiếu kết hợp lệnh lặp.",
+   "noi_dung": "Mục 3 Nhiệm vụ: chương trình Mèo đổi màu – lặp liên tục “nếu chạm con trỏ chuột thì đổi màu”, lưu MeoDoiMau (SGK trang 65–66); câu Luyện tập chọn khối lệnh đúng cho Hoạt động 2 (SGK trang 66).",
+   "san_pham": "Tệp MeoDoiMau chạy đúng; đáp án Luyện tập: C.",
+   "danh_gia": "GV di chuột chạm mèo trên máy HS để kiểm tra; giơ thẻ cho câu Luyện tập.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV chiếu các lệnh cần ghép và chương trình hoàn chỉnh:",
+      {
+       "fig": "NV_lenh"
+      },
+      {
+       "fig": "NV_ct"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS ghép chương trình, chạy, di chuột lên mèo; lưu MeoDoiMau. GV cho HS thử bỏ lệnh liên tục để thấy mèo không đổi màu nữa.",
+      "- *Mức cơ bản:* chương trình chạy đúng như SGK.",
+      "- *Mức nâng cao:* đổi lượng 3 thành 25 và nhận xét; trả lời câu Luyện tập kèm lí do loại A, B."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- 2 HS trình bày; cả lớp giơ thẻ câu Luyện tập.",
+      {
+       "fig": "LT_ABC",
+       "width_cm": 5
+      }
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV: lệnh liên tục giúp máy kiểm tra điều kiện liên tục; thiếu nó, điều kiện chỉ được xét một lần lúc bấm cờ."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Chương trình: Khi bấm cờ xanh → liên tục { nếu <đang chạm con trỏ chuột?> thì { thay đổi hiệu ứng màu một lượng 3 } }.",
+    "- Di chuột chạm mèo: mèo đổi màu dần liên tục; rời chuột: mèo giữ màu đang có (chưa trở về vàng).",
+    "- Lượng 25: màu đổi nhanh hơn nhiều.",
+    "- Luyện tập: C (đang chạm con trỏ chuột thì đổi màu, nếu không thì bỏ các hiệu ứng đồ hoạ); A sai điều kiện, B đảo ngược hai khối."
+   ]
+  },
+  {
+   "minutes": 9,
+   "muc_tieu": "Vận dụng lệnh rẽ nhánh dạng đủ để hoàn thiện chương trình theo kịch bản Hoạt động 2.",
+   "noi_dung": "Phần Vận dụng: chương trình MeoTroVeMauVang – lặp liên tục “nếu chạm con trỏ chuột thì đổi màu nếu không thì trở về màu ban đầu” (SGK trang 66).",
+   "san_pham": "Tệp MeoTroVeMauVang chạy đúng.",
+   "danh_gia": "GV kiểm tra: chạm chuột đổi màu, rời chuột mèo trở lại màu vàng.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV: mở MeoDoiMau, thay lệnh nếu… thì… bằng lệnh nếu… thì… nếu không thì…, thêm lệnh bỏ các hiệu ứng đồ hoạ; lưu tên MeoTroVeMauVang."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS tự làm theo đáp án C của Luyện tập.",
+      "- *Mức cơ bản:* chương trình chạy đúng.",
+      "- *Mức nâng cao:* thêm lệnh phát âm thanh Meow vào nhánh “nếu” và nhận xét âm thanh lặp lại khi giữ chuột trên mèo."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- 2 HS trình chiếu."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, dặn dò",
+     "lines": [
+      "- GV nhận xét; dặn đọc trước Bài 14 Sử dụng biến trong chương trình."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Chương trình: Khi bấm cờ xanh → liên tục { nếu <đang chạm con trỏ chuột?> thì { thay đổi hiệu ứng màu một lượng 3 } nếu không thì { bỏ các hiệu ứng đồ hoạ } }.",
+    "- Chạm chuột: mèo đổi màu; rời chuột: mèo trở về màu vàng ban đầu ngay."
+   ]
+  }
+ ],
+ "rubric": [
+  {
+   "tieu_chi": "Nhận biết lệnh rẽ nhánh",
+   "T": "Chỉ đúng ô điều kiện, nơi đặt khối lệnh của 2 lệnh, chọn đúng B và giải thích.",
+   "H": "Chọn đúng B, chỉ được ô điều kiện.",
+   "C": "Chưa nhận ra lệnh rẽ nhánh."
+  },
+  {
+   "tieu_chi": "Chương trình MeoDoiMau",
+   "T": "Ghép đúng, giải thích vai trò lệnh liên tục, lưu đúng tên.",
+   "H": "Chương trình chạy đúng khi có hướng dẫn.",
+   "C": "Chương trình chưa chạy đúng."
+  },
+  {
+   "tieu_chi": "Vận dụng MeoTroVeMauVang",
+   "T": "Tự làm đúng dạng đủ, có sáng tạo thêm.",
+   "H": "Làm đúng theo đáp án C.",
+   "C": "Chưa dùng được lệnh nếu… thì… nếu không thì…."
+  }
+ ]
+}

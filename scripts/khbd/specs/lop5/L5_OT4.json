@@ -1,0 +1,299 @@
+{
+ "grade": 5,
+ "classes": [
+  "5C1"
+ ],
+ "subject": "Tin học",
+ "topic": "Chủ đề 6: Giải quyết vấn đề với sự trợ giúp của máy tính",
+ "kind": "on_tap",
+ "lesson_no": "ÔN TẬP",
+ "lesson_title": "Chuẩn bị Đánh giá định kỳ 4",
+ "tiet_in_lesson": 1,
+ "tiet_total": 1,
+ "ppct": 32,
+ "week": 33,
+ "prep_date": "13/03/2027",
+ "teach_dates": {
+  "5C1": "18/03/2027"
+ },
+ "teach_date": "18/03/2027",
+ "duration": 35,
+ "sgk_pages": "52–68, 70–72",
+ "output": "KHBD_Tin_học/Lớp_5/Tuần_33/KHBD_Tin_hoc_Lớp_5_Tiet32_On_tap_Danh_gia_dinh_ky_4.docx",
+ "yccd": [
+  "Hệ thống hóa kiến thức chuẩn bị Đánh giá định kỳ 4.",
+  "Phân biệt các lệnh lặp trong Scratch; nêu ví dụ cấu trúc rẽ nhánh dạng thiếu và dạng đủ, sử dụng lệnh rẽ nhánh trong Scratch (Bài 12, 13).",
+  "Sử dụng biến trả lời trong chương trình Scratch đơn giản (Bài 14, tiết 1)."
+ ],
+ "knowledge": [
+  "Ba cấu trúc điều khiển trong chương trình: tuần tự, lặp, rẽ nhánh và các lệnh Scratch tương ứng.",
+  "Lệnh lặp có điều kiện; lệnh nếu… thì…, nếu… thì… nếu không thì… với điều kiện đang chạm con trỏ chuột?.",
+  "Biến trả lời và lệnh hỏi … và đợi, lệnh kết hợp."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLc",
+   "text": "Vẽ sơ đồ tư duy bốn nhánh tuần tự – lặp – rẽ nhánh – biến trả lời, mỗi nhánh có lệnh Scratch và tệp đã làm",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "code": "NLa",
+   "text": "Tạo chương trình OnTap4 vừa hỏi và dùng biến trả lời, vừa lặp liên tục kiểm tra điều kiện chạm chuột để đổi màu",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "5.4",
+   "desc": 1,
+   "text": "HS chọn tệp chương trình mẫu trong thư mục của mình và trang SGK cần xem lại để tự ôn phần còn yếu trước buổi đánh giá",
+   "acts": [
+    4
+   ]
+  },
+  {
+   "code": "5.1",
+   "desc": 1,
+   "text": "HS tìm và sửa lỗi trong đoạn chương trình GV đưa ra (thiếu lệnh liên tục, đặt sai khối trong lệnh nếu… thì… nếu không thì…)",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Thi đố nhanh theo cặp: một bạn nói tình huống, bạn kia nói lại bằng câu rẽ nhánh dạng thiếu hoặc dạng đủ",
+   "acts": [
+    1
+   ]
+  },
+  {
+   "name": "Giải quyết vấn đề và sáng tạo",
+   "text": "Tự đặt câu hỏi khác và câu đáp lại cho nhân vật trong chương trình OnTap4",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Chăm chỉ",
+   "text": "Hoàn thành đủ sơ đồ tư duy và chương trình OnTap4 trong tiết",
+   "acts": [
+    2,
+    3
+   ]
+  },
+  {
+   "name": "Trung thực",
+   "text": "Ghi đúng mức tự đánh giá của bản thân ở từng nội dung lập trình",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính có Scratch 3, máy chiếu; tệp mẫu OnTap4 và một tệp chương trình có lỗi để HS sửa.",
+   "Phiếu trắc nghiệm 6 câu, phiếu tự đánh giá."
+  ],
+  "hs": [
+   "SGK Tin học 5, trang 52–68 và 70–72.",
+   "Các tệp VetBay3, MeoDoiMau, MeoTroVeMauVang, ChaoHoi đã lưu."
+  ]
+ },
+ "methods": [
+  "Đố nhanh theo cặp; sơ đồ tư duy.",
+  "Luyện đề: trắc nghiệm, sửa lỗi chương trình, thực hành trên máy.",
+  "Tự đánh giá."
+ ],
+ "activities": [
+  {
+   "minutes": 4,
+   "muc_tieu": "Khởi động lại cách diễn đạt rẽ nhánh và nhận diện các cấu trúc đã học.",
+   "noi_dung": "Đố nhanh theo cặp: nói tình huống – trả lời bằng câu nếu… thì… (ôn SGK trang 62–63).",
+   "san_pham": "Các câu rẽ nhánh HS nói.",
+   "danh_gia": "GV nghe 3 cặp, sửa ngay cách nói thiếu vế.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV làm mẫu: “Trời tối” → “Nếu trời tối thì bật đèn, nếu không thì tắt đèn”."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- Cặp đôi đố nhau 2 phút."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- 3 cặp trình diễn."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV giới thiệu nội dung ôn: Bài 12, Bài 13 và Bài 14 (biến trả lời)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- HS nói đúng cấu trúc, phân biệt được câu có một vế (thiếu) và hai vế (đủ)."
+   ]
+  },
+  {
+   "minutes": 10,
+   "muc_tieu": "Hệ thống hoá các cấu trúc điều khiển và lệnh Scratch đã học trong học kì II.",
+   "noi_dung": "Sơ đồ tư duy “Lập trình Scratch học kì II” (dựa SGK trang 52–68).",
+   "san_pham": "Sơ đồ tư duy của mỗi nhóm.",
+   "danh_gia": "Nhóm trình bày, GV dùng sơ đồ chuẩn để đối chiếu và chấm theo số nhánh đúng.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV yêu cầu vẽ sơ đồ 4 nhánh: Tuần tự, Lặp, Rẽ nhánh, Biến trả lời; mỗi nhánh ghi: ý nghĩa, lệnh Scratch, tên tệp đã làm."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- Nhóm 4 vẽ trên giấy A3.",
+      "- *Mức cơ bản:* đủ 4 nhánh với lệnh chính.",
+      "- *Mức nâng cao:* thêm nhóm lệnh chứa mỗi lệnh (Điều khiển, Cảm biến, Hiển thị, Các phép toán)."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- 2 nhóm trình bày."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV chốt (cột bên phải)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Tuần tự: lệnh nối tiếp chạy lần lượt (XinChao, MeoDiChuyen).",
+    "- Lặp (Điều khiển): lặp lại n; liên tục; lặp lại cho đến khi <điều kiện> (VetBay1, 2, 3).",
+    "- Rẽ nhánh (Điều khiển): nếu… thì…; nếu… thì… nếu không thì…; điều kiện đang chạm con trỏ chuột? (Cảm biến); đổi màu, bỏ hiệu ứng (Hiển thị) (MeoDoiMau, MeoTroVeMauVang).",
+    "- Biến trả lời (Cảm biến): hỏi … và đợi lưu câu trả lời; kết hợp (Các phép toán) ghép câu (ChaoHoi).",
+    "**Chốt kiến thức**: Ba cấu trúc tuần tự, lặp, rẽ nhánh quyết định thứ tự và số lần máy thực hiện lệnh; biến trả lời giúp chương trình nhớ thông tin người dùng nhập để dùng lại."
+   ]
+  },
+  {
+   "minutes": 16,
+   "muc_tieu": "Luyện tập dạng câu hỏi trắc nghiệm, sửa lỗi và thực hành như đề đánh giá.",
+   "noi_dung": "Phiếu 6 câu trắc nghiệm; sửa lỗi chương trình; bài thực hành OnTap4.",
+   "san_pham": "Phiếu trắc nghiệm đã chấm; tệp OnTap4.",
+   "danh_gia": "HS tự chấm trắc nghiệm; GV kiểm tra OnTap4 bằng bảng kiểm: có hỏi – nói kết hợp trả lời; có liên tục + nếu… thì… nếu không thì…; chạy đúng.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- Trắc nghiệm (5 phút): C1. Lệnh lặp lại cho đến khi <chuột được nhấn?> dừng khi: A. hết 10 lần; B. nháy chuột; C. bấm phím cách; D. không bao giờ dừng.",
+      "- C2. “Nếu trời mưa thì em mang ô” là rẽ nhánh: A. dạng thiếu; B. dạng đủ.",
+      "- C3. Lệnh nếu… thì… nếu không thì… có mấy chỗ đặt khối lệnh? A. 1; B. 2; C. 3; D. 4.",
+      "- C4. Điều kiện đang chạm con trỏ chuột? nằm trong nhóm lệnh: A. Điều khiển; B. Hiển thị; C. Cảm biến; D. Chuyển động.",
+      "- C5. Chương trình: hỏi Bạn mấy tuổi? và đợi → nói (trả lời). Người dùng gõ 11 thì nhân vật nói: A. Bạn mấy tuổi?; B. trả lời; C. 11; D. 0.",
+      "- C6. Lệnh bỏ các hiệu ứng đồ hoạ dùng để: A. xoá nhân vật; B. đưa nhân vật về màu ban đầu; C. đổi trang phục; D. dừng chương trình.",
+      "- Sửa lỗi (3 phút): GV chiếu chương trình Khi bấm cờ xanh → nếu <đang chạm con trỏ chuột?> thì đổi màu, nếu không thì bỏ hiệu ứng (không có liên tục); hỏi vì sao mèo không đổi màu khi di chuột vào.",
+      "- Thực hành (8 phút): OnTap4 – khi bấm cờ xanh, mèo hỏi “Bạn thích con vật nào?”, nói kết hợp “Mình cũng thích ” và trả lời trong 2 giây; sau đó liên tục: nếu chạm con trỏ chuột thì thay đổi hiệu ứng màu một lượng 5, nếu không thì bỏ các hiệu ứng đồ hoạ."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS làm cá nhân.",
+      "- *Mức cơ bản:* trắc nghiệm, sửa lỗi và phần hỏi – đáp của OnTap4.",
+      "- *Mức nâng cao:* hoàn thành cả phần đổi màu và thêm lặp lại 3 lần lệnh trang phục kế tiếp – đợi 0.5 giây trước lời đáp."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- GV công bố đáp án, HS tự chấm; 1 HS chạy OnTap4 trên máy chiếu."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV chữa câu sai nhiều; nhắc thứ tự: hỏi và đợi phải đứng trước lệnh dùng biến trả lời."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Đáp án: C1 – B; C2 – A; C3 – B; C4 – C; C5 – C; C6 – B.",
+    "- Sửa lỗi: thiếu lệnh liên tục nên điều kiện chỉ được kiểm tra một lần ngay khi bấm cờ; bọc lệnh nếu… trong lệnh liên tục.",
+    "- OnTap4: Khi bấm cờ xanh → hỏi Bạn thích con vật nào? và đợi → nói (kết hợp “Mình cũng thích ” và trả lời) trong 2 giây → liên tục { nếu <đang chạm con trỏ chuột?> thì thay đổi hiệu ứng màu một lượng 5 nếu không thì bỏ các hiệu ứng đồ hoạ }.",
+    "- Gõ “mèo” → nhân vật nói “Mình cũng thích mèo” 2 giây; sau đó di chuột vào thì đổi màu, rời chuột thì trở lại màu cũ."
+   ]
+  },
+  {
+   "minutes": 5,
+   "muc_tieu": "Tự đánh giá kĩ năng lập trình và lập kế hoạch ôn trước Đánh giá định kỳ 4.",
+   "noi_dung": "Phiếu tự đánh giá 5 mục (lệnh lặp có điều kiện; rẽ nhánh dạng thiếu; rẽ nhánh dạng đủ; biến trả lời; ghép lệnh kết hợp) và kế hoạch ôn.",
+   "san_pham": "Phiếu tự đánh giá kèm danh sách tệp, trang SGK sẽ xem lại.",
+   "danh_gia": "GV thu phiếu, thống kê nội dung yếu để nhắc ôn.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV phát phiếu, yêu cầu ghi tên tệp mẫu và trang SGK sẽ xem lại cho mục “Cần ôn thêm”."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS tự đánh giá."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- 2 HS chia sẻ."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, dặn dò",
+     "lines": [
+      "- GV dặn ôn theo phiếu, chạy lại các tệp VetBay3, MeoTroVeMauVang, ChaoHoi; tiết sau Đánh giá định kỳ 4."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Ví dụ kế hoạch: mục rẽ nhánh dạng đủ – mở lại MeoTroVeMauVang, đọc SGK trang 63–64."
+   ]
+  }
+ ],
+ "rubric": [
+  {
+   "tieu_chi": "Sơ đồ hệ thống kiến thức",
+   "T": "Đủ 4 nhánh, đúng lệnh, có nhóm lệnh và tên tệp.",
+   "H": "Đủ 4 nhánh với lệnh chính.",
+   "C": "Thiếu từ 2 nhánh trở lên."
+  },
+  {
+   "tieu_chi": "Trắc nghiệm và sửa lỗi",
+   "T": "Đúng 6/6 câu và giải thích đúng lỗi thiếu lệnh liên tục.",
+   "H": "Đúng 4–5 câu, sửa được lỗi khi được gợi ý.",
+   "C": "Đúng dưới 4 câu."
+  },
+  {
+   "tieu_chi": "Thực hành OnTap4",
+   "T": "Hoàn thành cả phần hỏi – đáp và phần đổi màu.",
+   "H": "Hoàn thành phần hỏi – đáp.",
+   "C": "Chưa dùng được biến trả lời."
+  }
+ ]
+}

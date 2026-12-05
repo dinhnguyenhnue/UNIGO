@@ -1,0 +1,10 @@
+{
+ "book": "Tin học 4",
+ "out_dir": "KHBD_Tin_học/Lớp_4/_hinh_SGK/Bai_09",
+ "figures": {
+  "35": {"srcs": ["SGK/Lớp_4/all_extracted_images/p41_img3_294x167.jpeg", "SGK/Lớp_4/all_extracted_images/p41_img4_288x163.jpeg"], "layout": "row", "printed_page": 39, "caption": "Hình 35. Hiệu ứng chuyển trang giữa trang chiếu a và b"},
+  "36": {"src": "SGK/Lớp_4/all_extracted_images/p42_img1_595x294.jpeg", "printed_page": 40, "caption": "Hình 36. Các hiệu ứng chuyển trang"},
+  "37": {"src": "SGK/Lớp_4/all_extracted_images/p43_img3_673x451.jpeg", "printed_page": 41, "caption": "Hình 37. Chọn hiệu ứng chuyển trang"},
+  "38": {"srcs": ["SGK/Lớp_4/all_extracted_images/p44_img3_371x212.jpeg", "SGK/Lớp_4/all_extracted_images/p44_img4_371x214.jpeg", "SGK/Lớp_4/all_extracted_images/p44_img5_369x215.jpeg", "SGK/Lớp_4/all_extracted_images/p44_img6_370x214.jpeg"], "layout": "grid", "printed_page": 42, "caption": "Hình 38. Gợi ý bốn trang chiếu giới thiệu Hồ Hoàn Kiếm"}
+ }
+}

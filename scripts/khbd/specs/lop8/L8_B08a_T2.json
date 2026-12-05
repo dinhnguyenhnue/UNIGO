@@ -1,0 +1,254 @@
+{
+  "grade": 8,
+  "kind": "bai_hoc",
+  "classes": [
+    "8A1"
+  ],
+  "teach_dates": {
+    "8A1": "04/12/2026"
+  },
+  "teach_date": "04/12/2026",
+  "prep_date": "28/11/2026",
+  "subject": "Tin học",
+  "topic": "Soạn thảo văn bản và trình chiếu",
+  "lesson_no": "8a",
+  "lesson_title": "Làm việc với danh sách dạng liệt kê và hình ảnh trong văn bản",
+  "tiet_in_lesson": 2,
+  "tiet_total": 2,
+  "ppct": 17,
+  "week": 18,
+  "duration": 45,
+  "sgk_pages": "39–40",
+  "output": "KHBD_Tin_học/Lớp_8/Tuần_18/KHBD_Tin_hoc_Lớp_8_Tiet17_Bai_8a_Lam_viec_voi_danh_sach_dang_liet_ke_va_hinh_anh_trong_van_ban_Tiet_2.docx",
+  "knowledge": [
+    "Các thuộc tính của hình ảnh trong văn bản gồm kích thước, vùng cắt, độ sáng, đường viền và kiểu bố trí với văn bản; công dụng của hình khối."
+  ],
+  "yccd": [
+    "Cắt ảnh, giữ tỉ lệ và điều chỉnh quan hệ giữa ảnh và văn bản."
+  ],
+  "figures": {
+    "23b1b281d28457b1d360582a9cd24e4250a674369a2a919b5387e577b8fcb696": {
+      "file": "KHBD_Tin_học/Lớp_8/_hinh_SGK/Bai_08a/t2_23b1b281d284.png",
+      "caption": "Hình 8a.8–8a.9. Các bước định dạng danh sách và hình ảnh trong văn bản (SGK Tin học 8, tr.40)."
+    }
+  },
+  "batch_version": 1,
+  "sources": {
+    "sgk": "SGK/SGK_json/thcs-full/08-sgk-tin-hoc-8_full.json",
+    "lesson_id": "VN_GDPT2018_G08_TINHOC_BAI08A",
+    "exercise": "Tình huống và đáp án do giáo viên thiết kế theo nội dung bài."
+  },
+  "nl_dac_thu": [
+    {
+      "code": "NLc",
+      "text": "Cắt ảnh, giữ tỉ lệ và điều chỉnh quan hệ giữa ảnh và văn bản",
+      "acts": [
+        3,
+        4
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "3.2",
+      "desc": 0,
+      "text": "Cắt ảnh, giữ tỉ lệ và điều chỉnh quan hệ giữa ảnh và văn bản; minh chứng là hai cách bố trí cùng một ảnh đã cắt trong văn bản",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Tự hoàn thiện và kiểm tra sản phẩm: Hai cách bố trí cùng một ảnh đã cắt trong văn bản",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Giao tiếp và hợp tác",
+      "text": "Trao đổi với bạn về tình huống “Nếu gương mặt trong ảnh bị kéo dài, em kiểm tra thiết lập nào” và bảo vệ kết luận bằng dữ kiện",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trung thực",
+      "text": "Ghi kết quả quan sát của bản thân khi thực hiện nhiệm vụ “Cắt ảnh, giữ tỉ lệ và điều chỉnh quan hệ giữa ảnh và văn bản”, đánh dấu chỗ đã sửa sau khi đối chiếu",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Trách nhiệm",
+      "text": "Kiểm tra đủ các chi tiết trước khi nộp sản phẩm: Hai cách bố trí cùng một ảnh đã cắt trong văn bản",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Máy tính giáo viên, máy chiếu và máy tính cho học sinh thực hành theo cặp."
+    ],
+    "hs": [
+      "SGK Tin học 8, tr. 39–40. Hình trích theo bài, phiếu ghi kết quả và vở học sinh."
+    ]
+  },
+  "activities": [
+    {
+      "minutes": 5,
+      "muc_tieu": "Nêu được nhận xét ban đầu về các thuộc tính của hình ảnh trong văn bản gồm kích thước, vùng cắt, độ sáng, đường viền và kiểu bố trí với văn bản; công dụng của hình khối.",
+      "noi_dung": "Quan sát Hình 8a.5–8a.6, nhận biết ảnh và chữ có thể được bố trí thành các lớp. (SGK Tin học 8, tr. 39–40).",
+      "san_pham": "Mô tả được một cách bố trí ảnh và ảnh hưởng đến khả năng đọc.",
+      "danh_gia": "GV nghe lí do và ghi lại điểm HS còn phân vân.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Quan sát Hình 8a.5–8a.6, nhận biết ảnh và chữ có thể được bố trí thành các lớp."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS ghi dự đoán trước khi trao đổi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai HS so sánh căn cứ đã dùng."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV liên hệ dự đoán với nội dung cần khám phá: Các thuộc tính của hình ảnh trong văn bản gồm kích thước, vùng cắt, độ sáng, đường viền và kiểu bố trí với văn bản; công dụng của hình khối."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Mô tả được một cách bố trí ảnh và ảnh hưởng đến khả năng đọc.",
+        "Căn cứ thảo luận: Các thuộc tính của hình ảnh trong văn bản gồm kích thước, vùng cắt, độ sáng, đường viền và kiểu bố trí với văn bản; công dụng của hình khối."
+      ]
+    },
+    {
+      "minutes": 17,
+      "muc_tieu": "Giải thích được các thuộc tính của hình ảnh trong văn bản gồm kích thước, vùng cắt, độ sáng, đường viền và kiểu bố trí với văn bản; công dụng của hình khối.",
+      "noi_dung": "Chèn ảnh vào tờ rơi; thử cách bao quanh văn bản và điều chỉnh vị trí. (SGK Tin học 8, tr. 39–40).",
+      "san_pham": "Tệp có ảnh được chèn đúng vị trí và văn bản bao quanh hợp lý.",
+      "danh_gia": "GV đối chiếu câu trả lời với kiến thức cần chốt và yêu cầu HS giải thích bằng ví dụ của tiết học.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "GV giao nhiệm vụ. Chèn ảnh vào tờ rơi; thử cách bao quanh văn bản và điều chỉnh vị trí."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            {
+              "fig": "23b1b281d28457b1d360582a9cd24e4250a674369a2a919b5387e577b8fcb696",
+              "width_cm": 7.4
+            },
+            "HS đối chiếu hình với nội dung đang học; ghi lại một chi tiết giúp giải thích kết quả."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Cắt ảnh khác với kéo giãn ảnh như thế nào?",
+            "HS chỉ vào chi tiết của hình hoặc kết quả thao tác làm căn cứ cho câu trả lời."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV đối chiếu câu trả lời với SGK và chốt ý chính."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Câu hỏi đối chiếu: Cắt ảnh khác với kéo giãn ảnh như thế nào?",
+        "Chốt kiến thức: Cắt loại bỏ vùng ảnh ngoài khung chọn; đổi kích thước có giữ tỉ lệ giúp tránh méo hình. Kiểu bố trí quyết định cách văn bản nằm cạnh hoặc quanh ảnh."
+      ]
+    },
+    {
+      "minutes": 15,
+      "muc_tieu": "Cắt ảnh, giữ tỉ lệ và điều chỉnh quan hệ giữa ảnh và văn bản.",
+      "noi_dung": "Chèn một ảnh vào đoạn giới thiệu, cắt bỏ nền thừa rồi thu nhỏ mà vẫn giữ tỉ lệ. So sánh cách đặt ảnh cùng dòng và cho chữ bao quanh. (Vận dụng nội dung SGK Tin học 8, tr. 39–40).",
+      "san_pham": "Hai cách bố trí cùng một ảnh đã cắt trong văn bản.",
+      "danh_gia": "Đối chiếu bài làm với đáp án và yêu cầu HS giải thích một quyết định.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Chèn một ảnh vào đoạn giới thiệu, cắt bỏ nền thừa rồi thu nhỏ mà vẫn giữ tỉ lệ. So sánh cách đặt ảnh cùng dòng và cho chữ bao quanh."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "Mức cơ bản: HS thực hiện nhiệm vụ, ghi kết quả và căn cứ."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Các cặp kiểm tra chéo sản phẩm. Mức nâng cao: dự đoán kết quả trong tình huống tiếp theo. Nếu gương mặt trong ảnh bị kéo dài, em kiểm tra thiết lập nào?"
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV đối chiếu kết quả; HS chỉ rõ điểm đã sửa nếu có."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Vật thể chính còn đủ, ảnh không méo. Cùng dòng đặt ảnh như một kí tự; chế độ bao quanh cho phép văn bản phân bố quanh ảnh theo kiểu đã chọn."
+      ]
+    },
+    {
+      "minutes": 8,
+      "muc_tieu": "Vận dụng quy tắc đã học để giải thích một trường hợp mới.",
+      "noi_dung": "Nếu gương mặt trong ảnh bị kéo dài, em kiểm tra thiết lập nào? (Liên hệ SGK Tin học 8, tr. 39–40).",
+      "san_pham": "Câu trả lời cá nhân có căn cứ cho trường hợp thay đổi.",
+      "danh_gia": "Đạt khi kết luận phù hợp với tình huống và có căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Nếu gương mặt trong ảnh bị kéo dài, em kiểm tra thiết lập nào?"
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS suy nghĩ độc lập, đánh dấu dữ kiện thay đổi so với bài luyện tập."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Một HS trình bày; bạn khác kiểm tra bằng ví dụ hoặc thao tác."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV xác nhận đáp án, yêu cầu HS ghi điều kiện để kết luận đúng."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Khôi phục tỉ lệ gốc và bật khoá tỉ lệ khi đổi kích thước."
+      ]
+    }
+  ]
+}

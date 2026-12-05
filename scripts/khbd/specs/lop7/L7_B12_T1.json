@@ -1,0 +1,352 @@
+{
+  "grade": 7,
+  "kind": "bai_hoc",
+  "classes": [
+    "7A1"
+  ],
+  "teach_dates": {
+    "7A1": "23/02/2027"
+  },
+  "subject": "Tin học",
+  "topic": "Chủ đề 4: Ứng dụng tin học",
+  "lesson_no": "12",
+  "lesson_title": "Định dạng đối tượng trên trang chiếu",
+  "tiet_in_lesson": 1,
+  "tiet_total": 2,
+  "ppct": 29,
+  "week": 30,
+  "prep_date": "20/02/2027",
+  "duration": 45,
+  "sgk_pages": "61–64",
+  "output": "KHBD_Tin_học/Lớp_7/Tuần_30/KHBD_Tin_hoc_Lớp_7_Tiet29_Bai_12_Dinh_dang_doi_tuong_tren_trang_chieu_Tiet_1.docx",
+  "figures_from": "KHBD_Tin_học/Lớp_7/_hinh_SGK/Bai_12/figures.json",
+  "yccd": [
+    "Sao chép dữ liệu từ tệp văn bản sang trang chiếu; chèn hình ảnh minh họa.",
+    "Định dạng văn bản, ảnh minh họa hợp lý."
+  ],
+  "knowledge": [
+    "Công cụ định dạng văn bản trên thẻ Home của phần mềm trình chiếu (phông, cỡ, kiểu, màu chữ; căn lề, giãn dòng), tương tự phần mềm soạn thảo.",
+    "Những lưu ý khi định dạng văn bản trên trang chiếu: phông dễ đọc, cỡ chữ tiêu đề 40–50 và nội dung từ 18 trở lên, màu chữ tương phản nền, khoảng 5–7 dòng mỗi trang, mỗi trang một ý chính.",
+    "Các bước sao chép dữ liệu từ tệp văn bản Truonghocxanh.docx sang tệp trình chiếu bằng Copy (Ctrl + C) và Paste (Ctrl + V).",
+    "Cách biên tập nội dung sau khi sao chép: chọn lọc từ ngữ, tách ý thành các dòng có kí hiệu đầu dòng, làm nổi bật ý chính."
+  ],
+  "nl_dac_thu": [
+    {
+      "code": "NLa",
+      "text": "Sao chép đoạn “1. Ý TƯỞNG” từ tệp Truonghocxanh.docx sang trang chiếu của tệp Truonghocxanh.pptx bằng Ctrl + C, Ctrl + V",
+      "acts": [
+        2,
+        3
+      ]
+    },
+    {
+      "code": "NLc",
+      "text": "Chỉ ra những điểm chưa hợp lí của trang chiếu Hình 12.3 (quá nhiều chữ, chữ nhỏ, không có ý chính) và đề xuất cách biên tập lại như Hình 12.5",
+      "acts": [
+        1,
+        2
+      ]
+    },
+    {
+      "code": "NLd",
+      "text": "Biên tập và định dạng lại trang Ý tưởng, trang Kế hoạch của bài báo cáo dự án theo các lưu ý về phông, cỡ, màu chữ và số dòng",
+      "acts": [
+        3,
+        4
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "3.2",
+      "desc": 0,
+      "text": "HS tích hợp nội dung có sẵn trong tệp văn bản vào trang chiếu rồi rút gọn, sửa đổi thành các ý ngắn để tạo nội dung trình chiếu mới",
+      "acts": [
+        2,
+        3
+      ]
+    },
+    {
+      "code": "1.2",
+      "desc": 1,
+      "text": "HS phân tích và đánh giá một trang chiếu cụ thể theo các tiêu chí dễ đọc (số dòng, cỡ chữ, độ tương phản, số phông) trước khi sửa",
+      "acts": [
+        1,
+        4
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Tự đối chiếu trang Ý tưởng của mình với 7 lưu ý định dạng (SGK tr.62) và sửa lại trước khi nhờ GV kiểm tra",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Giao tiếp và hợp tác",
+      "text": "Thảo luận cặp đôi để rút đoạn văn dài thành 3 ý ngắn mà vẫn giữ đủ thông điệp của dự án",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Giải quyết vấn đề và sáng tạo",
+      "text": "Sửa một trang chiếu “lỗi” (12 dòng, 4 phông chữ, chữ vàng trên nền trắng) thành trang chiếu dễ đọc",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trung thực",
+      "text": "Giữ đúng thông tin dự án khi rút gọn câu chữ, không thêm số liệu không có trong tệp gốc",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Chăm chỉ",
+      "text": "Biên tập thêm trang Kế hoạch sau khi đã hoàn thành trang Ý tưởng",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Trách nhiệm",
+      "text": "Lưu lại tệp Truonghocxanh.pptx của nhóm sau mỗi lần chỉnh sửa để không làm mất phần việc của bạn",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Máy tính có Microsoft Word, PowerPoint, máy chiếu; tệp Truonghocxanh.docx (phần 1. Ý TƯỞNG, 2. KẾ HOẠCH) và tệp Truonghocxanh.pptx của các nhóm.",
+      "Hình SGK đã trích: Hình 12.1, 12.2, 12.3, 12.4, 12.5 (SGK Tin học 7, trang 63–64).",
+      "Phiếu học tập bài ghép cột A – cột B (SGK tr.63); trang chiếu “lỗi” LoiDinhDang.pptx cho Hoạt động 4."
+    ],
+    "hs": [
+      "SGK Tin học 7, trang 61–64.",
+      "Tệp Truonghocxanh.pptx của nhóm, tệp Baitaptinhoc7.pptx cá nhân."
+    ]
+  },
+  "methods": [
+    "Dạy học trực quan: so sánh trang chiếu trước và sau khi biên tập.",
+    "Thực hành theo mẫu kết hợp biên tập nội dung theo cặp.",
+    "Kĩ thuật “chuyên gia sửa lỗi” khi đánh giá trang chiếu."
+  ],
+  "activities": [
+    {
+      "minutes": 5,
+      "muc_tieu": "Đặt vấn đề về định dạng văn bản trên trang chiếu từ chính trang chiếu dán nguyên đoạn văn của dự án (SGK tr.61–62).",
+      "noi_dung": "Đọc đoạn hội thoại của An, Minh, Khoa (SGK tr.61); quan sát Hình 12.3 và trả lời câu hỏi Hoạt động 2 (SGK tr.62).",
+      "san_pham": "Nhận xét của HS về trang chiếu Hình 12.3 và cách nhấn mạnh nội dung.",
+      "danh_gia": "Hỏi – đáp; GV ghi nhận HS nêu được ít nhất 2 điểm khó đọc của trang chiếu.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+          "lines": [
+            "- GV chiếu trang chiếu được dán nguyên đoạn văn từ tệp Word:",
+            {
+              "fig": "12.3"
+            },
+            "- GV hỏi (Hoạt động 2, SGK tr.62): (1) Em thường định dạng văn bản trên trang chiếu như thế nào? Làm gì để nhấn mạnh nội dung? (2) Có nên viết nhiều chữ, dùng nhiều màu trên một trang không? Vì sao?"
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+          "lines": [
+            "- HS đứng ở cuối lớp nhìn màn chiếu 30 giây rồi trao đổi cặp đôi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- 2–3 HS trả lời; GV hỏi thêm: ở cuối lớp em đọc được dòng nào?"
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV nêu nhiệm vụ: sao chép nội dung có sẵn từ tệp văn bản và định dạng, biên tập để trang chiếu dễ đọc, ấn tượng."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Hình 12.3: chữ nhỏ, 12 dòng dày đặc, không có ý nổi bật, người ngồi xa không đọc được.",
+        "- Nên: tiêu đề chữ to, đậm; tách ý thành các dòng ngắn có kí hiệu đầu dòng; dùng chữ đậm hoặc màu cho thông điệp chính.",
+        "- Không nên viết nhiều chữ, dùng nhiều màu trên một trang vì người xem phải đọc thay vì nghe, mắt bị rối và khó nhận ra ý chính."
+      ]
+    },
+    {
+      "minutes": 18,
+      "muc_tieu": "Hình thành các lưu ý định dạng văn bản trên trang chiếu và các bước sao chép, định dạng, biên tập văn bản từ tệp văn bản sang trang chiếu.",
+      "noi_dung": "Nhiệm vụ 1: đọc mục 2 (SGK tr.62–63), làm bài ghép cột A – cột B. Nhiệm vụ 2: hướng dẫn 3a, 3b (SGK tr.63–64) qua Hình 12.1, 12.2, 12.4, 12.5.",
+      "san_pham": "Phiếu ghép cột có đáp án; trình tự 4 bước sao chép và các nút định dạng trên thẻ Home ghi vào vở.",
+      "danh_gia": "Chấm chéo phiếu ghép cột; quan sát HS thao tác Copy, Paste trên máy GV.",
+      "steps": [
+        {
+          "name": "Nhiệm vụ 1. Định dạng văn bản trên trang chiếu (8 phút)",
+          "lines": []
+        },
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+          "lines": [
+            "- GV yêu cầu HS đọc mục 2 (SGK tr.62), ghi lại con số cụ thể của từng lưu ý (cỡ chữ, số dòng); làm bài ghép cột A – cột B (SGK tr.63)."
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+          "lines": [
+            "- HS làm cá nhân, đổi phiếu chấm chéo.",
+            "- *Mức cơ bản:* ghi đủ 5 lưu ý về phông, cỡ, kiểu, màu chữ và số dòng.",
+            "- *Mức nâng cao:* giải thích vì sao màu chữ cần tương phản với màu nền, lấy ví dụ cặp màu nên và không nên dùng."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- 1 HS đọc đáp án ghép cột; GV hỏi HS mức nâng cao trình bày ví dụ màu."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV chốt kiến thức mục 2 (cột bên phải)."
+          ]
+        },
+        {
+          "name": "Nhiệm vụ 2. Sao chép và định dạng văn bản (10 phút)",
+          "lines": []
+        },
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+          "lines": [
+            "- GV làm mẫu: mở Truonghocxanh.docx, chọn đoạn 1. Ý TƯỞNG, Ctrl + C; mở Truonghocxanh.pptx, đặt con trỏ vào khung nội dung, Ctrl + V.",
+            {
+              "fig": "12.1"
+            },
+            {
+              "fig": "12.2"
+            },
+            "- GV giới thiệu nhóm Font và Paragraph trên thẻ Home rồi biên tập lại trang chiếu:",
+            {
+              "fig": "12.4"
+            },
+            {
+              "fig": "12.5"
+            }
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+          "lines": [
+            "- HS so sánh Hình 12.3 với Hình 12.5, liệt kê những thay đổi GV đã làm."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- 2 HS nêu các thay đổi; 1 HS thực hiện lại thao tác dán trên máy GV."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV chốt các bước sao chép và biên tập (cột bên phải)."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "**2. Định dạng văn bản** (SGK tr.62–63)",
+        "- Phông đơn giản, dễ đọc (Arial, Calibri, Tahoma...), ít phông trên một trang; cỡ tiêu đề 40–50, nội dung từ 18 trở lên; tiêu đề đậm, nội dung chữ thường; màu chữ tương phản với nền, ít màu; khoảng 5–7 dòng mỗi trang; mỗi trang một ý chính, văn bản cô đọng.",
+        "- Đáp án ghép cột: 1 – d; 2 – a; 3 – b; 4 – c.",
+        "**Chốt kiến thức** (theo hộp kiến thức SGK tr.63): Định dạng văn bản trên trang chiếu giống trong phần mềm soạn thảo; cần chọn phông, cỡ, kiểu, màu chữ và nền thống nhất, phù hợp để làm nổi bật thông điệp; nội dung cô đọng, mỗi trang một ý chính.",
+        "**3a, 3b. Sao chép dữ liệu và định dạng văn bản** (SGK tr.63–64)",
+        "- Bước 1: mở Truonghocxanh.docx; Bước 2: chọn đoạn cần sao chép → Home/Copy (Ctrl + C); Bước 3: mở Truonghocxanh.pptx; Bước 4: đặt con trỏ → Home/Paste (Ctrl + V).",
+        "- Thay đổi từ Hình 12.3 sang 12.5: tiêu đề căn giữa, cỡ lớn; dòng XÂY DỰNG NGÔI TRƯỜNG XANH – SẠCH – ĐẸP màu xanh lá; đoạn văn dài rút thành 3 dòng có kí hiệu đầu dòng; tên dự án in đậm.",
+        "**Chốt kiến thức:** Sao chép nội dung có sẵn giúp thông tin thống nhất, chính xác, tiết kiệm thời gian; sau khi dán phải biên tập, định dạng lại cho ngắn gọn, dễ đọc."
+      ]
+    },
+    {
+      "minutes": 15,
+      "muc_tieu": "Sao chép và biên tập, định dạng các trang Ý tưởng, Kế hoạch trong tệp trình chiếu của nhóm (một phần Luyện tập 3, SGK tr.67).",
+      "noi_dung": "Thực hành trên Truonghocxanh.pptx: dán phần 1. Ý TƯỞNG và 2. KẾ HOẠCH từ Truonghocxanh.docx, biên tập mỗi trang không quá 7 dòng, định dạng theo các lưu ý.",
+      "san_pham": "Trang Ý tưởng giống hoặc tốt hơn Hình 12.5; trang Kế hoạch đã biên tập (mức nâng cao).",
+      "danh_gia": "GV kiểm tra theo 4 tiêu chí: cỡ tiêu đề ≥ 40; cỡ nội dung ≥ 18; ≤ 7 dòng; không quá 2 phông chữ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+          "lines": [
+            "- GV chiếu 4 tiêu chí kiểm tra và giao nhiệm vụ theo cặp: một bạn thao tác, một bạn đọc tệp Word và gợi ý cách rút gọn câu."
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+          "lines": [
+            "- *Mức cơ bản:* hoàn thành trang Ý tưởng theo mẫu Hình 12.5 (SGK tr.64).",
+            "- *Mức nâng cao:* làm thêm trang Kế hoạch: tiêu đề KẾ HOẠCH, các ý Khảo sát thực tế; Thực hiện (Phân công trồng và chăm sóc cây, Thời gian); Kết quả dự kiến – dùng phân cấp đã học ở Bài 11.",
+            "- GV hỗ trợ HS khi dán làm vỡ khung chữ (chọn Keep Text Only trong tuỳ chọn dán)."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- GV chiếu trang Ý tưởng của 2 cặp; cả lớp kiểm tra theo 4 tiêu chí."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV nhận xét, nhắc lưu tệp vào thư mục nhóm."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Trang Ý tưởng: tiêu đề 1. Ý TƯỞNG cỡ 40, đậm; dòng phụ màu xanh lá; 3 dòng: Cây xanh là người bạn gắn bó...; Cây xanh giúp môi trường trong lành, xanh, sạch, đẹp; Cần nâng cao ý thức bảo vệ môi trường... và dòng kết Chi đội 7A1 đề xuất dự án Trường học xanh – tổng cộng 5 dòng, cỡ chữ 20.",
+        "- Trang Kế hoạch (nâng cao): 6 dòng, 2 cấp, một phông chữ."
+      ]
+    },
+    {
+      "minutes": 7,
+      "muc_tieu": "Vận dụng các lưu ý định dạng để sửa một trang chiếu chưa hợp lí và chuẩn bị nội dung cho bài Vận dụng (SGK tr.67).",
+      "noi_dung": "“Chuyên gia sửa lỗi”: trang chiếu LoiDinhDang.pptx có 12 dòng, 4 phông chữ, chữ vàng trên nền trắng, tiêu đề cỡ 24.",
+      "san_pham": "Danh sách lỗi và phương án sửa của cặp HS; trang chiếu đã sửa (mức nâng cao).",
+      "danh_gia": "Đối chiếu danh sách lỗi với đáp án 4 lỗi; nhận xét phương án sửa.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+          "lines": [
+            "- GV chiếu trang chiếu lỗi, yêu cầu tìm lỗi theo các lưu ý ở SGK tr.62 và nêu cách sửa."
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+          "lines": [
+            "- Cặp HS ghi lỗi ra nháp; HS khá sửa trực tiếp trên máy."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- 2 cặp báo cáo; GV sửa nhanh trên máy chiếu theo ý kiến HS."
+          ]
+        },
+        {
+          "name": "Bước 4. Giao nhiệm vụ về nhà",
+          "lines": [
+            "- Mở Baitaptinhoc7.pptx, bổ sung thông tin vào các trang (sao chép từ tệp văn bản hoặc gõ mới), định dạng văn bản theo các lưu ý đã học.",
+            "- Sưu tầm 2–3 ảnh phù hợp với dự án của mình (ghi rõ nguồn) cho tiết sau."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Lỗi: (1) 12 dòng – quá nhiều chữ; (2) 4 phông chữ – không thống nhất; (3) chữ vàng trên nền trắng – không tương phản; (4) tiêu đề cỡ 24 – quá nhỏ.",
+        "- Sửa: rút còn 5–6 dòng; dùng 1 phông (ví dụ Arial); chữ màu xanh đậm hoặc đen; tiêu đề cỡ 40, đậm; chuyển phần chữ dư sang trang khác."
+      ]
+    }
+  ]
+}

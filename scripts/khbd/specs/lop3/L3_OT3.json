@@ -1,0 +1,310 @@
+{
+ "grade": 3,
+ "classes": [
+  "3A1",
+  "3C1"
+ ],
+ "subject": "Tin học",
+ "duration": 35,
+ "kind": "on_tap",
+ "topic": "Ôn tập Chủ đề 3, 4, 5 (Bài 8 – Bài 11)",
+ "lesson_no": "ÔN TẬP",
+ "lesson_title": "Chuẩn bị Đánh giá định kỳ 3",
+ "tiet_in_lesson": 1,
+ "tiet_total": 1,
+ "ppct": 26,
+ "week": 27,
+ "prep_date": "30/01/2027",
+ "teach_dates": {
+  "3A1": "01/02/2027",
+  "3C1": "05/02/2027"
+ },
+ "sgk_pages": "38–54",
+ "output": "KHBD_Tin_học/Lớp_3/Tuần_27/KHBD_Tin_hoc_Lớp_3_Tiet26_On_tap_Danh_gia_dinh_ky_3.docx",
+ "yccd": [
+  "Hệ thống hoá kiến thức, kĩ năng chuẩn bị Đánh giá định kỳ 3: sơ đồ hình cây, tệp – thư mục – ổ đĩa (Bài 8); tạo, đổi tên, xoá thư mục và tìm tệp (Bài 9); bảo vệ thông tin cá nhân, gia đình (Bài 10); tạo, lưu bài trình chiếu có chữ và hình ảnh (Bài 11)."
+ ],
+ "knowledge": [
+  "Sơ đồ hình cây; tệp, thư mục, ổ đĩa và cây thư mục (Bài 8).",
+  "Các lệnh New folder, Rename, Delete trong cửa sổ This PC; cách tìm tệp theo cây thư mục (Bài 9).",
+  "Thông tin cá nhân, gia đình lưu và trao đổi nhờ máy tính; ba việc cần làm để bảo vệ thông tin (Bài 10).",
+  "Các bước tạo bài trình chiếu: nhập chữ, thêm trang, chèn và chỉnh ảnh, trình chiếu, lưu tệp (Bài 11)."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLa",
+   "text": "Trong thời gian 8 phút, tạo thư mục ON TAP có hai thư mục con và lưu bài trình chiếu Ban than có ảnh vào đúng thư mục con",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "code": "NLc",
+   "text": "Lập sơ đồ hình cây “Em đã học” với bốn nhánh Bài 8 – Bài 11 để tự hệ thống lại kiến thức",
+   "acts": [
+    2
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "5.4",
+   "desc": 0,
+   "text": "HS tự đánh dấu trên phiếu những thao tác còn chưa thành thạo (đổi tên thư mục, chỉnh cỡ ảnh, lưu tệp) để ôn lại",
+   "acts": [
+    4
+   ]
+  },
+  {
+   "code": "4.2",
+   "desc": 0,
+   "text": "HS chọn đúng cách ứng xử khi nhận tệp lạ hoặc bị hỏi địa chỉ nhà trong các câu trắc nghiệm ôn tập",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Nhóm bốn bạn phân công mỗi bạn viết một nhánh của sơ đồ “Em đã học” rồi ghép lại trên giấy A3",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "name": "Tự chủ và tự học",
+   "text": "Tự lập kế hoạch ôn ở nhà theo các ô còn đánh dấu chưa tốt trên phiếu tự đánh giá",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Trung thực",
+   "text": "Tự chấm phiếu trắc nghiệm của mình đúng theo đáp án GV công bố, không sửa đáp án sau khi nghe chữa",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Chăm chỉ",
+   "text": "Ôn lại ở nhà đúng những phần còn yếu đã ghi trong kế hoạch ôn tập",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính, máy chiếu; phiếu trắc nghiệm 8 câu; phiếu tự đánh giá; giấy A3, bút màu cho nhóm.",
+   "Thư mục D:\\Anh mau trên mỗi máy HS có 3 ảnh (sở thích: bóng đá, vẽ tranh, đọc sách) để chèn vào bài trình chiếu."
+  ],
+  "hs": [
+   "SGK Tin học 3 (Kết nối tri thức với cuộc sống), trang 38–54; vở ghi.",
+   "Các tệp Hoa mai, Truong em và cây thư mục đã làm ở Bài 9, Bài 11."
+  ]
+ },
+ "methods": [
+  "Hệ thống hoá bằng sơ đồ hình cây do HS tự lập.",
+  "Luyện tập theo dạng đề đánh giá: trắc nghiệm + thực hành trên máy có bảng kiểm.",
+  "Tự đánh giá và lập kế hoạch ôn tập."
+ ],
+ "activities": [
+  {
+   "minutes": 4,
+   "muc_tieu": "Khơi lại kiến thức các bài đã học trong giai đoạn bằng trò chơi nhanh.",
+   "noi_dung": "Trò chơi “Hộp quà bí mật”: 4 câu hỏi nhanh, mỗi câu thuộc một bài (Bài 8 – Bài 11).",
+   "san_pham": "Câu trả lời đúng của HS cho 4 câu hỏi.",
+   "danh_gia": "GV ghi nhận bài nào nhiều HS trả lời chậm để chú ý ở Hoạt động 3.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV mở lần lượt 4 hộp quà trên màn chiếu: (1) Biểu tượng hình kẹp giấy màu vàng là gì? (2) Lệnh nào dùng để đổi tên thư mục? (3) Có nên cho người lạ biết mật khẩu máy tính không? (4) Phím nào dùng để trình chiếu toàn màn hình?"
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS giơ tay giành quyền trả lời."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- HS trả lời; bạn khác nhận xét."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV khen thưởng, giới thiệu mục tiêu tiết ôn tập."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- (1) Thư mục; (2) Rename; (3) Không, phải giữ kín mật khẩu; (4) F5."
+   ]
+  },
+  {
+   "minutes": 10,
+   "muc_tieu": "Hệ thống hoá kiến thức trọng tâm Bài 8 – Bài 11 bằng sơ đồ hình cây.",
+   "noi_dung": "Nhóm lập sơ đồ hình cây “Em đã học” với gốc là tên giai đoạn, bốn nhánh là Bài 8, 9, 10, 11; mỗi nhánh 2–3 ý chính (xem lại SGK tr.38–54).",
+   "san_pham": "Sơ đồ “Em đã học” trên giấy A3 của mỗi nhóm.",
+   "danh_gia": "GV đối chiếu sơ đồ của nhóm với các ý trọng tâm ở cột Kết quả; nhóm khác bổ sung ý thiếu.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV giao: nhóm 4 bạn, mỗi bạn phụ trách một nhánh (một bài), ghi 2–3 ý chính bằng lời của mình."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS xem lại SGK, viết nhánh của mình rồi ghép thành một sơ đồ.",
+      "- *Mức cơ bản:* mỗi nhánh có tên bài và 2 ý.",
+      "- *Mức nâng cao:* mỗi nhánh có thêm một ví dụ, ví dụ nhánh Bài 9 ghi đường đi tới tệp Anh.jpg."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 nhóm treo sơ đồ, trình bày; nhóm khác bổ sung."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt kiến thức theo từng nhánh (cột bên phải)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Nhánh Bài 8: sơ đồ hình cây gồm gốc – nhánh – lá; tệp nằm trong thư mục, thư mục nằm trong ổ đĩa; thư mục con cùng một thư mục không trùng tên.",
+    "- Nhánh Bài 9: This PC có khung trái, khung phải; New folder (tạo), Rename (đổi tên), Delete (xoá) trên dải lệnh Home; tìm tệp bằng cách mở lần lượt các thư mục.",
+    "- Nhánh Bài 10: thông tin cá nhân, gia đình lưu trong máy tính, trao đổi qua USB, thẻ nhớ, Internet; không cho người lạ biết tên, địa chỉ; không nhận tệp người lạ; giữ kín mật khẩu.",
+    "- Nhánh Bài 11: khởi động PowerPoint; gõ chữ vào khung văn bản; New Slide; Insert → Picture; kéo nút tròn để chỉnh ảnh; F5, Esc; File → Save.",
+    "**Chốt kiến thức:** Thông tin trong máy tính được sắp xếp theo cây thư mục để dễ tìm, cần được bảo vệ khi trao đổi, và có thể được trình bày lại thành bài trình chiếu có chữ, có hình."
+   ]
+  },
+  {
+   "minutes": 16,
+   "muc_tieu": "Luyện tập dạng câu hỏi đánh giá: trắc nghiệm và thực hành trên máy.",
+   "noi_dung": "Phiếu trắc nghiệm 8 câu và bài thực hành 4 yêu cầu (ôn kiến thức SGK tr.38–54).",
+   "san_pham": "Phiếu trắc nghiệm đã tự chấm; thư mục ON TAP chứa tệp trình chiếu Ban than.",
+   "danh_gia": "Chấm phiếu theo đáp án; bảng kiểm thực hành 4 mục a)–d).",
+   "steps": [
+    {
+     "name": "Phần 1. Trắc nghiệm (6 phút)",
+     "lines": []
+    },
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV phát phiếu 8 câu: (1) Biểu tượng hình kẹp giấy màu vàng thường là của: A. Tệp B. Thư mục C. Ổ đĩa D. Phần mềm. (2) Ổ đĩa còn được gọi là: A. thư mục con B. thư mục gốc C. tệp D. dải lệnh. (3) Muốn đổi tên thư mục, sau khi chọn thư mục em chọn lệnh: A. New folder B. Delete C. Rename D. Copy. (4) Câu nào sai? A. Một thư mục có thể chứa tệp và thư mục con B. Hai thư mục con trong cùng một thư mục có thể trùng tên C. Ổ đĩa D: có thể chứa nhiều thư mục D. Hai tệp cùng tên có thể nằm ở hai thư mục khác nhau.",
+      "- (5) Thông tin nào không nên cho người lạ trên mạng biết? A. Màu em thích B. Địa chỉ nhà em C. Bài hát em thích D. Môn thể thao em thích. (6) Người không quen gửi tệp kèm lời “mở ra để nhận quà”, em nên: A. Mở ngay B. Gửi tiếp cho bạn C. Không mở, báo bố mẹ hoặc thầy cô D. Hỏi tên người đó. (7) Nút lệnh thêm trang chiếu mới là: A. New Slide B. Picture C. Save D. Insert. (8) Muốn thoát chế độ trình chiếu em nhấn phím: A. F5 B. Enter C. Esc D. Backspace."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS làm cá nhân 4 phút, sau đó tự chấm khi GV công bố đáp án."
+     ]
+    },
+    {
+     "name": "Phần 2. Thực hành trên máy (10 phút)",
+     "lines": []
+    },
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV giao: a) Trong thư mục tên em, tạo thư mục ON TAP chứa hai thư mục con Bai 9 và Bai 11. b) Tạo bài trình chiếu 2 trang: trang 1 GIOI THIEU BAN THAN và tên em; trang 2 một câu về sở thích và một ảnh lấy từ thư mục D:\\Anh mau. c) Lưu với tên Ban than vào thư mục Bai 11. d) Đổi tên thư mục Bai 9 thành Thu muc."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS làm cá nhân.",
+      "- *Mức cơ bản:* hoàn thành a), b), c).",
+      "- *Mức nâng cao:* làm thêm d) và trình chiếu bài bằng F5."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- HS đổi máy kiểm tra theo bảng kiểm; GV chiếu 1 bài đúng."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chữa lỗi hay gặp: lưu tệp ra ngoài thư mục Bai 11; ảnh che chữ."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Đáp án trắc nghiệm: 1 – B; 2 – B; 3 – C; 4 – B; 5 – B; 6 – C; 7 – A; 8 – C.",
+    "- Thực hành đạt khi: ON TAP chứa Bai 11 và Thu muc (đã đổi tên từ Bai 9); trong Bai 11 có tệp Ban than gồm 2 trang, trang 2 có ảnh không che chữ."
+   ]
+  },
+  {
+   "minutes": 5,
+   "muc_tieu": "Tự đánh giá mức độ nắm bài và lập kế hoạch ôn tập trước Đánh giá định kỳ 3.",
+   "noi_dung": "Phiếu tự đánh giá 6 nội dung (nhận biết tệp/thư mục/ổ đĩa; tạo – đổi tên – xoá thư mục; tìm tệp; bảo vệ thông tin; tạo trang có chữ, có ảnh; lưu và trình chiếu) với ba mức Tốt – Được – Chưa được.",
+   "san_pham": "Phiếu tự đánh giá và kế hoạch ôn tập 3 dòng của từng HS.",
+   "danh_gia": "GV thu phiếu, tổng hợp nội dung nhiều HS chọn “Chưa được” để hỗ trợ trước giờ đánh giá.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV phát phiếu, hướng dẫn tô màu mức của mình ở từng nội dung."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS tự đánh giá, viết 3 việc sẽ ôn ở nhà."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 HS chia sẻ kế hoạch."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV thông báo hình thức Đánh giá định kỳ 3 (trắc nghiệm và thực hành trên máy), nhắc ôn theo kế hoạch."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Ví dụ kế hoạch: ôn lại các bước đổi tên thư mục (SGK tr.44); tập chèn và thu nhỏ ảnh (SGK tr.52–53); đọc lại hộp kiến thức Bài 10 (SGK tr.48)."
+   ]
+  }
+ ],
+ "rubric": [
+  {
+   "tieu_chi": "Hệ thống hoá kiến thức",
+   "T": "Nhánh mình phụ trách đủ ý chính và có ví dụ.",
+   "H": "Nhánh có 2 ý chính đúng.",
+   "C": "Nhánh còn thiếu hoặc sai ý."
+  },
+  {
+   "tieu_chi": "Trắc nghiệm",
+   "T": "Đúng 7–8 câu.",
+   "H": "Đúng 5–6 câu.",
+   "C": "Đúng dưới 5 câu."
+  },
+  {
+   "tieu_chi": "Thực hành trên máy",
+   "T": "Hoàn thành a)–d) đúng.",
+   "H": "Hoàn thành a)–c) đúng.",
+   "C": "Chưa hoàn thành a)–c)."
+  }
+ ]
+}

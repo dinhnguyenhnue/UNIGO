@@ -1,0 +1,13 @@
+{
+ "book": "Tin học 7",
+ "out_dir": "KHBD_Tin_học/Lớp_7/_hinh_SGK/Bai_11",
+ "figures": {
+  "HD3": {"src": "SGK/Lớp_7/all_extracted_images/p58_img1_1140x1600.jpeg", "box": [150, 524, 1036, 894], "printed_page": 57, "caption": "Hoạt động 3. Hai cách trình bày dự án Trường học xanh"},
+  "11.1": {"src": "SGK/Lớp_7/all_extracted_images/p59_img1_1140x1600.jpeg", "box": [104, 551, 1034, 816], "printed_page": 58, "caption": "Hình 11.1. Trang tiêu đề"},
+  "11.2": {"src": "SGK/Lớp_7/all_extracted_images/p59_img1_1140x1600.jpeg", "box": [104, 898, 1034, 1466], "printed_page": 58, "caption": "Hình 11.2. Trang nội dung"},
+  "11.3-11.4": {"src": "SGK/Lớp_7/all_extracted_images/p60_img1_1140x1600.jpeg", "box": [104, 164, 1036, 419], "printed_page": 59, "caption": "Hình 11.3. Ví dụ trang tiêu đề; Hình 11.4. Ví dụ trang nội dung"},
+  "11.5-11.6": {"src": "SGK/Lớp_7/all_extracted_images/p60_img1_1140x1600.jpeg", "box": [104, 774, 1036, 1027], "printed_page": 59, "caption": "Hình 11.5. Chọn các dòng cần tăng cấp; Hình 11.6. Kết quả nhận được sau khi nhấn phím Tab"},
+  "11.7-11.8": {"src": "SGK/Lớp_7/all_extracted_images/p60_img1_1140x1600.jpeg", "box": [104, 1164, 1036, 1417], "printed_page": 59, "caption": "Hình 11.7. Trang chiếu khi chưa phân cấp; Hình 11.8. Trang chiếu sau khi phân cấp"},
+  "11.9": {"src": "SGK/Lớp_7/all_extracted_images/p61_img1_1140x1600.jpeg", "box": [193, 460, 947, 888], "printed_page": 60, "caption": "Hình 11.9. Trang chiếu sau khi thay đổi hình dạng và màu sắc của các kí hiệu đầu dòng"}
+ }
+}

@@ -1,0 +1,159 @@
+{
+ "book": "Tin học 6",
+ "out_dir": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_12",
+ "figures": {
+  "5.11": {
+   "src": "SGK/Lớp_6/all_extracted_images/p60_img1_1140x1630.png",
+   "box": [
+    233,
+    783,
+    907,
+    1232
+   ],
+   "printed_page": 59,
+   "caption": "Hình 5.11. Danh sách lớp"
+  },
+  "12.a": {
+   "src": "SGK/Lớp_6/_trang_render/p61_1140x1630.png",
+   "box": [
+    101,
+    263,
+    1037,
+    514
+   ],
+   "printed_page": 60,
+   "caption": "Bảng thống kê kết quả khảo sát trò chơi tập thể và một phiếu khảo sát"
+  },
+  "5.12": {
+   "src": "SGK/Lớp_6/_trang_render/p61_1140x1630.png",
+   "box": [
+    610,
+    948,
+    1012,
+    1102
+   ],
+   "printed_page": 60,
+   "caption": "Hình 5.12. Tạo bảng",
+   "width_cm": 6.5
+  },
+  "5.13": {
+   "src": "SGK/Lớp_6/_trang_render/p61_1140x1630.png",
+   "box": [
+    596,
+    1146,
+    1037,
+    1482
+   ],
+   "printed_page": 60,
+   "caption": "Hình 5.13. Chọn số cột, hàng của bảng",
+   "width_cm": 6.5
+  },
+  "5.14": {
+   "src": "SGK/Lớp_6/_trang_render/p62_1140x1630.png",
+   "box": [
+    723,
+    178,
+    997,
+    272
+   ],
+   "printed_page": 61,
+   "caption": "Hình 5.14. Nhập số cột, hàng",
+   "width_cm": 5.5
+  },
+  "5.15": {
+   "src": "SGK/Lớp_6/_trang_render/p62_1140x1630.png",
+   "box": [
+    700,
+    480,
+    992,
+    572
+   ],
+   "printed_page": 61,
+   "caption": "Hình 5.15. Nhập số hàng, số cột",
+   "width_cm": 5.5
+  },
+  "5.16": {
+   "src": "SGK/Lớp_6/_trang_render/p62_1140x1630.png",
+   "box": [
+    103,
+    853,
+    1037,
+    1052
+   ],
+   "printed_page": 61,
+   "caption": "Hình 5.16. Chỉnh sửa bảng"
+  },
+  "5.17": {
+   "src": "SGK/Lớp_6/_trang_render/p63_1140x1630.png",
+   "box": [
+    373,
+    353,
+    767,
+    472
+   ],
+   "printed_page": 62,
+   "caption": "Hình 5.17. Kết quả sau khi tạo bảng",
+   "width_cm": 6
+  },
+  "5.18": {
+   "src": "SGK/Lớp_6/_trang_render/p63_1140x1630.png",
+   "box": [
+    373,
+    656,
+    767,
+    774
+   ],
+   "printed_page": 62,
+   "caption": "Hình 5.18. Chọn ô",
+   "width_cm": 6
+  },
+  "5.19": {
+   "src": "SGK/Lớp_6/_trang_render/p63_1140x1630.png",
+   "box": [
+    658,
+    828,
+    1032,
+    962
+   ],
+   "printed_page": 62,
+   "caption": "Hình 5.19. Chọn lệnh gộp ô",
+   "width_cm": 6
+  },
+  "5.20": {
+   "src": "SGK/Lớp_6/_trang_render/p63_1140x1630.png",
+   "box": [
+    373,
+    1041,
+    767,
+    1160
+   ],
+   "printed_page": 62,
+   "caption": "Hình 5.20. Kết quả gộp ô",
+   "width_cm": 6
+  },
+  "5.21": {
+   "src": "SGK/Lớp_6/_trang_render/p63_1140x1630.png",
+   "box": [
+    253,
+    1303,
+    887,
+    1482
+   ],
+   "printed_page": 62,
+   "caption": "Hình 5.21. Thay đổi kích cỡ cột và hàng",
+   "width_cm": 7.5
+  },
+  "12.b": {
+   "src": "SGK/Lớp_6/_trang_render/p64_1140x1630.png",
+   "box": [
+    398,
+    193,
+    712,
+    614
+   ],
+   "printed_page": 63,
+   "caption": "Bảng danh sách thành viên lớp sau khi nhập thông tin",
+   "width_cm": 5.5
+  }
+ }
+}

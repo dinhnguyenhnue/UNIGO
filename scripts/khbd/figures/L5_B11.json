@@ -1,0 +1,61 @@
+{
+ "book": "Tin học 5",
+ "out_dir": "KHBD_Tin_học/Lớp_5/_hinh_SGK/Bai_11",
+ "figures": {
+  "76": {
+   "src": "SGK/Lớp_5/all_extracted_images/p56_img1_2280x3201.jpeg",
+   "box": [
+    1520,
+    720,
+    2050,
+    1242
+   ],
+   "printed_page": 56,
+   "caption": "Hình 76. Bài tập nhảy đập bóng"
+  },
+  "77": {
+   "src": "SGK/Lớp_5/all_extracted_images/p56_img1_2280x3201.jpeg",
+   "box": [
+    958,
+    1945,
+    2050,
+    2875
+   ],
+   "printed_page": 56,
+   "caption": "Hình 77. Chương trình điều khiển nhân vật mèo: a) Khối lệnh lặp lại 3 lần; b) Sử dụng lệnh lặp (3 lần)"
+  },
+  "bang_lenh_lap": {
+   "src": "SGK/Lớp_5/all_extracted_images/p57_img1_2280x3201.jpeg",
+   "box": [
+    232,
+    1012,
+    2075,
+    2980
+   ],
+   "printed_page": 57,
+   "caption": "Bảng ba lệnh lặp trong nhóm lệnh Điều khiển"
+  },
+  "ba_lenh_lap": {
+   "src": "SGK/Lớp_5/all_extracted_images/p58_img1_2280x3201.jpeg",
+   "box": [
+    438,
+    288,
+    2012,
+    742
+   ],
+   "printed_page": 58,
+   "caption": "Ba lệnh lặp của Scratch (hộp kiến thức)"
+  },
+  "LT_ghep": {
+   "src": "SGK/Lớp_5/all_extracted_images/p58_img1_2280x3201.jpeg",
+   "box": [
+    265,
+    1490,
+    2030,
+    2568
+   ],
+   "printed_page": 58,
+   "caption": "Bảng ghép khối lệnh – ý nghĩa (Luyện tập)"
+  }
+ }
+}

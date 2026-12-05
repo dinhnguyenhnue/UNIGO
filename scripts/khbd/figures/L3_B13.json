@@ -1,0 +1,53 @@
+{
+ "book": "Tin học 3",
+ "out_dir": "KHBD_Tin_học/Lớp_3/_hinh_SGK/Bai_13",
+ "figures": {
+  "KD": {
+   "src": "SGK/Lớp_3/_trang_render/p60_1140x1600.jpeg",
+   "box": [
+    278,
+    628,
+    874,
+    902
+   ],
+   "printed_page": 59,
+   "caption": "Khởi động: Hình nào minh hoạ cách cầm chuột đúng?",
+   "width_cm": 7
+  },
+  "77": {
+   "src": "SGK/Lớp_3/_trang_render/p61_1140x1600.jpeg",
+   "box": [
+    103,
+    43,
+    1027,
+    430
+   ],
+   "printed_page": 60,
+   "caption": "Hình 77. Màn hình luyện tập với chuột"
+  },
+  "78": {
+   "src": "SGK/Lớp_3/_trang_render/p61_1140x1600.jpeg",
+   "box": [
+    226,
+    1070,
+    922,
+    1472
+   ],
+   "printed_page": 60,
+   "caption": "Hình 78. Màn hình luyện tập kéo thả chuột",
+   "width_cm": 7
+  },
+  "79": {
+   "src": "SGK/Lớp_3/_trang_render/p62_1140x1600.jpeg",
+   "box": [
+    116,
+    288,
+    1020,
+    837
+   ],
+   "printed_page": 61,
+   "caption": "Hình 79. Màn hình tổng kết điểm",
+   "width_cm": 8
+  }
+ }
+}

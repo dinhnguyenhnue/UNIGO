@@ -1,0 +1,262 @@
+{
+  "grade": 6,
+  "kind": "bai_hoc",
+  "classes": [
+    "6A1"
+  ],
+  "teach_dates": {
+    "6A1": "18/12/2026"
+  },
+  "teach_date": "18/12/2026",
+  "prep_date": "12/12/2026",
+  "subject": "Tin học",
+  "topic": "Chủ đề 3: Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+  "lesson_no": "8",
+  "lesson_title": "Thư điện tử",
+  "tiet_in_lesson": 2,
+  "tiet_total": 2,
+  "ppct": 20,
+  "week": 20,
+  "duration": 45,
+  "sgk_pages": "39–40",
+  "output": "KHBD_Tin_học/Lớp_6/Tuần_20/KHBD_Tin_hoc_Lớp_6_Tiet20_Bai_8_Thu_ien_tu_Tiet_2.docx",
+  "knowledge": [
+    "Quy trình đăng nhập, soạn, đính kèm tệp, gửi và đọc thư điện tử; quy tắc lịch sự khi trao đổi thư."
+  ],
+  "yccd": [
+    "Soạn thư đúng người nhận, có tiêu đề và đính kèm đúng tài liệu."
+  ],
+  "figures": {
+    "8ab29ffb868e95edc3c1cca5b12c26717d0c8857903c848b1ef13b1d423505d5": {
+      "file": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_08/t2_8ab29ffb868e.jpg",
+      "caption": "Trích SGK Tin học 6, trang 39."
+    },
+    "f04b5f48feea297961c847c4fde251c4b633fd4768e476a59d2f309dcc56840a": {
+      "file": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_08/t2_f04b5f48feea.jpg",
+      "caption": "Trích SGK Tin học 6, trang 40."
+    }
+  },
+  "batch_version": 1,
+  "sources": {
+    "sgk": "SGK/SGK_json/thcs-full/06-sgk-tin-hoc-6_full.json",
+    "lesson_id": "VN_GDPT2018_G6_TINHOC_BAI08",
+    "exercise": "Tình huống và đáp án do giáo viên thiết kế theo nội dung bài."
+  },
+  "nl_dac_thu": [
+    {
+      "code": "NLc",
+      "text": "Soạn thư đúng người nhận, có tiêu đề và đính kèm đúng tài liệu",
+      "acts": [
+        3,
+        4
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "2.1",
+      "desc": 0,
+      "text": "Soạn thư đúng người nhận, có tiêu đề và đính kèm đúng tài liệu; minh chứng là thư nháp có thể mở và kiểm tra tệp đính kèm",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Tự hoàn thiện và kiểm tra sản phẩm: Thư nháp có thể mở và kiểm tra tệp đính kèm",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Giao tiếp và hợp tác",
+      "text": "Trao đổi với bạn về tình huống “Nếu đính nhầm bản cũ, em sửa thư nháp thế nào” và bảo vệ kết luận bằng dữ kiện",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trung thực",
+      "text": "Ghi kết quả quan sát của bản thân khi thực hiện nhiệm vụ “Soạn thư đúng người nhận, có tiêu đề và đính kèm đúng tài liệu”, đánh dấu chỗ đã sửa sau khi đối chiếu",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Trách nhiệm",
+      "text": "Kiểm tra đủ các chi tiết trước khi nộp sản phẩm: Thư nháp có thể mở và kiểm tra tệp đính kèm",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Máy tính giáo viên, máy chiếu và máy tính cho học sinh thực hành theo cặp."
+    ],
+    "hs": [
+      "SGK Tin học 6, tr. 39–40. Hình trích theo bài, phiếu ghi kết quả và vở học sinh."
+    ]
+  },
+  "activities": [
+    {
+      "minutes": 5,
+      "muc_tieu": "Nêu được nhận xét ban đầu về quy trình đăng nhập, soạn, đính kèm tệp, gửi và đọc thư điện tử; quy tắc lịch sự khi trao đổi thư.",
+      "noi_dung": "soạn và gửi thư, đính kèm tệp (SGK Tin học 6, tr. 39–40).",
+      "san_pham": "Quy trình gửi thư.",
+      "danh_gia": "GV nghe lí do và ghi lại điểm HS còn phân vân.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "soạn và gửi thư, đính kèm tệp"
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS ghi dự đoán trước khi trao đổi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai HS so sánh căn cứ đã dùng."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV liên hệ dự đoán với nội dung cần khám phá: Quy trình đăng nhập, soạn, đính kèm tệp, gửi và đọc thư điện tử; quy tắc lịch sự khi trao đổi thư."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Quy trình gửi thư.",
+        "Căn cứ thảo luận: Quy trình đăng nhập, soạn, đính kèm tệp, gửi và đọc thư điện tử; quy tắc lịch sự khi trao đổi thư."
+      ]
+    },
+    {
+      "minutes": 17,
+      "muc_tieu": "Giải thích được quy trình đăng nhập, soạn, đính kèm tệp, gửi và đọc thư điện tử; quy tắc lịch sự khi trao đổi thư.",
+      "noi_dung": "đọc và hồi đáp lịch sự, an toàn (SGK Tin học 6, tr. 39–40).",
+      "san_pham": "Quy trình gửi thư.",
+      "danh_gia": "GV đối chiếu câu trả lời với kiến thức cần chốt và yêu cầu HS giải thích bằng ví dụ của tiết học.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "GV giao nhiệm vụ. đọc và hồi đáp lịch sự, an toàn"
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            {
+              "fig": "8ab29ffb868e95edc3c1cca5b12c26717d0c8857903c848b1ef13b1d423505d5",
+              "width_cm": 7.4
+            },
+            {
+              "fig": "f04b5f48feea297961c847c4fde251c4b633fd4768e476a59d2f309dcc56840a",
+              "width_cm": 7.4
+            },
+            "HS đối chiếu hình với nội dung đang học; ghi lại một chi tiết giúp giải thích kết quả."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Làm thế nào biết một tài liệu đã được đính kèm vào thư nháp?",
+            "HS chỉ vào chi tiết của hình hoặc kết quả thao tác làm căn cứ cho câu trả lời."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV đối chiếu câu trả lời với SGK và chốt ý chính."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Câu hỏi đối chiếu: Làm thế nào biết một tài liệu đã được đính kèm vào thư nháp?",
+        "Chốt kiến thức: Tệp phải xuất hiện ở vùng đính kèm, đúng tên và phiên bản. Trước khi gửi cần kiểm tra người nhận, tiêu đề, nội dung và tệp."
+      ]
+    },
+    {
+      "minutes": 15,
+      "muc_tieu": "Soạn thư đúng người nhận, có tiêu đề và đính kèm đúng tài liệu.",
+      "noi_dung": "Soạn một thư nháp có tiêu đề Nộp bài thực hành, lời chào, tên người gửi và một tệp đính kèm. Đổi máy để bạn kiểm tra trước khi gửi. (Vận dụng nội dung SGK Tin học 6, tr. 39–40).",
+      "san_pham": "Thư nháp có thể mở và kiểm tra tệp đính kèm.",
+      "danh_gia": "Đối chiếu bài làm với đáp án và yêu cầu HS giải thích một quyết định.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Soạn một thư nháp có tiêu đề Nộp bài thực hành, lời chào, tên người gửi và một tệp đính kèm. Đổi máy để bạn kiểm tra trước khi gửi."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "Mức cơ bản: HS thực hiện nhiệm vụ, ghi kết quả và căn cứ."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Các cặp kiểm tra chéo sản phẩm. Mức nâng cao: dự đoán kết quả trong tình huống tiếp theo. Nếu đính nhầm bản cũ, em sửa thư nháp thế nào?"
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV đối chiếu kết quả; HS chỉ rõ điểm đã sửa nếu có."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Mở thư nháp và đối chiếu địa chỉ, tiêu đề, nội dung, đúng tệp. Một tên tệp gõ trong thân thư chưa tạo thành tệp đính kèm."
+      ]
+    },
+    {
+      "minutes": 8,
+      "muc_tieu": "Vận dụng quy tắc đã học để giải thích một trường hợp mới.",
+      "noi_dung": "Nếu đính nhầm bản cũ, em sửa thư nháp thế nào? (Liên hệ SGK Tin học 6, tr. 39–40).",
+      "san_pham": "Câu trả lời cá nhân có căn cứ cho trường hợp thay đổi.",
+      "danh_gia": "Đạt khi kết luận phù hợp với tình huống và có căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Nếu đính nhầm bản cũ, em sửa thư nháp thế nào?"
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS suy nghĩ độc lập, đánh dấu dữ kiện thay đổi so với bài luyện tập."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Một HS trình bày; bạn khác kiểm tra bằng ví dụ hoặc thao tác."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV xác nhận đáp án, yêu cầu HS ghi điều kiện để kết luận đúng."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Gỡ tệp sai, đính kèm bản đúng, kiểm tra lại tên và nội dung tệp trước khi gửi."
+      ]
+    }
+  ]
+}

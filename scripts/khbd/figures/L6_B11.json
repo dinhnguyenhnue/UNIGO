@@ -1,0 +1,98 @@
+{
+ "book": "Tin học 6",
+ "out_dir": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_11",
+ "figures": {
+  "5.4": {
+   "src": "SGK/Lớp_6/all_extracted_images/p56_img1_1140x1630.png",
+   "box": [
+    186,
+    490,
+    1030,
+    634
+   ],
+   "printed_page": 55,
+   "caption": "Hình 5.4. Các lệnh định dạng đoạn văn bản"
+  },
+  "5.5": {
+   "src": "SGK/Lớp_6/all_extracted_images/p56_img1_1140x1630.png",
+   "box": [
+    120,
+    686,
+    1027,
+    1202
+   ],
+   "printed_page": 55,
+   "caption": "Hình 5.5. Đoạn văn bản sau khi được định dạng"
+  },
+  "5.6": {
+   "src": "SGK/Lớp_6/all_extracted_images/p57_img1_1140x1630.png",
+   "box": [
+    193,
+    106,
+    903,
+    842
+   ],
+   "printed_page": 56,
+   "caption": "Hình 5.6. Trình bày trang văn bản",
+   "width_cm": 7.5
+  },
+  "5.7": {
+   "src": "SGK/Lớp_6/all_extracted_images/p57_img1_1140x1630.png",
+   "box": [
+    124,
+    988,
+    1024,
+    1480
+   ],
+   "printed_page": 56,
+   "caption": "Hình 5.7. Các lệnh để in văn bản"
+  },
+  "5.8": {
+   "src": "SGK/Lớp_6/all_extracted_images/p58_img1_1140x1630.png",
+   "box": [
+    593,
+    210,
+    1037,
+    766
+   ],
+   "printed_page": 57,
+   "caption": "Hình 5.8. Bài viết của bạn An",
+   "width_cm": 6.5
+  },
+  "11.a": {
+   "src": "SGK/Lớp_6/all_extracted_images/p58_img1_1140x1630.png",
+   "box": [
+    126,
+    1158,
+    1014,
+    1330
+   ],
+   "printed_page": 57,
+   "caption": "Căn giữa tiêu đề, hình ảnh và dòng Tớ là An (trước và sau khi căn)"
+  },
+  "5.9": {
+   "src": "SGK/Lớp_6/all_extracted_images/p59_img1_1140x1630.png",
+   "box": [
+    273,
+    150,
+    882,
+    438
+   ],
+   "printed_page": 58,
+   "caption": "Hình 5.9. Cách thay đổi hướng trang",
+   "width_cm": 7.5
+  },
+  "5.10": {
+   "src": "SGK/Lớp_6/all_extracted_images/p59_img1_1140x1630.png",
+   "box": [
+    273,
+    513,
+    867,
+    792
+   ],
+   "printed_page": 58,
+   "caption": "Hình 5.10. Cách thay đổi lề trang",
+   "width_cm": 7.5
+  }
+ }
+}

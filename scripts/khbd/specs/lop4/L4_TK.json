@@ -1,0 +1,285 @@
+{
+ "grade": 4,
+ "kind": "tong_ket",
+ "classes": [
+  "4C1"
+ ],
+ "teach_dates": {
+  "4C1": "29/03/2027"
+ },
+ "subject": "Tin học",
+ "topic": "Chủ đề 1 – Chủ đề 6: Tổng kết chương trình Tin học 4",
+ "lesson_no": "1–14",
+ "lesson_title": "Tổng kết năm học",
+ "tiet_in_lesson": 1,
+ "tiet_total": 1,
+ "ppct": 34,
+ "week": 35,
+ "prep_date": "27/03/2027",
+ "duration": 35,
+ "sgk_pages": "toàn bộ SGK Tin học 4",
+ "output": "KHBD_Tin_học/Lớp_4/Tuần_35/KHBD_Tin_hoc_Lớp_4_Tiet34_Tong_ket_nam_hoc.docx",
+ "yccd": [
+  "Tổng kết đánh giá kết quả học tập cả năm."
+ ],
+ "knowledge": [
+  "Các chủ đề đã học trong năm: máy tính và em; mạng máy tính và Internet; tổ chức lưu trữ, tìm kiếm thông tin; đạo đức, pháp luật và văn hoá trong môi trường số; ứng dụng tin học; giải quyết vấn đề với sự trợ giúp của máy tính.",
+  "Sản phẩm số của em trong năm: bài trình chiếu có hiệu ứng, văn bản có hình ảnh, chương trình Scratch.",
+  "Quy tắc dùng máy tính an toàn, lành mạnh trong kì nghỉ hè."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLd",
+   "text": "Giới thiệu sản phẩm số tâm đắc nhất trong năm (bài trình chiếu, văn bản có ảnh hoặc chương trình Scratch) và nói đã dùng thao tác nào để làm",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "code": "NLb",
+   "text": "Nêu được việc chỉ dùng phần mềm khi được phép và không vào trang web không phù hợp lứa tuổi khi dùng máy tính trong kì nghỉ hè",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "5.4",
+   "desc": 1,
+   "text": "HS chọn được cách luyện tập thêm trong hè như luyện gõ, làm thêm chương trình Scratch trên máy ở nhà có người lớn hướng dẫn",
+   "acts": [
+    4
+   ]
+  },
+  {
+   "code": "4.3",
+   "desc": 0,
+   "text": "HS ghi giới hạn thời gian dùng máy tính mỗi ngày và nhắc tư thế ngồi đúng trong kế hoạch hè",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Thuyết trình ngắn trước nhóm về sản phẩm của mình và trả lời câu hỏi bạn đặt ra",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Tự chủ và tự học",
+   "text": "Tự điền bảng sáu chủ đề với những việc mình đã làm được trong năm",
+   "acts": [
+    2
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Nhân ái",
+   "text": "Bình chọn và khen sản phẩm của bạn bằng một lời nhận xét cụ thể",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Trách nhiệm",
+   "text": "Sắp xếp, đặt tên gọn gàng các tệp trong thư mục tên mình trước khi kết thúc năm học",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính, máy chiếu; ảnh các biểu tượng: PowerPoint, Word, Scratch 3, trình duyệt, thư mục, phần mềm luyện gõ.",
+   "Phiếu bảng sáu chủ đề; phiếu bình chọn sản phẩm; mẫu kế hoạch hè."
+  ],
+  "hs": [
+   "SGK Tin học 4.",
+   "Máy tính phòng thực hành; thư mục tên em có các sản phẩm đã làm trong năm."
+  ]
+ },
+ "methods": [
+  "Trò chơi “Nhìn biểu tượng – đoán bài học”.",
+  "Hệ thống hoá bằng bảng; trưng bày và bình chọn sản phẩm.",
+  "Tự đánh giá, lập kế hoạch cá nhân."
+ ],
+ "activities": [
+  {
+   "minutes": 5,
+   "muc_tieu": "Gợi nhớ các phần mềm, công cụ đã học trong năm.",
+   "noi_dung": "Trò chơi “Nhìn biểu tượng – đoán bài học”: GV chiếu biểu tượng, HS nói tên phần mềm và bài học đã dùng.",
+   "san_pham": "Câu trả lời cho 6 biểu tượng.",
+   "danh_gia": "Hai đội thi trả lời nhanh, tính điểm.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV chiếu lần lượt biểu tượng PowerPoint, Word, Scratch 3, trình duyệt web, thư mục, phần mềm luyện gõ."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- Hai đội giành quyền trả lời."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- Đội trả lời nêu tên phần mềm và một việc đã làm với nó."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV tổng kết điểm, dẫn vào phần nhìn lại cả năm."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- PowerPoint: tạo bài trình chiếu, hiệu ứng chuyển trang (Bài 7–9); Word: soạn thảo, chỉnh sửa văn bản (Bài 10–11); Scratch: chơi và tạo chương trình (Bài 13–14); trình duyệt: xem trang web, tìm kiếm thông tin (Bài 3–4); thư mục: thao tác với tệp và thư mục (Bài 5); phần mềm luyện gõ: gõ bàn phím đúng cách (Bài 2)."
+   ]
+  },
+  {
+   "minutes": 12,
+   "muc_tieu": "Hệ thống hoá những điều đã học và làm được theo sáu chủ đề.",
+   "noi_dung": "HS điền bảng “Chủ đề – Bài – Em đã làm được” cho sáu chủ đề của SGK Tin học 4, đối chiếu mục lục SGK.",
+   "san_pham": "Bảng sáu chủ đề của mỗi HS.",
+   "danh_gia": "Đổi phiếu với bạn để bổ sung; GV chiếu bảng tổng hợp.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV phát phiếu, yêu cầu mỗi chủ đề ghi ít nhất một việc em đã làm được trên máy tính."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS mở mục lục SGK, điền bảng.",
+      "- *Mức cơ bản:* điền đủ Chủ đề 5 và Chủ đề 6.",
+      "- *Mức nâng cao:* điền đủ sáu chủ đề và đánh dấu việc mình làm tốt nhất."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- 3 HS đọc bảng của mình; lớp bổ sung."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV chốt kiến thức (cột bên phải)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Chủ đề 1: phần cứng, phần mềm; gõ bàn phím đúng cách. Chủ đề 2: thông tin trên trang web. Chủ đề 3: tìm kiếm thông tin bằng từ khoá; thao tác với tệp và thư mục. Chủ đề 4: sử dụng phần mềm khi được phép.",
+    "- Chủ đề 5: bài trình chiếu có định dạng, hiệu ứng chuyển trang; văn bản có chữ hoa, dấu, sao chép, di chuyển, hình ảnh.",
+    "- Chủ đề 6: chương trình máy tính, Scratch, tạo chương trình vẽ hình vuông.",
+    "**Chốt kiến thức** (tổng kết SGK Tin học 4): Máy tính giúp em tìm thông tin, tạo bài trình chiếu, soạn văn bản và điều khiển nhân vật bằng chương trình; dùng máy tính cần đúng cách, an toàn và tôn trọng bản quyền."
+   ]
+  },
+  {
+   "minutes": 13,
+   "muc_tieu": "Giới thiệu và đánh giá sản phẩm số của bản thân và của bạn.",
+   "noi_dung": "Trưng bày sản phẩm: mỗi HS mở thư mục tên mình, chọn một sản phẩm tâm đắc (ví dụ tệp Ho Hoan Kiem, Bai3, Robot 2) giới thiệu trong nhóm; nhóm bình chọn; sắp xếp lại thư mục.",
+   "san_pham": "Phần giới thiệu sản phẩm của từng HS; phiếu bình chọn của nhóm; thư mục tên HS gọn gàng.",
+   "danh_gia": "Nhóm bình chọn theo 3 tiêu chí: sản phẩm hoàn chỉnh, nói được cách làm, nói rõ ràng.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV nêu yêu cầu: mỗi bạn giới thiệu trong 1 phút: sản phẩm gì, làm ở bài nào, dùng những lệnh nào."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS lần lượt giới thiệu trong nhóm 4, các bạn hỏi lại một câu.",
+      "- *Mức cơ bản:* mở được sản phẩm và nói tên sản phẩm, bài học.",
+      "- *Mức nâng cao:* nêu được ít nhất hai lệnh đã dùng và một điều muốn làm tốt hơn."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- Mỗi nhóm chọn một sản phẩm chiếu lên màn hình lớn; HS xoá tệp nháp trùng, đổi tên tệp chưa rõ nghĩa trong thư mục của mình."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV khen các sản phẩm được bình chọn, nhận xét tiến bộ của lớp trong năm."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Ví dụ: “Em chọn tệp Robot 2 ở Bài 14. Em dùng lệnh đặt bút, di chuyển 100 bước, xoay 90 độ để mèo vẽ hình vuông.”",
+    "- Thư mục tên HS chỉ còn các tệp đặt tên rõ ràng."
+   ]
+  },
+  {
+   "minutes": 5,
+   "muc_tieu": "Tự đánh giá cả năm và lập kế hoạch dùng máy tính an toàn, có ích trong hè.",
+   "noi_dung": "Phiếu tự đánh giá cả năm và mẫu kế hoạch hè: việc sẽ luyện tập, thời gian dùng máy mỗi ngày, quy tắc an toàn.",
+   "san_pham": "Kế hoạch hè của mỗi HS.",
+   "danh_gia": "GV đọc nhanh một số kế hoạch, góp ý tính thực tế (thời gian vừa phải, có người lớn bên cạnh).",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV phát mẫu kế hoạch, gợi ý: luyện gõ 10–15 phút/ngày, ngồi đúng tư thế, nghỉ mắt, xin phép bố mẹ trước khi cài phần mềm hay vào trang web lạ."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS điền kế hoạch."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- 2–3 HS đọc kế hoạch."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, dặn dò",
+     "lines": [
+      "- GV tổng kết năm học, chúc HS nghỉ hè vui, an toàn."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Kế hoạch có: một việc luyện tập trên máy tính, thời gian dùng máy mỗi ngày không quá 1 giờ chia nhiều lần, quy tắc chỉ dùng phần mềm được phép và trang web phù hợp lứa tuổi."
+   ]
+  }
+ ],
+ "rubric": [
+  {
+   "tieu_chi": "Hệ thống kiến thức cả năm",
+   "T": "Điền đúng việc làm được cho cả sáu chủ đề.",
+   "H": "Điền đúng từ ba đến năm chủ đề.",
+   "C": "Điền đúng dưới ba chủ đề."
+  },
+  {
+   "tieu_chi": "Giới thiệu sản phẩm",
+   "T": "Giới thiệu rõ ràng, nêu đúng lệnh đã dùng và điều muốn cải thiện.",
+   "H": "Mở và nói được tên sản phẩm, bài học.",
+   "C": "Chưa tìm được sản phẩm của mình."
+  },
+  {
+   "tieu_chi": "Kế hoạch hè",
+   "T": "Kế hoạch cụ thể, có thời gian hợp lí và quy tắc an toàn.",
+   "H": "Có việc luyện tập nhưng thiếu thời gian hoặc quy tắc.",
+   "C": "Chưa lập được kế hoạch."
+  }
+ ]
+}

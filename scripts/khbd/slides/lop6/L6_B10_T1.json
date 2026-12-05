@@ -1,0 +1,29 @@
+{
+ "grade": 6,
+ "grade_label": "lớp 6",
+ "subject": "Tin học",
+ "topic": "Chủ đề 5: Ứng dụng tin học",
+ "lesson_no": "10",
+ "kind": "bai_hoc",
+ "khbd_spec": "scripts/khbd/specs/lop6/L6_B10_T1.json",
+ "figures_from": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_10/figures.json",
+ "output": "KHBD_Tin_học/Lớp_6/Tuần_24/Slide_Tin_hoc_Lớp_6_Tiet23_Bai_10_So_do_tu_duy_Tiet_1.pptx",
+ "slides": [
+  {"type": "cover", "title": "Bài 10. Sơ đồ tư duy", "lines": ["Tiết 1 – Sơ đồ tư duy và cách tạo", "SGK Tin học 6, trang 48–51"], "fig": "5.2"},
+  {"type": "question", "badge": "Khởi động", "title": "Cuốn sổ lưu niệm của lớp", "question": "Tưởng tượng năm **50 tuổi**, em tìm thấy cuốn sổ lưu niệm cũ của lớp. Hãy viết **3 điều thích thú, 1 điều hạnh phúc, 1 kỉ niệm buồn**. Sổ lưu niệm sẽ gồm những thông tin gì?", "hints": ["Thích thú: ảnh dã ngoại, lời chúc của bạn thân, chữ kí thầy cô", "Thông tin: họ tên, ngày sinh, sở thích, ảnh các bạn và thầy cô", "Bài viết cảm nghĩ; hoạt động, sự kiện của lớp"]},
+  {"type": "explore", "badge": "1. Sơ đồ tư duy", "title": "Đọc đoạn văn giới thiệu sơ đồ tư duy", "fig": "5.1", "tasks": ["Em hãy đọc **Hình 5.1** – SGK trang 48", "Ai là người sáng tạo ra sơ đồ tư duy?", "Đoạn văn dài: em có nhớ hết ngay được không?"]},
+  {"type": "explore", "badge": "1. Sơ đồ tư duy", "title": "Cùng nội dung, vẽ thành sơ đồ tư duy", "fig": "5.2", "tasks": ["Văn bản hay sơ đồ: cách nào **dễ hiểu, dễ nhớ** hơn?", "**Chủ đề chính** là gì? Các **chủ đề nhánh** là gì?", "Nhánh **Thành phần** có những ý chi tiết nào?"]},
+  {"type": "truefalse", "title": "Em quan sát Hình 5.2 đúng chưa?", "items": [["Sơ đồ tư duy (Hình 5.2) dễ hiểu, dễ nhớ hơn đoạn văn (Hình 5.1)", true, ""], ["Chủ đề chính của sơ đồ là **Tony Buzan**", false, "Là “Sơ đồ tư duy”"], ["Các nhánh: Người sáng tạo, Lợi ích, Làm gì?, Thành phần", true, ""], ["Nhánh Thành phần gồm: Từ khoá, Hình ảnh, Đường nối", true, ""]]},
+  {"type": "truefalse", "title": "Sơ đồ tư duy giúp chúng ta…", "items": [["A. Ghi nhớ tốt hơn", true, ""], ["B. Giải các bài toán", false, ""], ["C. Sáng tạo hơn", true, ""], ["D. Nhìn thấy bức tranh tổng thể", true, ""]]},
+  {"type": "truefalse", "title": "Sơ đồ tư duy là…", "items": [["A. Một công cụ tổ chức thông tin phù hợp với quá trình tư duy", true, ""], ["B. Một phương pháp chuyển tải thông tin", true, ""], ["C. Một cách ghi chép sáng tạo", true, ""], ["D. Một công cụ soạn thảo văn bản", false, ""]]},
+  {"type": "knowledge", "title": "Em ghi nhớ: Sơ đồ tư duy", "points": ["Sơ đồ tư duy trình bày thông tin **trực quan** bằng **từ khoá, hình ảnh và đường nối**", "Gồm **chủ đề chính**, các **chủ đề nhánh** và **ý chi tiết**", "Giúp nhìn **tổng thể**, **dễ ghi nhớ**, sáng tạo hơn, tiết kiệm thời gian"]},
+  {"type": "steps", "badge": "2. Cách tạo", "title": "4 bước tạo sơ đồ tư duy", "steps": ["Viết **chủ đề chính** ở giữa trang, vẽ hình bao quanh", "Từ chủ đề chính, vẽ các **chủ đề nhánh**", "Phát triển **ý chi tiết** bằng từ khoá, hình ảnh", "Thêm **nhánh con** – sơ đồ mở rộng về mọi phía"]},
+  {"type": "explore", "badge": "Hoạt động 3", "title": "Gợi ý: Sổ lưu niệm lớp em", "fig": "5.3", "tasks": ["Nhóm 4 bạn vẽ trên giấy A3", "Mỗi nhánh dùng **một màu**", "Viết **từ khoá**, không viết câu dài"]},
+  {"type": "practice", "title": "Vẽ sơ đồ Sổ lưu niệm lớp 6A1", "basic": ["Vẽ đủ **4 nhánh** như Hình 5.3", "Mỗi nhánh có ít nhất **2 ý chi tiết**"], "advanced": ["Điền hết các chỗ còn trống trong Hình 5.3", "Thêm nhánh **“Ước mơ của chúng mình”** có hình vẽ minh hoạ"]},
+  {"type": "quiz", "title": "Ưu điểm của sơ đồ vẽ tay", "question": "Ưu điểm của việc tạo sơ đồ tư duy **thủ công trên giấy** là gì?", "options": ["Dễ thêm bớt, thay đổi nội dung", "Dễ đưa vào bài trình chiếu, gửi thư", "Tạo nhanh, chia sẻ cho người ở xa", "Chỉ cần giấy bút, có nét riêng"], "answer": 3, "explain": "A, B, C là ưu điểm của phần mềm sơ đồ tư duy."},
+  {"type": "apply", "title": "Muốn sửa và gửi sơ đồ cho cả lớp?", "situation": "Em muốn gửi sơ đồ Sổ lưu niệm cho cô chủ nhiệm góp ý và **sửa nhiều lần**. Vẽ trên giấy có hạn chế gì? Em sẽ dùng cách nào?", "tip": "Vẽ tay khó sửa, khó thêm nhánh, khó gửi. Hãy dùng **phần mềm sơ đồ tư duy**: MindMaple Lite, FreeMind, iMindMap, Mind Manager…"},
+  {"type": "selfcheck", "levels": [["Vẽ sơ đồ đủ nhánh, dùng từ khoá và màu", "Giải thích được lợi ích của sơ đồ"], ["Vẽ được sơ đồ nhưng còn câu dài", "Gọi đúng tên các thành phần"], ["Chưa phân biệt chủ đề chính và nhánh", "Còn viết thành đoạn văn"]]},
+  {"type": "summary", "center": "Sơ đồ tư duy", "branches": ["Từ khoá, hình ảnh, đường nối", "Chủ đề chính – nhánh – ý chi tiết", "Dễ nhớ, nhìn tổng thể", "4 bước: từ giữa ra ngoài", "Mỗi nhánh một màu", "Vẽ tay hoặc dùng phần mềm"]},
+  {"type": "thanks", "title": "Các em đã học rất tốt!", "homework": ["Vẽ sơ đồ tư duy tóm tắt một bài Ngữ văn hoặc Lịch sử và Địa lí", "Mang sơ đồ A3 của nhóm đến phòng máy cho tiết sau"]}
+ ]
+}

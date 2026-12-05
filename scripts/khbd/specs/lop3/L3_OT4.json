@@ -1,0 +1,312 @@
+{
+ "grade": 3,
+ "classes": [
+  "3A1",
+  "3C1"
+ ],
+ "subject": "Tin học",
+ "duration": 35,
+ "kind": "on_tap",
+ "topic": "Ôn tập Chủ đề 5, 6 (Bài 12 – Bài 14)",
+ "lesson_no": "ÔN TẬP",
+ "lesson_title": "Chuẩn bị Đánh giá định kỳ 4",
+ "tiet_in_lesson": 1,
+ "tiet_total": 1,
+ "ppct": 32,
+ "week": 33,
+ "prep_date": "13/03/2027",
+ "teach_dates": {
+  "3A1": "15/03/2027",
+  "3C1": "19/03/2027"
+ },
+ "sgk_pages": "55–66",
+ "output": "KHBD_Tin_học/Lớp_3/Tuần_33/KHBD_Tin_hoc_Lớp_3_Tiet32_On_tap_Danh_gia_dinh_ky_4.docx",
+ "yccd": [
+  "Hệ thống hoá kiến thức, kĩ năng chuẩn bị Đánh giá định kỳ 4: dùng phần mềm tìm hiểu thế giới tự nhiên (Bài 12); thực hiện các thao tác chuột (Bài 13); thực hiện công việc theo từng bước và chia việc thành việc nhỏ (Bài 14)."
+ ],
+ "knowledge": [
+  "Phần mềm Kids Games Learning Science: Space Mission, vòng đời của bướm (Bài 12).",
+  "Năm thao tác chuột, nút cuộn chuột và phần mềm Basic Mouse Skills (Bài 13).",
+  "Công việc theo từng bước có thứ tự; chia một việc thành những việc nhỏ hơn; dãy lệnh cho rô-bốt (Bài 14)."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLa",
+   "text": "Thực hiện một lượt Basic Mouse Skills và dùng nút cuộn chuyển trang trên tệp Truong em trong phần thực hành ôn tập",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "code": "NLc",
+   "text": "Viết dãy lệnh đưa rô-bốt trên lưới 4 × 4 của phiếu ôn tập tới ô có ngôi sao",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "3.4",
+   "desc": 0,
+   "text": "HS viết dãy lệnh tiến 1 ô, quay phải để rô-bốt trên phiếu ôn tập đi từ ô xuất phát tới ô có ngôi sao",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "code": "4.3",
+   "desc": 1,
+   "text": "HS nhắc lại cách cầm chuột, tư thế ngồi và nghỉ mắt khi luyện chuột lâu để tự bảo vệ sức khoẻ",
+   "acts": [
+    2,
+    4
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Nhóm bốn bạn ghép các thẻ ý chính vào đúng nhánh Bài 12, Bài 13, Bài 14 trên sơ đồ ôn tập",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "name": "Tự chủ và tự học",
+   "text": "Tự chọn hai nội dung còn yếu ở phiếu tự đánh giá và ghi cách ôn cụ thể",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Trung thực",
+   "text": "Ghi đúng điểm Basic Mouse Skills của lượt ôn tập vào phiếu, tự chấm phần trắc nghiệm theo đáp án",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Trách nhiệm",
+   "text": "Giúp bạn cùng nhóm còn lúng túng ở thao tác kéo thả trước giờ đánh giá",
+   "acts": [
+    3,
+    4
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính có Kids Games Learning Science, Basic Mouse Skills, PowerPoint; máy chiếu.",
+   "Phiếu ôn tập: 8 câu trắc nghiệm, lưới 4 × 4 có rô-bốt ở ô góc dưới bên trái và ngôi sao ở ô hàng thứ hai từ trên xuống, cột thứ tư; phiếu tự đánh giá; bộ thẻ ý chính cho sơ đồ."
+  ],
+  "hs": [
+   "SGK Tin học 3 (Kết nối tri thức với cuộc sống), trang 55–66; vở ghi các bài 12–14.",
+   "Tệp Truong em (Bài 11) trong thư mục tên em."
+  ]
+ },
+ "methods": [
+  "Hệ thống hoá bằng sơ đồ hình cây với thẻ ý chính.",
+  "Luyện tập dạng đề đánh giá: trắc nghiệm, thực hành trên máy, bài rô-bốt trên giấy.",
+  "Tự đánh giá, lập kế hoạch ôn tập."
+ ],
+ "activities": [
+  {
+   "minutes": 4,
+   "muc_tieu": "Khơi lại các kĩ năng của Bài 12 – Bài 14 bằng trò chơi vận động.",
+   "noi_dung": "Trò chơi “Rô-bốt nghe lệnh”: GV đọc lệnh tiến 1 ô, quay trái, quay phải; HS đứng tại chỗ làm theo; sau đó trả lời nhanh 3 câu hỏi về Bài 12, 13.",
+   "san_pham": "HS làm đúng lệnh; câu trả lời nhanh.",
+   "danh_gia": "GV quan sát HS quay đúng hướng; ghi nhận câu trả lời sai để chữa ở Hoạt động 3.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV đọc 5 lệnh liên tiếp, sau đó hỏi: Vòng đời của bướm có mấy giai đoạn? Mức 3 của Basic Mouse Skills luyện thao tác gì? Phím nào luyện lại từ đầu?"
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS làm theo lệnh, giơ tay trả lời."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- HS trả lời; bạn nhận xét."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV nêu mục tiêu tiết ôn tập."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Bốn giai đoạn; mức 3 luyện nháy đúp chuột; phím F2."
+   ]
+  },
+  {
+   "minutes": 10,
+   "muc_tieu": "Hệ thống hoá kiến thức Bài 12 – Bài 14 bằng sơ đồ hình cây.",
+   "noi_dung": "Nhóm ghép thẻ ý chính vào sơ đồ hình cây “Học kì 2 – phần 2” gồm ba nhánh Bài 12, Bài 13, Bài 14 (xem lại SGK tr.55–66), viết thêm ý còn thiếu.",
+   "san_pham": "Sơ đồ hoàn chỉnh của mỗi nhóm.",
+   "danh_gia": "GV đối chiếu với cột Kết quả; nhóm nào ghép sai thẻ thì nhóm bạn chỉ ra.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV phát bộ 12 thẻ (ví dụ: Space Mission; trứng → sâu bướm → nhộng → bướm; nháy đúp; lăn nút cuộn tiến; phím N; mỗi bước là một việc nhỏ; chia việc nhỏ dễ thực hiện; tiến 1 ô...)."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- Nhóm ghép thẻ, viết thêm ý.",
+      "- *Mức cơ bản:* ghép đúng 12 thẻ vào ba nhánh.",
+      "- *Mức nâng cao:* thêm cho mỗi nhánh một ví dụ do nhóm tự nghĩ."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 nhóm trình bày."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt kiến thức (cột bên phải)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Nhánh Bài 12: phần mềm Kids Games Learning Science; Space Mission khám phá Hệ Mặt Trời (Kim tinh sáng nhất, nóng nhất); vòng đời của bướm: trứng → sâu bướm → nhộng → bướm.",
+    "- Nhánh Bài 13: cầm chuột đúng; năm thao tác di chuyển, nháy, nháy đúp, nháy nút phải, kéo thả; phím N, F2, Q; lăn nút cuộn tiến/lùi chuyển trang sau/trước.",
+    "- Nhánh Bài 14: công việc làm theo từng bước có thứ tự; chia việc thành việc nhỏ dễ hiểu, dễ làm; chỉ dẫn rô-bốt bằng dãy lệnh.",
+    "**Chốt kiến thức:** Máy tính giúp em khám phá thế giới và luyện kĩ năng; khi làm một việc, hãy chia thành các bước nhỏ và làm theo đúng thứ tự – cũng là cách ra lệnh cho máy tính, rô-bốt."
+   ]
+  },
+  {
+   "minutes": 16,
+   "muc_tieu": "Luyện tập dạng câu hỏi đánh giá: trắc nghiệm, thực hành trên máy và bài rô-bốt.",
+   "noi_dung": "Phiếu 8 câu trắc nghiệm, bài rô-bốt trên lưới 4 × 4 và thực hành trên máy (ôn kiến thức SGK tr.55–66).",
+   "san_pham": "Phiếu đã tự chấm; điểm Basic Mouse Skills của lượt ôn; dãy lệnh rô-bốt.",
+   "danh_gia": "Chấm theo đáp án; quan sát thao tác trên máy theo bảng kiểm.",
+   "steps": [
+    {
+     "name": "Phần 1. Trắc nghiệm và bài rô-bốt (8 phút)",
+     "lines": []
+    },
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV phát phiếu: (1) Biểu tượng nào dùng để khám phá Hệ Mặt Trời trong phần mềm? A. Space Mission B. Quả địa cầu C. Nút Thoát D. Chọn loài động vật khác. (2) Thứ tự đúng của vòng đời bướm: A. trứng → nhộng → sâu bướm → bướm B. trứng → sâu bướm → nhộng → bướm C. sâu bướm → trứng → nhộng → bướm. (3) Mức 5 của Basic Mouse Skills luyện: A. nháy đúp B. kéo thả C. nháy nút phải D. di chuyển chuột. (4) Phím chuyển sang mức luyện tập tiếp theo: A. Q B. F2 C. N D. Esc.",
+      "- (5) Muốn mở một thư mục trên màn hình em dùng: A. nháy chuột B. nháy đúp chuột C. nháy nút phải D. lăn nút cuộn. (6) Lăn nút cuộn lùi khi xem bài trình chiếu: A. chuyển tới trang trước B. chuyển tới trang sau C. đóng bài D. phóng to chữ. (7) Trong việc Đánh răng, bước ngay sau Lấy kem đánh răng là: A. Súc miệng B. Chải răng C. Rửa sạch bàn chải D. Chuẩn bị. (8) Chia một việc thành những việc nhỏ hơn giúp: A. việc dài hơn B. dễ hiểu, dễ thực hiện C. không cần làm theo thứ tự D. không cần hoàn thành.",
+      "- Bài rô-bốt: rô-bốt ở ô góc dưới bên trái, quay mặt lên trên; viết dãy lệnh tới ô có ngôi sao (hàng thứ hai từ trên xuống, cột thứ tư)."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS làm cá nhân, tự chấm khi GV công bố đáp án.",
+      "- *Mức cơ bản:* làm 8 câu trắc nghiệm.",
+      "- *Mức nâng cao:* làm thêm bài rô-bốt bằng hai cách khác nhau."
+     ]
+    },
+    {
+     "name": "Phần 2. Thực hành trên máy (8 phút)",
+     "lines": []
+    },
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV giao: a) chơi một lượt Basic Mouse Skills, ghi tổng điểm; b) mở tệp Truong em, lăn nút cuộn tiến, lùi để chuyển trang rồi đóng phần mềm; c) mở Kids Games Learning Science, xếp vòng đời của bướm."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS thực hành; bạn cùng nhóm kèm bạn còn chậm ở mức kéo thả."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- HS đọc đáp án; 1 HS trình bày bài rô-bốt trên lưới bảng."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chữa lỗi: nhầm hướng quay trái/phải; nháy một lần thay vì nháy đúp."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Đáp án trắc nghiệm: 1 – A; 2 – B; 3 – B; 4 – C; 5 – B; 6 – A; 7 – B; 8 – B.",
+    "- Bài rô-bốt: tiến 1 ô, tiến 1 ô, quay phải, tiến 1 ô, tiến 1 ô, tiến 1 ô (cách khác: quay phải, tiến 3 ô, quay trái, tiến 2 ô – viết thành từng lệnh tiến 1 ô).",
+    "- Thực hành đạt khi: có điểm tổng kết 5 mức; chuyển trang bằng nút cuộn; xếp đúng vòng đời bướm."
+   ]
+  },
+  {
+   "minutes": 5,
+   "muc_tieu": "Tự đánh giá và lập kế hoạch ôn trước Đánh giá định kỳ 4.",
+   "noi_dung": "Phiếu tự đánh giá 5 nội dung (khám phá bằng phần mềm; năm thao tác chuột; nút cuộn; thứ tự các bước; chia việc nhỏ, lệnh rô-bốt) và kế hoạch ôn (SGK tr.55–66).",
+   "san_pham": "Phiếu tự đánh giá có 2 nội dung cần ôn kèm cách ôn.",
+   "danh_gia": "GV thu phiếu, ghi nhận HS cần hỗ trợ thêm.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV phát phiếu, hướng dẫn tô mức Tốt – Được – Chưa được."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS tự đánh giá, ghi 2 nội dung cần ôn."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 HS chia sẻ."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV thông báo hình thức Đánh giá định kỳ 4; nhắc ngồi đúng tư thế, nghỉ mắt sau khoảng 20 phút dùng máy khi ôn ở nhà."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Ví dụ: ôn mức kéo thả bằng Basic Mouse Skills (SGK tr.60); tự viết lại lệnh rô-bốt Hình 83b (SGK tr.66)."
+   ]
+  }
+ ],
+ "rubric": [
+  {
+   "tieu_chi": "Hệ thống hoá kiến thức",
+   "T": "Ghép đúng 12 thẻ và thêm ví dụ.",
+   "H": "Ghép đúng 9–11 thẻ.",
+   "C": "Ghép đúng dưới 9 thẻ."
+  },
+  {
+   "tieu_chi": "Trắc nghiệm và bài rô-bốt",
+   "T": "Đúng 7–8 câu, dãy lệnh rô-bốt đúng.",
+   "H": "Đúng 5–6 câu.",
+   "C": "Đúng dưới 5 câu."
+  },
+  {
+   "tieu_chi": "Thực hành trên máy",
+   "T": "Hoàn thành a), b), c).",
+   "H": "Hoàn thành 2 yêu cầu.",
+   "C": "Hoàn thành dưới 2 yêu cầu."
+  }
+ ]
+}

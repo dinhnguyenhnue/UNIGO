@@ -1,0 +1,300 @@
+{
+  "grade": 4,
+  "kind": "bai_hoc",
+  "classes": [
+    "4C1"
+  ],
+  "teach_dates": {
+    "4C1": "25/01/2027"
+  },
+  "subject": "Tin học",
+  "topic": "Chủ đề 5: Ứng dụng tin học",
+  "lesson_no": "11",
+  "lesson_title": "Chỉnh sửa văn bản",
+  "tiet_in_lesson": 2,
+  "tiet_total": 2,
+  "ppct": 25,
+  "week": 26,
+  "prep_date": "23/01/2027",
+  "duration": 35,
+  "sgk_pages": "50–51",
+  "output": "KHBD_Tin_học/Lớp_4/Tuần_26/KHBD_Tin_hoc_Lớp_4_Tiet25_Bai_11_Chinh_sua_van_ban_Tiet_2.docx",
+  "figures_from": "KHBD_Tin_học/Lớp_4/_hinh_SGK/Bai_11/figures.json",
+  "yccd": [
+    "Mở tệp có sẵn, lưu tệp với tên khác.",
+    "Chỉnh sửa văn bản bằng thao tác sao chép, di chuyển đoạn văn bản; chèn hình ảnh."
+  ],
+  "knowledge": [
+    "Ý nghĩa các biểu tượng Paste, Copy, Cut và con trỏ chuột hình chữ I.",
+    "Các bước chèn hình ảnh: đặt con trỏ soạn thảo, chọn Picture trong dải lệnh Insert, chọn thư mục, chọn tệp ảnh, nháy Insert.",
+    "Cách thay đổi kích thước hình ảnh bằng cách kéo các nút tròn ở góc hình, như trong phần mềm trình chiếu.",
+    "Cách soạn văn bản có phần lặp lại bằng sao chép, có ảnh minh hoạ và lưu với tên mới."
+  ],
+  "nl_dac_thu": [
+    {
+      "code": "NLa",
+      "text": "Chèn ảnh mat_trang dưới dòng (Theo Trần Đăng Khoa) bằng lệnh Picture trong dải lệnh Insert và chỉnh ảnh vừa trang",
+      "acts": [
+        2
+      ]
+    },
+    {
+      "code": "NLd",
+      "text": "Soạn bài thơ Ai trồng cây có câu lặp lại bằng sao chép, chèn ảnh cây xanh minh hoạ và lưu thành Bai3",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "2.2",
+      "desc": 1,
+      "text": "HS giữ dòng (Theo Bế Kiến Quốc) ở cuối bài thơ để ghi nguồn tác giả khi soạn tệp Bai3",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "code": "3.1",
+      "desc": 0,
+      "text": "HS chọn ảnh hợp với đoạn văn miêu tả đã viết ở Bài 10 và chèn vào để văn bản sinh động hơn",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Giải quyết vấn đề và sáng tạo",
+      "text": "Tìm các cụm từ lặp lại Ai trồng cây, Người đó có, Em trồng cây rồi quyết định gõ một lần và sao chép",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Giao tiếp và hợp tác",
+      "text": "Nói đúng tên lệnh Paste, Copy, Cut và hình con trỏ chữ I khi cả lớp chơi ghép biểu tượng",
+      "acts": [
+        1
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trách nhiệm",
+      "text": "Nêu một việc trồng hoặc chăm sóc cây xanh em có thể làm sau khi soạn bài thơ Ai trồng cây",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Chăm chỉ",
+      "text": "Hoàn thành tệp Vận dụng có ảnh minh hoạ và lưu với tên mới",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Máy tính có Word, máy chiếu; thư mục ảnh chung có ảnh mat_trang, ảnh cây xanh, ảnh con vật, loài cây quen thuộc để HS chèn.",
+      "Hình SGK đã trích: Hình 48, Hình 49 và bảng câu Luyện tập 1 (SGK Tin học 4, trang 50–51).",
+      "Bộ thẻ biểu tượng Paste, Copy, Cut, chữ I và thẻ ý nghĩa a–d."
+    ],
+    "hs": [
+      "SGK Tin học 4, trang 50–51.",
+      "Máy tính phòng thực hành; tệp Bai2 và tệp Vận dụng Bài 10 trong thư mục tên em."
+    ]
+  },
+  "methods": [
+    "Trò chơi ghép thẻ biểu tượng để ôn đầu giờ.",
+    "Làm mẫu – thực hành theo các thao tác đánh số trong Hình 48.",
+    "Thực hành tạo sản phẩm có phân hoá; nhận xét chéo theo cặp."
+  ],
+  "activities": [
+    {
+      "minutes": 5,
+      "muc_tieu": "Nhớ lại tên và tác dụng của các nút lệnh dùng để sao chép, di chuyển.",
+      "noi_dung": "Luyện tập 1 (SGK trang 51): ghép mỗi biểu tượng ở cột A với ý nghĩa ở cột B.",
+      "san_pham": "Bảng ghép 1–4 với a–d.",
+      "danh_gia": "Hai đội thi ghép thẻ nhanh trên bảng; GV đối chiếu đáp án.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV chiếu bảng Luyện tập 1, chia lớp hai đội, mỗi đội cử 4 bạn lần lượt ghép thẻ:",
+            {
+              "fig": "LT1"
+            }
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS các đội lên ghép; bạn dưới lớp theo dõi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo",
+          "lines": [
+            "- Mỗi đội đọc lại kết quả; đội bạn nhận xét."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận",
+          "lines": [
+            "- GV khen đội đúng nhiều; hỏi: ở Hình 43, ngoài chữ còn có gì? → dẫn vào chèn hình ảnh."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- 1) Paste – c) dán phần văn bản đã cắt hoặc sao chép; 2) Copy – b) sao chép phần văn bản được chọn; 3) Cut – d) cắt phần văn bản được chọn; 4) chữ I – a) hình con trỏ chuột khi bắt đầu chọn văn bản."
+      ]
+    },
+    {
+      "minutes": 10,
+      "muc_tieu": "Biết các bước chèn hình ảnh vào văn bản và chỉnh kích thước ảnh.",
+      "noi_dung": "Yêu cầu c) của Nhiệm vụ thực hành (SGK trang 50): chèn ảnh mat_trang vào tệp Bai2 theo Hình 48, kết quả như Hình 49, lưu ý thay đổi kích thước ảnh.",
+      "san_pham": "Tệp Bai2 có ảnh ánh trăng dưới dòng tác giả, kích thước vừa phải.",
+      "danh_gia": "GV quan sát thao tác; hỏi: nút Picture nằm ở dải lệnh nào? Muốn ảnh nhỏ lại làm thế nào?",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV làm mẫu trên Bai2: đặt con trỏ cuối dòng (Theo Trần Đăng Khoa), nhấn Enter; chọn Insert → Picture; trong cửa sổ Insert Picture chọn thư mục, chọn tệp mat_trang, nháy Insert:",
+            {
+              "fig": "48"
+            },
+            "- GV chiếu kết quả cần đạt:",
+            {
+              "fig": "49"
+            }
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS mở Bai2 và làm theo.",
+            "- *Mức cơ bản:* chèn được ảnh mat_trang đúng vị trí.",
+            "- *Mức nâng cao:* kéo nút tròn ở góc ảnh để ảnh rộng bằng khoảng nửa trang, giải thích vì sao kéo ở góc mà không kéo ở cạnh (ảnh không bị méo)."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo",
+          "lines": [
+            "- 2 HS nói lại các bước; HS lưu lại bằng File → Save."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận",
+          "lines": [
+            "- GV chốt kiến thức (cột bên phải)."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Thứ tự: đặt con trỏ → Insert → Picture → chọn thư mục chứa ảnh → chọn tệp ảnh → Insert.",
+        "- Ảnh ánh trăng nằm ngay dưới dòng (Theo Trần Đăng Khoa) như Hình 49.",
+        "- Kéo nút tròn ở góc ảnh để phóng to, thu nhỏ mà ảnh không bị méo (giống phần mềm trình chiếu).",
+        "**Chốt kiến thức** (theo SGK trang 48, 50): Chèn hình ảnh phù hợp giúp văn bản sinh động, hấp dẫn; nút Picture nằm trong dải lệnh Insert."
+      ]
+    },
+    {
+      "minutes": 15,
+      "muc_tieu": "Vận dụng sao chép, chèn ảnh để soạn một bài thơ mới và lưu theo yêu cầu.",
+      "noi_dung": "Luyện tập 2 (SGK trang 51): ba khổ thơ “Ai trồng cây” (Theo Bế Kiến Quốc) – tìm từ lặp lại, gõ bài thơ, chèn ảnh minh hoạ, lưu tên Bai3.",
+      "san_pham": "Tệp Bai3 có ba khổ thơ, dòng tác giả ở cuối và ảnh cây xanh.",
+      "danh_gia": "Cặp đôi nhận xét chéo theo 3 tiêu chí: đủ khổ thơ, có ảnh, đúng tên tệp; GV kiểm tra ngẫu nhiên 5 máy.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV hỏi câu a) của Luyện tập 2: những từ nào lặp lại nhiều lần? Em làm cách nào để không phải gõ lại?",
+            "- GV giao các yêu cầu b), c), d): gõ bài thơ, chèn ảnh trong thư mục ảnh chung, lưu với tên Bai3 vào thư mục tên em."
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- *Mức cơ bản:* gõ hai khổ đầu (sao chép “Ai trồng cây”, “Người đó có”), chèn một ảnh, lưu Bai3.",
+            "- *Mức nâng cao:* gõ đủ ba khổ và dòng (Theo Bế Kiến Quốc), sao chép cả “Em trồng cây...”, chỉnh kích thước ảnh cho cân đối."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo",
+          "lines": [
+            "- HS trình bày tệp cho bạn cùng bàn; 1–2 sản phẩm chiếu lên màn hình lớn. GV hỏi thêm: em có thể làm gì để có thêm bóng mát như bài thơ?"
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận",
+          "lines": [
+            "- GV nhận xét, khen bài có ảnh hợp nội dung; nhắc không xoá dòng tên tác giả."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Câu a): “Ai trồng cây” lặp 3 lần, “Người đó có” lặp 2 lần, “Em trồng cây...” lặp 2 lần; gõ một lần rồi dùng Copy – Paste.",
+        "- Tệp Bai3 có đủ ba khổ, dòng (Theo Bế Kiến Quốc) ở cuối, một ảnh cây xanh, lưu trong thư mục tên em.",
+        "- Ví dụ việc làm: cùng bố mẹ trồng một chậu cây, tưới cây ở góc lớp."
+      ]
+    },
+    {
+      "minutes": 5,
+      "muc_tieu": "Chỉnh sửa sản phẩm của riêng mình bằng cách thêm hình ảnh phù hợp.",
+      "noi_dung": "Vận dụng (SGK trang 51): mở tệp đoạn văn miêu tả đã lưu ở Vận dụng Bài 10, chèn hình ảnh phù hợp, lưu với tên mới.",
+      "san_pham": "Tệp đoạn văn miêu tả có ảnh minh hoạ, lưu với tên mới (ví dụ ConMeoNhaEm_Anh).",
+      "danh_gia": "GV hỏi 2 HS vì sao chọn ảnh đó; kiểm tra thư mục có cả tệp cũ và tệp mới.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV nêu nhiệm vụ Vận dụng; nhắc dùng Open để mở tệp và Save As để lưu tên mới."
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS chọn ảnh trong thư mục ảnh chung hợp với nội dung đoạn văn, chèn và lưu."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo",
+          "lines": [
+            "- 2 HS nói ảnh đã chọn và lí do."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, dặn dò",
+          "lines": [
+            "- GV dặn ôn lại Bài 9, 10, 11 cho tiết Ôn tập Đánh giá định kỳ 3."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Ảnh khớp với đối tượng được tả (ví dụ đoạn văn tả mèo – ảnh con mèo); tệp được lưu với tên mới, tệp cũ vẫn còn."
+      ]
+    }
+  ],
+  "rubric": [
+    {
+      "tieu_chi": "Nhận biết nút lệnh",
+      "T": "Ghép đúng cả bốn biểu tượng và nêu đúng vị trí nút Picture.",
+      "H": "Ghép đúng ba biểu tượng.",
+      "C": "Ghép đúng dưới ba biểu tượng."
+    },
+    {
+      "tieu_chi": "Chèn và chỉnh ảnh",
+      "T": "Tự chèn ảnh đúng vị trí và chỉnh kích thước bằng nút tròn ở góc.",
+      "H": "Chèn được ảnh nhưng chưa chỉnh kích thước hoặc cần nhắc vị trí.",
+      "C": "Chưa chèn được ảnh."
+    },
+    {
+      "tieu_chi": "Tệp Bai3",
+      "T": "Đủ ba khổ thơ, có dòng tác giả, có ảnh, lưu đúng tên Bai3.",
+      "H": "Có hai khổ thơ và ảnh, lưu đúng tên.",
+      "C": "Thiếu ảnh hoặc chưa lưu tệp."
+    }
+  ]
+}

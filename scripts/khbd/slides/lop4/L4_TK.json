@@ -1,0 +1,173 @@
+{
+ "grade": 4,
+ "grade_label": "lớp 4",
+ "subject": "Tin học",
+ "topic": "Tổng kết chương trình Tin học 4",
+ "lesson_no": "1–14",
+ "kind": "tong_ket",
+ "khbd_spec": "scripts/khbd/specs/lop4/L4_TK.json",
+ "figures_from": null,
+ "output": "KHBD_Tin_học/Lớp_4/Tuần_35/Slide_Tin_hoc_Lớp_4_Tiet34_Tong_ket_nam_hoc.pptx",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Tổng kết năm học",
+   "lines": [
+    "Tin học 4 – Chủ đề 1 đến Chủ đề 6",
+    "Nhìn lại một năm học thật vui!"
+   ]
+  },
+  {
+   "type": "question",
+   "badge": "Khởi động",
+   "title": "Trò chơi: Nhìn biểu tượng – đoán bài học",
+   "question": "Thầy cô chiếu một biểu tượng. Đội em nói **tên phần mềm** và **một việc** em đã làm với nó!",
+   "hints": [
+    "**PowerPoint**: trình chiếu; **Word**: soạn văn bản",
+    "**Scratch**: tạo chương trình; **trình duyệt**: tìm thông tin",
+    "**Thư mục**: sắp xếp tệp; **luyện gõ**: gõ phím"
+   ]
+  },
+  {
+   "type": "summary",
+   "title": "Một năm học Tin học 4",
+   "center": "Tin học 4",
+   "branches": [
+    "Chủ đề 1: Máy tính và em",
+    "Chủ đề 2: Mạng máy tính và Internet",
+    "Chủ đề 3: Lưu trữ, tìm kiếm thông tin",
+    "Chủ đề 4: Đạo đức, văn hoá môi trường số",
+    "Chủ đề 5: Ứng dụng tin học",
+    "Chủ đề 6: Giải quyết vấn đề với máy tính"
+   ]
+  },
+  {
+   "type": "knowledge",
+   "title": "Chủ đề 1 – 4: Em đã làm được",
+   "points": [
+    "Phân biệt **phần cứng, phần mềm**; gõ bàn phím **đúng cách**",
+    "Xem thông tin trên **trang web**; tìm kiếm bằng **từ khoá**",
+    "Thao tác với **tệp và thư mục**",
+    "Chỉ dùng phần mềm **khi được phép**"
+   ]
+  },
+  {
+   "type": "knowledge",
+   "title": "Chủ đề 5 – 6: Em đã làm được",
+   "points": [
+    "Bài trình chiếu có định dạng và **hiệu ứng chuyển trang**",
+    "Văn bản có chữ hoa, dấu, **sao chép, di chuyển, hình ảnh**",
+    "**Chương trình** Scratch: mèo vẽ **hình vuông**"
+   ]
+  },
+  {
+   "type": "quiz",
+   "title": "Câu 1",
+   "question": "Em dùng phần mềm nào để thêm **hiệu ứng chuyển trang**?",
+   "options": [
+    "Word",
+    "PowerPoint",
+    "Scratch",
+    "Trình duyệt web"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "quiz",
+   "title": "Câu 2",
+   "question": "Em dùng phần mềm nào để viết **lá thư, bài văn** có hình ảnh?",
+   "options": [
+    "Word",
+    "PowerPoint",
+    "Scratch",
+    "Phần mềm luyện gõ"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "quiz",
+   "title": "Câu 3",
+   "question": "Muốn điều khiển chú mèo **vẽ hình vuông**, em dùng phần mềm nào?",
+   "options": [
+    "Word",
+    "Trình duyệt web",
+    "Scratch",
+    "PowerPoint"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "truefalse",
+   "title": "Dùng máy tính đúng cách",
+   "items": [
+    [
+     "Em chỉ dùng phần mềm khi được phép.",
+     true,
+     ""
+    ],
+    [
+     "Em tự cài phần mềm lạ mà không hỏi bố mẹ.",
+     false,
+     "Phải xin phép"
+    ],
+    [
+     "Em ngồi đúng tư thế và nghỉ mắt khi dùng máy.",
+     true,
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "practice",
+   "title": "Trưng bày sản phẩm của em",
+   "basic": [
+    "Mở **thư mục tên em**",
+    "Chọn một sản phẩm: **Ho Hoan Kiem, Bai3, Robot 2**...",
+    "Nói tên sản phẩm và **bài học**"
+   ],
+   "advanced": [
+    "Nêu ít nhất **hai lệnh** đã dùng",
+    "Nói **một điều** muốn làm tốt hơn",
+    "Xoá tệp nháp, đổi tên tệp chưa rõ nghĩa"
+   ]
+  },
+  {
+   "type": "apply",
+   "title": "Em giới thiệu sản phẩm",
+   "situation": "Em hãy giới thiệu với nhóm trong **1 phút**: sản phẩm gì, làm ở bài nào, dùng những lệnh nào?",
+   "tip": "Ví dụ: “Em chọn tệp **Robot 2** ở Bài 14. Em dùng lệnh **đặt bút, di chuyển 100 bước, xoay 90 độ** để mèo vẽ hình vuông.”"
+  },
+  {
+   "type": "apply",
+   "title": "Kế hoạch hè của em",
+   "situation": "Em hãy viết **kế hoạch hè**: một việc em sẽ luyện trên máy tính, thời gian dùng máy mỗi ngày, quy tắc an toàn.",
+   "tip": "Luyện gõ **10–15 phút** mỗi ngày; dùng máy **không quá 1 giờ**, chia nhiều lần; ngồi đúng tư thế, nghỉ mắt; **xin phép** bố mẹ trước khi cài phần mềm hay vào trang web lạ."
+  },
+  {
+   "type": "selfcheck",
+   "title": "Em tự đánh giá cả năm",
+   "levels": [
+    [
+     "Làm tốt cả 6 chủ đề",
+     "Giới thiệu được sản phẩm và các lệnh đã dùng"
+    ],
+    [
+     "Làm được Chủ đề 5 và 6",
+     "Mở và nói được tên sản phẩm"
+    ],
+    [
+     "Còn chủ đề cần ôn thêm",
+     "Cần bạn giúp mở sản phẩm"
+    ]
+   ]
+  },
+  {
+   "type": "thanks",
+   "title": "Chúc các em nghỉ hè vui, an toàn!",
+   "homework": [
+    "Thực hiện **kế hoạch hè** đã viết",
+    "Dùng máy tính đúng cách, an toàn và tôn trọng bản quyền"
+   ]
+  }
+ ]
+}

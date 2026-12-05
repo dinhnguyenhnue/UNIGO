@@ -1,0 +1,42 @@
+{
+ "book": "Tin học 3",
+ "out_dir": "KHBD_Tin_học/Lớp_3/_hinh_SGK/Bai_08",
+ "figures": {
+  "48": {
+   "src": "SGK/Lớp_3/_trang_render/p40_1140x1600.jpeg",
+   "box": [
+    706,
+    1166,
+    1002,
+    1418
+   ],
+   "printed_page": 39,
+   "caption": "Hình 48. Một số biểu tượng trên màn hình nền",
+   "width_cm": 6
+  },
+  "49": {
+   "src": "SGK/Lớp_3/_trang_render/p41_1140x1600.jpeg",
+   "box": [
+    643,
+    168,
+    997,
+    320
+   ],
+   "printed_page": 40,
+   "caption": "Hình 49. Một số hình ảnh thư mục",
+   "width_cm": 7
+  },
+  "50": {
+   "src": "SGK/Lớp_3/_trang_render/p41_1140x1600.jpeg",
+   "box": [
+    668,
+    412,
+    962,
+    808
+   ],
+   "printed_page": 40,
+   "caption": "Hình 50. Sơ đồ cây thư mục",
+   "width_cm": 6.5
+  }
+ }
+}

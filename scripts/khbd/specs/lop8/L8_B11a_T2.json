@@ -1,0 +1,321 @@
+{
+  "grade": 8,
+  "classes": [
+    "8A1"
+  ],
+  "subject": "Tin học",
+  "kind": "bai_hoc",
+  "topic": "Chủ đề 4: Ứng dụng tin học",
+  "lesson_no": "11a",
+  "lesson_title": "Sử dụng bản mẫu tạo bài trình chiếu",
+  "tiet_in_lesson": 2,
+  "tiet_total": 2,
+  "ppct": 25,
+  "week": 26,
+  "prep_date": "23/01/2027",
+  "teach_date": "29/01/2027",
+  "teach_dates": {
+    "8A1": "29/01/2027"
+  },
+  "duration": 45,
+  "sgk_pages": "54–55",
+  "output": "KHBD_Tin_học/Lớp_8/Tuần_26/KHBD_Tin_hoc_Lớp_8_Tiet25_Bai_11a_Su_dung_ban_mau_cho_bai_trinh_chieu_Tiet_2.docx",
+  "figures_from": "KHBD_Tin_học/Lớp_8/_hinh_SGK/Bai_11a/figures.json",
+  "yccd": [
+    "Sử dụng bản mẫu (template); nhúng đường dẫn đến video/tài liệu khác vào trang chiếu.",
+    "Tạo sản phẩm văn bản/trình chiếu có tính thẩm mỹ phục vụ nhu cầu thực tế."
+  ],
+  "knowledge": [
+    "Cách chỉnh sửa bản mẫu cho phù hợp nội dung: đổi phông chữ, cỡ chữ, màu nền, thêm hoặc bớt trang chiếu (Hình 11a.5).",
+    "Đường dẫn (liên kết) từ một hình ảnh trên trang chiếu đến tệp video: Insert → Links → Link → cửa sổ Insert Hyperlink (Hình 11a.6).",
+    "Liên kết chỉ lưu đường dẫn đến tệp; tệp video phải đi kèm bài trình chiếu khi chép sang máy khác.",
+    "Cách lưu bài trình chiếu (.pptx) và lưu thành bản mẫu riêng (.potx) để tái sử dụng, chia sẻ."
+  ],
+  "nl_dac_thu": [
+    {
+      "code": "NLa",
+      "text": "Tạo liên kết từ hình bình màu vàng trên trang tiêu đề đến tệp NhungSuCoPhongThucHanh.mp4 bằng cửa sổ Insert Hyperlink và mở thử khi trình chiếu",
+      "acts": [
+        2,
+        3
+      ]
+    },
+    {
+      "code": "NLc",
+      "text": "Tìm nguyên nhân liên kết không mở được video khi chép bài trình chiếu sang máy khác và đề xuất cách tổ chức thư mục AnToan để khắc phục",
+      "acts": [
+        2,
+        3
+      ]
+    },
+    {
+      "code": "NLe",
+      "text": "Chia sẻ tệp bản mẫu .potx do nhóm tạo cho lớp qua thư mục chung để các bạn dùng lại khi làm bài trình chiếu CLB",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "3.2",
+      "desc": 0,
+      "text": "HS chỉnh sửa phông chữ, màu nền, thêm bớt trang của bản mẫu Lab Safety và tích hợp video, tài liệu ngoài để tạo bài trình chiếu mới về an toàn phòng thực hành",
+      "acts": [
+        2,
+        3
+      ]
+    },
+    {
+      "code": "2.2",
+      "desc": 0,
+      "text": "HS lưu bài trình chiếu thành bản mẫu .potx và đặt vào thư mục chung của lớp kèm các tệp được liên kết để chia sẻ đúng cách",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Giải quyết vấn đề và sáng tạo",
+      "text": "Chọn đối tượng hợp lí trên trang chiếu để gắn liên kết (hình minh hoạ hay dòng chữ) sao cho người xem dễ nhận ra chỗ cần nháy chuột",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Tự làm câu Luyện tập 2: tạo liên kết đến tệp văn bản kí hiệu cảnh báo dựa trên cách vừa làm với tệp video",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trung thực",
+      "text": "Chỉ dùng video, hình ảnh do GV cung cấp hoặc có nguồn rõ ràng và ghi nguồn ở trang cuối bài trình chiếu",
+      "acts": [
+        3,
+        4
+      ]
+    },
+    {
+      "name": "Trách nhiệm",
+      "text": "Nhắc người xem các quy tắc an toàn đúng với phòng thực hành của trường thông qua bài trình chiếu hoàn chỉnh",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Máy tính có PowerPoint, máy chiếu; thư mục AnToan chứa NhungSuCoPhongThucHanh.mp4 (video ngắn) và KiHieuCanhBao.docx để chép cho HS.",
+      "Hình SGK đã trích: Hình 11a.5 (trang 54), Hình 11a.6 (trang 55) – SGK Tin học 8.",
+      "Tệp mẫu AnToanPhongThucHanh.pptx hoàn chỉnh như Hình 11a.5."
+    ],
+    "hs": [
+      "SGK Tin học 8, trang 54–55.",
+      "Tệp AnToanPhongThucHanh.pptx đã tạo từ bản mẫu ở tiết 1."
+    ]
+  },
+  "methods": [
+    "Thực hành có hướng dẫn; dạy học nêu vấn đề qua tình huống liên kết bị hỏng.",
+    "Học tập cặp đôi, trình chiếu thử để kiểm tra chéo."
+  ],
+  "activities": [
+    {
+      "minutes": 5,
+      "muc_tieu": "Nêu được nhu cầu mở video, tài liệu khác ngay trong lúc trình chiếu.",
+      "noi_dung": "Tình huống: đang trình chiếu bài An toàn phòng thực hành, người trình bày muốn cho cả lớp xem đoạn video về các sự cố mà không phải thoát khỏi chế độ trình chiếu.",
+      "san_pham": "Các cách làm HS đề xuất.",
+      "danh_gia": "Hỏi – đáp.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+          "lines": [
+            "- GV trình chiếu tệp AnToanPhongThucHanh.pptx của tiết trước rồi nêu tình huống; hỏi: Làm cách nào để chỉ cần nháy chuột vào một hình trên trang là video mở ra?"
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+          "lines": [
+            "- HS nhớ lại cách tạo liên kết giữa các trang ở Bài 10a và lớp 7, trao đổi cặp đôi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- 2 HS nêu cách làm."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV dẫn dắt vào phần chỉnh sửa bản mẫu và đưa đường dẫn đến video (SGK tr.54–55)."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Cách thủ công: thoát trình chiếu, mở thư mục, mở video – mất thời gian, gián đoạn.",
+        "- Cách tốt: gắn liên kết (Link) từ một hình ảnh trên trang chiếu đến tệp video."
+      ]
+    },
+    {
+      "minutes": 13,
+      "muc_tieu": "Nắm được cách chỉnh sửa bản mẫu cho hợp nội dung và cách đưa đường dẫn đến tệp video vào trang chiếu.",
+      "noi_dung": "Nhiệm vụ 1: phần b) (SGK tr.54) với Hình 11a.5. Nhiệm vụ 2: phần c) (SGK tr.55) với Hình 11a.6.",
+      "san_pham": "Danh sách thay đổi HS nhận ra giữa Hình 11a.4 và 11a.5; trình tự tạo liên kết đến tệp video.",
+      "danh_gia": "Hỏi kiểm tra: “Liên kết đến video có chép video vào trong tệp .pptx không?”.",
+      "steps": [
+        {
+          "name": "Nhiệm vụ 1. Chỉnh sửa bản mẫu (6 phút)",
+          "lines": []
+        },
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+          "lines": [
+            "- GV chiếu Hình 11a.5, yêu cầu HS so sánh với bản mẫu gốc (Hình 11a.4) và liệt kê những gì đã được sửa.",
+            {
+              "fig": "11a.5"
+            }
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+          "lines": [
+            "- HS so sánh theo cặp. *Mức cơ bản:* nêu 2 thay đổi. *Mức nâng cao:* nêu thêm thay đổi về bố cục trang “Trang phục khi đến phòng thực hành”."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- 2 cặp trả lời."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV chốt: có thể đổi phông, cỡ chữ, màu nền, thêm bớt trang để hợp nội dung."
+          ]
+        },
+        {
+          "name": "Nhiệm vụ 2. Đưa đường dẫn đến video (7 phút)",
+          "lines": []
+        },
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+          "lines": [
+            "- GV làm mẫu: chọn hình bình màu vàng trên trang tiêu đề → Insert → Links → Link → Existing File or Web Page → chọn NhungSuCoPhongThucHanh.mp4 trong thư mục AnToan → OK.",
+            {
+              "fig": "11a.6"
+            }
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+          "lines": [
+            "- HS quan sát cửa sổ Insert Hyperlink, xác định 4 kiểu liên kết ở cột Link to."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- GV trình chiếu (F5), nháy vào hình để mở video; sau đó đổi tên thư mục AnToan và chạy lại để lớp thấy liên kết bị hỏng."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV chốt kiến thức (cột bên phải)."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Thay đổi ở Hình 11a.5: chữ gợi ý tiếng Anh thay bằng nội dung tiếng Việt; tiêu đề trang đổi phông, màu cam, in hoa; trang Trang phục thay ô màu bằng hình áo, kính, găng tay, mặt nạ; tên người trình bày “Nguyễn Thu An – 8A5”.",
+        "- Cửa sổ Insert Hyperlink: Existing File or Web Page (tệp/trang web), Place in This Document (trang trong bài), Create New Document, E-mail Address.",
+        "- Liên kết chỉ lưu đường dẫn (ví dụ ..\\AnToan\\NhungSuCoPhongThucHanh.mp4), không chép video vào tệp; đổi tên/di chuyển thư mục thì liên kết hỏng.",
+        "**Chốt kiến thức** (theo hướng dẫn SGK tr.54–55): Bản mẫu chỉnh sửa được (phông, cỡ chữ, màu nền, số trang) cho hợp nội dung. Để đưa đường dẫn đến video: chọn đối tượng → Insert → Links → Link → chọn tệp → OK; khi trình chiếu nháy vào đối tượng để mở tệp. Lưu bài bằng File → Save."
+      ]
+    },
+    {
+      "minutes": 19,
+      "muc_tieu": "Hoàn thiện bài trình chiếu An toàn phòng thực hành có liên kết đến video và tài liệu khác.",
+      "noi_dung": "Thực hành b), c), d) (SGK tr.54–55); Luyện tập 2 (tr.55): thêm vào trang tiêu đề đường dẫn đến tệp văn bản lưu các kí hiệu cảnh báo.",
+      "san_pham": "Tệp AnToanPhongThucHanh.pptx đã chỉnh sửa, có 2 liên kết (video, tệp văn bản) hoạt động khi trình chiếu.",
+      "danh_gia": "Bạn cùng bàn trình chiếu thử và đánh dấu: liên kết video mở được – liên kết văn bản mở được – nội dung tiếng Việt đủ các trang – lưu đúng tên.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+          "lines": [
+            "- HS chép thư mục AnToan vào cùng thư mục với tệp bài trình chiếu, sau đó làm theo b), c), d).",
+            "- *Mức cơ bản:* chỉnh sửa ít nhất 2 trang, tạo liên kết đến video, lưu tệp AnToanPhongThucHanh.pptx.",
+            "- *Mức nâng cao:* làm thêm Luyện tập 2 (liên kết đến KiHieuCanhBao.docx), thêm ScreenTip “Xem video sự cố” cho hình bình vàng và tạo liên kết Place in This Document từ trang tiêu đề đến trang “Khi xảy ra sự cố”."
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+          "lines": [
+            "- HS làm trên máy; GV hỗ trợ lỗi hay gặp: chọn cả khung chữ thay vì hình; chọn nhầm thư mục; quên lưu sau khi tạo liên kết."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- Kiểm tra chéo theo cặp; GV chiếu 1 bài hoàn chỉnh để lớp xem."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV nhận xét, nhấn mạnh: khi nộp bài phải nộp cả thư mục gồm tệp .pptx và các tệp được liên kết."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Trang tiêu đề có hình bình vàng mở video NhungSuCoPhongThucHanh.mp4 khi trình chiếu.",
+        "- Luyện tập 2: chọn một hình/biểu tượng (ví dụ biển cảnh báo) → Insert → Links → Link → Existing File or Web Page → KiHieuCanhBao.docx → OK; khi trình chiếu nháy vào sẽ mở văn bản bằng Word.",
+        "- Mức nâng cao: ScreenTip hiện dòng gợi ý khi di chuột; liên kết Place in This Document chuyển thẳng đến trang “Khi xảy ra sự cố”.",
+        "- Tệp lưu bằng File → Save với tên AnToanPhongThucHanh.pptx."
+      ]
+    },
+    {
+      "minutes": 8,
+      "muc_tieu": "Vận dụng bản mẫu để làm mới bài trình chiếu đã có và lưu thành bản mẫu riêng để tái sử dụng.",
+      "noi_dung": "Phần Vận dụng (SGK tr.55): dùng một bản mẫu để làm lại tệp LeRaMatCLBTinhoc.pptx, lưu dưới dạng tệp .potx.",
+      "san_pham": "Cách lưu tệp .potx được thực hiện tại lớp; bản mẫu CLB hoàn chỉnh nộp vào thư mục chung ở tiết sau.",
+      "danh_gia": "GV kiểm tra tên và đuôi tệp trong thư mục chung.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+          "lines": [
+            "- GV giao: mở LeRaMatCLBTinhoc.pptx, chọn một bản mẫu phù hợp lễ ra mắt CLB, chỉnh định dạng; GV làm mẫu bước lưu: File → Save As → Save as type: PowerPoint Template (*.potx)."
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+          "lines": [
+            "- HS thực hiện bước lưu .potx với tệp đang có, đặt tên MauCLBTinhoc.potx."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- 1 HS mở lại tệp .potx bằng File → New → Personal (hoặc Custom) để thấy bản mẫu vừa tạo."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, giao nhiệm vụ về nhà",
+          "lines": [
+            "- Hoàn thiện bản mẫu CLB, chép vào thư mục chung của lớp.",
+            "- Ôn tập Bài 9a, 10a, 11a để chuẩn bị tiết Ôn tập Đánh giá định kỳ 3; đọc trước Bài 12 (SGK tr.73)."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Tệp MauCLBTinhoc.potx lưu được; mở bằng File → New sẽ tạo một bài trình chiếu mới dựa trên bản mẫu mà không làm thay đổi tệp .potx gốc.",
+        "- Lợi ích: các thành viên CLB dùng chung một giao diện, không phải định dạng lại từ đầu."
+      ]
+    }
+  ]
+}

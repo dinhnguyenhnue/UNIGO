@@ -1,0 +1,40 @@
+{
+ "book": "Tin học 6",
+ "out_dir": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_13",
+ "figures": {
+  "5.22": {
+   "src": "SGK/Lớp_6/_trang_render/p65_1140x1630.png",
+   "box": [
+    590,
+    720,
+    1034,
+    1152
+   ],
+   "printed_page": 64,
+   "caption": "Hình 5.22. Công thức làm kem sữa chua dưa hấu",
+   "width_cm": 7
+  },
+  "5.23": {
+   "src": "SGK/Lớp_6/_trang_render/p66_1140x1630.png",
+   "box": [
+    103,
+    728,
+    1037,
+    1478
+   ],
+   "printed_page": 65,
+   "caption": "Hình 5.23. Tìm kiếm"
+  },
+  "5.24": {
+   "src": "SGK/Lớp_6/_trang_render/p67_1140x1630.png",
+   "box": [
+    203,
+    220,
+    937,
+    817
+   ],
+   "printed_page": 66,
+   "caption": "Hình 5.24. Tìm kiếm và thay thế"
+  }
+ }
+}

@@ -1,0 +1,301 @@
+{
+  "grade": 6,
+  "kind": "bai_hoc",
+  "classes": [
+    "6A1"
+  ],
+  "teach_dates": {
+    "6A1": "15/01/2027"
+  },
+  "teach_date": "15/01/2027",
+  "subject": "Tin học",
+  "topic": "Chủ đề 5: Ứng dụng tin học",
+  "lesson_no": "10",
+  "lesson_title": "Sơ đồ tư duy",
+  "tiet_in_lesson": 2,
+  "tiet_total": 2,
+  "ppct": 24,
+  "week": 24,
+  "prep_date": "09/01/2027",
+  "duration": 45,
+  "sgk_pages": "51–53",
+  "output": "KHBD_Tin_học/Lớp_6/Tuần_24/KHBD_Tin_hoc_Lớp_6_Tiet24_Bai_10_So_do_tu_duy_Tiet_2.docx",
+  "figures_from": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_10/figures.json",
+  "yccd": [
+    "Sắp xếp logic và trình bày ý tưởng/khái niệm dưới dạng sơ đồ tư duy.",
+    "Giải thích lợi ích và nhu cầu sử dụng phần mềm sơ đồ tư duy.",
+    "Tạo được sơ đồ tư duy đơn giản bằng phần mềm."
+  ],
+  "knowledge": [
+    "Một số phần mềm tạo sơ đồ tư duy: MindMaple Lite, FreeMind, iMindMap, Mind Manager,...",
+    "Cách tạo sơ đồ mới trong MindMaple Lite: File → New → chọn một mẫu → Create; nhập tên chủ đề chính vào khung Central Topic.",
+    "Cách tạo chủ đề nhánh bằng lệnh Insert/Subtopic; muốn tạo nhánh cho chủ đề nào thì chọn chủ đề đó trước.",
+    "Cách lưu sơ đồ bằng File/Save thành tệp có phần mở rộng .emm (SoLuuNiem.emm).",
+    "Ưu điểm của sơ đồ tư duy tạo bằng phần mềm: tạo nhanh, dễ sửa chữa và điều chỉnh, dễ chia sẻ, trao đổi, in ra giấy."
+  ],
+  "nl_dac_thu": [
+    {
+      "code": "NLa",
+      "text": "Khởi động MindMaple Lite, tạo sơ đồ mới theo mẫu, dùng Insert/Subtopic thêm đủ bốn nhánh và lưu tệp SoLuuNiem.emm vào thư mục lớp 6A1",
+      "acts": [
+        2,
+        3
+      ]
+    },
+    {
+      "code": "NLe",
+      "text": "Đặt tệp sơ đồ của nhóm vào thư mục chung trên mạng phòng máy để GV và các nhóm khác mở xem, góp ý, thống nhất nội dung sổ lưu niệm",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "code": "NLd",
+      "text": "Dùng phần mềm tạo sơ đồ tư duy tóm tắt Bài 9 với các nhánh Tác hại, nguy cơ; Quy tắc an toàn; Bảo vệ thông tin để tự ôn bài",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "3.1",
+      "desc": 0,
+      "text": "HS chuyển sơ đồ vẽ tay trên giấy A3 thành sơ đồ số: nhập chủ đề, thêm nhánh, đổi màu, đổi kiểu đường nối và chèn biểu tượng",
+      "acts": [
+        2,
+        3
+      ]
+    },
+    {
+      "code": "2.2",
+      "desc": 0,
+      "text": "HS chọn cách chia sẻ tệp .emm phù hợp (thư mục chung trong mạng phòng máy hoặc gửi thư điện tử cho GV) để cả lớp cùng xem sơ đồ",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Giải quyết vấn đề và sáng tạo",
+      "text": "Tự xử lí khi nhánh mới bị gắn nhầm vào chủ đề khác: chọn lại đúng chủ đề cha, dùng Undo hoặc kéo thả nhánh về đúng chỗ",
+      "acts": [
+        2
+      ]
+    },
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Tự dò trên thanh công cụ MindMaple các lệnh đổi màu nhánh, chèn biểu tượng mà SGK chưa hướng dẫn chi tiết",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trách nhiệm",
+      "text": "Lưu tệp đúng tên, đúng thư mục và nộp đúng hạn để nhóm có sơ đồ dùng cho các bài soạn thảo sổ lưu niệm sau này",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Chăm chỉ",
+      "text": "Hoàn thiện ở nhà các ô còn dấu “?” trong sơ đồ tóm tắt Bài 9 cho đến khi đủ nội dung",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Phòng máy đã cài MindMaple Lite, máy chiếu; thư mục chung Lop6A1/SoLuuNiem trên mạng phòng máy.",
+      "Hình SGK đã trích: giao diện MindMaple Lite (tr.51), các bước tạo sơ đồ mới (tr.52), sơ đồ Sổ lưu niệm đang hoàn thiện (tr.52), sơ đồ gợi ý tóm tắt Bài 9 (tr.53).",
+      "Sơ đồ tư duy Sổ lưu niệm trên giấy A3 của các nhóm (sản phẩm tiết 1)."
+    ],
+    "hs": [
+      "SGK Tin học 6 (Kết nối tri thức với cuộc sống), trang 51–53.",
+      "Sơ đồ A3 của nhóm; sơ đồ tư duy môn học khác đã vẽ ở nhà."
+    ]
+  },
+  "methods": [
+    "Thực hành có hướng dẫn: GV làm mẫu – HS làm theo – HS tự hoàn thiện.",
+    "Học theo nhóm trên máy (2 HS/máy), chia sẻ sản phẩm qua thư mục chung.",
+    "Đánh giá đồng đẳng theo bảng kiểm."
+  ],
+  "activities": [
+    {
+      "minutes": 4,
+      "muc_tieu": "Thấy rõ hạn chế của sơ đồ trên giấy khi cần sửa, từ đó có nhu cầu tạo sơ đồ bằng phần mềm (SGK tr.51, tr.53).",
+      "noi_dung": "Thử thách: chèn nhánh “Ước mơ của chúng mình” vào giữa hai nhánh trên sơ đồ A3 đã vẽ kín ở tiết trước.",
+      "san_pham": "Nhận xét của HS về khó khăn khi sửa sơ đồ giấy.",
+      "danh_gia": "Hỏi – đáp nhanh; GV ghi các khó khăn HS nêu để đối chiếu cuối giờ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+          "lines": [
+            "- GV cầm sơ đồ A3 của một nhóm, hỏi: cô muốn thêm nhánh “Ước mơ của chúng mình” vào giữa nhánh Giáo viên và nhánh Hoạt động, sự kiện thì nhóm làm thế nào? Muốn gửi cho 30 bạn cùng xem thì sao?"
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+          "lines": [
+            "- Nhóm trao đổi 1 phút."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- 2 nhóm nêu cách làm và khó khăn."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV giới thiệu: phần mềm sơ đồ tư duy giải quyết được các khó khăn này; hôm nay lớp dùng MindMaple Lite (SGK tr.51)."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Trên giấy phải tẩy xoá hoặc vẽ lại; không còn chỗ trống để chèn; muốn gửi cho nhiều bạn phải chụp ảnh, khó sửa tiếp.",
+        "- Phần mềm cho phép thêm, xoá, di chuyển nhánh bất kì lúc nào và gửi tệp cho mọi người."
+      ]
+    },
+    {
+      "minutes": 16,
+      "muc_tieu": "Hình thành kĩ năng tạo sơ đồ tư duy bằng phần mềm MindMaple Lite: tạo sơ đồ mới, nhập chủ đề chính, tạo chủ đề nhánh, lưu tệp.",
+      "noi_dung": "Mục 3 Thực hành (SGK tr.51–53): các bước a) khởi động phần mềm, b) tạo sơ đồ tư duy, c) tạo các chủ đề nhánh, d) ghi lại kết quả.",
+      "san_pham": "Trên mỗi máy: tệp SoLuuNiem.emm có chủ đề chính “SỔ LƯU NIỆM LỚP 6A1” và ít nhất 2 chủ đề nhánh.",
+      "danh_gia": "GV quan sát từng máy theo 4 mốc: tạo được sơ đồ mới; nhập chủ đề chính; tạo nhánh đúng chủ đề cha; lưu đúng tên tệp.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+          "lines": [
+            "- GV chiếu giao diện phần mềm, chỉ vùng thẻ lệnh và vùng làm việc:",
+            {
+              "fig": "10.a"
+            },
+            "- GV làm mẫu tạo sơ đồ mới theo 4 bước File → New → chọn mẫu → Create, nháy vào khung Central Topic để nhập “SỔ LƯU NIỆM LỚP 6A1”:",
+            {
+              "fig": "10.b"
+            }
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+          "lines": [
+            "- HS làm theo từng bước trên máy; chọn chủ đề chính → Insert/Subtopic → nhập “Giới thiệu thành viên”, rồi tạo tiếp nhánh “Giáo viên”.",
+            "- *Mức cơ bản:* tạo được chủ đề chính và 2 nhánh, lưu tệp.",
+            "- *Mức nâng cao:* tạo thêm ý chi tiết “Họ tên”, “Ngày sinh” cho nhánh Giới thiệu thành viên và thử lệnh Undo khi tạo nhầm."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- GV chiếu màn hình một máy có nhánh bị gắn nhầm vào nhánh khác, hỏi lớp vì sao; HS chỉ ra lỗi chưa chọn đúng chủ đề cha.",
+            "- GV chiếu sơ đồ mẫu đang hoàn thiện để HS đối chiếu:",
+            {
+              "fig": "10.d"
+            }
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV hướng dẫn File/Save, lưu tệp SoLuuNiem.emm; chốt trình tự thao tác và ưu điểm của phần mềm (cột bên phải)."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "**3. Tạo sơ đồ tư duy bằng phần mềm** (SGK tr.51–53)",
+        "- Tạo sơ đồ mới: File → New → chọn một mẫu (MindMaple, Black Board, Neon Sign,...) → Create; xuất hiện khung Central Topic.",
+        "- Nhập chủ đề chính: nháy vào khung Central Topic, gõ “SỔ LƯU NIỆM LỚP 6A1”.",
+        "- Tạo nhánh: chọn chủ đề cần thêm nhánh → Insert/Subtopic → nháy vào khung Main Topic vừa tạo để nhập tên.",
+        "- Lưu: File/Save → tệp SoLuuNiem.emm.",
+        "**Chốt kiến thức** (diễn đạt theo hộp kiến thức SGK tr.53): So với vẽ trên giấy, phần mềm giúp tạo sơ đồ tư duy dễ dàng, nhanh chóng, dễ sửa chữa, điều chỉnh và nhanh chóng chia sẻ; có thể dùng sơ đồ tư duy để ghi bài các môn, lập kế hoạch ngoại khoá, du lịch và in ra hoặc gửi qua Internet."
+      ]
+    },
+    {
+      "minutes": 17,
+      "muc_tieu": "Hoàn thiện, trang trí và chia sẻ sơ đồ tư duy Sổ lưu niệm của lớp theo yêu cầu Luyện tập (SGK tr.53).",
+      "noi_dung": "Luyện tập a, b, c (SGK tr.53): bổ sung nhánh từ sơ đồ A3; chỉnh màu sắc, kiểu đường nối, chèn hình ảnh, biểu tượng; chia sẻ sơ đồ cho GV và các bạn.",
+      "san_pham": "Tệp SoLuuNiem.emm hoàn chỉnh của mỗi nhóm trong thư mục chung Lop6A1/SoLuuNiem.",
+      "danh_gia": "Bảng kiểm 4 mục (đủ 4 nhánh chính; mỗi nhánh ≥ 2 ý chi tiết là từ khoá; có màu/biểu tượng; lưu đúng tên, đúng thư mục); các nhóm chấm chéo một sơ đồ của nhóm bạn.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+          "lines": [
+            "- *Mức cơ bản:* chuyển đủ 4 nhánh trong sơ đồ A3 lên phần mềm, mỗi nhánh ít nhất 2 ý chi tiết; đổi màu cho từng nhánh.",
+            "- *Mức nâng cao:* thêm nhánh “Ước mơ của chúng mình”, chèn biểu tượng hoặc hình ảnh cho nhánh Giới thiệu thành viên, đổi kiểu đường nối."
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+          "lines": [
+            "- Hai bạn cùng máy thay nhau thao tác; GV hỗ trợ các máy chưa tìm thấy lệnh đổi màu, chèn biểu tượng."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- Các nhóm chép tệp vào thư mục chung; GV mở 2 sơ đồ trên máy chiếu, các nhóm chấm chéo theo bảng kiểm và góp ý một điểm cần sửa."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV tổng hợp các nhánh nội dung thống nhất cho sổ lưu niệm của lớp (dùng cho Bài 11 – Bài 14)."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Sơ đồ đạt yêu cầu có 4 nhánh: Các bài viết cảm nghĩ, Giới thiệu thành viên, Giáo viên, Hoạt động – sự kiện, mỗi nhánh có ý chi tiết là từ khoá ngắn.",
+        "- Tệp SoLuuNiem.emm của mỗi nhóm có trong thư mục chung, mở được trên máy GV.",
+        "- Lớp thống nhất nội dung sổ lưu niệm để soạn thảo ở các bài sau."
+      ]
+    },
+    {
+      "minutes": 8,
+      "muc_tieu": "Dùng sơ đồ tư duy để tóm tắt kiến thức đã học, cụ thể là Bài 9 (Vận dụng, SGK tr.53).",
+      "noi_dung": "Hoàn thiện sơ đồ tư duy gợi ý tóm tắt Bài 9 (SGK tr.53): điền các ô có dấu “?”, có thể làm bằng phần mềm hoặc trên giấy.",
+      "san_pham": "Sơ đồ tóm tắt Bài 9 với đủ các nhánh Tác hại, nguy cơ; Quy tắc an toàn; Bảo vệ thông tin, tài khoản.",
+      "danh_gia": "GV gọi HS điền nhanh các ô “?” trên máy chiếu; kiểm tra sơ đồ hoàn chỉnh nộp ở tiết sau.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+          "lines": [
+            "- GV chiếu sơ đồ gợi ý, yêu cầu điền các ô còn dấu “?”:",
+            {
+              "fig": "10.e"
+            }
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+          "lines": [
+            "- HS mở tệp mới trong MindMaple, dựng nhánh Tác hại, nguy cơ và điền trong 4 phút."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- HS lần lượt đọc nội dung các ô “?”, lớp nhận xét."
+          ]
+        },
+        {
+          "name": "Bước 4. Giao nhiệm vụ về nhà",
+          "lines": [
+            "- Hoàn thiện sơ đồ Bài 9 (lưu tệp AnToanThongTin.emm hoặc vẽ trên giấy).",
+            "- Chuẩn bị Bài 11: nghĩ trước một bài viết ngắn cảm nghĩ về bạn bè, thầy cô hoặc mái trường cho sổ lưu niệm."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Nhánh Tác hại, nguy cơ: thêm “Tiếp nhận thông tin không chính xác” và “Nghiện Internet, nghiện trò chơi trên mạng”.",
+        "- Nhánh Quy tắc an toàn: Giữ an toàn – bảo mật thông tin cá nhân; Không gặp gỡ – không một mình gặp người quen qua mạng; Đừng chấp nhận – không mở thư, tin nhắn lạ; Kiểm tra độ tin cậy – chọn nguồn có kiểm duyệt; Hãy nói ra – báo người tin cậy.",
+        "- Nhánh thứ ba (Bảo vệ thông tin, tài khoản): mật khẩu mạnh, đăng xuất, phần mềm chống virus, không chia sẻ tin chưa kiểm chứng."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,327 @@
+{
+  "grade": 6,
+  "kind": "bai_hoc",
+  "classes": [
+    "6A1"
+  ],
+  "teach_dates": {
+    "6A1": "26/02/2027"
+  },
+  "teach_date": "26/02/2027",
+  "subject": "Tin học",
+  "topic": "Chủ đề 5: Ứng dụng tin học",
+  "lesson_no": "12",
+  "lesson_title": "Trình bày thông tin ở dạng bảng",
+  "tiet_in_lesson": 2,
+  "tiet_total": 2,
+  "ppct": 30,
+  "week": 30,
+  "prep_date": "20/02/2027",
+  "duration": 45,
+  "sgk_pages": "61–63",
+  "output": "KHBD_Tin_học/Lớp_6/Tuần_30/KHBD_Tin_hoc_Lớp_6_Tiet30_Bai_12_Trinh_bay_thong_tin_o_dang_bang_Tiet_2.docx",
+  "figures_from": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_12/figures.json",
+  "yccd": [
+    "Biết ưu điểm của việc trình bày thông tin ở dạng bảng.",
+    "Trình bày thông tin dạng bảng bằng phần mềm soạn thảo văn bản."
+  ],
+  "knowledge": [
+    "Nhóm thẻ Table Tools, thẻ Layout và các nhóm lệnh chỉnh sửa bảng: Delete (xoá bảng, hàng, cột), Rows & Columns (chèn hàng, cột), Merge (gộp, tách ô, tách bảng), Cell Size (kích thước ô), Alignment (căn lề, hướng chữ trong ô).",
+    "Cách gộp ô bằng Merge Cells; thay đổi độ rộng cột, độ cao hàng bằng kéo thả đường biên khi con trỏ thành mũi tên hai chiều.",
+    "Quy trình tạo bảng danh sách thành viên lớp: xác định số cột, hàng → tạo bảng → gộp ô → nhập ảnh, họ tên, ngày sinh → chèn thêm hàng, cột khi cần.",
+    "Cách chèn cột (Insert Left, Insert Right) và chèn hàng (Insert Above, Insert Below) để bổ sung số liệu vào bảng đã có."
+  ],
+  "nl_dac_thu": [
+    {
+      "code": "NLa",
+      "text": "Dùng Merge Cells gộp 4 ô làm ô ảnh thầy cô chủ nhiệm, Insert Right thêm cột Tổng số và Insert Above thêm hàng năm 2016 vào các bảng đã tạo",
+      "acts": [
+        2,
+        3
+      ]
+    },
+    {
+      "code": "NLd",
+      "text": "Chọn phần nội dung sổ lưu niệm nên chuyển sang dạng bảng (danh sách thành viên, lịch hoạt động của lớp) và trình bày lại phần đó",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "3.2",
+      "desc": 0,
+      "text": "HS cải tiến bảng khảo sát tiết trước bằng cách chèn cột Tổng số bên phải cột Số bạn nữ thích và điền 35, 27, 34, 18",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "code": "1.3",
+      "desc": 1,
+      "text": "HS sắp xếp ảnh, họ tên, ngày sinh của từng thành viên vào đúng ô của bảng danh sách lớp 6A1 theo thứ tự đã thống nhất",
+      "acts": [
+        2,
+        3
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Giải quyết vấn đề và sáng tạo",
+      "text": "Tìm cách tạo một ô lớn cho ảnh thầy cô chủ nhiệm từ bảng 4 × 4 và xử lí khi gộp nhầm ô bằng Undo hoặc Split Cells",
+      "acts": [
+        2
+      ]
+    },
+    {
+      "name": "Giao tiếp và hợp tác",
+      "text": "Nhóm 4 bạn chia nhau nhập thông tin thành viên của tổ mình rồi ghép vào bảng chung của lớp",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trách nhiệm",
+      "text": "Chỉ đưa vào bảng danh sách những thông tin bạn đã đồng ý chia sẻ, không ghi địa chỉ, số điện thoại khi chưa hỏi ý kiến",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Chăm chỉ",
+      "text": "Kiên trì chỉnh độ rộng cột, độ cao hàng đến khi các ảnh trong bảng thẳng hàng, đều nhau",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Phòng máy có Microsoft Word, máy chiếu; thư mục ảnh chân dung (ảnh vẽ minh hoạ) của các thành viên để HS chèn.",
+      "Hình SGK đã trích: Hình 5.16 – 5.21 và bảng danh sách sau khi nhập thông tin (SGK Tin học 6, tr.61–63).",
+      "Tệp BangKhaoSat.docx của HS (sản phẩm tiết 1)."
+    ],
+    "hs": [
+      "SGK Tin học 6 (Kết nối tri thức với cuộc sống), trang 61–63.",
+      "Tệp BangKhaoSat.docx, ThoiKhoaBieu.docx; danh sách họ tên, ngày sinh của các bạn trong tổ."
+    ]
+  },
+  "methods": [
+    "Thực hành có hướng dẫn theo các bước a–c của SGK.",
+    "Học hợp tác: các tổ ghép dữ liệu vào bảng chung.",
+    "Vấn đáp gợi mở từ nhu cầu sửa bảng thật."
+  ],
+  "activities": [
+    {
+      "minutes": 4,
+      "muc_tieu": "Đặt ra nhu cầu chỉnh sửa bảng đã tạo: thêm cột, gộp ô (SGK tr.61, tr.63).",
+      "noi_dung": "Quan sát bảng khảo sát của tiết trước và Hình 5.11; trả lời: muốn thêm cột Tổng số, muốn có ô lớn cho ảnh thầy giáo thì làm thế nào?",
+      "san_pham": "Các phương án HS đề xuất.",
+      "danh_gia": "Hỏi – đáp; GV ghi lại phương án để kiểm chứng ở Hoạt động 2.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+          "lines": [
+            "- GV mở BangKhaoSat.docx của một HS, hỏi: không tạo lại bảng, làm sao thêm cột Tổng số? Làm sao có ô to cho ảnh thầy giáo như trang trái Hình 5.11?"
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+          "lines": [
+            "- HS suy nghĩ, trao đổi cặp đôi 1 phút."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- 2–3 HS nêu phương án."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV giới thiệu: Word có thẻ Layout chuyên chỉnh sửa bảng – nội dung tiết này."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Phương án đúng: dùng lệnh chèn cột của bảng và lệnh gộp ô; không cần xoá bảng tạo lại."
+      ]
+    },
+    {
+      "minutes": 16,
+      "muc_tieu": "Hình thành hiểu biết về các nhóm lệnh chỉnh sửa bảng và cách gộp ô, thay đổi kích thước cột, hàng.",
+      "noi_dung": "Nhiệm vụ 1: mục 3 Chỉnh sửa bảng – Hình 5.16 và câu hỏi tr.61. Nhiệm vụ 2: hướng dẫn a), b) của mục 4 Thực hành (SGK tr.62) – tạo bảng 4 × 4, gộp ô, đổi kích thước cột, hàng.",
+      "san_pham": "Đáp án câu hỏi tr.61; bảng 4 × 4 có ô lớn gộp từ 4 ô trên máy mỗi HS.",
+      "danh_gia": "Quan sát thao tác từng máy; câu hỏi kiểm tra “Merge Cells nằm ở nhóm lệnh nào?”.",
+      "steps": [
+        {
+          "name": "Nhiệm vụ 1. Chỉnh sửa bảng (6 phút)",
+          "lines": []
+        },
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+          "lines": [
+            "- GV đặt con trỏ trong bảng để HS thấy Table Tools xuất hiện, chiếu Hình 5.16:",
+            {
+              "fig": "5.16"
+            },
+            "- Câu hỏi SGK tr.61: muốn xoá một số hàng đã chọn thì dùng lệnh nào?"
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+          "lines": [
+            "- HS mở thẻ Layout trên máy, tìm 5 nhóm lệnh như Hình 5.16."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- HS trả lời câu hỏi; 1 HS chỉ 5 nhóm lệnh trên máy chiếu."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV chốt các nhóm lệnh của thẻ Layout."
+          ]
+        },
+        {
+          "name": "Nhiệm vụ 2. Gộp ô, thay đổi kích thước (10 phút)",
+          "lines": []
+        },
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+          "lines": [
+            "- GV làm mẫu: tạo bảng 4 × 4; kéo chọn 4 ô góc trên trái; Layout → Merge → Merge Cells:",
+            {
+              "fig": "5.18"
+            },
+            {
+              "fig": "5.19"
+            },
+            {
+              "fig": "5.20"
+            },
+            "- GV làm mẫu kéo đường biên cột, hàng:",
+            {
+              "fig": "5.21"
+            }
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+          "lines": [
+            "- HS làm theo; *Mức cơ bản:* gộp đúng 4 ô; *Mức nâng cao:* thử Split Cells tách lại ô vừa gộp thành 2 × 2 rồi gộp lại, chỉnh hàng chứa ảnh cao hơn các hàng khác."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- GV chiếu một máy gộp nhầm 2 ô ngang; lớp đề xuất cách sửa (Undo hoặc Split Cells)."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV chốt thao tác gộp ô và đổi kích thước."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "**3. Chỉnh sửa bảng** (SGK tr.61)",
+        "- Table Tools → Layout: Delete (xoá bảng, hàng, cột); Rows & Columns (Insert Above, Below, Left, Right); Merge (Merge Cells, Split Cells, Split Table); Cell Size (Height, Width); Alignment (căn lề, hướng chữ trong ô).",
+        "- Câu hỏi tr.61: C – Delete Rows.",
+        "**4. Thực hành: Tạo bảng** (SGK tr.62)",
+        "- Gộp ô: chọn các ô cần gộp → Layout → Merge → Merge Cells; ô gộp từ 4 ô dùng chứa ảnh, thông tin thầy cô chủ nhiệm.",
+        "- Đổi độ rộng cột/độ cao hàng: đưa chuột vào đường biên đến khi thành mũi tên hai chiều rồi kéo thả.",
+        "**Chốt kiến thức** (SGK tr.61–62): Khi con trỏ nằm trong bảng, thẻ Layout cung cấp lệnh xoá, chèn hàng cột, gộp tách ô, chỉnh kích thước và căn lề trong ô; nhờ đó sửa bảng mà không phải tạo lại."
+      ]
+    },
+    {
+      "minutes": 18,
+      "muc_tieu": "Hoàn thiện bảng danh sách thành viên lớp và bổ sung dữ liệu cho bảng bằng lệnh chèn cột, hàng (Thực hành c; Luyện tập 1, 2b, SGK tr.63).",
+      "noi_dung": "Nhập thông tin thành viên vào bảng danh sách lớp; chèn cột Tổng số vào bảng khảo sát; chèn hàng năm 2016 vào bảng bản tin đọc sách.",
+      "san_pham": "Tệp DanhSachLop.docx; tệp BangKhaoSat.docx đã có cột Tổng số và hàng 2016.",
+      "danh_gia": "GV kiểm tra theo đáp án số liệu; bảng kiểm: ô gộp đúng, ảnh thẳng hàng, cột Tổng số đúng vị trí, hàng 2016 đứng trước 2017.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+          "lines": [
+            "- GV chiếu bảng danh sách mẫu sau khi nhập thông tin:",
+            {
+              "fig": "12.b"
+            },
+            "- *Mức cơ bản:* nhập ảnh, họ tên, ngày sinh cho thầy cô chủ nhiệm và các bạn trong tổ; Luyện tập 1: chèn cột Tổng số và điền số liệu.",
+            "- *Mức nâng cao:* chèn thêm hàng để đủ các bạn trong lớp; Luyện tập 2b: chèn hàng năm 2016 vào bảng bản tin đúng thứ tự thời gian."
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+          "lines": [
+            "- Mỗi tổ nhập dữ liệu thành viên của tổ vào bảng; GV ghép các tổ thành bảng chung của lớp."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- GV hỏi: cột Tổng số nên chèn ở đâu? Vì sao? 2 HS trình bày; GV chiếu bảng của 1 tổ."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV nhận xét, nhắc chỉ nhập thông tin các bạn đồng ý chia sẻ."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Luyện tập 1: chèn cột Tổng số ở cuối bảng (Insert Right của cột Số bạn nữ thích); Kéo co 35, Ném bóng trúng đích 27, Trao tín gậy 34, Trốn tìm 18.",
+        "- Luyện tập 2b: chọn hàng 2017 → Insert Above → nhập 2016 | 175 | 45%.",
+        "- Bảng danh sách: ô gộp chứa ảnh và thông tin thầy cô chủ nhiệm; mỗi ô còn lại có ảnh, họ tên, ngày sinh của một bạn."
+      ]
+    },
+    {
+      "minutes": 7,
+      "muc_tieu": "Vận dụng bảng để trình bày thông tin của bản thân và của sổ lưu niệm (Vận dụng 1b, 2, SGK tr.63).",
+      "noi_dung": "Lập thời gian biểu hoạt động các ngày trong tuần; chọn phần nội dung sổ lưu niệm nên trình bày lại bằng bảng.",
+      "san_pham": "Khung thời gian biểu cá nhân; đề xuất nội dung sổ lưu niệm cần trình bày bằng bảng.",
+      "danh_gia": "GV nhận xét đề xuất; kiểm tra thời gian biểu ở tiết sau.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+          "lines": [
+            "- GV hỏi: trong sổ lưu niệm, nội dung nào nên trình bày bằng bảng? Giao lập thời gian biểu tuần của em."
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+          "lines": [
+            "- HS thảo luận cặp đôi, tạo khung thời gian biểu trên máy."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- 2 HS nêu đề xuất."
+          ]
+        },
+        {
+          "name": "Bước 4. Giao nhiệm vụ về nhà",
+          "lines": [
+            "- Hoàn thành thời gian biểu; lưu DanhSachLop.docx vào thư mục SoLuuNiem_6A1 để dùng ở Bài 14."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Nội dung nên dùng bảng: danh sách thành viên, danh sách thầy cô, lịch các hoạt động – sự kiện (thời gian, hoạt động, kết quả).",
+        "- Thời gian biểu: cột Thời gian và các cột Thứ Hai … Chủ nhật; hàng là các khung giờ trong ngày."
+      ]
+    }
+  ]
+}

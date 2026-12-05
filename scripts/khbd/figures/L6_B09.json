@@ -1,0 +1,62 @@
+{
+ "book": "Tin học 6",
+ "out_dir": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_09",
+ "figures": {
+  "9.a": {
+   "src": "SGK/Lớp_6/all_extracted_images/p43_img1_1140x1630.png",
+   "box": [
+    726,
+    712,
+    1038,
+    1000
+   ],
+   "printed_page": 42,
+   "caption": "Tranh minh hoạ tình huống: máy tính của Minh bị nhiễm virus",
+   "width_cm": 6
+  },
+  "9.b": {
+   "src": "SGK/Lớp_6/all_extracted_images/p44_img1_1140x1630.png",
+   "box": [
+    95,
+    525,
+    982,
+    795
+   ],
+   "printed_page": 43,
+   "caption": "Hộp kiến thức: Tác hại, nguy cơ khi dùng Internet"
+  },
+  "9.c": {
+   "src": "SGK/Lớp_6/all_extracted_images/p45_img1_1140x1630.png",
+   "box": [
+    86,
+    203,
+    1046,
+    637
+   ],
+   "printed_page": 44,
+   "caption": "Năm quy tắc an toàn khi sử dụng Internet"
+  },
+  "9.d": {
+   "src": "SGK/Lớp_6/all_extracted_images/p45_img1_1140x1630.png",
+   "box": [
+    160,
+    676,
+    1025,
+    912
+   ],
+   "printed_page": 44,
+   "caption": "Câu vè ghi nhớ năm quy tắc và lời nhắn Góc cha mẹ"
+  },
+  "9.e": {
+   "src": "SGK/Lớp_6/all_extracted_images/p47_img1_1140x1630.png",
+   "box": [
+    174,
+    112,
+    1016,
+    485
+   ],
+   "printed_page": 46,
+   "caption": "Hộp kiến thức: Một số biện pháp bảo vệ thông tin, tài khoản cá nhân và chia sẻ thông tin an toàn"
+  }
+ }
+}

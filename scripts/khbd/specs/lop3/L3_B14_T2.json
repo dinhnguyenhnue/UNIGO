@@ -1,0 +1,297 @@
+{
+  "grade": 3,
+  "classes": [
+    "3A1",
+    "3C1"
+  ],
+  "subject": "Tin học",
+  "duration": 35,
+  "kind": "bai_hoc",
+  "topic": "Chủ đề 6: Giải quyết vấn đề với sự trợ giúp của máy tính",
+  "lesson_no": "14",
+  "lesson_title": "Em thực hiện công việc như thế nào?",
+  "tiet_in_lesson": 2,
+  "tiet_total": 2,
+  "ppct": 31,
+  "week": 32,
+  "prep_date": "06/03/2027",
+  "teach_dates": {
+    "3A1": "08/03/2027",
+    "3C1": "12/03/2027"
+  },
+  "sgk_pages": "64–66",
+  "output": "KHBD_Tin_học/Lớp_3/Tuần_32/KHBD_Tin_hoc_Lớp_3_Tiet31_Bai_14_Em_thuc_hien_cong_viec_nhu_the_nao_Tiet_2.docx",
+  "figures_from": "KHBD_Tin_học/Lớp_3/_hinh_SGK/Bai_14/figures.json",
+  "yccd": [
+    "Nêu được một số công việc hằng ngày có thể thực hiện theo từng bước, mỗi bước là một việc nhỏ, các bước phải được sắp xếp theo thứ tự.",
+    "Nhận biết được nên chia một việc thành những việc nhỏ hơn để dễ hiểu và dễ thực hiện; nêu được ví dụ về một việc có thể chia thành những việc nhỏ hơn."
+  ],
+  "knowledge": [
+    "Cách chia một việc thành những việc nhỏ hơn để dễ hiểu, dễ thực hiện; hoàn thành các việc nhỏ thì việc ban đầu hoàn thành.",
+    "Ví dụ việc Đánh răng gồm 5 bước; việc Chải răng chia tiếp thành chải răng cửa, răng hàm trái, răng hàm phải.",
+    "Chỉ dẫn rô-bốt bằng dãy lệnh tiến 1 ô, quay trái, quay phải; chia nhiệm vụ của rô-bốt thành các việc nhỏ."
+  ],
+  "nl_dac_thu": [
+    {
+      "code": "NLc",
+      "text": "Chia việc trực nhật lớp thành các việc nhỏ (quét lớp, lau bảng, xếp bàn ghế, đổ rác) và phân công cho từng bạn trong nhóm",
+      "acts": [
+        2
+      ]
+    },
+    {
+      "code": "NLc",
+      "text": "Tách nhiệm vụ của rô-bốt ở Hình 83b thành hai việc nhỏ: đến ô có quyển sách, rồi đi về đích",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "3.4",
+      "desc": 0,
+      "text": "HS liệt kê dãy lệnh tiến 1 ô, quay trái, quay phải để rô-bốt ở Hình 83a về đích và rô-bốt ở Hình 83b lấy sách rồi về đích",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Giao tiếp và hợp tác",
+      "text": "Nhóm bốn bạn thống nhất bảng phân công trực nhật, mỗi bạn nhận một việc nhỏ",
+      "acts": [
+        2
+      ]
+    },
+    {
+      "name": "Giải quyết vấn đề và sáng tạo",
+      "text": "Tìm thêm một đường đi khác cho rô-bốt ở Hình 83b và so sánh số lệnh với cách của bạn",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trách nhiệm",
+      "text": "Nhận và làm tốt phần việc trực nhật được phân công trong nhóm",
+      "acts": [
+        2,
+        4
+      ]
+    },
+    {
+      "name": "Chăm chỉ",
+      "text": "Tự chia việc chuẩn bị sách vở, đồ dùng cho ngày hôm sau thành các việc nhỏ và làm mỗi tối",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Máy chiếu; Hình 81, 82, 83a, 83b đã trích (SGK Tin học 3, trang 65–66).",
+      "Lưới ô vuông 4 × 4 vẽ to trên bảng, mô hình rô-bốt bằng giấy để HS di chuyển thử; giấy A4 cho nhóm."
+    ],
+    "hs": [
+      "SGK Tin học 3 (Kết nối tri thức với cuộc sống), trang 64–66.",
+      "Vở, bút."
+    ]
+  },
+  "methods": [
+    "Dạy học giải quyết vấn đề: chia việc lớn thành việc nhỏ.",
+    "Đóng vai rô-bốt di chuyển trên lưới ô vuông theo lệnh của bạn.",
+    "Thảo luận nhóm phân công trực nhật."
+  ],
+  "activities": [
+    {
+      "minutes": 4,
+      "muc_tieu": "Tự đề xuất cách chia việc đánh răng thành các bước nhỏ.",
+      "noi_dung": "Hoạt động 2 (SGK tr.64): giúp bạn An chia việc đánh răng thành các bước.",
+      "san_pham": "Danh sách các bước đánh răng HS đề xuất (chưa xem SGK).",
+      "danh_gia": "GV ghi đề xuất của HS lên bảng để so sánh với Hình 81 ở Hoạt động 2.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV nêu Hoạt động 2 (SGK tr.64), yêu cầu HS gấp SGK, tự kể các bước đánh răng."
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS trao đổi cặp đôi 1 phút."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- 2–3 HS nêu, GV ghi bảng."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV dẫn dắt: một việc có thể chia thành những việc nhỏ hơn – cùng kiểm tra với SGK."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- HS nêu được 3–5 bước, ví dụ: lấy bàn chải, cho kem, chải răng, súc miệng."
+      ]
+    },
+    {
+      "minutes": 13,
+      "muc_tieu": "Hiểu ý nghĩa của việc chia một việc thành những việc nhỏ hơn.",
+      "noi_dung": "Đọc mục 2 (SGK tr.65), quan sát Hình 81, 82, hộp kiến thức; câu hỏi 1, 2 (SGK tr.65): chia việc trực nhật lớp, nêu ví dụ khác.",
+      "san_pham": "Bảng phân công trực nhật của nhóm; ví dụ một việc chia thành việc nhỏ.",
+      "danh_gia": "GV nhận xét bảng phân công theo hai ý: đủ việc, mỗi bạn một việc rõ ràng.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV chiếu Hình 81, 82, yêu cầu so sánh với các bước HS đề xuất ở Hoạt động 1.",
+            {
+              "fig": "81"
+            },
+            {
+              "fig": "82"
+            },
+            "- GV giao câu hỏi 1 (SGK tr.65): nhóm 4 bạn chia việc trực nhật lớp và phân công."
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- Nhóm thảo luận, ghi bảng phân công lên giấy A4.",
+            "- *Mức cơ bản:* chia được 4 việc nhỏ, mỗi bạn một việc.",
+            "- *Mức nâng cao:* chia tiếp một việc nhỏ (ví dụ xếp bàn ghế) thành các bước, giống cách chia việc Chải răng ở Hình 82."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- 2 nhóm trình bày; HS nêu ví dụ cho câu hỏi 2."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV chốt kiến thức (cột bên phải)."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Đánh răng gồm 5 bước: Chuẩn bị → Lấy kem đánh răng → Chải răng → Súc miệng → Rửa sạch bàn chải; Chải răng chia tiếp thành chải răng cửa, răng hàm trái, răng hàm phải.",
+        "- Câu hỏi 1: ví dụ trực nhật = quét lớp (bạn A), lau bảng (bạn B), xếp bàn ghế ngay ngắn (bạn C), đổ rác (bạn D).",
+        "- Câu hỏi 2: ví dụ làm thiệp chúc mừng = gấp giấy, vẽ hình, tô màu, viết lời chúc.",
+        "**Chốt kiến thức** (theo hộp kiến thức SGK tr.65): Một việc có thể chia thành những việc nhỏ hơn; chia nhỏ giúp ta dễ hiểu và dễ thực hiện, hoàn thành các việc nhỏ là hoàn thành việc lớn."
+      ]
+    },
+    {
+      "minutes": 13,
+      "muc_tieu": "Vận dụng chia việc và sắp xếp bước để chỉ dẫn rô-bốt.",
+      "noi_dung": "Luyện tập 2a, 2b (SGK tr.66, Hình 83a, 83b): rô-bốt thực hiện các lệnh tiến 1 ô, quay trái, quay phải. Quy ước: rô-bốt bắt đầu ở ô hàng dưới cùng và quay mặt về phía hàng ô có lá cờ.",
+      "san_pham": "Dãy lệnh cho rô-bốt ở Hình 83a và 83b ghi trong vở; HS đóng vai rô-bốt đi đúng trên lưới.",
+      "danh_gia": "Một HS đọc lệnh, một HS đóng vai rô-bốt đi trên lưới bảng; cả lớp kiểm tra có tới đích không.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV chiếu Hình 83a, giao: viết dãy lệnh đưa rô-bốt về ô có cờ.",
+            {
+              "fig": "83a"
+            },
+            "- GV chiếu Hình 83b: rô-bốt phải làm những việc gì? Viết dãy lệnh cho từng việc.",
+            {
+              "fig": "83b"
+            }
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS làm cá nhân vào vở, sau đó thử với mô hình rô-bốt giấy trên lưới.",
+            "- *Mức cơ bản:* hoàn thành câu 2a.",
+            "- *Mức nâng cao:* hoàn thành câu 2b và tìm một đường đi khác."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- 2 cặp lên bảng: một bạn đọc lệnh, một bạn di chuyển rô-bốt giấy."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV nhận xét; nhấn mạnh: chia nhiệm vụ 2b thành hai việc nhỏ giúp viết lệnh dễ hơn – máy tính, rô-bốt cũng làm việc theo từng bước như vậy."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- 2a: tiến 1 ô, tiến 1 ô, quay phải, tiến 1 ô, tiến 1 ô (rô-bốt từ ô cột 1 hàng dưới cùng đến ô cột 3 hàng thứ hai, có cờ).",
+        "- 2b: hai việc nhỏ – (1) đến ô có quyển sách: tiến 1 ô, quay trái, tiến 1 ô, tiến 1 ô, tiến 1 ô; (2) về đích: quay phải, tiến 1 ô, quay phải, tiến 1 ô.",
+        "- Chấp nhận dãy lệnh khác nếu rô-bốt đi đúng tới sách rồi tới cờ."
+      ]
+    },
+    {
+      "minutes": 5,
+      "muc_tieu": "Vận dụng chia việc của bản thân thành những việc nhỏ.",
+      "noi_dung": "Vận dụng 1 (SGK tr.66): chia việc chuẩn bị bài và đồ dùng học tập cho ngày hôm sau; giới thiệu trò chơi Vận dụng 2 để chơi trong giờ sinh hoạt.",
+      "san_pham": "Danh sách việc nhỏ và các bước trong mỗi việc nhỏ.",
+      "danh_gia": "GV nhận xét 2 bài: việc nhỏ hợp lí, bước có thứ tự.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV nêu Vận dụng 1 và gợi ý (SGK tr.66)."
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS ghi vào vở ít nhất 3 việc nhỏ, mỗi việc 2–3 bước."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- 2 HS đọc bài."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV dặn làm theo kế hoạch mỗi tối; hướng dẫn luật chơi Vận dụng 2 để chơi theo tổ."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Ví dụ: Xem trước bài (mở thời khoá biểu → đọc bài mới → ghi câu hỏi); Soạn sách vở (xem thời khoá biểu → lấy sách, vở → xếp vào cặp); Chuẩn bị đồ dùng (gọt bút chì → bơm mực → kiểm tra thước, tẩy)."
+      ]
+    }
+  ],
+  "rubric": [
+    {
+      "tieu_chi": "Chia việc thành việc nhỏ",
+      "T": "Chia đúng việc trực nhật, chia tiếp được một việc nhỏ thành các bước.",
+      "H": "Chia được việc trực nhật thành 3–4 việc nhỏ.",
+      "C": "Chưa chia được."
+    },
+    {
+      "tieu_chi": "Chỉ dẫn rô-bốt",
+      "T": "Viết đúng dãy lệnh 2a và 2b, tìm thêm đường đi khác.",
+      "H": "Viết đúng dãy lệnh 2a.",
+      "C": "Dãy lệnh chưa đưa rô-bốt về đích."
+    },
+    {
+      "tieu_chi": "Vận dụng vào việc của bản thân",
+      "T": "Có từ 3 việc nhỏ, mỗi việc có bước rõ ràng.",
+      "H": "Có 2–3 việc nhỏ.",
+      "C": "Chưa liệt kê được việc nhỏ."
+    }
+  ]
+}

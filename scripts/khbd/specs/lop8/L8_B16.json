@@ -1,0 +1,338 @@
+{
+ "grade": 8,
+ "classes": [
+  "8A1"
+ ],
+ "subject": "Tin học",
+ "kind": "bai_hoc",
+ "topic": "Chủ đề 6: Hướng nghiệp với tin học",
+ "lesson_no": "16",
+ "lesson_title": "Tin học với nghề nghiệp",
+ "tiet_in_lesson": 1,
+ "tiet_total": 1,
+ "ppct": 32,
+ "week": 32,
+ "prep_date": "06/03/2027",
+ "teach_date": "12/03/2027",
+ "teach_dates": {
+  "8A1": "12/03/2027"
+ },
+ "duration": 45,
+ "sgk_pages": "91–94",
+ "output": "KHBD_Tin_học/Lớp_8/Tuần_32/KHBD_Tin_hoc_Lớp_8_Tiet32_Bai_16_Tin_hoc_voi_nghe_nghiep.docx",
+ "figures_from": "KHBD_Tin_học/Lớp_8/_hinh_SGK/Bai_16/figures.json",
+ "yccd": [
+  "Nêu các nghề nghiệp ứng dụng tin học làm tăng hiệu quả công việc.",
+  "Nêu các nghề thuộc lĩnh vực tin học và liên quan đến tin học.",
+  "Trình bày vấn đề bình đẳng giới trong sử dụng máy tính và ứng dụng tin học."
+ ],
+ "knowledge": [
+  "Bốn cách tin học làm tăng hiệu quả công việc: tăng tốc độ xử lí; liên lạc, trao đổi thông tin dễ dàng; hỗ trợ làm việc nhóm, mở rộng phạm vi làm việc; nâng cao tay nghề, bổ sung kiến thức.",
+  "Ví dụ ứng dụng tin học trong các nghề bác sĩ, nhà báo, quản lí du lịch, nhân viên văn phòng, kiến trúc sư, kĩ sư nông nghiệp (Hình 16.1).",
+  "Nghề thuộc lĩnh vực tin học (phát triển phần mềm, lập trình ứng dụng điện thoại, quản trị mạng, thiết kế website) và nghề liên quan đến ứng dụng tin học (bán hàng online, streamer, vlogger).",
+  "Bình đẳng giới trong sử dụng máy tính và ứng dụng tin học; Ngày Quốc tế trẻ em gái với công nghệ thông tin, chiến dịch DigiGirlZ, nhà lập trình Ada Lovelace."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLb",
+   "text": "Phản biện ý kiến “nghề tin học chỉ dành cho nam giới” bằng dẫn chứng Ada Lovelace, Ngày Quốc tế trẻ em gái với công nghệ thông tin và chiến dịch DigiGirlZ",
+   "acts": [
+    2,
+    4
+   ]
+  },
+  {
+   "code": "NLc",
+   "text": "Ghép năm nghề ở cột A với ứng dụng tin học phù hợp ở cột B (SGK tr.93) và giải thích ứng dụng đó tăng hiệu quả công việc ra sao",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "code": "NLd",
+   "text": "Phân loại một danh sách nghề thành nghề thuộc lĩnh vực tin học và nghề liên quan đến ứng dụng tin học",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "2.3",
+   "desc": 1,
+   "text": "HS thảo luận những ứng dụng tin học thầy cô dùng trong dạy học và những công nghệ số giúp bản thân học tập, định hướng nghề nghiệp",
+   "acts": [
+    3,
+    4
+   ]
+  },
+  {
+   "code": "5.4",
+   "desc": 2,
+   "text": "HS chỉ ra nơi tìm hiểu thông tin nghề nghiệp và cơ hội học tập về tin học (CLB Tin học của trường, các cuộc thi, chương trình dành cho nữ sinh)",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Thảo luận nhóm về một nghề của người thân, trình bày ví dụ tin học được dùng trong nghề đó",
+   "acts": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "Tự chủ và tự học",
+   "text": "Lập bộ câu hỏi phỏng vấn người thân về ứng dụng tin học trong công việc để thực hiện ở nhà",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Nhân ái",
+   "text": "Tôn trọng, khích lệ bạn nữ và bạn nam cùng tham gia các hoạt động tin học như nhau trong lớp",
+   "acts": [
+    2,
+    4
+   ]
+  },
+  {
+   "name": "Trách nhiệm",
+   "text": "Đề xuất việc làm cụ thể của bản thân để thúc đẩy bình đẳng giới khi sử dụng máy tính ở lớp học",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính, máy chiếu; bộ thẻ tên 12 nghề cho trò chơi phân loại.",
+   "Hình SGK đã trích: Hình 16.1 (trang 92), bảng ghép A–B và Hình 16.2 (trang 93) – SGK Tin học 8."
+  ],
+  "hs": [
+   "SGK Tin học 8, trang 91–94.",
+   "Thông tin về nghề nghiệp của bố mẹ hoặc người thân."
+  ]
+ },
+ "methods": [
+  "Thảo luận nhóm, đóng vai phản biện.",
+  "Trò chơi phân loại thẻ nghề; kĩ thuật sơ đồ tư duy."
+ ],
+ "activities": [
+  {
+   "minutes": 5,
+   "muc_tieu": "Khơi gợi hiểu biết của HS về ứng dụng tin học trong các nghề quen thuộc.",
+   "noi_dung": "Đoạn hội thoại của An, Minh, Khoa (SGK tr.91) về nghề kế toán, giáo viên, hoạ sĩ; ý kiến của em.",
+   "san_pham": "Ý kiến của HS về một nghề ứng dụng tin học rõ nhất.",
+   "danh_gia": "Hỏi – đáp, GV ghi các nghề HS nêu.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV mời 3 HS đọc phân vai đoạn hội thoại (SGK tr.91), hỏi: Còn em, nghề nào ứng dụng tin học giúp tăng hiệu quả rõ nhất? Lấy ví dụ từ nghề của người thân."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS suy nghĩ 1 phút."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 3–4 HS phát biểu."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV dẫn dắt vào mục 1."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Kế toán: theo dõi giao dịch, lập báo cáo bằng phần mềm; giáo viên: dạy trực tuyến, bài giảng điện tử; hoạ sĩ: vẽ tranh trên máy tính, thiết kế đồ hoạ.",
+    "- Ví dụ HS có thể nêu thêm: bác sĩ dùng hồ sơ sức khoẻ điện tử, người bán hàng dùng ứng dụng thanh toán."
+   ]
+  },
+  {
+   "minutes": 20,
+   "muc_tieu": "Nêu được những cách tin học làm tăng hiệu quả công việc, kể tên nghề thuộc lĩnh vực tin học và nghề liên quan, trình bày được vấn đề bình đẳng giới trong tin học.",
+   "noi_dung": "Nhiệm vụ 1: Hoạt động 1 và mục 1 (SGK tr.91–92), Hình 16.1, câu hỏi 1 tr.93. Nhiệm vụ 2: Hoạt động 2 và mục 2 (tr.93–94), Hình 16.2, câu hỏi tr.94.",
+   "san_pham": "Sơ đồ tư duy “Tin học trong nghề nghiệp” của nhóm; đáp án ghép A–B; câu trả lời Hoạt động 2 và câu hỏi tr.94.",
+   "danh_gia": "Chấm bảng ghép A–B theo đáp án; nhận xét lập luận khi trả lời Hoạt động 2.",
+   "steps": [
+    {
+     "name": "Nhiệm vụ 1. Tin học giúp nâng cao hiệu quả công việc (12 phút)",
+     "lines": []
+    },
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV giao Hoạt động 1: mỗi nhóm 4 người chọn 2 nghề, chỉ ra ví dụ tin học được ứng dụng; đọc mục 1 để tìm 4 cách tin học làm tăng hiệu quả.",
+      {
+       "fig": "16.1"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- Nhóm vẽ sơ đồ tư duy theo mẫu Hình 16.1 với 2 nghề đã chọn.",
+      "- *Mức cơ bản:* nêu đúng 4 cách tin học làm tăng hiệu quả, mỗi cách một ví dụ.",
+      "- *Mức nâng cao:* chỉ ra một nghề mới ra đời nhờ tin học và một nghề có sẵn được tin học hỗ trợ."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 nhóm trình bày sơ đồ; cả lớp làm câu hỏi 1 tr.93: ghép nghề cột A với ứng dụng cột B.",
+      {
+       "fig": "CH16"
+      }
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt mục 1 (cột bên phải)."
+     ]
+    },
+    {
+     "name": "Nhiệm vụ 2. Bình đẳng giới trong sử dụng máy tính và ứng dụng tin học (8 phút)",
+     "lines": []
+    },
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV nêu Hoạt động 2: (1) Nếu có bạn nói “Nghề nghiệp trong lĩnh vực tin học chỉ nên dành cho nam giới”, em trả lời thế nào? (2) Em biết những ngành nghề nào thuộc lĩnh vực tin học có nhiều phụ nữ làm việc?"
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS đọc mục 2 (tr.93–94), quan sát Hình 16.2, chuẩn bị lí lẽ theo cặp.",
+      {
+       "fig": "16.2",
+       "width_cm": 6
+      }
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- Đóng vai: 1 HS nêu ý kiến sai, 2 HS phản biện bằng dẫn chứng SGK; cả lớp trả lời câu hỏi tr.94."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt mục 2 (cột bên phải)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "**1. Tin học giúp nâng cao hiệu quả công việc** (SGK tr.91–92)",
+    "- Tăng tốc độ xử lí, tiết kiệm thời gian (kế toán tính toán bằng phần mềm, thanh toán qua mạng).",
+    "- Liên lạc, trao đổi thông tin dễ dàng (gửi tài liệu, tin nhắn tức thì).",
+    "- Hỗ trợ làm việc nhóm, mở rộng phạm vi (lập trình viên làm việc xuyên biên giới, họp từ xa, tài liệu chia sẻ trên đám mây).",
+    "- Nâng cao tay nghề, bổ sung kiến thức, hỗ trợ thông tin (lái xe taxi dùng ứng dụng đặt xe, bản đồ).",
+    "- Nghề thuộc lĩnh vực tin học: phát triển phần mềm, lập trình ứng dụng điện thoại, quản trị mạng, phát triển và thiết kế website. Nghề liên quan: bán hàng online, streamer, vlogger.",
+    "- Câu hỏi 1 tr.93: 1) Bác sĩ – d; 2) Giáo viên – e; 3) Kiến trúc sư – a; 4) Kế toán – c; 5) Nhà báo – b.",
+    "**Chốt kiến thức** (hộp kiến thức SGK tr.92): Ứng dụng tin học phù hợp giúp các ngành nghề tăng hiệu quả công việc; nhiều nghề thuộc lĩnh vực tin học và liên quan đến ứng dụng tin học đã ra đời, phát triển theo nhu cầu cuộc sống.",
+    "**2. Bình đẳng giới** (SGK tr.93–94)",
+    "- Hoạt động 2 (1): ý kiến đó không đúng – môi trường, điều kiện làm việc của nghề tin học phù hợp với cả nữ giới; người được coi là lập trình viên đầu tiên là bà Ada Lovelace (người Anh, sinh năm 1815).",
+    "- Các hoạt động thúc đẩy: Ngày Quốc tế trẻ em gái với công nghệ thông tin do Liên minh Viễn thông Quốc tế (Liên Hợp Quốc) tổ chức hằng năm (Hình 16.2); chiến dịch DigiGirlZ của Microsoft cho nữ sinh THCS, THPT.",
+    "- Hoạt động 2 (2): ví dụ thiết kế website, đồ hoạ, kiểm thử phần mềm, phân tích dữ liệu, dạy Tin học.",
+    "- Câu hỏi tr.94: phương án không đúng là C.",
+    "**Chốt kiến thức** (hộp kiến thức SGK tr.94): Nghề nghiệp trong lĩnh vực tin học và cơ hội ứng dụng tin học để nâng cao hiệu quả công việc là bình đẳng cho tất cả mọi người."
+   ]
+  },
+  {
+   "minutes": 12,
+   "muc_tieu": "Củng cố hiểu biết về nghề nghiệp liên quan đến tin học và hậu quả của bất bình đẳng giới.",
+   "noi_dung": "Trò chơi phân loại 12 thẻ nghề; câu hỏi 2 tr.93 (ứng dụng tin học thầy cô dùng); Luyện tập 2 (SGK tr.94).",
+   "san_pham": "Bảng phân loại thẻ nghề của các nhóm; danh sách ứng dụng thầy cô dùng; đáp án Luyện tập 2.",
+   "danh_gia": "Chấm bảng phân loại theo đáp án; kiểm tra đáp án Luyện tập 2 bằng giơ thẻ.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV phát 12 thẻ: lập trình viên, quản trị mạng, thiết kế website, lập trình ứng dụng điện thoại, kiểm thử phần mềm, bán hàng online, streamer, vlogger, kế toán, bác sĩ, kiến trúc sư, nông dân. Nhóm xếp vào 3 cột: “Thuộc lĩnh vực tin học” – “Liên quan đến ứng dụng tin học” – “Nghề khác có ứng dụng tin học”.",
+      "- *Mức cơ bản:* xếp đúng 8 thẻ đầu.",
+      "- *Mức nâng cao:* với mỗi nghề ở cột 3, nêu 1 ứng dụng tin học cụ thể."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- Nhóm thảo luận, dán thẻ; sau đó mỗi HS viết 2 ứng dụng tin học thầy cô đã dùng (câu hỏi 2 tr.93)."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- Nhóm nhanh nhất trình bày; cả lớp giơ thẻ A/B/C/D cho Luyện tập 2."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV nhận xét, chốt đáp án."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Thuộc lĩnh vực tin học: lập trình viên, quản trị mạng, thiết kế website, lập trình ứng dụng điện thoại, kiểm thử phần mềm.",
+    "- Liên quan đến ứng dụng tin học: bán hàng online, streamer, vlogger.",
+    "- Nghề khác có ứng dụng tin học: kế toán (phần mềm kế toán), bác sĩ (hồ sơ sức khoẻ điện tử), kiến trúc sư (phần mềm bản vẽ 3D), nông dân (tưới tự động, IoT).",
+    "- Câu hỏi 2 tr.93: bài giảng trình chiếu, video thí nghiệm, phần mềm hình học, lớp học trực tuyến, kho bài tập trực tuyến, phần mềm quản lí điểm.",
+    "- Luyện tập 2: đáp án D (cả ba hậu quả)."
+   ]
+  },
+  {
+   "minutes": 8,
+   "muc_tieu": "Đề xuất việc làm cụ thể thúc đẩy bình đẳng giới và tìm hiểu nghề nghiệp gắn với tin học.",
+   "noi_dung": "Vận dụng 2 (SGK tr.94); giao Luyện tập 1 (phỏng vấn) và Vận dụng 1 (bài thuyết trình về ứng dụng tin học trong nghề ở Việt Nam) về nhà.",
+   "san_pham": "Danh sách việc làm của lớp; bộ câu hỏi phỏng vấn.",
+   "danh_gia": "Nhận xét tính cụ thể, khả thi của các đề xuất.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV nêu Vận dụng 2: Là HS lớp 8, em có thể làm gì để thúc đẩy bình đẳng giới khi sử dụng máy tính và ứng dụng tin học trong học tập?"
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS viết 2 việc làm lên giấy nhớ, dán lên bảng."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- GV đọc một số đề xuất, lớp bình chọn 3 việc làm khả thi nhất."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, giao nhiệm vụ về nhà",
+     "lines": [
+      "- Luyện tập 1: phỏng vấn 1–2 người thân về ứng dụng tin học trong công việc (gợi ý 3 câu hỏi: Công việc của cô/chú là gì? Phần mềm, thiết bị số nào được dùng? Nhờ đó công việc nhanh hơn, tốt hơn ra sao?).",
+      "- Vận dụng 1: chuẩn bị bài thuyết trình 3–5 trang chiếu về ứng dụng tin học trong một nghề ở Việt Nam (vận dụng định dạng, bản mẫu đã học ở Bài 10a, 11a).",
+      "- Ôn tập Bài 12, 13, 16 cho tiết Ôn tập Đánh giá định kỳ 4."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Ví dụ việc làm: chia đều lượt sử dụng máy, vai trò trong nhóm (cả nam và nữ đều được lập trình, trình bày); khuyến khích bạn nữ tham gia CLB Tin học, các cuộc thi tin học; không trêu chọc, định kiến “con gái không giỏi máy tính”; giúp nhau khi gặp khó khăn với phần mềm."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,254 @@
+{
+  "grade": 8,
+  "kind": "bai_hoc",
+  "classes": [
+    "8A1"
+  ],
+  "teach_dates": {
+    "8A1": "06/11/2026"
+  },
+  "teach_date": "06/11/2026",
+  "prep_date": "31/10/2026",
+  "subject": "Tin học",
+  "topic": "Phần mềm bảng tính nâng cao",
+  "lesson_no": "5",
+  "lesson_title": "Sử dụng bảng tính giải quyết bài toán thực tế",
+  "tiet_in_lesson": 2,
+  "tiet_total": 2,
+  "ppct": 11,
+  "week": 14,
+  "duration": 45,
+  "sgk_pages": "24–25",
+  "output": "KHBD_Tin_học/Lớp_8/Tuần_14/KHBD_Tin_hoc_Lớp_8_Tiet11_Bai_5_Su_dung_bang_tinh_giai_quyet_bai_toan_thuc_te_Tiet_2.docx",
+  "knowledge": [
+    "Địa chỉ tương đối, địa chỉ tuyệt đối và ý nghĩa của dấu $ trong công thức doanh thu, chi phí; cách chuyển dữ liệu bảng từ văn bản hoặc trang chiếu vào bảng tính."
+  ],
+  "yccd": [
+    "Sử dụng đúng địa chỉ tuyệt đối cho tỉ lệ cố định khi sao chép."
+  ],
+  "figures": {
+    "da536874f1573d5da5546ececb33e826de8032d6918eb72b64be04698f3abdd1": {
+      "file": "KHBD_Tin_học/Lớp_8/_hinh_SGK/Bai_05/t2_da536874f157.png",
+      "caption": "Hình 5.4. Địa chỉ tương đối thay đổi, địa chỉ tuyệt đối được cố định (SGK Tin học 8, tr.23)."
+    }
+  },
+  "batch_version": 1,
+  "sources": {
+    "sgk": "SGK/SGK_json/thcs-full/08-sgk-tin-hoc-8_full.json",
+    "lesson_id": "VN_GDPT2018_G08_TINHOC_BAI05",
+    "exercise": "Tình huống và đáp án do giáo viên thiết kế theo nội dung bài."
+  },
+  "nl_dac_thu": [
+    {
+      "code": "NLc",
+      "text": "Sử dụng đúng địa chỉ tuyệt đối cho tỉ lệ cố định khi sao chép",
+      "acts": [
+        3,
+        4
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "5.2",
+      "desc": 1,
+      "text": "Sử dụng đúng địa chỉ tuyệt đối cho tỉ lệ cố định khi sao chép; minh chứng là hai công thức chi phí cùng tham chiếu một ô tỉ lệ",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Tự hoàn thiện và kiểm tra sản phẩm: Hai công thức chi phí cùng tham chiếu một ô tỉ lệ",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Giao tiếp và hợp tác",
+      "text": "Trao đổi với bạn về tình huống “Nếu địa chỉ F1 cũng dịch xuống F2 khi sao chép thì điều gì xảy ra” và bảo vệ kết luận bằng dữ kiện",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trung thực",
+      "text": "Ghi kết quả quan sát của bản thân khi thực hiện nhiệm vụ “Sử dụng đúng địa chỉ tuyệt đối cho tỉ lệ cố định khi sao chép”, đánh dấu chỗ đã sửa sau khi đối chiếu",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Trách nhiệm",
+      "text": "Kiểm tra đủ các chi tiết trước khi nộp sản phẩm: Hai công thức chi phí cùng tham chiếu một ô tỉ lệ",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Máy tính giáo viên, máy chiếu và máy tính cho học sinh thực hành theo cặp."
+    ],
+    "hs": [
+      "SGK Tin học 8, tr. 24–25. Hình trích theo bài, phiếu ghi kết quả và vở học sinh."
+    ]
+  },
+  "activities": [
+    {
+      "minutes": 5,
+      "muc_tieu": "Nêu được nhận xét ban đầu về địa chỉ tương đối, địa chỉ tuyệt đối và ý nghĩa của dấu $ trong công thức doanh thu, chi phí; cách chuyển dữ liệu bảng từ văn bản hoặc trang chiếu vào bảng tính.",
+      "noi_dung": "Quan sát ví dụ sao chép công thức, dự đoán địa chỉ nào thay đổi và địa chỉ nào cần giữ cố định. (SGK Tin học 8, tr. 24–25).",
+      "san_pham": "Dự đoán có nêu rõ tham chiếu nào đổi theo vị trí sao chép.",
+      "danh_gia": "GV nghe lí do và ghi lại điểm HS còn phân vân.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Quan sát ví dụ sao chép công thức, dự đoán địa chỉ nào thay đổi và địa chỉ nào cần giữ cố định."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS ghi dự đoán trước khi trao đổi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai HS so sánh căn cứ đã dùng."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV liên hệ dự đoán với nội dung cần khám phá: Địa chỉ tương đối, địa chỉ tuyệt đối và ý nghĩa của dấu $ trong công thức doanh thu, chi phí; cách chuyển dữ liệu bảng từ văn bản hoặc trang chiếu vào bảng tính."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Dự đoán có nêu rõ tham chiếu nào đổi theo vị trí sao chép.",
+        "Căn cứ thảo luận: Địa chỉ tương đối, địa chỉ tuyệt đối và ý nghĩa của dấu $ trong công thức doanh thu, chi phí; cách chuyển dữ liệu bảng từ văn bản hoặc trang chiếu vào bảng tính."
+      ]
+    },
+    {
+      "minutes": 17,
+      "muc_tieu": "Giải thích được địa chỉ tương đối, địa chỉ tuyệt đối và ý nghĩa của dấu $ trong công thức doanh thu, chi phí; cách chuyển dữ liệu bảng từ văn bản hoặc trang chiếu vào bảng tính.",
+      "noi_dung": "Đọc SGK tr.24–25, phân biệt địa chỉ tương đối với địa chỉ tuyệt đối và giải thích vai trò của dấu $. (SGK Tin học 8, tr. 24–25).",
+      "san_pham": "Bảng phân biệt hai loại địa chỉ kèm ví dụ đúng từ SGK.",
+      "danh_gia": "GV đối chiếu câu trả lời với kiến thức cần chốt và yêu cầu HS giải thích bằng ví dụ của tiết học.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "GV giao nhiệm vụ. Đọc SGK tr.24–25, phân biệt địa chỉ tương đối với địa chỉ tuyệt đối và giải thích vai trò của dấu $."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            {
+              "fig": "da536874f1573d5da5546ececb33e826de8032d6918eb72b64be04698f3abdd1",
+              "width_cm": 7.4
+            },
+            "HS đối chiếu hình với nội dung đang học; ghi lại một chi tiết giúp giải thích kết quả."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Vì sao cần cố định ô tỉ lệ chi phí nhưng để ô doanh thu thay đổi khi sao chép công thức?",
+            "HS chỉ vào chi tiết của hình hoặc kết quả thao tác làm căn cứ cho câu trả lời."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV đối chiếu câu trả lời với SGK và chốt ý chính."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Câu hỏi đối chiếu: Vì sao cần cố định ô tỉ lệ chi phí nhưng để ô doanh thu thay đổi khi sao chép công thức?",
+        "Chốt kiến thức: Doanh thu thay đổi theo dòng, còn tỉ lệ dùng chung nằm ở một ô cố định. Tham chiếu tuyệt đối như $F$1 giữ nguyên cả hàng và cột khi sao chép."
+      ]
+    },
+    {
+      "minutes": 15,
+      "muc_tieu": "Sử dụng đúng địa chỉ tuyệt đối cho tỉ lệ cố định khi sao chép.",
+      "noi_dung": "Bảng có doanh thu ở D2:D3 và tỉ lệ chi phí cố định tại F1. Viết công thức tính chi phí ở E2, sao chép xuống E3 và kiểm tra với F1 bằng 10%. (Vận dụng nội dung SGK Tin học 8, tr. 24–25).",
+      "san_pham": "Hai công thức chi phí cùng tham chiếu một ô tỉ lệ.",
+      "danh_gia": "Đối chiếu bài làm với đáp án và yêu cầu HS giải thích một quyết định.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Bảng có doanh thu ở D2:D3 và tỉ lệ chi phí cố định tại F1. Viết công thức tính chi phí ở E2, sao chép xuống E3 và kiểm tra với F1 bằng 10%."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "Mức cơ bản: HS thực hiện nhiệm vụ, ghi kết quả và căn cứ."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Các cặp kiểm tra chéo sản phẩm. Mức nâng cao: dự đoán kết quả trong tình huống tiếp theo. Nếu địa chỉ F1 cũng dịch xuống F2 khi sao chép thì điều gì xảy ra?"
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV đối chiếu kết quả; HS chỉ rõ điểm đã sửa nếu có."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "E2 dùng =D2*$F$1; E3 thành =D3*$F$1. Với D2 bằng 200 và D3 bằng 300, chi phí lần lượt là 20 và 30."
+      ]
+    },
+    {
+      "minutes": 8,
+      "muc_tieu": "Vận dụng quy tắc đã học để giải thích một trường hợp mới.",
+      "noi_dung": "Nếu địa chỉ F1 cũng dịch xuống F2 khi sao chép thì điều gì xảy ra? (Liên hệ SGK Tin học 8, tr. 24–25).",
+      "san_pham": "Câu trả lời cá nhân có căn cứ cho trường hợp thay đổi.",
+      "danh_gia": "Đạt khi kết luận phù hợp với tình huống và có căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Nếu địa chỉ F1 cũng dịch xuống F2 khi sao chép thì điều gì xảy ra?"
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS suy nghĩ độc lập, đánh dấu dữ kiện thay đổi so với bài luyện tập."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Một HS trình bày; bạn khác kiểm tra bằng ví dụ hoặc thao tác."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV xác nhận đáp án, yêu cầu HS ghi điều kiện để kết luận đúng."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Công thức lấy nhầm tỉ lệ, có thể cho kết quả sai hoặc bằng 0 nếu ô trống."
+      ]
+    }
+  ]
+}

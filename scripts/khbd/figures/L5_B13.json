@@ -1,0 +1,83 @@
+{
+ "book": "Tin học 5",
+ "out_dir": "KHBD_Tin_học/Lớp_5/_hinh_SGK/Bai_13",
+ "figures": {
+  "83": {
+   "src": "SGK/Lớp_5/_trang_render/p62_img1.jpg",
+   "box": [
+    1690,
+    925,
+    1980,
+    1360
+   ],
+   "printed_page": 62,
+   "caption": "Hình 83. Đèn tín hiệu giao thông"
+  },
+  "hai_dang": {
+   "src": "SGK/Lớp_5/_trang_render/p63_img1.jpg",
+   "box": [
+    375,
+    2070,
+    2075,
+    2642
+   ],
+   "printed_page": 63,
+   "caption": "Hai dạng cấu trúc rẽ nhánh (hộp kiến thức)"
+  },
+  "bang_re_nhanh": {
+   "src": "SGK/Lớp_5/_trang_render/p64_img1.jpg",
+   "box": [
+    208,
+    495,
+    2050,
+    1892
+   ],
+   "printed_page": 64,
+   "caption": "Bảng hai lệnh rẽ nhánh trong nhóm lệnh Điều khiển"
+  },
+  "CH_ABC": {
+   "src": "SGK/Lớp_5/_trang_render/p65_img1.jpg",
+   "box": [
+    370,
+    345,
+    2070,
+    1105
+   ],
+   "printed_page": 65,
+   "caption": "Ba đoạn chương trình A, B, C (câu hỏi)"
+  },
+  "NV_lenh": {
+   "src": "SGK/Lớp_5/_trang_render/p65_img1.jpg",
+   "box": [
+    308,
+    1845,
+    2025,
+    2118
+   ],
+   "printed_page": 65,
+   "caption": "Các lệnh và điều kiện cần ghép (Nhiệm vụ)"
+  },
+  "NV_ct": {
+   "src": "SGK/Lớp_5/_trang_render/p65_img1.jpg",
+   "box": [
+    232,
+    2182,
+    2075,
+    2842
+   ],
+   "printed_page": 65,
+   "caption": "Chương trình Mèo đổi màu"
+  },
+  "LT_ABC": {
+   "src": "SGK/Lớp_5/_trang_render/p66_img1.jpg",
+   "box": [
+    495,
+    745,
+    1468,
+    2392
+   ],
+   "printed_page": 66,
+   "caption": "Ba khối lệnh A, B, C (Luyện tập)"
+  }
+ }
+}

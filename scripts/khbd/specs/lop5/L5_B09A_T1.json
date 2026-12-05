@@ -1,0 +1,317 @@
+{
+ "grade": 5,
+ "classes": [
+  "5C1"
+ ],
+ "subject": "Tin học",
+ "topic": "Chủ đề 5: Ứng dụng tin học",
+ "kind": "bai_hoc",
+ "lesson_no": "9A",
+ "lesson_title": "Sử dụng phần mềm đồ hoạ tạo sản phẩm số",
+ "tiet_in_lesson": 1,
+ "tiet_total": 1,
+ "ppct": 20,
+ "week": 21,
+ "prep_date": "19/12/2026",
+ "teach_dates": {
+  "5C1": "24/12/2026"
+ },
+ "teach_date": "24/12/2026",
+ "duration": 35,
+ "sgk_pages": "43–45",
+ "output": "KHBD_Tin_học/Lớp_5/Tuần_21/KHBD_Tin_hoc_Lớp_5_Tiet20_Bai_9A_Su_dung_phan_mem_do_hoa_tao_san_pham_so.docx",
+ "figures_from": "KHBD_Tin_học/Lớp_5/_hinh_SGK/Bai_09A/figures.json",
+ "yccd": [
+  "Sử dụng được phần mềm đồ hoạ để tạo sản phẩm số (Bài 9A: Sử dụng phần mềm đồ họa tạo sản phẩm số)."
+ ],
+ "knowledge": [
+  "Thiệp chúc mừng: dịp tặng (sinh nhật, ngày Nhà giáo Việt Nam 20/11, ngày Quốc tế Phụ nữ, Tết) và các thành phần hình ảnh, lời chúc.",
+  "Các bước tạo thiệp sinh nhật trong Paint: xác định hình ảnh, tạo khung bằng Rectangle, trang trí bằng Heart, vẽ chùm bóng bay, viết lời chúc bằng Text, lưu tệp ThiepMungSinhNhat.",
+  "Lưu ý khi làm thiệp: vẽ hình cần sao chép ở vùng trống; định dạng chữ ngay sau khi nhập bằng công cụ Text."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLa",
+   "text": "Dùng công cụ Rectangle với nét vẽ dày nhất, công cụ Heart và công cụ Text của Paint để tạo khung, trái tim và dòng chữ CHÚC MỪNG SINH NHẬT trên thiệp",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "code": "NLc",
+   "text": "Chia việc làm thiệp sinh nhật thành các phần a) đến e) theo SGK trang 44–45 và hoàn thành lần lượt từng phần trên máy",
+   "acts": [
+    2,
+    3
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "3.1",
+   "desc": 1,
+   "text": "HS chọn màu khung, số bóng bay và lời chúc để tấm thiệp ThiepMungSinhNhat thể hiện tình cảm của mình với người được tặng",
+   "acts": [
+    3,
+    4
+   ]
+  },
+  {
+   "code": "1.3",
+   "desc": 0,
+   "text": "HS lưu thiệp với tên ThiepMungSinhNhat vào thư mục của mình và mở lại được tệp để làm tiếp phần Vận dụng",
+   "acts": [
+    3,
+    4
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Trao đổi với bạn cùng bàn để ghép đúng ba tấm thiệp a, b, c ở Hình 56 với ba chủ đề",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "name": "Giải quyết vấn đề và sáng tạo",
+   "text": "Tự thêm lời chúc và ngôi sao vào thiệp nền sọc tím theo gợi ý Hình 61b mà không cần GV làm mẫu",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Nhân ái",
+   "text": "Nói được tấm thiệp mình làm sẽ tặng ai, nhân dịp gì và vì sao chọn lời chúc đó",
+   "acts": [
+    1,
+    4
+   ]
+  },
+  {
+   "name": "Chăm chỉ",
+   "text": "Kiên trì vẽ lại khung hoặc trái tim khi bị lệch cho đến khi thiệp cân đối như Hình 60",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính có Paint, máy chiếu; ba tấm thiệp mẫu (in hoặc tệp ảnh) giống Hình 55.",
+   "Hình SGK đã trích: Hình 55, 56, 57–59, 60, 61a, 61b (SGK Tin học 5, trang 43–45).",
+   "Tệp ThiepMungSinhNhat hoàn chỉnh để trình chiếu so sánh."
+  ],
+  "hs": [
+   "SGK Tin học 5 (Kết nối tri thức với cuộc sống), trang 43–45.",
+   "Máy tính phòng thực hành; thư mục riêng của em; kĩ năng vẽ bóng bay đã học ở Bài 8A."
+  ]
+ },
+ "methods": [
+  "Trực quan: quan sát thiệp mẫu và hình từng bước trong SGK.",
+  "Thực hành theo các bước có làm mẫu (GV làm khung – HS tự làm trang trí, lời chúc).",
+  "Kĩ thuật ghép đôi thẻ (ghép chủ đề – tấm thiệp), chia sẻ cặp đôi."
+ ],
+ "activities": [
+  {
+   "minutes": 4,
+   "muc_tieu": "Khơi gợi mong muốn tự làm thiệp tặng người thân bằng phần mềm đồ hoạ.",
+   "noi_dung": "Quan sát ba tấm thiệp ở Hình 55 (SGK trang 43) và trả lời câu hỏi phần Khởi động.",
+   "san_pham": "Ý kiến của HS về tấm thiệp em thích và người em muốn tặng.",
+   "danh_gia": "Hỏi – đáp; GV ghi nhận các dịp tặng thiệp HS kể để dùng ở Hoạt động 2.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV chiếu Hình 55 và hỏi: Em thích tấm thiệp nào? Em có muốn tự làm một tấm như vậy để tặng ai không?",
+      {
+       "fig": "55"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS quan sát, nói nhỏ với bạn cùng bàn."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- 2–3 HS trả lời (tặng mẹ ngày sinh nhật, tặng cô ngày 20/11...)."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV giới thiệu: hôm nay các em dùng Paint – phần mềm đồ hoạ đã làm quen ở Bài 8A – để làm thiệp chúc mừng sinh nhật."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- HS nhận ra cả ba thiệp đều có hình ảnh (bánh, bóng bay, hộp quà) và dòng chữ chúc mừng (Happy Birthday, Happy New Year)."
+   ]
+  },
+  {
+   "minutes": 8,
+   "muc_tieu": "Xác định được dịp tặng thiệp và các thành phần cần có trong một tấm thiệp chúc mừng.",
+   "noi_dung": "Hoạt động “Trong tấm thiệp thường có những thành phần gì?” (SGK trang 43–44); câu hỏi ghép chủ đề với thiệp ở Hình 56 (SGK trang 44).",
+   "san_pham": "Câu trả lời hai câu hỏi của Hoạt động; kết quả ghép 1)–b, 2)–a, 3)–c.",
+   "danh_gia": "GV quan sát kết quả ghép thẻ của các cặp, gọi cặp ghép sai giải thích lại dựa vào hình ảnh trên thiệp.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV nêu hai câu hỏi: (1) Thiệp chúc mừng thường được tặng vào dịp nào? (2) Trong tấm thiệp thường có những thành phần gì?",
+      "- GV chiếu Hình 56, yêu cầu ghép mỗi tấm thiệp với một chủ đề: 1) sinh nhật; 2) ngày Nhà giáo Việt Nam; 3) năm mới.",
+      {
+       "fig": "56"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS đọc SGK trang 43–44, thảo luận cặp đôi.",
+      "- *Mức cơ bản:* ghép đúng ba thiệp nhờ chữ in trên thiệp.",
+      "- *Mức nâng cao:* chỉ ra thêm hình ảnh đặc trưng giúp nhận ra chủ đề (bánh nến, số năm mới, cô giáo và bó hoa)."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- Đại diện 2 cặp trình bày; cả lớp nhận xét."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV chốt kiến thức (cột bên phải)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Dịp tặng thiệp: sinh nhật, ngày Nhà giáo Việt Nam, ngày Quốc tế Phụ nữ, ngày Tết...",
+    "- Thành phần của thiệp: hình ảnh (nến, bánh, bóng bay, hoa, bao lì xì...) và văn bản (lời chúc).",
+    "- Ghép Hình 56: 1) sinh nhật – b (bóng bay, bánh nến, hộp quà); 2) ngày Nhà giáo – a (chữ “Chào mừng ngày Nhà giáo Việt Nam 20-11”); 3) năm mới – c (số năm và chữ “new year”).",
+    "**Chốt kiến thức** (theo SGK trang 44): Thiệp được tặng vào những dịp vui để bày tỏ tình cảm; muốn làm thiệp phù hợp cần xác định chủ đề và các thành phần sẽ có trên thiệp."
+   ]
+  },
+  {
+   "minutes": 17,
+   "muc_tieu": "Tạo được tấm thiệp chúc mừng sinh nhật hoàn chỉnh bằng Paint và lưu tệp.",
+   "noi_dung": "Nhiệm vụ mục 2 “Thực hành tạo thiệp chúc mừng sinh nhật” theo hướng dẫn a) đến e) (SGK trang 44–45).",
+   "san_pham": "Tệp ThiepMungSinhNhat có khung tím nhạt – viền đỏ, 4 trái tim, chùm bóng bay, dòng chữ CHÚC MỪNG SINH NHẬT.",
+   "danh_gia": "Bảng kiểm khi GV đi các máy: có khung hai lớp màu; có 4 trái tim; có chùm bóng bay; có lời chúc đã định dạng; đã lưu đúng tên.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV làm mẫu phần b) tạo khung: chọn Rectangle, màu tím nhạt, Size nét dày nhất, kéo thả hình chữ nhật lớn; đổi màu đỏ, nét dày thứ hai, vẽ hình chữ nhật bao quanh; chọn Heart vẽ 4 trái tim ở viền trên.",
+      {
+       "fig": "57-59"
+      },
+      "- GV giao HS tự làm tiếp: c) vẽ chùm bóng bay như Bài 8A; d) dùng Text viết CHÚC MỪNG SINH NHẬT; e) lưu tệp ThiepMungSinhNhat."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS làm trên máy theo SGK trang 44–45; GV nhắc: vẽ bóng bay ở vùng trống rồi mới sao chép, định dạng chữ ngay sau khi gõ.",
+      "- *Mức cơ bản:* hoàn thành khung, trái tim, ít nhất 3 quả bóng và lời chúc.",
+      "- *Mức nâng cao:* bóng bay nhiều màu có dây, chọn phông, cỡ, màu chữ hài hoà với khung."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- 2–3 HS chiếu thiệp; cả lớp so với Hình 60 và nhận xét."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV khen sản phẩm đẹp; nêu lỗi hay gặp: kéo hình chữ nhật đỏ đè mất khung tím, chữ chưa định dạng đã nháy ra ngoài nên không sửa được.",
+      {
+       "fig": "60"
+      }
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Khung: hình chữ nhật tím nhạt nét dày nhất, bao ngoài là hình chữ nhật đỏ nét dày thứ hai; 4 trái tim ở viền trên.",
+    "- Chùm bóng bay nhiều màu ở giữa thiệp; dòng chữ CHÚC MỪNG SINH NHẬT phía dưới.",
+    "- Muốn sửa chữ phải định dạng khi khung Text còn hiện; nháy ra ngoài thì chữ thành hình vẽ, không sửa được nữa.",
+    "- Tệp ThiepMungSinhNhat nằm trong thư mục của em."
+   ]
+  },
+  {
+   "minutes": 6,
+   "muc_tieu": "Vận dụng các công cụ Paint để làm thiệp theo mẫu mới và bổ sung lời chúc.",
+   "noi_dung": "Phần Luyện tập (Hình 61a) và Vận dụng (Hình 61b) (SGK trang 45).",
+   "san_pham": "Thiệp nền sọc tím có bóng bay, chữ Happy Birthday; HS khá thêm lời chúc và ngôi sao.",
+   "danh_gia": "GV xem nhanh sản phẩm, nhận xét theo hai ý: giống bố cục gợi ý; lời chúc có ý nghĩa.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV chiếu Hình 61a và 61b: làm thiệp nền sọc tím, sau đó thêm lời chúc và các ngôi sao.",
+      {
+       "fig": "61a"
+      },
+      {
+       "fig": "61b"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS dùng Rectangle tô kín (Fill) để tạo sọc, vẽ bóng bay, viết chữ.",
+      "- *Mức cơ bản:* làm nền sọc và chữ Happy Birthday; phần còn lại làm ở nhà nếu nhà có máy tính.",
+      "- *Mức nâng cao:* thêm lời chúc “Chúc bạn thêm tuổi mới vui, khoẻ và học giỏi” và ngôi sao (công cụ Star)."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- 1–2 HS chia sẻ thiệp và nói sẽ tặng ai."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, dặn dò",
+     "lines": [
+      "- GV nhắc lưu tệp với tên mới để không ghi đè ThiepMungSinhNhat; dặn đọc trước Bài 10."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Thiệp theo Hình 61a: nền nhiều sọc tím đậm – nhạt, chùm bóng bay, chữ trắng Happy Birthday.",
+    "- Thiệp theo Hình 61b: thêm lời chúc chữ vàng và các ngôi sao vàng, đỏ ở hai bên."
+   ]
+  }
+ ],
+ "rubric": [
+  {
+   "tieu_chi": "Nhận biết thành phần của thiệp",
+   "T": "Nêu đủ dịp tặng, thành phần thiệp và ghép đúng cả 3 thiệp ở Hình 56.",
+   "H": "Ghép đúng 2 thiệp, nêu được hình ảnh và lời chúc.",
+   "C": "Ghép đúng dưới 2 thiệp."
+  },
+  {
+   "tieu_chi": "Thực hành tạo thiệp sinh nhật",
+   "T": "Đủ khung hai lớp, 4 trái tim, chùm bóng bay, lời chúc đã định dạng đẹp.",
+   "H": "Có khung, bóng bay và lời chúc nhưng còn thiếu chi tiết hoặc chưa định dạng.",
+   "C": "Mới làm được khung hoặc cần GV làm giúp."
+  },
+  {
+   "tieu_chi": "Lưu tệp và sáng tạo",
+   "T": "Lưu đúng tên, làm thêm thiệp theo Hình 61a/61b có lời chúc riêng.",
+   "H": "Lưu đúng tên ThiepMungSinhNhat.",
+   "C": "Chưa lưu tệp hoặc lưu sai chỗ."
+  }
+ ]
+}

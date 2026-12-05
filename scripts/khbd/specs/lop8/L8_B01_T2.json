@@ -1,0 +1,262 @@
+{
+  "grade": 8,
+  "kind": "bai_hoc",
+  "classes": [
+    "8A1"
+  ],
+  "teach_dates": {
+    "8A1": "14/08/2026"
+  },
+  "teach_date": "14/08/2026",
+  "prep_date": "08/08/2026",
+  "subject": "Tin học",
+  "topic": "Lịch sử phát triển công cụ tính toán",
+  "lesson_no": "1",
+  "lesson_title": "Lược sử công cụ tính toán",
+  "tiet_in_lesson": 2,
+  "tiet_total": 2,
+  "ppct": 2,
+  "week": 2,
+  "duration": 45,
+  "sgk_pages": "7–8",
+  "output": "KHBD_Tin_học/Lớp_8/Tuần_02/KHBD_Tin_hoc_Lớp_8_Tiet02_Bai_1_Luoc_su_cong_cu_tinh_toan_Tiet_2.docx",
+  "knowledge": [
+    "Đặc điểm công nghệ của năm thế hệ máy tính điện tử, vai trò của AI trong định hướng phát triển thế hệ thứ năm và tác động của máy tính tới đời sống. Điện toán đám mây và trí tuệ nhân tạo là hai khái niệm khác nhau."
+  ],
+  "yccd": [
+    "Liên hệ công nghệ đặc trưng với các thế hệ máy tính điện tử."
+  ],
+  "figures": {
+    "59e4f503d189d5bcef15a528b210ba21176d5007143aa64d1ee5994d20fb0a46": {
+      "file": "KHBD_Tin_học/Lớp_8/_hinh_SGK/Bai_01/t2_59e4f503d189.png",
+      "caption": "Hình 1.3. Sơ đồ cấu trúc máy tính (SGK Tin học 8, tr.7)."
+    },
+    "91c8229ddacf41f83cb908ff0871b5c3db30834ef91c1cbf99ec05f14870781d": {
+      "file": "KHBD_Tin_học/Lớp_8/_hinh_SGK/Bai_01/t2_91c8229ddacf.png",
+      "caption": "Trích nội dung về thế hệ thứ năm và AI (SGK Tin học 8, tr.8)."
+    }
+  },
+  "batch_version": 1,
+  "sources": {
+    "sgk": "SGK/SGK_json/thcs-full/08-sgk-tin-hoc-8_full.json",
+    "lesson_id": "VN_GDPT2018_G08_TINHOC_BAI01",
+    "exercise": "Tình huống và đáp án do giáo viên thiết kế theo nội dung bài."
+  },
+  "nl_dac_thu": [
+    {
+      "code": "NLc",
+      "text": "Liên hệ công nghệ đặc trưng với các thế hệ máy tính điện tử",
+      "acts": [
+        3,
+        4
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "1.2",
+      "desc": 1,
+      "text": "Liên hệ công nghệ đặc trưng với các thế hệ máy tính điện tử; minh chứng là bảng đối chiếu năm thế hệ có ví dụ về AI",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Tự hoàn thiện và kiểm tra sản phẩm: Bảng đối chiếu năm thế hệ có ví dụ về AI",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Giao tiếp và hợp tác",
+      "text": "Trao đổi với bạn về tình huống “Một ứng dụng chỉ lưu ảnh trực tuyến. Thông tin này đủ để kết luận nó dùng AI không” và bảo vệ kết luận bằng dữ kiện",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trung thực",
+      "text": "Ghi kết quả quan sát của bản thân khi thực hiện nhiệm vụ “Liên hệ công nghệ đặc trưng với các thế hệ máy tính điện tử”, đánh dấu chỗ đã sửa sau khi đối chiếu",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Trách nhiệm",
+      "text": "Kiểm tra đủ các chi tiết trước khi nộp sản phẩm: Bảng đối chiếu năm thế hệ có ví dụ về AI",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Máy tính giáo viên, máy chiếu và máy tính cho học sinh thực hành theo cặp."
+    ],
+    "hs": [
+      "SGK Tin học 8, tr. 7–8. Hình trích theo bài, phiếu ghi kết quả và vở học sinh."
+    ]
+  },
+  "activities": [
+    {
+      "minutes": 5,
+      "muc_tieu": "Nêu được nhận xét ban đầu về đặc điểm công nghệ của năm thế hệ máy tính điện tử, vai trò của AI trong định hướng phát triển thế hệ thứ năm và tác động của máy tính tới đời sống. Điện toán đám mây và trí tuệ nhân tạo là hai khái niệm khác nhau.",
+      "noi_dung": "Quan sát sơ đồ cấu trúc máy tính và hình máy tính thế hệ đầu; nêu một khác biệt về kích thước/công nghệ so với thiết bị hiện nay. (SGK Tin học 8, tr. 7–8).",
+      "san_pham": "Câu trả lời có một quan sát đúng về cấu trúc hoặc kích thước máy tính.",
+      "danh_gia": "GV nghe lí do và ghi lại điểm HS còn phân vân.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Quan sát sơ đồ cấu trúc máy tính và hình máy tính thế hệ đầu; nêu một khác biệt về kích thước/công nghệ so với thiết bị hiện nay."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS ghi dự đoán trước khi trao đổi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai HS so sánh căn cứ đã dùng."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV liên hệ dự đoán với nội dung cần khám phá: Đặc điểm công nghệ của năm thế hệ máy tính điện tử, vai trò của AI trong định hướng phát triển thế hệ thứ năm và tác động của máy tính tới đời sống. Điện toán đám mây và trí tuệ nhân tạo là hai khái niệm khác nhau."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Câu trả lời có một quan sát đúng về cấu trúc hoặc kích thước máy tính.",
+        "Căn cứ thảo luận: Đặc điểm công nghệ của năm thế hệ máy tính điện tử, vai trò của AI trong định hướng phát triển thế hệ thứ năm và tác động của máy tính tới đời sống. Điện toán đám mây và trí tuệ nhân tạo là hai khái niệm khác nhau."
+      ]
+    },
+    {
+      "minutes": 17,
+      "muc_tieu": "Giải thích được đặc điểm công nghệ của năm thế hệ máy tính điện tử, vai trò của AI trong định hướng phát triển thế hệ thứ năm và tác động của máy tính tới đời sống. Điện toán đám mây và trí tuệ nhân tạo là hai khái niệm khác nhau.",
+      "noi_dung": "Nhóm ghép năm thế hệ với công nghệ chính và một đặc điểm; kiểm tra lựa chọn bằng nội dung SGK tr.7–8. (SGK Tin học 8, tr. 7–8).",
+      "san_pham": "Bảng năm hàng ghép đúng thế hệ, công nghệ và đặc điểm chính theo SGK.",
+      "danh_gia": "GV đối chiếu câu trả lời với kiến thức cần chốt và yêu cầu HS giải thích bằng ví dụ của tiết học.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "GV giao nhiệm vụ. Nhóm ghép năm thế hệ với công nghệ chính và một đặc điểm; kiểm tra lựa chọn bằng nội dung SGK tr.7–8."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            {
+              "fig": "59e4f503d189d5bcef15a528b210ba21176d5007143aa64d1ee5994d20fb0a46",
+              "width_cm": 7.4
+            },
+            {
+              "fig": "91c8229ddacf41f83cb908ff0871b5c3db30834ef91c1cbf99ec05f14870781d",
+              "width_cm": 7.4
+            },
+            "HS đối chiếu hình với nội dung đang học; ghi lại một chi tiết giúp giải thích kết quả."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Bốn công nghệ chủ đạo của bốn thế hệ đầu là gì? SGK liên hệ thế hệ thứ năm với hướng phát triển nào?",
+            "HS chỉ vào chi tiết của hình hoặc kết quả thao tác làm căn cứ cho câu trả lời."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV đối chiếu câu trả lời với SGK và chốt ý chính."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Câu hỏi đối chiếu: Bốn công nghệ chủ đạo của bốn thế hệ đầu là gì? SGK liên hệ thế hệ thứ năm với hướng phát triển nào?",
+        "Chốt kiến thức: Bốn thế hệ đầu lần lượt gắn với đèn điện tử, transistor, mạch tích hợp và vi xử lí. Theo cách trình bày của SGK, thế hệ thứ năm gắn với hướng phát triển trí tuệ nhân tạo."
+      ]
+    },
+    {
+      "minutes": 15,
+      "muc_tieu": "Liên hệ công nghệ đặc trưng với các thế hệ máy tính điện tử.",
+      "noi_dung": "Lập bảng đối chiếu đèn điện tử, transistor, mạch tích hợp và vi xử lí với bốn thế hệ đầu. Dùng một hàng riêng để ghi định hướng AI của thế hệ thứ năm theo SGK. (Vận dụng nội dung SGK Tin học 8, tr. 7–8).",
+      "san_pham": "Bảng đối chiếu năm thế hệ có ví dụ về AI.",
+      "danh_gia": "Đối chiếu bài làm với đáp án và yêu cầu HS giải thích một quyết định.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Lập bảng đối chiếu đèn điện tử, transistor, mạch tích hợp và vi xử lí với bốn thế hệ đầu. Dùng một hàng riêng để ghi định hướng AI của thế hệ thứ năm theo SGK."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "Mức cơ bản: HS thực hiện nhiệm vụ, ghi kết quả và căn cứ."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Các cặp kiểm tra chéo sản phẩm. Mức nâng cao: dự đoán kết quả trong tình huống tiếp theo. Một ứng dụng chỉ lưu ảnh trực tuyến. Thông tin này đủ để kết luận nó dùng AI không?"
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV đối chiếu kết quả; HS chỉ rõ điểm đã sửa nếu có."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Bốn công nghệ tương ứng lần lượt với thế hệ 1–4. Thế hệ thứ năm gắn với hướng phát triển AI; nêu một ứng dụng như nhận dạng giọng nói và phân biệt với việc chỉ lưu tệp trên đám mây."
+      ]
+    },
+    {
+      "minutes": 8,
+      "muc_tieu": "Vận dụng quy tắc đã học để giải thích một trường hợp mới.",
+      "noi_dung": "Một ứng dụng chỉ lưu ảnh trực tuyến. Thông tin này đủ để kết luận nó dùng AI không? (Liên hệ SGK Tin học 8, tr. 7–8).",
+      "san_pham": "Câu trả lời cá nhân có căn cứ cho trường hợp thay đổi.",
+      "danh_gia": "Đạt khi kết luận phù hợp với tình huống và có căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Một ứng dụng chỉ lưu ảnh trực tuyến. Thông tin này đủ để kết luận nó dùng AI không?"
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS suy nghĩ độc lập, đánh dấu dữ kiện thay đổi so với bài luyện tập."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Một HS trình bày; bạn khác kiểm tra bằng ví dụ hoặc thao tác."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV xác nhận đáp án, yêu cầu HS ghi điều kiện để kết luận đúng."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Chưa đủ. Lưu trữ từ xa là chức năng đám mây; cần thêm bằng chứng về chức năng AI."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+ "grade": 6,
+ "kind": "on_tap",
+ "classes": [
+  "6A1"
+ ],
+ "teach_dates": {
+  "6A1": "12/02/2027"
+ },
+ "teach_date": "12/02/2027",
+ "subject": "Tin học",
+ "topic": "Chủ đề 4: Đạo đức, pháp luật và văn hoá trong môi trường số; Chủ đề 5: Ứng dụng tin học",
+ "lesson_no": "9–11",
+ "lesson_title": "Ôn tập Đánh giá định kỳ 3",
+ "tiet_in_lesson": 1,
+ "tiet_total": 1,
+ "ppct": 27,
+ "week": 28,
+ "prep_date": "06/02/2027",
+ "duration": 45,
+ "sgk_pages": "42–58",
+ "output": "KHBD_Tin_học/Lớp_6/Tuần_28/KHBD_Tin_hoc_Lớp_6_Tiet27_On_tap_Danh_gia_dinh_ky_3.docx",
+ "yccd": [
+  "Hệ thống hóa kiến thức chuẩn bị Đánh giá định kỳ 3."
+ ],
+ "knowledge": [
+  "Hệ thống kiến thức Bài 9: năm nhóm tác hại, nguy cơ khi dùng Internet; năm quy tắc an toàn; biện pháp bảo vệ thông tin, tài khoản; dấu hiệu thông điệp lừa đảo.",
+  "Hệ thống kiến thức Bài 10: khái niệm, thành phần, lợi ích của sơ đồ tư duy; các bước tạo sơ đồ; tạo sơ đồ bằng MindMaple Lite (New, Insert/Subtopic, Save).",
+  "Hệ thống kiến thức Bài 11: chức năng của phần mềm soạn thảo; định dạng đoạn (Home → Paragraph), định dạng trang (Page Layout → Page Setup), in (File → Print).",
+  "Dạng câu hỏi trắc nghiệm và bài thực hành trên máy của Đánh giá định kỳ 3."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLc",
+   "text": "Lập sơ đồ tư duy ôn tập ba bài 9, 10, 11, mỗi bài một nhánh chính với ít nhất ba ý chi tiết bằng từ khoá",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "code": "NLa",
+   "text": "Hoàn thành bài thực hành mẫu trên Word: định dạng thông báo Câu lạc bộ Tin học (căn lề, giãn dòng, hướng trang, lề trang) trong 10 phút",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "4.1",
+   "desc": 2,
+   "text": "HS chọn đúng biện pháp an toàn trong các câu trắc nghiệm về mật khẩu, thư lạ, phần mềm chống virus",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "code": "5.4",
+   "desc": 0,
+   "text": "HS đánh dấu trên phiếu tự đánh giá những nội dung Bài 9–11 còn làm sai để xác định phần cần ôn thêm",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Nhóm trưởng phân công mỗi bạn phụ trách một nhánh của sơ đồ ôn tập rồi trình bày lại cho cả nhóm",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "name": "Tự chủ và tự học",
+   "text": "Tự lập kế hoạch ôn tập 3 buổi trước ngày Đánh giá định kỳ 3, ghi rõ nội dung và thời gian từng buổi",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Trung thực",
+   "text": "Tự chấm bài trắc nghiệm theo đáp án GV công bố và ghi đúng số câu mình làm được",
+   "acts": [
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Chăm chỉ",
+   "text": "Làm bổ sung các câu Luyện tập, Vận dụng trong SGK Bài 9–11 còn bỏ dở",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Phòng máy có Microsoft Word và MindMaple Lite, máy chiếu.",
+   "Phiếu 10 câu trắc nghiệm; tệp ThongBao_CLB.docx chưa định dạng; phiếu tự đánh giá Bài 9–11."
+  ],
+  "hs": [
+   "SGK Tin học 6 (Kết nối tri thức với cuộc sống), trang 42–58.",
+   "Vở ghi, các tệp đã làm: SoLuuNiem.emm, CamNghiVeBan.docx."
+  ]
+ },
+ "methods": [
+  "Ôn tập theo sơ đồ tư duy do HS tự lập; trò chơi hỏi nhanh.",
+  "Luyện tập theo dạng đề đánh giá: trắc nghiệm và thực hành trên máy.",
+  "Tự đánh giá, lập kế hoạch học tập cá nhân."
+ ],
+ "activities": [
+  {
+   "minutes": 5,
+   "muc_tieu": "Gợi lại nhanh các từ khoá quan trọng của Bài 9, 10, 11 (SGK tr.42–58).",
+   "noi_dung": "Trò chơi “Ai nhanh hơn”: 6 câu hỏi điền từ khoá chiếu trên màn hình.",
+   "san_pham": "Đáp án 6 câu hỏi nhanh của các đội.",
+   "danh_gia": "Tính điểm đội trả lời đúng, nhanh; GV ghi các câu nhiều HS sai để nhấn mạnh ở Hoạt động 2.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV chia lớp 2 đội, chiếu lần lượt: (1) Năm quy tắc: Giữ an toàn, Không gặp gỡ, … ? (2) Mật khẩu mạnh cần những loại kí tự nào? (3) Ba thành phần của sơ đồ tư duy? (4) Lệnh tạo nhánh trong MindMaple Lite? (5) Nhóm lệnh định dạng đoạn nằm ở thẻ nào? (6) Trang ngang tiếng Anh là gì?"
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS giơ tay giành quyền trả lời."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- Đội bạn được bổ sung nếu đội trả lời thiếu."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV công bố đội thắng, nêu mục tiêu tiết ôn tập."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- (1) Đừng chấp nhận, Kiểm tra độ tin cậy, Hãy nói ra; (2) chữ hoa, chữ thường, chữ số, kí tự đặc biệt, đủ dài; (3) từ khoá, hình ảnh, đường nối; (4) Insert/Subtopic; (5) Home – nhóm Paragraph; (6) Landscape."
+   ]
+  },
+  {
+   "minutes": 15,
+   "muc_tieu": "Hệ thống hoá kiến thức Bài 9–11 thành sơ đồ tư duy do HS tự lập.",
+   "noi_dung": "Nhóm lập sơ đồ tư duy “Ôn tập Đánh giá định kỳ 3” (trên giấy hoặc MindMaple Lite) với ba nhánh Bài 9, Bài 10, Bài 11, đối chiếu SGK tr.43, 46, 49, 53, 54–56.",
+   "san_pham": "Sơ đồ tư duy ôn tập của mỗi nhóm.",
+   "danh_gia": "GV nhận xét theo tiêu chí: đủ 3 nhánh, mỗi nhánh ≥ 3 ý chi tiết đúng, dùng từ khoá.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV giao nhóm 4 bạn lập sơ đồ; mỗi bạn phụ trách một nhánh, bạn thứ tư kiểm tra và trình bày.",
+      "- *Mức cơ bản:* mỗi nhánh 3 ý chi tiết lấy từ các hộp kiến thức SGK.",
+      "- *Mức nâng cao:* thêm ở nhánh Bài 11 đường đi lệnh (thẻ → nhóm → lệnh) cho từng thao tác."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS lập sơ đồ trong 9 phút, tra lại SGK khi cần."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 nhóm trình bày sơ đồ; nhóm khác bổ sung ý còn thiếu."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt kiến thức trọng tâm từng bài (cột bên phải)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Bài 9: tác hại (lộ thông tin, virus, lừa đảo – bắt nạt, tin sai, nghiện mạng); 5 quy tắc an toàn; bảo vệ tài khoản (mật khẩu mạnh, đăng xuất, chống virus, tránh liên kết lạ); không lan truyền tin giả.",
+    "- Bài 10: sơ đồ tư duy = chủ đề chính + nhánh + ý chi tiết, dùng từ khoá, hình ảnh, đường nối; lợi ích: thấy tổng thể, dễ nhớ, sáng tạo; MindMaple: File → New → Create, Insert/Subtopic, File/Save (.emm).",
+    "- Bài 11: chức năng phần mềm soạn thảo; Home → Paragraph (căn trái, giữa, phải, hai lề, giãn dòng); Page Layout → Page Setup (Orientation, Margins, Size); File → Print.",
+    "**Chốt kiến thức:** Bài 9 dạy cách dùng Internet an toàn; Bài 10 dạy cách tổ chức ý tưởng bằng sơ đồ tư duy; Bài 11 dạy cách trình bày văn bản đẹp, rõ trước khi in – ba nội dung trọng tâm của Đánh giá định kỳ 3."
+   ]
+  },
+  {
+   "minutes": 18,
+   "muc_tieu": "Luyện tập theo dạng đề đánh giá: trả lời trắc nghiệm và thực hành định dạng văn bản trên máy.",
+   "noi_dung": "Phiếu 10 câu trắc nghiệm (8 phút) và bài thực hành định dạng tệp ThongBao_CLB.docx (10 phút).",
+   "san_pham": "Phiếu trắc nghiệm đã tự chấm; tệp ThongBao_CLB.docx đã định dạng.",
+   "danh_gia": "HS tự chấm trắc nghiệm theo đáp án; GV chấm thực hành theo bảng kiểm 5 yêu cầu.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- Trắc nghiệm: 1. Việc giúp phòng máy nhiễm virus? (A. mở mọi tệp đính kèm; B. cài và cập nhật phần mềm chống virus; C. tắt phần mềm chống virus khi cài trò chơi; D. tải phần mềm bẻ khoá). 2. Mật khẩu mạnh nhất? (A. 12345678; B. hoalan2014; C. HoaLan2014; D. H0a#Lan_2014). 3. Người quen qua mạng hẹn gặp riêng, em áp dụng quy tắc nào? 4. Tin nhắn “Bạn trúng thưởng, nhập mật khẩu để nhận quà” là gì? 5. Ba thành phần của sơ đồ tư duy? 6. Bước đầu tiên khi tạo sơ đồ tư duy? 7. Lệnh tạo chủ đề nhánh trong MindMaple Lite? 8. Nhóm lệnh định dạng đoạn? 9. Cách đổi sang trang ngang? 10. Dấu ngắt đoạn xuất hiện khi nhấn phím nào?",
+      "- Thực hành: mở ThongBao_CLB.docx, (a) căn giữa tiêu đề; (b) căn thẳng hai lề phần nội dung; (c) giãn dòng 1.5; (d) trang đứng, lề Normal; (e) lưu lại.",
+      "- *Mức cơ bản:* làm (a)–(e).",
+      "- *Mức nâng cao:* thêm thụt lề dòng đầu các đoạn, căn phải dòng “Ban chủ nhiệm CLB” và xem trước khi in."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS làm cá nhân, không xem SGK."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- GV công bố đáp án, HS tự chấm; GV chiếu 1 bài thực hành tiêu biểu."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV phân tích các câu nhiều HS sai, nhắc lại thao tác bị nhầm."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Đáp án: 1-B; 2-D; 3-Không gặp gỡ; 4-thông điệp lừa đảo; 5-từ khoá, hình ảnh, đường nối; 6-viết chủ đề chính ở giữa; 7-Insert/Subtopic; 8-Home → Paragraph; 9-Page Layout → Orientation → Landscape; 10-Enter.",
+    "- Thực hành đạt: tiêu đề căn giữa, nội dung căn thẳng hai lề, khoảng cách dòng 1.5, Portrait + Normal, tệp đã lưu."
+   ]
+  },
+  {
+   "minutes": 7,
+   "muc_tieu": "Tự đánh giá mức độ nắm kiến thức Bài 9–11 và lập kế hoạch ôn tập trước Đánh giá định kỳ 3.",
+   "noi_dung": "Phiếu tự đánh giá (Đã vững / Cần ôn thêm cho từng nội dung) và kế hoạch ôn tập 3 buổi.",
+   "san_pham": "Phiếu tự đánh giá và kế hoạch ôn tập cá nhân.",
+   "danh_gia": "GV xem nhanh phiếu, gợi ý tài liệu ôn cho HS còn nhiều mục Cần ôn thêm.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV phát phiếu tự đánh giá 9 mục (3 mục mỗi bài) và mẫu kế hoạch ôn tập."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS đánh dấu dựa trên kết quả trắc nghiệm, thực hành vừa làm; ghi kế hoạch."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 HS chia sẻ kế hoạch ôn."
+     ]
+    },
+    {
+     "name": "Bước 4. Giao nhiệm vụ về nhà",
+     "lines": [
+      "- Ôn theo kế hoạch; làm lại Luyện tập SGK tr.46, 53, 58; tập lại thao tác định dạng trên máy ở nhà (nếu có)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Mỗi HS có phiếu ghi rõ nội dung cần ôn thêm (ví dụ: tiêu chí mật khẩu mạnh, lệnh Margins).",
+    "- Kế hoạch ôn có 3 buổi, mỗi buổi gắn một bài và một việc cụ thể (đọc hộp kiến thức, làm lại câu hỏi, thực hành trên máy)."
+   ]
+  }
+ ]
+}

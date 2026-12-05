@@ -1,0 +1,308 @@
+{
+  "grade": 4,
+  "kind": "bai_hoc",
+  "classes": [
+    "4C1"
+  ],
+  "teach_dates": {
+    "4C1": "08/03/2027"
+  },
+  "subject": "Tin học",
+  "topic": "Chủ đề 6: Giải quyết vấn đề với sự trợ giúp của máy tính",
+  "lesson_no": "14",
+  "lesson_title": "Khám phá môi trường lập trình trực quan",
+  "tiet_in_lesson": 2,
+  "tiet_total": 2,
+  "ppct": 31,
+  "week": 32,
+  "prep_date": "06/03/2027",
+  "duration": 35,
+  "sgk_pages": "65–67",
+  "output": "KHBD_Tin_học/Lớp_4/Tuần_32/KHBD_Tin_hoc_Lớp_4_Tiet31_Bai_14_Kham_pha_moi_truong_lap_trinh_truc_quan_Tiet_2.docx",
+  "figures_from": "KHBD_Tin_học/Lớp_4/_hinh_SGK/Bai_14/figures.json",
+  "yccd": [
+    "Nhận biết nhóm lệnh và các lệnh thuộc nhóm.",
+    "Thao tác kéo thả lệnh, xóa lệnh, ghép các lệnh thành khối lệnh."
+  ],
+  "knowledge": [
+    "Danh sách nhóm lệnh mở rộng: mở bằng biểu tượng ở góc dưới bên trái, thêm nhóm Bút vẽ.",
+    "Cách thay đổi giá trị trong lệnh: nháy vào ô số và gõ số mới (100 bước, 90 độ).",
+    "Các bước tạo chương trình “Điều khiển rô-bốt” vẽ hình vuông như Hình 66.",
+    "Cách chạy chương trình ở chế độ toàn màn hình, lưu bằng lệnh Lưu về máy tính trong bảng chọn Tập tin."
+  ],
+  "nl_dac_thu": [
+    {
+      "code": "NLa",
+      "text": "Thêm nhóm lệnh mở rộng Bút vẽ, sửa số trong ô lệnh thành 100 bước và 90 độ, lưu chương trình thành tệp Robot 2",
+      "acts": [
+        2,
+        3
+      ]
+    },
+    {
+      "code": "NLc",
+      "text": "Đổi số lần lặp nhóm lệnh và góc quay thành 120 độ để mèo vẽ hình tam giác thay cho hình vuông",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "3.2",
+      "desc": 0,
+      "text": "HS chỉnh chương trình Điều khiển rô-bốt bằng cách bổ sung lệnh đặt kiểu xoay trái - phải để mèo không bị lộn ngược",
+      "acts": [
+        4
+      ]
+    },
+    {
+      "code": "1.3",
+      "desc": 1,
+      "text": "HS chọn thư mục tên mình trong cửa sổ Save As khi dùng lệnh Lưu về máy tính cho tệp Robot 2",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Giải quyết vấn đề và sáng tạo",
+      "text": "Tự phát hiện vì sao mèo chưa vẽ ra nét (thiếu lệnh đặt bút hoặc đặt sai chỗ) và sửa lại chương trình",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Giao tiếp và hợp tác",
+      "text": "Đọc to từng lệnh trong Hình 66 cho bạn cùng máy kéo thả, rồi đổi vai ở cạnh tiếp theo",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Chăm chỉ",
+      "text": "Ghép đủ 18 lệnh của Hình 66 và chạy lại đến khi mèo vẽ kín hình vuông",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Trách nhiệm",
+      "text": "Lưu với tên Robot 2 để không ghi đè lên tệp Robot gốc của lớp",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Máy tính có Scratch 3, máy chiếu; tệp Robot 2 hoàn chỉnh để đối chiếu.",
+      "Hình SGK đã trích: Hình 66, 67, 68, 69 và hình mèo lộn ngược ở Vận dụng 1 (SGK Tin học 4, trang 65–67)."
+    ],
+    "hs": [
+      "SGK Tin học 4, trang 65–67.",
+      "Máy tính phòng thực hành; thư mục tên em."
+    ]
+  },
+  "methods": [
+    "Hỏi – đáp đọc chương trình đầu giờ.",
+    "Thực hành theo cặp: một bạn đọc lệnh, một bạn kéo thả, đổi vai sau mỗi cạnh.",
+    "Dạy học giải quyết vấn đề: chỉnh chương trình để vẽ hình tam giác."
+  ],
+  "activities": [
+    {
+      "minutes": 5,
+      "muc_tieu": "Đọc hiểu chương trình mẫu cần tạo và phát hiện nhóm lệnh còn thiếu trên màn hình.",
+      "noi_dung": "Quan sát chương trình “Điều khiển rô-bốt” ở Hình 66 (SGK trang 65): đếm lệnh, gọi tên nhóm lệnh.",
+      "san_pham": "Số lệnh di chuyển 100 bước, tên các lệnh thuộc nhóm Bút vẽ.",
+      "danh_gia": "Hỏi nhanh – đáp nhanh, cả lớp giơ ngón tay báo số.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV chiếu chương trình, hỏi: Có mấy lệnh “di chuyển 100 bước”? Những lệnh có hình cây bút thuộc nhóm nào? Trên màn hình Scratch của em có nhóm đó không?",
+            {
+              "fig": "66"
+            }
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS quan sát, mở Scratch kiểm tra danh sách nhóm lệnh."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo",
+          "lines": [
+            "- HS trả lời."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận",
+          "lines": [
+            "- GV: nhóm Bút vẽ là nhóm lệnh mở rộng, cần thêm vào trước khi tạo chương trình."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Có 4 lệnh “di chuyển 100 bước”; các lệnh Xoá tất cả, đặt bút, chọn bút màu, nhấc bút thuộc nhóm Bút vẽ; nhóm này chưa có sẵn trong danh sách nhóm lệnh."
+      ]
+    },
+    {
+      "minutes": 8,
+      "muc_tieu": "Biết cách thêm nhóm lệnh mở rộng và thay đổi số trong lệnh.",
+      "noi_dung": "Nhiệm vụ 1, Bước 3 (SGK trang 65) với Hình 67; cách thay đổi số bước ở Bước 5 (SGK trang 66) với Hình 68.",
+      "san_pham": "Nhóm Bút vẽ xuất hiện ở khu vực nhóm lệnh trên máy HS; lệnh di chuyển đã đổi thành 100 bước.",
+      "danh_gia": "GV quan sát máy; hỏi: biểu tượng mở danh sách nhóm mở rộng nằm ở đâu?",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV làm mẫu: nháy biểu tượng mở rộng ở góc dưới cùng bên trái, chọn Bút vẽ:",
+            {
+              "fig": "67"
+            },
+            "- GV làm mẫu: kéo lệnh “di chuyển 10 bước”, nháy vào ô số 10 và gõ 100:",
+            {
+              "fig": "68"
+            }
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS làm theo trên máy.",
+            "- *Mức cơ bản:* thêm được nhóm Bút vẽ, đổi 10 thành 100.",
+            "- *Mức nâng cao:* đổi tiếp lệnh “xoay 15 độ” thành 90 độ và cho biết chọn lệnh xoay có mũi tên ngược chiều kim đồng hồ để quay trái."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo",
+          "lines": [
+            "- 2 HS thao tác lại trên máy GV."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận",
+          "lines": [
+            "- GV chốt kiến thức (cột bên phải)."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Danh sách mở rộng có Âm nhạc, Bút vẽ, Cảm biến Video...; chọn Bút vẽ thì nhóm này xuất hiện trong khu vực nhóm lệnh.",
+        "- Nháy vào ô số trong lệnh, gõ số mới: 100 bước, 90 độ.",
+        "**Chốt kiến thức** (theo SGK trang 65–66): Nhóm lệnh chưa có sẵn được thêm từ danh sách nhóm lệnh mở rộng; giá trị trong ô của lệnh có thể sửa bằng cách nháy vào ô và gõ số."
+      ]
+    },
+    {
+      "minutes": 17,
+      "muc_tieu": "Tạo, chạy và lưu được chương trình “Điều khiển rô-bốt” như Hình 66.",
+      "noi_dung": "Nhiệm vụ 1, Bước 1–9 (SGK trang 65–66) và Nhiệm vụ 2 (SGK trang 66–67): chạy chương trình ở chế độ toàn màn hình, lưu tệp tên Robot 2, thoát Scratch.",
+      "san_pham": "Tệp Robot 2 trong thư mục tên em; mèo vẽ được hình vuông.",
+      "danh_gia": "GV kiểm tra theo bảng kiểm: đúng thứ tự lệnh, mèo vẽ kín hình vuông, đã lưu Robot 2.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV giao các bước: Khi bấm vào cờ xanh → Xoá tất cả → đặt bút → chọn bút màu → (di chuyển 100 bước → xoay trái 90 độ → đợi 1 giây) lặp lại 4 lần → nhấc bút.",
+            "- GV lưu ý: Hình 66 còn có lệnh “nói Xin chào các bạn!” (nhóm Hiển thị) trước lệnh nhấc bút, dù các bước hướng dẫn không ghi."
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS làm theo cặp, đổi vai đọc – kéo thả sau mỗi cạnh.",
+            "- *Mức cơ bản:* ghép đủ lệnh theo Bước 2–9, vẽ được hình vuông.",
+            "- *Mức nâng cao:* thêm lệnh “nói Xin chào các bạn!” cho giống Hình 66; đổi màu bút trong lệnh chọn bút màu."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo",
+          "lines": [
+            "- HS nháy nút toàn màn hình ở góc trên bên phải sân khấu, nháy cờ xanh, nhấn ESC để quay lại; chọn Tập tin → Lưu về máy tính, chọn thư mục tên mình, đặt tên Robot 2; thoát bằng nút X."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận",
+          "lines": [
+            "- GV nhận xét; nêu lỗi hay gặp: đặt bút sau lệnh di chuyển nên mất cạnh đầu, chọn lệnh xoay phải nên hình vẽ quay ngược chiều."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Chương trình có 18 lệnh: Khi bấm vào cờ xanh, Xoá tất cả, đặt bút, chọn bút màu, 4 nhóm (di chuyển 100 bước, xoay trái 90 độ, đợi 1 giây), nói Xin chào các bạn!, nhấc bút.",
+        "- Mèo vẽ hình vuông cạnh 100 bước, dừng 1 giây ở mỗi góc, cuối cùng nói “Xin chào các bạn!”.",
+        "- Tệp Robot 2 nằm trong thư mục tên em."
+      ]
+    },
+    {
+      "minutes": 5,
+      "muc_tieu": "Chỉnh sửa chương trình để khắc phục lỗi hiển thị và vẽ hình mới.",
+      "noi_dung": "Vận dụng 1 và 2 (SGK trang 67): thêm lệnh đặt kiểu xoay trái - phải; tạo chương trình mèo vẽ hình tam giác với góc quay 120 độ (Hình 69).",
+      "san_pham": "Chương trình có lệnh đặt kiểu xoay; chương trình vẽ tam giác (HS nâng cao).",
+      "danh_gia": "GV chạy thử chương trình của 2–3 HS trên máy chiếu.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV chiếu hình mèo bị lộn ngược khi quay và đường đi tam giác:",
+            {
+              "fig": "VD1"
+            },
+            {
+              "fig": "69"
+            }
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- *Mức cơ bản:* mở Robot 2, thêm lệnh “đặt kiểu xoay trái - phải” (nhóm Chuyển động) ngay sau lệnh Khi bấm vào cờ xanh, chạy thử.",
+            "- *Mức nâng cao:* tạo chương trình vẽ tam giác: lặp 3 lần nhóm “di chuyển 100 bước – xoay 120 độ”."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo",
+          "lines": [
+            "- 2 HS chạy sản phẩm, cả lớp nhận xét."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, dặn dò",
+          "lines": [
+            "- GV dặn ôn Bài 13, 14 cho tiết Ôn tập Đánh giá định kỳ 4."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Có lệnh đặt kiểu xoay trái - phải, mèo chỉ quay mặt sang trái hoặc phải, không bị lộn ngược khi hướng thay đổi.",
+        "- Tam giác: Khi bấm vào cờ xanh, Xoá tất cả, đặt bút, rồi 3 lần (di chuyển 100 bước, xoay 120 độ), nhấc bút; 3 × 120 = 360 độ nên mèo quay về hướng ban đầu và hình khép kín."
+      ]
+    }
+  ],
+  "rubric": [
+    {
+      "tieu_chi": "Thêm nhóm lệnh và sửa giá trị",
+      "T": "Tự thêm nhóm Bút vẽ, sửa đúng 100 bước và 90 độ, chọn đúng chiều xoay.",
+      "H": "Làm được khi GV chỉ lại vị trí biểu tượng mở rộng.",
+      "C": "Chưa thêm được nhóm Bút vẽ."
+    },
+    {
+      "tieu_chi": "Chương trình “Điều khiển rô-bốt”",
+      "T": "Đủ lệnh như Hình 66, mèo vẽ kín hình vuông, đã lưu Robot 2.",
+      "H": "Mèo vẽ được hình vuông nhưng thiếu lệnh nói hoặc chưa lưu đúng thư mục.",
+      "C": "Mèo chưa vẽ được hình vuông."
+    },
+    {
+      "tieu_chi": "Vận dụng",
+      "T": "Thêm đúng lệnh đặt kiểu xoay và vẽ được hình tam giác.",
+      "H": "Thêm đúng lệnh đặt kiểu xoay.",
+      "C": "Chưa sửa được chương trình."
+    }
+  ]
+}

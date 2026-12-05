@@ -1,0 +1,197 @@
+{
+ "grade": 4,
+ "grade_label": "lớp 4",
+ "subject": "Tin học",
+ "topic": "Chủ đề 6: Giải quyết vấn đề với sự trợ giúp của máy tính",
+ "lesson_no": "13–14",
+ "kind": "on_tap",
+ "khbd_spec": "scripts/khbd/specs/lop4/L4_OT4.json",
+ "figures_from": null,
+ "output": "KHBD_Tin_học/Lớp_4/Tuần_33/Slide_Tin_hoc_Lớp_4_Tiet32_On_tap_Danh_gia_dinh_ky_4.pptx",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Ôn tập Đánh giá định kỳ 4",
+   "lines": [
+    "Bài 13, 14",
+    "SGK Tin học 4, trang 59–67"
+   ]
+  },
+  {
+   "type": "question",
+   "badge": "Khởi động",
+   "title": "Trò chơi: Màu nào – nhóm nấy",
+   "question": "Thầy cô chiếu một lệnh Scratch. Em nói **tên nhóm lệnh** và lệnh đó **làm gì** nhé!",
+   "hints": [
+    "Cờ xanh: **Sự kiện**; đi 10 bước: **Chuyển động**",
+    "Đợi 1 giây: **Điều khiển**; đặt bút: **Bút vẽ**",
+    "Nói Xin chào!: **Hiển thị**; Meow: **Âm thanh**"
+   ]
+  },
+  {
+   "type": "summary",
+   "title": "Sơ đồ tư duy: Scratch",
+   "center": "Scratch",
+   "branches": [
+    "Chương trình: các câu lệnh theo thứ tự",
+    "Màn hình: nhóm lệnh, vùng tạo chương trình, sân khấu",
+    "Cờ xanh: chạy; tròn đỏ: dừng",
+    "Kéo thả, ghép, xoá lệnh",
+    "Mở, lưu: Tập tin → Mở / Lưu về máy tính",
+    "Thêm nhóm mở rộng; sửa số trong ô"
+   ]
+  },
+  {
+   "type": "knowledge",
+   "title": "Bài 13. Chơi với máy tính",
+   "points": [
+    "Dùng **ngôn ngữ lập trình** để điều khiển nhân vật; mỗi chỉ dẫn là một **câu lệnh**",
+    "**Chương trình**: các câu lệnh xếp theo thứ tự xác định",
+    "Mở: **Tập tin → Mở từ máy tính**; thoát: **X → Leave**"
+   ]
+  },
+  {
+   "type": "knowledge",
+   "title": "Bài 14. Lập trình trực quan",
+   "points": [
+    "Lệnh **cùng màu** với nhóm lệnh của nó",
+    "Kéo thả lệnh, ghép thành **khối lệnh** chạy từ trên xuống",
+    "Xoá lệnh: **kéo trả lại** khu vực nhóm lệnh",
+    "Nhóm **Bút vẽ**: thêm từ danh sách mở rộng"
+   ]
+  },
+  {
+   "type": "quiz",
+   "title": "Câu 1",
+   "question": "Chương trình máy tính là:",
+   "options": [
+    "Một trò chơi",
+    "Các câu lệnh theo thứ tự xác định",
+    "Một nhân vật",
+    "Một phông nền"
+   ],
+   "answer": 1
+  },
+  {
+   "type": "quiz",
+   "title": "Câu 2",
+   "question": "Nút **tròn màu đỏ** trên màn hình Scratch dùng để:",
+   "options": [
+    "Chạy chương trình",
+    "Chọn ngôn ngữ",
+    "Dừng chương trình",
+    "Lưu tệp"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "quiz",
+   "title": "Câu 3",
+   "question": "Lệnh **đợi 1 giây** thuộc nhóm lệnh:",
+   "options": [
+    "Chuyển động",
+    "Sự kiện",
+    "Điều khiển",
+    "Bút vẽ"
+   ],
+   "answer": 2
+  },
+  {
+   "type": "quiz",
+   "title": "Câu 4",
+   "question": "Muốn **xoá** một lệnh khỏi chương trình, em:",
+   "options": [
+    "Kéo lệnh trả lại khu vực nhóm lệnh",
+    "Nháy cờ xanh",
+    "Nháy nút tròn đỏ",
+    "Chọn Leave"
+   ],
+   "answer": 0
+  },
+  {
+   "type": "quiz",
+   "title": "Câu 5",
+   "question": "Để mèo vẽ **hình tam giác đều**, sau mỗi cạnh mèo cần xoay:",
+   "options": [
+    "60 độ",
+    "90 độ",
+    "120 độ",
+    "180 độ"
+   ],
+   "answer": 2,
+   "explain": "3 × 120 = 360 độ, hình khép kín."
+  },
+  {
+   "type": "steps",
+   "badge": "Thực hành",
+   "title": "Mèo vẽ hình chữ nhật",
+   "steps": [
+    "**Khi bấm vào cờ xanh** → Xoá tất cả → **đặt bút**",
+    "Di chuyển **150** bước → xoay **90** độ",
+    "Di chuyển **80** bước → xoay **90** độ; lặp lại 1 lần nữa",
+    "**Nhấc bút**, lưu tên **ChuNhat_tên em**"
+   ]
+  },
+  {
+   "type": "practice",
+   "title": "Thực hành: Hình chữ nhật",
+   "basic": [
+    "Mở **Robot 2**",
+    "Cạnh 1 và 3: **150** bước; cạnh 2 và 4: **80** bước",
+    "Lưu với tên **ChuNhat_tên em**"
+   ],
+   "advanced": [
+    "Tạo chương trình **mới từ đầu**",
+    "Thêm lệnh **đặt kiểu xoay trái - phải**",
+    "Thêm lệnh nói **Hình chữ nhật đây!**"
+   ]
+  },
+  {
+   "type": "truefalse",
+   "title": "Lỗi hay gặp",
+   "items": [
+    [
+     "Quên lệnh đặt bút thì mèo không vẽ ra hình.",
+     true,
+     ""
+    ],
+    [
+     "Các lần xoay phải cùng một chiều để hình khép kín.",
+     true,
+     ""
+    ],
+    [
+     "Đặt hai cạnh dài liền nhau vẫn được hình chữ nhật.",
+     false,
+     "Dài – ngắn xen kẽ"
+    ]
+   ]
+  },
+  {
+   "type": "selfcheck",
+   "title": "Em tự đánh giá kĩ năng Scratch",
+   "levels": [
+    [
+     "Thành thạo: mở, chạy, dừng, thoát; gọi tên vùng màn hình",
+     "Thành thạo: tìm lệnh, ghép, xoá, sửa số, lưu tệp"
+    ],
+    [
+     "Làm được khi nhìn hướng dẫn",
+     "Còn quên thêm nhóm Bút vẽ"
+    ],
+    [
+     "Cần luyện thêm",
+     "Ghi kế hoạch ôn, ví dụ tự lưu tệp với tên mới"
+    ]
+   ]
+  },
+  {
+   "type": "thanks",
+   "title": "Các em ôn tập rất tốt!",
+   "homework": [
+    "Tiết sau: **Đánh giá định kỳ 4** – trắc nghiệm và tạo chương trình Scratch",
+    "Nhớ thoát Scratch, xếp gọn chuột, bàn phím"
+   ]
+  }
+ ]
+}

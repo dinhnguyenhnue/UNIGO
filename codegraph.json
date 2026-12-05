@@ -1,0 +1,18 @@
+{
+  "exclude": ["scratch/", ".agents/runs/", "**/__pycache__/**", "Website_on_tap/**/vendor/**"],
+  "deprioritize": [
+    "scripts/generate_khbd_*",
+    "scripts/generate_slides_*",
+    "scripts/generate_khdh_*",
+    "scripts/generate_de_*",
+    "scripts/sync_*",
+    "scripts/create_slides_*",
+    "scripts/fix_*",
+    "scripts/copy_*",
+    "scripts/update_nls_*",
+    "scripts/verify_*",
+    "scripts/extract_*",
+    "scripts/crop_*",
+    "scripts/build_clb_*"
+  ]
+}

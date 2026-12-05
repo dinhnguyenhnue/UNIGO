@@ -1,0 +1,305 @@
+{
+ "grade": 4,
+ "kind": "bai_hoc",
+ "classes": [
+  "4C1"
+ ],
+ "teach_dates": {
+  "4C1": "04/01/2027"
+ },
+ "subject": "Tin học",
+ "topic": "Chủ đề 5: Ứng dụng tin học",
+ "lesson_no": "10",
+ "lesson_title": "Phần mềm soạn thảo văn bản",
+ "tiet_in_lesson": 1,
+ "tiet_total": 2,
+ "ppct": 22,
+ "week": 23,
+ "prep_date": "02/01/2027",
+ "duration": 35,
+ "sgk_pages": "43–46",
+ "output": "KHBD_Tin_học/Lớp_4/Tuần_23/KHBD_Tin_hoc_Lớp_4_Tiet22_Bai_10_Phan_mem_soan_thao_van_ban_Tiet_1.docx",
+ "figures_from": "KHBD_Tin_học/Lớp_4/_hinh_SGK/Bai_10/figures.json",
+ "yccd": [
+  "Nhận biết biểu tượng, khởi động phần mềm Word.",
+  "Soạn thảo văn bản tiếng Việt có dấu, thực hiện thao tác chọn, xóa, lưu bài."
+ ],
+ "knowledge": [
+  "Phần mềm soạn thảo văn bản: công cụ để gõ, chỉnh sửa, trình bày và lưu văn bản.",
+  "Ba thành phần chính của màn hình làm việc: dải lệnh, con trỏ soạn thảo, vùng soạn thảo.",
+  "Biểu tượng chữ W của phần mềm Word và cách khởi động bằng nháy đúp chuột.",
+  "Phím Enter để xuống dòng sang đoạn mới, phím Shift để gõ chữ hoa; lệnh Save trong bảng chọn File để lưu tệp."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLa",
+   "text": "Khởi động Word từ biểu tượng chữ W trên màn hình nền, gõ đoạn văn Cây gạo có chữ hoa, có dấu và lưu thành tệp CayGao",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "code": "NLd",
+   "text": "Chọn phần mềm soạn thảo văn bản thay cho phần mềm trình chiếu khi cần viết một bài văn hay một lá thư dài",
+   "acts": [
+    1,
+    4
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "3.1",
+   "desc": 0,
+   "text": "HS gõ đoạn văn Cây gạo vào vùng soạn thảo, dùng Enter tách dòng ghi nguồn và Shift để viết hoa tên riêng Vũ Tú Nam",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "code": "5.2",
+   "desc": 1,
+   "text": "HS nhận ra Word là công cụ phù hợp để viết văn bản dài và phân biệt nó với biểu tượng PowerPoint, Chrome, phần mềm luyện gõ ở câu Luyện tập 1",
+   "acts": [
+    1,
+    4
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Kể cho bạn cùng bàn những lần mình đã gõ chữ trên máy tính và cùng chỉ ra dải lệnh, con trỏ soạn thảo, vùng soạn thảo trên Hình 39",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "name": "Tự chủ và tự học",
+   "text": "Tự dò đoạn Cây gạo đã gõ với Hình 42 để tìm chữ thiếu dấu trước khi lưu",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Chăm chỉ",
+   "text": "Gõ hết đoạn văn Cây gạo, kể cả hai dòng ghi tên bài, tác giả và bộ sách",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Trung thực",
+   "text": "Giữ nguyên dòng ghi tác giả Vũ Tú Nam và nguồn SGK Tiếng Việt 3 khi chép lại đoạn văn của người khác",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính có Microsoft Word, máy chiếu; một trang chiếu ngắn từ Bài 8 và một lá thư dài khoảng nửa trang để so sánh ở phần khởi động.",
+   "Hình SGK đã trích: Hình 39, Hình 42 và các biểu tượng của câu Luyện tập 1 (SGK Tin học 4, trang 43, 45, 46).",
+   "Thư mục mang tên từng HS trên ổ đĩa của máy thực hành."
+  ],
+  "hs": [
+   "SGK Tin học 4 (Kết nối tri thức với cuộc sống), trang 43–46.",
+   "Máy tính phòng thực hành."
+  ]
+ },
+ "methods": [
+  "Dạy học trực quan: so sánh trang chiếu ngắn với một lá thư dài để thấy nhu cầu dùng phần mềm soạn thảo.",
+  "Thực hành theo hướng dẫn từng bước (GV làm mẫu khởi động và gõ câu đầu – HS tự gõ phần còn lại).",
+  "Kĩ thuật chia sẻ cặp đôi, giơ thẻ A/B/C/D."
+ ],
+ "activities": [
+  {
+   "minutes": 5,
+   "muc_tieu": "Nhận ra phần mềm trình chiếu không phù hợp khi cần viết văn bản dài.",
+   "noi_dung": "So sánh một trang chiếu của Bài 8 với một lá thư dài; trả lời câu hỏi của phần Khởi động (SGK trang 43).",
+   "san_pham": "Ý kiến của HS về phần mềm nên dùng để viết lá thư.",
+   "danh_gia": "Hỏi – đáp; GV ghi nhận lí do HS đưa ra (trang chiếu cần ngắn gọn, không đủ chỗ cho bài viết dài).",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV chiếu lần lượt trang chiếu “Hồ Hoàn Kiếm” và một lá thư dài gửi bạn kể về ngày Tết, hỏi: Muốn viết lá thư này, em có nên gõ vào phần mềm trình chiếu không? Vì sao?"
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS quan sát, trao đổi với bạn cùng bàn trong 1 phút."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- 2–3 HS trả lời; các bạn khác bổ sung."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV nêu câu hỏi trong phần Khởi động (SGK trang 43): vậy phần mềm nào phù hợp để viết bài văn, lá thư? Bài 10 sẽ giúp em trả lời."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Văn bản trên trang chiếu cần ngắn gọn để người nghe dễ nắm ý; lá thư, bài văn dài cần một phần mềm khác – phần mềm soạn thảo văn bản."
+   ]
+  },
+  {
+   "minutes": 12,
+   "muc_tieu": "Biết công dụng của phần mềm soạn thảo văn bản và các thành phần chính của màn hình làm việc.",
+   "noi_dung": "Hoạt động 1 “Sử dụng phần mềm soạn thảo văn bản” (SGK trang 43), Hình 39, đoạn giới thiệu con trỏ soạn thảo và hộp kiến thức (SGK trang 44), câu hỏi chọn câu ghép đúng (SGK trang 44).",
+   "san_pham": "Lời kể của HS về việc đã gõ chữ trên máy tính; tên ba thành phần trên Hình 39; đáp án câu hỏi trang 44.",
+   "danh_gia": "Giơ thẻ A/B/C/D cho câu hỏi trang 44; GV gọi HS chọn D giải thích lại.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV nêu câu hỏi Hoạt động 1: Em đã soạn thảo văn bản trên máy tính khi làm việc gì? Em đã dùng phần mềm nào?",
+      "- GV chiếu màn hình làm việc của Word, yêu cầu HS tìm ba thành phần được chú thích:",
+      {
+       "fig": "39"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS chia sẻ cặp đôi, đọc đoạn văn về con trỏ soạn thảo (SGK trang 44).",
+      "- *Mức cơ bản:* chỉ đúng trên Hình 39 dải lệnh, con trỏ soạn thảo, vùng soạn thảo.",
+      "- *Mức nâng cao:* đọc tên ít nhất ba tab trên dải lệnh ở Hình 39 (File, Home, Insert, Page Layout...) và nói con trỏ dịch đi đâu sau khi gõ một chữ."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- 2 HS lên chỉ trên màn chiếu; cả lớp giơ thẻ cho câu hỏi “Trong phần mềm soạn thảo văn bản, em có thể...” (SGK trang 44)."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV chốt kiến thức (cột bên phải)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Hoạt động 1: HS đã gõ chữ trên trang chiếu ở Bài 7, 8 (phần mềm PowerPoint), luyện gõ ở Bài 2.",
+    "- Dải lệnh nằm trên cùng, chứa các tab File, Home, Insert...; vùng soạn thảo là vùng trắng lớn; con trỏ soạn thảo là vạch đứng nhấp nháy. Gõ một phím thì chữ hiện ở vị trí con trỏ và con trỏ dịch sang phải.",
+    "- Câu hỏi trang 44: chọn A, B, C; D sai vì khám phá thế giới tự nhiên không phải việc của phần mềm soạn thảo.",
+    "**Chốt kiến thức** (theo SGK trang 44): Phần mềm soạn thảo văn bản dùng để gõ, sửa, trình bày và lưu văn bản; chữ gõ vào xuất hiện ở chỗ con trỏ soạn thảo."
+   ]
+  },
+  {
+   "minutes": 13,
+   "muc_tieu": "Khởi động được Word, gõ được đoạn văn tiếng Việt có chữ hoa, có dấu và lưu vào thư mục của mình.",
+   "noi_dung": "Nhiệm vụ 1, Bước 1–3 (SGK trang 45–46): gõ đoạn văn trích bài Cây gạo; Nhiệm vụ 2 (SGK trang 46): lưu tệp với tên CayGao và thoát Word.",
+   "san_pham": "Tệp CayGao trong thư mục tên HS, có đủ đoạn văn và hai dòng ghi nguồn.",
+   "danh_gia": "GV đi các máy, kiểm tra theo bảng kiểm: đúng chữ hoa đầu câu, có dấu, có hai dòng nguồn, tệp đúng tên CayGao trong thư mục tên em.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV làm mẫu: tìm biểu tượng chữ W trên màn hình nền, nháy đúp để mở Word, nháy chuột vào vùng soạn thảo cho con trỏ nhấp nháy, gõ câu đầu “Từ xa nhìn lại, cây gạo sừng sững như một tháp đèn khổng lồ.”",
+      "- GV nhắc hai lưu ý ở SGK trang 46: nhấn Enter để xuống dòng sang đoạn mới; nhấn giữ Shift khi gõ chữ hoa.",
+      "- HS gõ tiếp cho giống Hình 42:",
+      {
+       "fig": "42"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- *Mức cơ bản:* gõ ba câu của đoạn văn và dòng “Trích bài Cây gạo - Vũ Tú Nam”.",
+      "- *Mức nâng cao:* gõ đủ cả hai dòng ghi nguồn, tự đọc soát và sửa chữ thiếu dấu trước khi lưu.",
+      "- HS chọn File → Save, trong cửa sổ Save As chọn thư mục tên mình, gõ tên CayGao, nháy Save; nháy nút X ở góc trên bên phải để thoát Word."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- 2 HS mở lại thư mục của mình trên máy chiếu để cả lớp thấy tệp CayGao."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV nhận xét; nêu lỗi hay gặp: quên nháy vào vùng soạn thảo nên chữ không hiện, để nguyên tên tệp do máy tự đặt."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Đoạn văn gồm ba câu, các chữ đầu câu “Từ”, “Hàng” viết hoa; dòng “Trích bài Cây gạo - Vũ Tú Nam - SGK Tiếng Việt 3 - Tập 2” và dòng “(Bộ sách Kết nối tri thức với cuộc sống)” nằm ở hai đoạn riêng nhờ phím Enter.",
+    "- Khi lưu, máy tự gợi ý tên tệp là các chữ đầu tiên của văn bản (“Từ xa nhìn lại...”); HS sửa thành CayGao như lưu ý ở SGK trang 46.",
+    "- Tệp CayGao nằm trong thư mục tên em; Word đã đóng."
+   ]
+  },
+  {
+   "minutes": 5,
+   "muc_tieu": "Phân biệt được biểu tượng Word với biểu tượng các phần mềm đã học.",
+   "noi_dung": "Câu Luyện tập 1 (SGK trang 46) và câu hỏi mở rộng: em sẽ dùng Word để làm những việc gì?",
+   "san_pham": "Đáp án câu Luyện tập 1; hai việc HS định dùng Word.",
+   "danh_gia": "Cả lớp giơ thẻ; GV hỏi nhanh 3 HS về việc định dùng Word.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV chiếu bốn biểu tượng của câu Luyện tập 1, hỏi biểu tượng nào là của phần mềm soạn thảo văn bản:",
+      {
+       "fig": "LT1"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS chọn đáp án, gọi tên cả bốn biểu tượng; nghĩ hai việc em có thể làm bằng Word."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- HS giơ thẻ; 3 HS nêu việc định làm bằng Word."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, dặn dò",
+     "lines": [
+      "- GV khen HS nhận đúng biểu tượng; dặn tiết sau học cách xoá chữ gõ sai (SGK trang 44–45)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Luyện tập 1: đáp án B (chữ W – Word). A là PowerPoint, C là trình duyệt Chrome, D là phần mềm luyện gõ.",
+    "- Ví dụ việc dùng Word: viết thư cho ông bà, gõ bài văn tả cây, làm thời gian biểu."
+   ]
+  }
+ ],
+ "rubric": [
+  {
+   "tieu_chi": "Hiểu phần mềm soạn thảo văn bản",
+   "T": "Nêu đúng bốn việc phần mềm làm được, chỉ đúng ba thành phần trên Hình 39 và nhận đúng biểu tượng W.",
+   "H": "Chỉ đúng hai thành phần, nhận đúng biểu tượng W.",
+   "C": "Chưa nhận ra biểu tượng hoặc các thành phần màn hình."
+  },
+  {
+   "tieu_chi": "Gõ đoạn văn Cây gạo",
+   "T": "Gõ đủ đoạn văn và hai dòng nguồn, đúng chữ hoa, đúng dấu, xuống dòng bằng Enter.",
+   "H": "Gõ đủ ba câu, còn 1–3 lỗi dấu hoặc chữ hoa.",
+   "C": "Gõ chưa xong câu thứ hai hoặc sai nhiều dấu."
+  },
+  {
+   "tieu_chi": "Lưu tệp",
+   "T": "Tự lưu tệp tên CayGao vào thư mục tên mình và thoát Word đúng cách.",
+   "H": "Lưu được khi GV nhắc chọn thư mục hoặc sửa tên.",
+   "C": "Chưa lưu được tệp."
+  }
+ ]
+}

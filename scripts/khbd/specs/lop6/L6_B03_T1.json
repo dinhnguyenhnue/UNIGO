@@ -1,0 +1,265 @@
+{
+  "grade": 6,
+  "kind": "bai_hoc",
+  "classes": [
+    "6A1"
+  ],
+  "teach_dates": {
+    "6A1": "11/09/2026"
+  },
+  "teach_date": "11/09/2026",
+  "prep_date": "05/09/2026",
+  "subject": "Tin học",
+  "topic": "Chủ đề 1. Máy tính và cộng đồng",
+  "lesson_no": "3",
+  "lesson_title": "Thông tin trong máy tính",
+  "tiet_in_lesson": 1,
+  "tiet_total": 2,
+  "ppct": 5,
+  "week": 6,
+  "duration": 45,
+  "sgk_pages": "13–15",
+  "output": "KHBD_Tin_học/Lớp_6/Tuần_06/KHBD_Tin_hoc_Lớp_6_Tiet05_Bai_3_Thong_tin_trong_may_tinh_Tiet_1.docx",
+  "figures": {
+    "A": {
+      "file": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_03/h1_4.png",
+      "caption": "Hình 1.4. Mã hoá chữ A theo từng hàng (SGK Tin học 6, tr. 14)."
+    }
+  },
+  "knowledge": [
+    "Hai kí hiệu 0 và 1 trong biểu diễn thông tin. Bit là đơn vị nhỏ nhất trong lưu trữ thông tin.",
+    "Quy tắc mã hoá các số từ 0 đến 7 bằng ba lần chia đôi và quy ước biểu diễn ảnh đen trắng theo từng hàng."
+  ],
+  "yccd": [
+    "Giải thích cách dùng hai kí hiệu 0 và 1 để biểu diễn thông tin. Nhận biết bit là đơn vị nhỏ nhất trong lưu trữ thông tin.",
+    "Mã hoá một số từ 0 đến 7 bằng ba lần chia đôi và biểu diễn ảnh đen trắng theo từng hàng."
+  ],
+  "nl_dac_thu": [
+    {
+      "code": "NLa",
+      "text": "Tạo và chỉnh sửa hình đen trắng bằng các ô trên trang tính.",
+      "acts": [
+        3,
+        4
+      ]
+    },
+    {
+      "code": "NLc",
+      "text": "Dùng ba lần chia đôi để mã hoá một số và kiểm tra bằng cách giải mã ngược.",
+      "acts": [
+        2,
+        3
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "3.1",
+      "desc": 0,
+      "text": "Tạo một biểu tượng 4 × 4 trên trang tính, chỉ cho bạn cách đổi màu một ô và mô tả bit thay đổi tương ứng.",
+      "acts": [
+        3,
+        4
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Tự ghi ba lần chọn nửa khoảng trước khi so đáp án.",
+      "acts": [
+        2
+      ]
+    },
+    {
+      "name": "Giao tiếp và hợp tác",
+      "text": "Thống nhất quy ước màu và chiều đọc trước khi trao đổi bản mã.",
+      "acts": [
+        3,
+        4
+      ]
+    },
+    {
+      "name": "Giải quyết vấn đề và sáng tạo",
+      "text": "Phát hiện hàng bị đọc ngược bằng cách dựng lại hình từ dãy bit.",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trung thực",
+      "text": "Ghi đúng dãy bit đã gửi và đánh dấu ô sửa sau khi đối chiếu.",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Trách nhiệm",
+      "text": "Kiểm tra đủ bốn hàng trước khi giao bản mã cho bạn.",
+      "acts": [
+        3,
+        4
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Máy chiếu và máy tính cho từng cặp học sinh, có phần mềm bảng tính."
+    ],
+    "hs": [
+      "SGK Tin học 6, tr. 13–15. Phiếu tám số từ 0 đến 7, lưới ô vuông và trang tính trống."
+    ]
+  },
+  "activities": [
+    {
+      "minutes": 5,
+      "muc_tieu": "Giải thích vì sao cần thống nhất nghĩa của hai tín hiệu.",
+      "noi_dung": "Hai bạn truyền câu trả lời chỉ bằng hai mặt của một thẻ, liên hệ tình huống SGK tr. 13.",
+      "san_pham": "Quy ước hai mặt thẻ và một câu trả lời giải mã được.",
+      "danh_gia": "HS giải thích được vai trò của quy ước bằng chính lượt truyền tin.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "GV hỏi: Nếu chỉ được giơ một trong hai mặt thẻ, em báo cho bạn biết cửa đang mở hay đóng bằng cách nào?"
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "Mỗi cặp tự gán một mặt cho mỗi trạng thái, thử gửi và nhận hai lượt."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Một cặp trình diễn. GV hỏi điều gì xảy ra nếu người nhận hiểu ngược hai mặt."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "Đổi quy ước rồi thử lại. GV dẫn vào cách máy tính dùng hai kí hiệu."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Ví dụ: mặt 0 là đóng, mặt 1 là mở. Cùng thẻ 1 có thể bị hiểu sai nếu hai bạn chưa thống nhất."
+      ]
+    },
+    {
+      "minutes": 15,
+      "muc_tieu": "Mã hoá số bằng ba bit và đọc được một hàng điểm ảnh.",
+      "noi_dung": "Chia đôi dãy 0–7 (SGK tr. 13). Đối chiếu hình chữ A và các ví dụ chữ viết, âm thanh ở tr. 14.",
+      "san_pham": "Đường đi đến số 5, bản giải mã 011 và dãy bit của hàng đầu chữ A.",
+      "danh_gia": "Đạt khi HS giải thích được cả chiều mã hoá và giải mã, chỉ đúng hai ô tô trên hàng đầu.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "GV viết các số 0–7 theo thứ tự. Quy ước nửa trái ghi 0, nửa phải ghi 1. Hỏi: Đường đến số 5 gồm những lần chọn nào?"
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS khoanh 4–7, rồi 4–5, rồi 5. Đổi vai để tìm số ứng với 011. Quan sát hình chữ A, đọc hàng đầu từ trái sang phải, ô tô là 1.",
+            {
+              "fig": "A"
+            }
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Một nhóm giải thích từng bit của 101. Nhóm khác đối chiếu hàng đầu với Hình 1.4 và cho biết vì sao dãy biểu diễn một hàng có tám bit."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV đối chiếu cách biểu diễn chữ, hình và âm thanh ở tr. 14. HS nêu điểm chung và giải thích một bit biểu diễn được bao nhiêu trạng thái."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "5 → 101. Ngược lại, 011 dẫn tới 0–3, rồi 2–3, cuối cùng là 3. Hàng đầu hình A là 00011000.",
+        "Chốt kiến thức: Một bit nhận giá trị 0 hoặc 1. Theo quy tắc mã hoá thích hợp, dãy bit có thể biểu diễn số, văn bản, hình ảnh và âm thanh."
+      ]
+    },
+    {
+      "minutes": 15,
+      "muc_tieu": "Tạo và kiểm tra một biểu tượng số đơn giản.",
+      "noi_dung": "Thực hành trên trang tính theo nguyên tắc điểm ảnh của SGK tr. 14–15.",
+      "san_pham": "Trang tính 4 × 4 và bốn hàng bit đủ để bạn dựng lại hình.",
+      "danh_gia": "Đối chiếu 16 ô với 16 bit và quan sát một thao tác chỉnh màu trên máy.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "GV giao mẫu chữ T gồm hàng đầu tô kín và ba hàng dưới chỉ tô ô thứ hai. Quy ước đọc từ trên xuống, trái sang phải."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "Mức cơ bản: HS tô ô trên trang tính rồi ghi từng hàng bit. Mức nâng cao: đổi màu đúng một ô và dự đoán vị trí bit thay đổi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Các cặp đổi riêng bản mã, dựng lại hình rồi mở hai trang tính để so sánh. Bạn nhận chỉ ra hàng đầu tiên có sai khác nếu có."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV yêu cầu một HS chỉ trên máy cách chỉnh một điểm ảnh. Cặp có sai khác tự sửa mã hoặc hình và nêu nguyên nhân."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Mẫu chữ T: 1111 / 0100 / 0100 / 0100. Nếu tô thêm ô cuối hàng 4 thì hàng 4 thành 0101. Mỗi ô đổi màu làm thay đổi đúng một bit trong mô hình này."
+      ]
+    },
+    {
+      "minutes": 10,
+      "muc_tieu": "Vận dụng quy ước mã để truyền hình do học sinh tự thiết kế.",
+      "noi_dung": "Thiết kế một kí hiệu riêng và kiểm tra khả năng tái tạo, vận dụng SGK tr. 14–15.",
+      "san_pham": "Một bản mã kèm hướng dẫn đọc và hình do bạn giải mã.",
+      "danh_gia": "Kiểm tra ba điểm: đủ 16 bit, quy ước rõ, hình dựng lại khớp từng ô.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "GV giao nhiệm vụ tạo một kí hiệu 4 × 4 dùng cho hộp đồ dùng của nhóm."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS tự vẽ trên trang tính, ghi mã rồi gửi cho bạn kèm quy ước. Bạn nhận không nhìn hình gốc."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai bạn đối chiếu bản dựng và bản gốc. Nếu hai hình khác nhau, xác định khác ở hàng, cột nào."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV chọn một cặp giải thích vì sao phải gửi cả chiều đọc và độ dài hàng."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Ví dụ dấu cộng: 0100 / 1110 / 0100 / 0000. Chấp nhận mọi thiết kế có bản dựng khớp hình gốc."
+      ]
+    }
+  ]
+}

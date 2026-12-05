@@ -1,0 +1,331 @@
+{
+ "grade": 8,
+ "classes": [
+  "8A1"
+ ],
+ "subject": "Tin học",
+ "kind": "bai_hoc",
+ "topic": "Chủ đề 4: Ứng dụng tin học",
+ "lesson_no": "10a",
+ "lesson_title": "Định dạng nâng cao cho trang chiếu",
+ "tiet_in_lesson": 1,
+ "tiet_total": 2,
+ "ppct": 22,
+ "week": 22,
+ "prep_date": "26/12/2026",
+ "teach_date": "01/01/2027",
+ "teach_dates": {
+  "8A1": "01/01/2027"
+ },
+ "duration": 45,
+ "sgk_pages": "46–47",
+ "output": "KHBD_Tin_học/Lớp_8/Tuần_22/KHBD_Tin_hoc_Lớp_8_Tiet22_Bai_10a_Dinh_dang_nang_cao_cho_trang_chieu_Tiet_1.docx",
+ "figures_from": "KHBD_Tin_học/Lớp_8/_hinh_SGK/Bai_10a/figures.json",
+ "yccd": [
+  "Chọn màu sắc, cỡ chữ hài hòa với nội dung.",
+  "Đánh số trang, thêm đầu trang và chân trang vào trang chiếu."
+ ],
+ "knowledge": [
+  "Đặc điểm của văn bản trên trang chiếu: ngắn gọn, chỉ nêu ý chính, không cần câu đầy đủ thành phần.",
+  "Cảm giác do màu sắc mang lại: màu nóng (đỏ, da cam, vàng), màu lạnh (xanh, tím), màu trung tính (trắng, đen, be).",
+  "Gam màu chủ đạo phù hợp với chủ đề: lễ hội, giải trí – màu nóng; giáo dục, học tập – màu trung tính; nghệ thuật, tri ân – màu lạnh.",
+  "Nguyên tắc phối màu: kết hợp màu cùng nhóm, không dùng quá nhiều màu trên một trang, màu chữ tương phản cao với màu nền.",
+  "Số trang, đầu trang, chân trang của bài trình chiếu và những thông tin thường đặt ở đó."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLc",
+   "text": "So sánh đoạn văn bản Hình 10a.1 với trang chiếu Hình 10a.2 để rút ra cách viết văn bản trang chiếu ngắn gọn, chỉ giữ ý chính",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "code": "NLa",
+   "text": "Rút gọn đoạn nội quy phòng máy thành các gạch đầu dòng trên một trang chiếu và đặt màu chữ, màu nền tương phản bằng Font Color và Format Background",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "code": "NLd",
+   "text": "Chọn gam màu nóng, lạnh hoặc trung tính cho ba bài trình chiếu có chủ đề khác nhau và giải thích lựa chọn dựa vào nội dung",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "1.2",
+   "desc": 1,
+   "text": "HS phân tích, đánh giá hai cách trình bày cùng nội dung mục tiêu CLB Tin học (Hình 10a.1 và 10a.2) để chỉ ra cách nào phù hợp với trang chiếu",
+   "acts": [
+    1,
+    2
+   ]
+  },
+  {
+   "code": "3.2",
+   "desc": 0,
+   "text": "HS sửa đoạn văn dài thành trang chiếu gồm ý chính và tinh chỉnh cặp màu chữ – màu nền cho dễ đọc khi trình chiếu",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Thảo luận nhóm 4 người, thống nhất đáp án cho bốn phương án của câu hỏi SGK tr.47 và trình bày lí do loại từng phương án sai",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "name": "Giải quyết vấn đề và sáng tạo",
+   "text": "Phát hiện trang chiếu dùng chữ vàng nhạt trên nền trắng khó đọc và đưa ra cặp màu thay thế",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Trách nhiệm",
+   "text": "Chuẩn bị nội dung cho bài trình chiếu lễ ra mắt CLB Tin học của lớp theo phân công để tiết sau thực hành",
+   "acts": [
+    4
+   ]
+  },
+  {
+   "name": "Chăm chỉ",
+   "text": "Hoàn thành trang chiếu nội quy phòng máy trong thời gian quy định, tự chỉnh lại khi bạn góp ý chữ khó đọc",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính có PowerPoint, máy chiếu; hai trang chiếu minh hoạ phối màu (một trang chữ vàng nhạt trên nền trắng, một trang chữ trắng trên nền xanh đậm).",
+   "Hình SGK đã trích: Hình 10a.1–10a.2 (trang 46) – SGK Tin học 8.",
+   "Đoạn văn “Nội quy phòng máy” (khoảng 60 chữ) in sẵn và lưu trong tệp NoiQuy.docx để HS rút gọn."
+  ],
+  "hs": [
+   "SGK Tin học 8, trang 46–47.",
+   "Máy tính phòng thực hành có PowerPoint."
+  ]
+ },
+ "methods": [
+  "Dạy học so sánh qua cặp ví dụ (văn bản trong tài liệu – văn bản trên trang chiếu).",
+  "Thảo luận nhóm; kĩ thuật khăn trải bàn khi chọn đáp án câu hỏi tr.47.",
+  "Thực hành cá nhân trên máy có phân hoá."
+ ],
+ "activities": [
+  {
+   "minutes": 5,
+   "muc_tieu": "Nêu được những điều cần chú ý khi tạo bài trình chiếu để chuẩn bị tìm hiểu định dạng văn bản, màu sắc trên trang chiếu.",
+   "noi_dung": "Tình huống mở đầu SGK tr.46: bạn An tạo bài trình chiếu cho lễ ra mắt CLB Tin học với mục tiêu ngắn gọn, ấn tượng, sáng tạo.",
+   "san_pham": "Danh sách các điều cần chú ý do lớp nêu, GV ghi lên bảng.",
+   "danh_gia": "Hỏi – đáp; GV nhận xét mức độ đầy đủ của danh sách.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV nêu tình huống của bạn An (SGK tr.46) và hỏi: Theo em, An cần chú ý những gì về chữ, màu sắc, thông tin trên các trang chiếu?"
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS suy nghĩ cá nhân 1 phút, ghi ra nháp ít nhất 2 điều."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 3–4 HS phát biểu; GV ghi thành ba nhóm: “Chữ”, “Màu sắc”, “Thông tin chung của bài”."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV dẫn dắt: tiết này tìm hiểu cách viết và định dạng văn bản, chọn màu cho trang chiếu và những thông tin đặt ở đầu trang, chân trang."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Chữ: ngắn gọn, cỡ chữ đủ lớn để cả phòng đọc được.",
+    "- Màu sắc: hài hoà, hợp chủ đề lễ ra mắt CLB, chữ nổi rõ trên nền.",
+    "- Thông tin chung: tên người trình bày, tên CLB, số trang."
+   ]
+  },
+  {
+   "minutes": 18,
+   "muc_tieu": "Hình thành hiểu biết về đặc điểm văn bản trên trang chiếu, ý nghĩa của màu sắc, nguyên tắc phối màu và vai trò của số trang, đầu trang, chân trang trong bài trình chiếu.",
+   "noi_dung": "Nhiệm vụ 1: Hoạt động 1 (SGK tr.46) với Hình 10a.1, 10a.2 và mục 1 về màu sắc (tr.46–47), câu hỏi chọn phương án đúng (tr.47). Nhiệm vụ 2: Hoạt động 2 và mục 2 (tr.47).",
+   "san_pham": "Câu trả lời Hoạt động 1, Hoạt động 2; bảng phân loại màu của nhóm; đáp án câu hỏi tr.47.",
+   "danh_gia": "Chấm nhanh bảng phân loại màu của nhóm; câu hỏi kiểm tra: “Bài trình chiếu ôn tập môn Toán nên dùng gam màu nào?”.",
+   "steps": [
+    {
+     "name": "Nhiệm vụ 1. Văn bản và màu sắc trên trang chiếu (13 phút)",
+     "lines": []
+    },
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV chiếu Hình 10a.1 và 10a.2, nêu hai câu hỏi của Hoạt động 1: văn bản ở hình nào chi tiết hơn, hình nào ngắn gọn hơn? Văn bản trên trang chiếu có cần viết đủ thành phần câu không?",
+      {
+       "fig": "10a.1-10a.2"
+      },
+      "- GV giao nhóm 4 người đọc mục 1 (SGK tr.46–47), lập bảng: Nhóm màu – Ví dụ màu – Cảm giác – Chủ đề phù hợp."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS trả lời Hoạt động 1 theo cặp, sau đó làm bảng theo nhóm.",
+      "- *Mức cơ bản:* điền đúng ba nhóm màu và cảm giác của mỗi nhóm.",
+      "- *Mức nâng cao:* nêu thêm ví dụ cặp màu cùng nhóm nên kết hợp và cặp màu chữ – nền cần tránh."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 1 nhóm trình bày bảng, các nhóm khác bổ sung.",
+      "- Cả lớp làm câu hỏi SGK tr.47 bằng kĩ thuật khăn trải bàn: mỗi thành viên chọn một phương án, nhóm thống nhất đáp án và lí do."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt kiến thức mục 1 (cột bên phải)."
+     ]
+    },
+    {
+     "name": "Nhiệm vụ 2. Số trang, đầu trang và chân trang (5 phút)",
+     "lines": []
+    },
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV nêu Hoạt động 2 (SGK tr.47): Các trang chiếu có cần đánh số không? Có cần thêm thông tin vào đầu trang, chân trang không? Vì sao?"
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS đọc mục 2 (tr.47), đề xuất nội dung chân trang cho bài trình chiếu lễ ra mắt CLB Tin học."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 HS trả lời; GV so sánh với đầu trang, chân trang của văn bản ở Bài 9a."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt mục 2; cách thực hiện trên PowerPoint sẽ học ở tiết 2."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "**1. Văn bản và màu sắc trên trang chiếu** (SGK tr.46–47)",
+    "- Hoạt động 1: Hình 10a.1 chi tiết, đầy đủ; Hình 10a.2 ngắn gọn. Văn bản trang chiếu không cần đủ thành phần câu, chỉ cần cụm từ nêu ý chính.",
+    "- Màu nóng (đỏ, da cam, vàng): ấm áp, phấn chấn, năng nổ → lễ hội, giải trí.",
+    "- Màu lạnh (xanh, tím): bình tĩnh, hiền hoà, lắng dịu → nghệ thuật, sự kiện tri ân, cần ấn tượng mạnh.",
+    "- Màu trung tính (trắng, đen, be): lịch sự, nhẹ nhàng → giáo dục, học tập.",
+    "- Kết hợp màu cùng nhóm (đỏ, cam, vàng đi với nâu; xanh dương, xanh lục đi với xám); không dùng quá nhiều màu trên một trang; màu chữ tương phản cao với màu nền.",
+    "- Câu hỏi tr.47: đáp án A (văn bản cần ngắn gọn, súc tích); B sai vì càng chi tiết càng khó theo dõi; C, D sai vì nhiều màu, nhiều phông gây rối mắt.",
+    "**Chốt kiến thức** (hộp kiến thức SGK tr.47): Văn bản trên trang chiếu được định dạng để màu sắc, cỡ chữ hài hoà, hợp với nội dung; định dạng phù hợp giúp truyền đạt nội dung trình chiếu hiệu quả.",
+    "**2. Số trang, đầu trang và chân trang** (SGK tr.47)",
+    "- Hoạt động 2: nên đánh số trang để người nghe theo dõi, hỏi lại đúng trang; chân trang có thể ghi tên người trình bày, tên CLB, tên trường, ngày trình chiếu.",
+    "- Ví dụ chân trang cho bài của lớp: “CLB Tin học – Trường THCS UNIGO”, số trang, ngày trình chiếu.",
+    "**Chốt kiến thức:** Có thể đánh số trang, thêm đầu trang, chân trang vào các trang chiếu, giống như với văn bản."
+   ]
+  },
+  {
+   "minutes": 15,
+   "muc_tieu": "Vận dụng cách viết văn bản ngắn gọn và nguyên tắc phối màu để tạo một trang chiếu trên máy tính.",
+   "noi_dung": "Rút gọn đoạn văn “Nội quy phòng máy” (tệp NoiQuy.docx) thành một trang chiếu, chọn màu chữ – màu nền tương phản theo mục 1 (SGK tr.47).",
+   "san_pham": "Một trang chiếu “NỘI QUY PHÒNG MÁY” có 4–5 gạch đầu dòng ngắn gọn, phối màu dễ đọc.",
+   "danh_gia": "Bảng kiểm 3 mục: (1) mỗi dòng không quá 8 chữ; (2) không quá 3 màu; (3) chữ đọc rõ từ cuối phòng khi chiếu.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV chiếu đoạn văn: “Khi vào phòng máy, các em cần để cặp sách đúng nơi quy định, không mang đồ ăn, nước uống vào phòng; chỉ bật máy khi có hướng dẫn của thầy cô; không tự ý cài đặt hay xoá phần mềm; cuối giờ tắt máy đúng cách và xếp ghế ngay ngắn.”",
+      "- *Mức cơ bản:* tạo trang chiếu Title and Content, rút gọn đoạn văn thành các gạch đầu dòng, chọn chữ tối trên nền sáng (hoặc ngược lại).",
+      "- *Mức nâng cao:* chọn gam màu chủ đạo phù hợp (nội quy – học tập: gam trung tính) và dùng tối đa 3 màu; tiêu đề cỡ lớn hơn nội dung."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS làm trên máy: đổi màu nền bằng nháy nút phải chuột vào trang → Format Background → Solid fill; đổi màu chữ bằng Home → Font Color.",
+      "- GV hỗ trợ HS chép nguyên câu dài lên trang chiếu."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- GV chiếu 3 bài; cả lớp chấm theo bảng kiểm, đứng ở cuối phòng để thử đọc."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV nhận xét: bài đạt là bài người xem đọc được ngay mà không phải đọc lại."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Gợi ý ý chính: “Để cặp đúng nơi quy định”; “Không mang đồ ăn, nước uống”; “Chỉ bật máy khi có hướng dẫn”; “Không tự cài đặt, xoá phần mềm”; “Tắt máy đúng cách, xếp ghế gọn”.",
+    "- Cặp màu đạt: chữ đen/xanh đậm trên nền trắng hoặc be; chữ trắng trên nền xanh đậm.",
+    "- Lỗi cần sửa: chữ vàng nhạt trên nền trắng, chữ xanh đậm trên nền đen; mỗi dòng một màu khác nhau."
+   ]
+  },
+  {
+   "minutes": 7,
+   "muc_tieu": "Vận dụng hiểu biết về màu sắc để chọn gam màu cho các bài trình chiếu trong học tập, sinh hoạt.",
+   "noi_dung": "Chọn gam màu cho ba bài trình chiếu: (a) Vui Tết Trung thu của lớp 8A1; (b) Ôn tập định lí Pythagore môn Toán; (c) Tri ân thầy cô ngày 20/11. Giao chuẩn bị nội dung bốn trang chiếu Hình 10a.3 (SGK tr.48).",
+   "san_pham": "Câu trả lời của HS kèm lí do; phần nội dung chuẩn bị cho tiết sau.",
+   "danh_gia": "Nhận xét lí do HS đưa ra có dựa vào nội dung chủ đề hay không.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV nêu ba chủ đề (a), (b), (c), yêu cầu HS chọn gam màu nóng, lạnh hoặc trung tính và giải thích."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS trả lời nhanh trên phiếu nhỏ."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- GV gọi ngẫu nhiên 3 HS, mỗi HS một chủ đề; lớp nhận xét."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, giao nhiệm vụ về nhà",
+     "lines": [
+      "- Đọc trước mục 3 “Thực hành: Tạo bài trình chiếu cho lễ ra mắt CLB Tin học” (SGK tr.48–50).",
+      "- Gõ sẵn nội dung bốn trang chiếu theo Hình 10a.3 vào tệp văn bản để tiết sau sao chép sang PowerPoint."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- (a) Trung thu – lễ hội, vui chơi: gam màu nóng (đỏ, cam, vàng).",
+    "- (b) Ôn tập Toán – học tập: gam màu trung tính (trắng, be, đen).",
+    "- (c) Tri ân 20/11: có thể dùng gam màu lạnh (xanh, tím) tạo cảm giác lắng dịu, trang trọng."
+   ]
+  }
+ ]
+}

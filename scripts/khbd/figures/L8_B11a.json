@@ -1,0 +1,12 @@
+{
+ "book": "Tin học 8",
+ "out_dir": "KHBD_Tin_học/Lớp_8/_hinh_SGK/Bai_11a",
+ "figures": {
+  "11a.1": {"src": "SGK/Lớp_8/all_extracted_images/p52_img1_1141x1613.jpeg", "box": [103, 590, 1047, 852], "printed_page": 51, "caption": "Hình 11a.1. Các mẫu trang chiếu"},
+  "11a.2": {"src": "SGK/Lớp_8/all_extracted_images/p53_img1_1141x1613.jpeg", "box": [176, 343, 974, 833], "printed_page": 52, "caption": "Hình 11a.2. Một bản mẫu về chủ đề du lịch"},
+  "11a.3": {"src": "SGK/Lớp_8/all_extracted_images/p54_img1_1141x1613.jpeg", "box": [450, 106, 1067, 470], "printed_page": 53, "caption": "Hình 11a.3. Các bước sử dụng một bản mẫu"},
+  "11a.4": {"src": "SGK/Lớp_8/all_extracted_images/p54_img1_1141x1613.jpeg", "box": [183, 613, 979, 1499], "printed_page": 53, "caption": "Hình 11a.4. Bản mẫu An toàn phòng thực hành"},
+  "11a.5": {"src": "SGK/Lớp_8/all_extracted_images/p55_img1_1141x1613.jpeg", "box": [103, 398, 1047, 1480], "printed_page": 54, "caption": "Hình 11a.5. Bài trình chiếu kết quả"},
+  "11a.6": {"src": "SGK/Lớp_8/all_extracted_images/p56_img1_1141x1613.jpeg", "box": [228, 400, 952, 774], "printed_page": 55, "caption": "Hình 11a.6. Chèn đường dẫn đến tệp video"}
+ }
+}

@@ -1,0 +1,303 @@
+{
+ "grade": 8,
+ "classes": [
+  "8A1"
+ ],
+ "subject": "Tin học",
+ "kind": "bai_hoc",
+ "topic": "Chủ đề 4: Ứng dụng tin học",
+ "lesson_no": "11a",
+ "lesson_title": "Sử dụng bản mẫu tạo bài trình chiếu",
+ "tiet_in_lesson": 1,
+ "tiet_total": 2,
+ "ppct": 24,
+ "week": 24,
+ "prep_date": "09/01/2027",
+ "teach_date": "15/01/2027",
+ "teach_dates": {
+  "8A1": "15/01/2027"
+ },
+ "duration": 45,
+ "sgk_pages": "51–54",
+ "output": "KHBD_Tin_học/Lớp_8/Tuần_24/KHBD_Tin_hoc_Lớp_8_Tiet24_Bai_11a_Su_dung_ban_mau_cho_bai_trinh_chieu_Tiet_1.docx",
+ "figures_from": "KHBD_Tin_học/Lớp_8/_hinh_SGK/Bai_11a/figures.json",
+ "yccd": [
+  "Sử dụng bản mẫu (template); nhúng đường dẫn đến video/tài liệu khác vào trang chiếu.",
+  "Tạo sản phẩm văn bản/trình chiếu có tính thẩm mỹ phục vụ nhu cầu thực tế."
+ ],
+ "knowledge": [
+  "Mẫu định dạng (Theme): tập hợp màu sắc, phông chữ, hiệu ứng hình ảnh được xác định trước.",
+  "Bản mẫu (Template): bản thiết kế một hoặc một nhóm trang chiếu, lưu dưới dạng tệp .potx, gồm bố cục, màu sắc, phông chữ, hiệu ứng, kiểu nền và cả nội dung gợi ý.",
+  "Bản mẫu theo mục đích, chủ đề cụ thể (ví dụ bản mẫu chủ đề du lịch – Hình 11a.2); khả năng chỉnh sửa, chia sẻ, tái sử dụng bản mẫu.",
+  "Cách chọn bản mẫu có sẵn: File → New → nhóm gợi ý Education → Lab Safety (Hình 11a.3).",
+  "Cấu trúc nội dung gợi ý của bản mẫu An toàn phòng thực hành (Hình 11a.4)."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLc",
+   "text": "So sánh trang chiếu Hình 11a.1 với trang tiêu đề tệp LeRaMatCLBTinhoc.pptx để chỉ ra những gì bản mẫu làm sẵn mà mẫu định dạng không có",
+   "acts": [
+    1,
+    2
+   ]
+  },
+  {
+   "code": "NLa",
+   "text": "Mở bản mẫu Lab Safety bằng File → New → Education và nhập nội dung tiếng Việt vào các trang gợi ý của bản mẫu",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "code": "NLd",
+   "text": "Chọn bản mẫu phù hợp cho từng nhu cầu trình chiếu trong học tập (báo cáo dự án, giới thiệu chuyến tham quan, bài thuyết trình môn học) và nêu lí do",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "1.1",
+   "desc": 1,
+   "text": "HS tìm bản mẫu bằng File → New, dùng nhóm gợi ý Education hoặc ô tìm kiếm bản mẫu trực tuyến để đến đúng bản mẫu Lab Safety",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "code": "5.2",
+   "desc": 1,
+   "text": "HS lựa chọn bản mẫu thích hợp với mục đích của từng bài trình chiếu thay vì tự thiết kế từ đầu",
+   "acts": [
+    2,
+    4
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Tự chủ và tự học",
+   "text": "Dùng công cụ dịch để hiểu các dòng hướng dẫn tiếng Anh trong bản mẫu rồi tự viết lại nội dung bằng tiếng Việt",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Cùng bạn trong nhóm lập bảng phân biệt mẫu định dạng và bản mẫu, cử đại diện trình bày",
+   "acts": [
+    2
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Trách nhiệm",
+   "text": "Viết nội dung an toàn phòng thực hành đúng với nội quy thật của phòng máy và phòng thí nghiệm của trường",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Chăm chỉ",
+   "text": "Điền nội dung cho ít nhất ba trang của bản mẫu trong giờ thực hành, không bỏ trống trang gợi ý",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính có PowerPoint kết nối Internet (để tải bản mẫu trực tuyến), máy chiếu; tệp dự phòng LabSafety.potx lưu sẵn trên máy chủ lớp phòng khi mất mạng.",
+   "Hình SGK đã trích: Hình 11a.1 (trang 51), Hình 11a.2 (trang 52), Hình 11a.3, 11a.4 (trang 53) – SGK Tin học 8.",
+   "Phiếu học tập: bảng so sánh mẫu định dạng – bản mẫu (3 tiêu chí: thành phần, nội dung gợi ý, đuôi tệp)."
+  ],
+  "hs": [
+   "SGK Tin học 8, trang 51–54.",
+   "Tệp LeRaMatCLBTinhoc.pptx đã làm ở Bài 10a."
+  ]
+ },
+ "methods": [
+  "Dạy học so sánh (sản phẩm tự làm – sản phẩm dùng bản mẫu).",
+  "Thực hành có hướng dẫn trên máy; thảo luận nhóm nhỏ.",
+  "Kĩ thuật hỏi – trả lời nhanh khi chốt kiến thức."
+ ],
+ "activities": [
+  {
+   "minutes": 5,
+   "muc_tieu": "Nhận ra khác biệt giữa trang chiếu tự định dạng và trang chiếu thiết kế sẵn, từ đó nảy sinh nhu cầu dùng bản mẫu.",
+   "noi_dung": "Câu hỏi mở đầu SGK tr.51: so sánh hai trang chiếu Hình 11a.1 với trang chiếu số 1 trong tệp LeRaMatCLBTinhoc.pptx đã làm ở Bài 10a.",
+   "san_pham": "Nhận xét của các cặp HS.",
+   "danh_gia": "Hỏi – đáp, GV ghi nhận các điểm khác biệt HS nêu được.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- HS mở tệp LeRaMatCLBTinhoc.pptx; GV chiếu Hình 11a.1 và hỏi: hai trang chiếu này khác trang tiêu đề của em ở những điểm nào?",
+      {
+       "fig": "11a.1"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS so sánh theo cặp: hình nền, hình trang trí, vị trí tiêu đề, phông chữ."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2–3 cặp nêu nhận xét."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV dẫn dắt: các trang chiếu như Hình 11a.1 được tạo nhanh nhờ bản mẫu – nội dung của bài hôm nay."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Hình 11a.1 có ảnh nền (máy tính xách tay, hoa trắng), khung trang trí, bố cục tiêu đề được thiết kế sẵn, màu chữ hợp với nền.",
+    "- Trang tiêu đề ở Bài 10a chỉ có nền và màu của mẫu định dạng, chưa có hình ảnh trang trí riêng."
+   ]
+  },
+  {
+   "minutes": 15,
+   "muc_tieu": "Phân biệt được bản mẫu với mẫu định dạng, nêu được thành phần và lợi ích của bản mẫu.",
+   "noi_dung": "Hoạt động 1 (SGK tr.51) gồm 3 câu hỏi; đọc mục 1 (tr.51–52), quan sát Hình 11a.2; trả lời câu hỏi tr.52 “Bản mẫu khác mẫu định dạng thế nào?”.",
+   "san_pham": "Câu trả lời Hoạt động 1; phiếu so sánh mẫu định dạng – bản mẫu.",
+   "danh_gia": "Chấm nhanh phiếu của 3 nhóm theo đáp án; câu hỏi kiểm tra: “Tệp bản mẫu có đuôi gì?”.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV nêu 3 câu hỏi Hoạt động 1: Phần mềm trình chiếu có tạo được trang như Hình 11a.1 không? Có cần nhiều thời gian không? Làm thế nào để tạo được?",
+      "- GV chiếu Hình 11a.2, giao nhóm 4 người đọc mục 1 và điền phiếu so sánh.",
+      {
+       "fig": "11a.2"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS đọc SGK tr.51–52, quan sát bốn trang của bản mẫu du lịch: mỗi trang gợi ý nội dung gì?",
+      "- *Mức cơ bản:* điền đúng cột “Thành phần” và “Đuôi tệp”.",
+      "- *Mức nâng cao:* chỉ ra trên Hình 11a.2 nội dung gợi ý nào giúp người làm bài trình chiếu du lịch không bỏ sót ý."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- Đại diện 1 nhóm trình bày phiếu; các nhóm khác so sánh, bổ sung."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt kiến thức (cột bên phải)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Hoạt động 1: (1) Có. (2) Nếu tự thiết kế từng ảnh nền, khung, bố cục thì mất nhiều thời gian. (3) Dùng bản mẫu có sẵn của phần mềm hoặc được chia sẻ.",
+    "- Hình 11a.2 gợi ý 4 trang: Thiết kế một chuyến đi – Chọn một trải nghiệm (mạo hiểm, nghỉ dưỡng, khám phá) – Kinh phí (biểu đồ tỉ lệ) – Phương tiện di chuyển (ô tô, máy bay, tàu hoả).",
+    "- Câu hỏi tr.52: mẫu định dạng chỉ quy định giao diện (màu sắc, phông chữ, hiệu ứng); bản mẫu gồm giao diện, bố cục, kiểu nền và cả nội dung gợi ý theo một chủ đề, lưu thành tệp .potx.",
+    "**Chốt kiến thức** (theo hộp kiến thức SGK tr.52): Bản mẫu chứa sẵn bố cục, màu sắc, phông chữ, hiệu ứng, kiểu nền và nội dung; giúp bài trình chiếu có giao diện thống nhất, chuyên nghiệp mà không tốn thời gian; gợi ý nội dung cần có; có thể chỉnh sửa, chia sẻ và dùng lại."
+   ]
+  },
+  {
+   "minutes": 18,
+   "muc_tieu": "Sử dụng một bản mẫu có sẵn để bắt đầu bài trình chiếu “An toàn trong phòng thực hành”.",
+   "noi_dung": "Hướng dẫn a) mục 2 (SGK tr.53–54): File → New → Education → Lab Safety; tìm hiểu nội dung gợi ý (Hình 11a.4) và nhập nội dung; câu Luyện tập 1 (SGK tr.55).",
+   "san_pham": "Tệp trình chiếu tạo từ bản mẫu Lab Safety đã nhập nội dung cho ít nhất 3 trang, lưu tạm với tên AnToanPhongThucHanh.pptx; đáp án Luyện tập 1.",
+   "danh_gia": "GV kiểm tra trên máy: đã dùng đúng bản mẫu, trang tiêu đề có tên HS, các trang đã thay chữ gợi ý tiếng Anh bằng nội dung tiếng Việt.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV làm mẫu theo Hình 11a.3: File → New → Education → Lab Safety → Create.",
+      {
+       "fig": "11a.3"
+      },
+      "- GV chiếu Hình 11a.4 để HS biết bản mẫu có những trang nào và nhiệm vụ: thay các dòng gợi ý (tiếng Anh) bằng nội dung tiếng Việt về an toàn phòng thực hành Tin học hoặc Khoa học tự nhiên.",
+      {
+       "fig": "11a.4"
+      },
+      "- *Mức cơ bản:* nhập nội dung trang tiêu đề (tên bài, họ tên, lớp) và 2 trang “Trước khi vào phòng thực hành”, “Thực hành an toàn”.",
+      "- *Mức nâng cao:* nhập thêm trang “Khi xảy ra sự cố trong phòng thực hành” và “Những việc cần làm trước khi rời phòng thực hành”; thử tìm thêm một bản mẫu khác bằng từ khoá “science” trong ô tìm kiếm."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS làm trên máy; dùng công cụ dịch để hiểu các dòng gợi ý tiếng Anh.",
+      "- GV hỗ trợ khi máy không tải được bản mẫu trực tuyến: mở tệp LabSafety.potx trên máy chủ lớp."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 HS chiếu sản phẩm, lớp nhận xét nội dung có đúng với nội quy phòng máy của trường không.",
+      "- Cả lớp trả lời câu Luyện tập 1 (SGK tr.55): phương án nào mô tả các bước sử dụng bản mẫu?"
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV nhận xét; nhắc lưu tệp AnToanPhongThucHanh.pptx để tiết sau chỉnh sửa và chèn đường dẫn."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Trang tiêu đề: “AN TOÀN PHÒNG THỰC HÀNH – Nguyễn Văn… – 8A1”.",
+    "- Trước khi vào phòng: đọc kĩ nội quy; chuẩn bị nội dung thực hành; hiểu rõ kí hiệu cảnh báo.",
+    "- Thực hành an toàn: chỉ thực hành khi có người hướng dẫn; không ăn uống, đùa nghịch; nhận biết vật liệu nguy hiểm.",
+    "- Luyện tập 1: đáp án D (File/New, chọn bản mẫu). A, B là thao tác chọn mẫu định dạng, biến thể màu; C không có bản mẫu."
+   ]
+  },
+  {
+   "minutes": 7,
+   "muc_tieu": "Lựa chọn bản mẫu phù hợp với nhu cầu trình chiếu thực tế.",
+   "noi_dung": "Ba tình huống: (a) báo cáo kết quả dự án Khoa học tự nhiên; (b) giới thiệu chuyến tham quan của lớp; (c) thuyết trình bài Lịch sử – Địa lí. HS tìm trong File → New bản mẫu phù hợp.",
+   "san_pham": "Tên bản mẫu chọn cho từng tình huống và lí do.",
+   "danh_gia": "Nhận xét lí do chọn của HS có dựa vào bố cục và nội dung gợi ý của bản mẫu hay không.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV nêu ba tình huống, mỗi bàn nhận một tình huống, tìm bản mẫu trong File → New (từ khoá: project, travel, history...)."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS tìm, xem nhanh các trang gợi ý của bản mẫu."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- Mỗi tình huống 1 bàn trình bày tên bản mẫu và lí do."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, giao nhiệm vụ về nhà",
+     "lines": [
+      "- Chuẩn bị cho tiết 2: tìm một video ngắn về sự cố trong phòng thực hành (đặt tên NhungSuCoPhongThucHanh.mp4) hoặc dùng video GV cung cấp; soạn tệp văn bản về các kí hiệu cảnh báo.",
+      "- Đọc trước phần b), c), d) (SGK tr.54–55)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- (a) Chọn bản mẫu có trang biểu đồ, bảng số liệu, trang kết luận.",
+    "- (b) Chọn bản mẫu chủ đề du lịch (như Hình 11a.2) có trang lịch trình, chi phí, phương tiện.",
+    "- (c) Chọn bản mẫu có trang dòng thời gian (timeline), bản đồ.",
+    "- Lí do đúng: nội dung gợi ý của bản mẫu khớp với các ý cần trình bày."
+   ]
+  }
+ ]
+}

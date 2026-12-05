@@ -1,0 +1,310 @@
+{
+  "grade": 8,
+  "classes": [
+    "8A1"
+  ],
+  "subject": "Tin học",
+  "kind": "bai_hoc",
+  "topic": "Chủ đề 4: Ứng dụng tin học",
+  "lesson_no": "10a",
+  "lesson_title": "Định dạng nâng cao cho trang chiếu",
+  "tiet_in_lesson": 2,
+  "tiet_total": 2,
+  "ppct": 23,
+  "week": 24,
+  "prep_date": "09/01/2027",
+  "teach_date": "15/01/2027",
+  "teach_dates": {
+    "8A1": "15/01/2027"
+  },
+  "duration": 45,
+  "sgk_pages": "48–50",
+  "output": "KHBD_Tin_học/Lớp_8/Tuần_24/KHBD_Tin_hoc_Lớp_8_Tiet23_Bai_10a_Dinh_dang_nang_cao_cho_trang_chieu_Tiet_2.docx",
+  "figures_from": "KHBD_Tin_học/Lớp_8/_hinh_SGK/Bai_10a/figures.json",
+  "yccd": [
+    "Chọn màu sắc, cỡ chữ hài hòa với nội dung.",
+    "Đánh số trang, thêm đầu trang và chân trang vào trang chiếu."
+  ],
+  "knowledge": [
+    "Mẫu bố cục Title Slide cho trang tiêu đề và Title and Content cho các trang nội dung.",
+    "Cách định dạng thống nhất cho bài trình chiếu bốn trang: phông Arial, cỡ 60 – 54 – 32, màu chữ, căn lề, danh sách dấu đầu dòng.",
+    "Lệnh Header & Footer hoặc Slide Number trong nhóm Text của dải lệnh Insert (Hình 10a.4).",
+    "Các tuỳ chọn của cửa sổ Header and Footer: Date and time (Update automatically/Fixed), Slide number, Footer, Don't show on title slide, Apply và Apply to All.",
+    "Đầu trang chỉ thêm được ở chế độ Notes and Handouts khi in tài liệu phát cho người nghe."
+  ],
+  "nl_dac_thu": [
+    {
+      "code": "NLa",
+      "text": "Thiết lập trong cửa sổ Header and Footer đủ ngày cập nhật tự động, số trang, chân trang “CLB Tin học – Trường THCS…” và ẩn chúng ở trang tiêu đề cho tệp LeRaMatCLBTinhoc.pptx",
+      "acts": [
+        2,
+        3
+      ]
+    },
+    {
+      "code": "NLc",
+      "text": "Giải thích kết quả khác nhau khi nháy Apply và Apply to All, từ đó chọn đúng phương án sai trong câu Luyện tập tr.50",
+      "acts": [
+        2,
+        3
+      ]
+    },
+    {
+      "code": "NLd",
+      "text": "Lập dàn ý và chọn màu, cỡ chữ cho bài trình chiếu giới thiệu một nội dung Tin học dùng trong buổi sinh hoạt CLB",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "3.1",
+      "desc": 1,
+      "text": "HS tạo bài trình chiếu LeRaMatCLBTinhoc.pptx bốn trang thể hiện mục tiêu, nguyên tắc, kế hoạch của CLB với màu sắc, cỡ chữ do mình lựa chọn",
+      "acts": [
+        3,
+        4
+      ]
+    },
+    {
+      "code": "5.2",
+      "desc": 2,
+      "text": "HS tuỳ chỉnh cửa sổ Header and Footer (ngày tự cập nhật, số trang, chân trang, ẩn ở trang tiêu đề) cho phù hợp với buổi lễ ra mắt CLB",
+      "acts": [
+        2,
+        3
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Tự đọc lưu ý SGK tr.49 để tìm ra vì sao ở thẻ Slide không có ô Header và tự thử thẻ Notes and Handouts",
+      "acts": [
+        2
+      ]
+    },
+    {
+      "name": "Giao tiếp và hợp tác",
+      "text": "Trình chiếu thử (F5) bài của mình cho bạn cùng bàn xem và tiếp thu góp ý về độ tương phản màu chữ",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Chăm chỉ",
+      "text": "Định dạng đủ bốn trang chiếu theo thông số SGK rồi mới áp dụng mẫu định dạng để so sánh",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Trung thực",
+      "text": "Ghi đúng họ tên, lớp của mình ở trang tiêu đề, không lấy tệp của bạn đổi tên để nộp",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Trách nhiệm",
+      "text": "Hoàn thành phần việc được giao trong bài trình chiếu giới thiệu nội dung Tin học của nhóm đúng hạn",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Máy tính có PowerPoint 2016 trở lên, máy chiếu; tệp mẫu LeRaMatCLBTinhoc.pptx đã hoàn thành như Hình 10a.6.",
+      "Hình SGK đã trích: Hình 10a.3 (trang 48), Hình 10a.4, 10a.5 (trang 49), Hình 10a.6 (trang 50) – SGK Tin học 8.",
+      "Tệp NoiDungCLB.docx chứa sẵn chữ của bốn trang chiếu (dành cho HS chưa chuẩn bị ở nhà)."
+    ],
+    "hs": [
+      "SGK Tin học 8, trang 48–50.",
+      "Tệp văn bản nội dung bốn trang chiếu đã gõ ở nhà theo Hình 10a.3."
+    ]
+  },
+  "methods": [
+    "Thực hành có hướng dẫn: GV làm mẫu – HS làm theo – HS tự kiểm tra bằng trình chiếu thử.",
+    "Dạy học nêu vấn đề qua các tuỳ chọn trong cửa sổ Header and Footer.",
+    "Học tập cặp đôi khi kiểm tra sản phẩm."
+  ],
+  "activities": [
+    {
+      "minutes": 5,
+      "muc_tieu": "Xác định sản phẩm cần hoàn thành trong tiết thực hành và những yêu cầu về định dạng, số trang, chân trang.",
+      "noi_dung": "Quan sát Hình 10a.6 (SGK tr.50) – bốn trang chiếu kết quả của lễ ra mắt CLB Tin học.",
+      "san_pham": "Câu trả lời của HS về những điểm giống nhau giữa ba trang 2, 3, 4 và điểm khác của trang 1.",
+      "danh_gia": "Hỏi – đáp, GV ghi nhận ý đúng.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+          "lines": [
+            "- GV chiếu Hình 10a.6 và hỏi: Ba trang 2, 3, 4 có những thông tin chung nào ở phía dưới? Vì sao trang 1 không có?",
+            {
+              "fig": "10a.6"
+            }
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+          "lines": [
+            "- HS quan sát, phóng to trên SGK, trao đổi cặp đôi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- 2 HS trả lời."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV nêu nhiệm vụ của tiết: tạo đúng bài trình chiếu này và lưu với tên LeRaMatCLBTinhoc.pptx."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Trang 2, 3, 4: góc dưới trái có “CLB Tin học – Trường THCS…”, góc dưới phải có ngày 19/10/2022 và số trang.",
+        "- Trang 1 là trang tiêu đề nên không hiện chân trang (đã chọn không hiện ở trang tiêu đề).",
+        "- Cả bốn trang cùng phông, cùng gam màu xanh lá – vàng của một mẫu định dạng."
+      ]
+    },
+    {
+      "minutes": 12,
+      "muc_tieu": "Nắm được trình tự nhập nội dung, định dạng văn bản và đánh số trang, thêm chân trang cho bài trình chiếu bằng cửa sổ Header and Footer.",
+      "noi_dung": "Hướng dẫn a), b), c) của mục 3 (SGK tr.48–49) với Hình 10a.3, 10a.4, 10a.5 và các lưu ý ở tr.49–50.",
+      "san_pham": "Câu trả lời cho 3 câu hỏi về cửa sổ Header and Footer.",
+      "danh_gia": "Câu hỏi kiểm tra trực tiếp trên máy GV: HS lên tích/bỏ tích đúng ô theo yêu cầu.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+          "lines": [
+            "- GV chiếu Hình 10a.3, giao: trang 1 chọn bố cục Title Slide, ba trang sau chọn Title and Content; nêu thông số định dạng trong SGK tr.48.",
+            {
+              "fig": "10a.3"
+            },
+            "- GV làm mẫu Insert → nhóm Text → Header & Footer (Hình 10a.4) rồi đặt 3 câu hỏi: (1) Tích ô nào để số trang tự hiện? (2) Muốn trang tiêu đề không có chân trang thì làm gì? (3) Nháy Apply và Apply to All khác nhau thế nào?",
+            {
+              "fig": "10a.4",
+              "width_cm": 7
+            },
+            {
+              "fig": "10a.5"
+            }
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+          "lines": [
+            "- HS đọc chú thích trên Hình 10a.5 và lưu ý tr.49, trả lời theo cặp.",
+            "- *Mức cơ bản:* trả lời câu (1), (2).",
+            "- *Mức nâng cao:* trả lời câu (3) và giải thích vì sao trên thẻ Slide không thấy ô Header."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- HS lên máy GV tích các ô theo câu trả lời, nháy Apply to All, trình chiếu kiểm tra."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV chốt quy trình (cột bên phải)."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Định dạng (SGK tr.48): trang 1 – tiêu đề Arial 60, đỏ, đậm, căn giữa; trang 2–4 – tiêu đề Arial 54, đỏ, đậm, căn giữa; nội dung Arial 32, đen, căn trái, có dấu đầu dòng; di chuyển hộp văn bản cho cân đối.",
+        "- (1) Tích Slide number; ngày tháng: tích Date and time, chọn Update automatically (tự cập nhật) hoặc Fixed (ngày cố định).",
+        "- (2) Tích Don't show on title slide.",
+        "- (3) Apply chỉ áp dụng cho trang đang chọn; Apply to All áp dụng cho tất cả các trang.",
+        "- Nâng cao: thẻ Slide không có ô Header; chỉ thẻ Notes and Handouts (tài liệu in phát cho người nghe) mới thêm được đầu trang.",
+        "**Chốt kiến thức** (theo hướng dẫn SGK tr.48–50): Insert → Text → Header & Footer (hoặc Slide Number) → tích Date and time, Slide number, Footer và nhập nội dung chân trang → tích Don't show on title slide nếu không muốn hiện ở trang tiêu đề → Apply to All. Số trang, chân trang định dạng được như văn bản trên trang chiếu."
+      ]
+    },
+    {
+      "minutes": 20,
+      "muc_tieu": "Tạo hoàn chỉnh bài trình chiếu bốn trang cho lễ ra mắt CLB Tin học và kiểm tra hiểu biết qua câu Luyện tập (SGK tr.50).",
+      "noi_dung": "Thực hành mục 3 a)–d) (SGK tr.48–50): nhập nội dung, định dạng, đánh số trang, thêm chân trang, áp dụng mẫu định dạng, lưu tệp LeRaMatCLBTinhoc.pptx; làm câu Luyện tập tr.50.",
+      "san_pham": "Tệp LeRaMatCLBTinhoc.pptx bốn trang; đáp án câu Luyện tập.",
+      "danh_gia": "GV kiểm tra trên máy theo 4 mục: đủ nội dung, đúng định dạng, số trang + chân trang (không ở trang 1), lưu đúng tên; HS tự trình chiếu (F5) kiểm tra.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+          "lines": [
+            "- *Mức cơ bản:* hoàn thành a), b), c) và lưu tệp.",
+            "- *Mức nâng cao:* làm thêm d) – chọn một mẫu định dạng ở Design → Themes như Hình 10a.6, sau đó kiểm tra lại độ tương phản chữ – nền; đổi ngày sang chế độ Fixed và so sánh khi mở tệp vào ngày khác."
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+          "lines": [
+            "- HS sao chép nội dung đã chuẩn bị, định dạng, mở cửa sổ Header and Footer; tạo dấu đầu dòng như trong phần mềm soạn thảo.",
+            "- GV hỗ trợ lỗi hay gặp: chỉ nháy Apply nên chỉ một trang có số trang; quên tích Don't show on title slide; chữ đỏ khó đọc trên nền xanh đậm sau khi đổi mẫu."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- 2 HS trình chiếu bài của mình; lớp nhận xét về màu và chân trang.",
+            "- Cả lớp trả lời câu Luyện tập tr.50: chọn phương án sai về đầu trang, chân trang trên trang chiếu."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV nhận xét, nhắc lưu tệp bằng File → Save với tên LeRaMatCLBTinhoc.pptx (tệp dùng lại ở Bài 11a)."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Sản phẩm đạt: bốn trang đúng nội dung Hình 10a.3; trang 2–4 có “CLB Tin học – Trường THCS…”, ngày và số trang; trang 1 không có.",
+        "- Mức nâng cao: sau khi áp dụng mẫu định dạng, màu chữ có thể đổi theo mẫu – cần kiểm tra lại để chữ nổi rõ trên nền.",
+        "- Luyện tập tr.50: phương án sai là D – thông tin trong cửa sổ Header and Footer chỉ áp dụng cho tất cả các trang khi nháy Apply to All; nháy Apply chỉ áp dụng cho trang đang chọn."
+      ]
+    },
+    {
+      "minutes": 8,
+      "muc_tieu": "Vận dụng kiến thức của bài để lên kế hoạch một bài trình chiếu cho buổi sinh hoạt CLB Tin học.",
+      "noi_dung": "Phần Vận dụng SGK tr.50: tạo bài trình chiếu giới thiệu một nội dung Tin học (ví dụ: ngôn ngữ lập trình Scratch, bảng tính điện tử).",
+      "san_pham": "Dàn ý 4–5 trang chiếu có ghi gam màu chủ đạo, cỡ chữ và nội dung chân trang (hoàn thành bài trình chiếu ở nhà).",
+      "danh_gia": "GV nhận xét dàn ý của 2 nhóm; bài trình chiếu nộp ở tiết sau.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+          "lines": [
+            "- GV giao nhóm 2 người chọn một nội dung Tin học, lập dàn ý: tiêu đề từng trang, 3–4 ý ngắn mỗi trang, gam màu, chân trang."
+          ]
+        },
+        {
+          "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+          "lines": [
+            "- Nhóm thảo luận, ghi dàn ý vào vở."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- 2 nhóm đọc dàn ý, lớp góp ý về độ ngắn gọn và lựa chọn màu."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, giao nhiệm vụ về nhà",
+          "lines": [
+            "- Hoàn thành bài trình chiếu ở nhà, có số trang, chân trang; mang tệp LeRaMatCLBTinhoc.pptx cho Bài 11a. Sử dụng bản mẫu tạo bài trình chiếu."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Ví dụ dàn ý “Giới thiệu Scratch”: (1) Tiêu đề + người trình bày; (2) Scratch là gì; (3) Giao diện chính; (4) Một chương trình mẫu; (5) Vì sao nên học Scratch.",
+        "- Gam màu: chủ đề học tập → trung tính hoặc lạnh; chân trang: “CLB Tin học – 8A1”, số trang; không hiện ở trang tiêu đề."
+      ]
+    }
+  ]
+}

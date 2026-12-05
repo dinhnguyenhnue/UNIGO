@@ -1,0 +1,294 @@
+{
+  "grade": 4,
+  "kind": "on_tap",
+  "classes": [
+    "4C1"
+  ],
+  "teach_dates": {
+    "4C1": "01/02/2027"
+  },
+  "subject": "Tin học",
+  "topic": "Chủ đề 5: Ứng dụng tin học",
+  "lesson_no": "9–11",
+  "lesson_title": "Ôn tập Đánh giá định kỳ 3",
+  "tiet_in_lesson": 1,
+  "tiet_total": 1,
+  "ppct": 26,
+  "week": 27,
+  "prep_date": "30/01/2027",
+  "duration": 35,
+  "sgk_pages": "39–51",
+  "output": "KHBD_Tin_học/Lớp_4/Tuần_27/KHBD_Tin_hoc_Lớp_4_Tiet26_On_tap_Danh_gia_dinh_ky_3.docx",
+  "yccd": [
+    "Hệ thống hóa kiến thức chuẩn bị Đánh giá định kỳ 3.",
+    "Ôn lại: tạo hiệu ứng chuyển trang (Bài 9); khởi động Word, soạn thảo văn bản tiếng Việt có dấu, chọn, xoá, lưu (Bài 10); mở tệp có sẵn, lưu với tên khác, sao chép, di chuyển phần văn bản, chèn hình ảnh (Bài 11)."
+  ],
+  "knowledge": [
+    "Hiệu ứng chuyển trang: dải lệnh Transitions, mỗi trang chiếu một kiểu hiệu ứng, Effect Options.",
+    "Phần mềm soạn thảo văn bản Word: màn hình làm việc, gõ chữ hoa, có dấu, xoá bằng Delete và Backspace.",
+    "Thao tác với tệp văn bản: Save, Open, Save As.",
+    "Cách chỉnh sửa văn bản: Copy, Cut, Paste; chèn ảnh bằng Insert → Picture."
+  ],
+  "nl_dac_thu": [
+    {
+      "code": "NLa",
+      "text": "Sửa lỗi gõ, sao chép câu lặp, di chuyển dòng tác giả và chèn ảnh trong tệp ôn tập Que em rồi lưu với tên mới có tên mình",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "code": "NLd",
+      "text": "Tự lập bảng liệt kê việc làm được, phím và lệnh tương ứng của Bài 9, 10, 11 để ôn bài",
+      "acts": [
+        2
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "5.4",
+      "desc": 0,
+      "text": "HS tự đánh dấu kĩ năng soạn thảo, trình chiếu mình còn yếu (ví dụ dùng Cut hay Save As) trong phiếu tự đánh giá",
+      "acts": [
+        4
+      ]
+    },
+    {
+      "code": "3.2",
+      "desc": 0,
+      "text": "HS biến tệp Que em còn lỗi thành văn bản đúng chính tả, đủ câu và có ảnh minh hoạ",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Lên kế hoạch luyện lại ở nhà đúng thao tác mình còn sai trong bài trắc nghiệm",
+      "acts": [
+        4
+      ]
+    },
+    {
+      "name": "Giao tiếp và hợp tác",
+      "text": "Cùng nhóm bốn bạn hoàn thành bảng hệ thống kiến thức và trình bày một dòng trước lớp",
+      "acts": [
+        2
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trung thực",
+      "text": "Tự chấm bài trắc nghiệm theo đáp án và ghi đúng số câu mình làm sai",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Chăm chỉ",
+      "text": "Hoàn thành đủ năm yêu cầu của phần thực hành Que em trong thời gian quy định",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Máy tính có PowerPoint, Word, máy chiếu; bộ thẻ tên phím, tên lệnh (Delete, Backspace, Copy, Cut, Paste, Save As, Insert, Transitions).",
+      "Tệp Que em (đã chép vào từng máy) có sẵn lỗi gõ, một câu cần lặp lại, dòng tác giả đặt sai chỗ; thư mục ảnh phong cảnh làng quê.",
+      "Phiếu bảng hệ thống (khổ A3) cho mỗi nhóm; phiếu trắc nghiệm và phiếu tự đánh giá cho mỗi HS."
+    ],
+    "hs": [
+      "SGK Tin học 4, trang 39–51.",
+      "Máy tính phòng thực hành; các tệp Bai1, Bai2, Bai3 trong thư mục tên em."
+    ]
+  },
+  "methods": [
+    "Trò chơi “Ai nhanh hơn” với thẻ phím, lệnh.",
+    "Hoạt động nhóm lập bảng hệ thống kiến thức.",
+    "Luyện tập theo dạng đề đánh giá: trắc nghiệm và thực hành trên máy; tự đánh giá."
+  ],
+  "activities": [
+    {
+      "minutes": 5,
+      "muc_tieu": "Gợi lại nhanh tên phím, tên lệnh đã học ở Bài 9, 10, 11.",
+      "noi_dung": "Trò chơi “Ai nhanh hơn”: GV đọc một việc cần làm, HS giơ thẻ phím hoặc lệnh tương ứng.",
+      "san_pham": "Thẻ được giơ đúng cho 8 việc.",
+      "danh_gia": "GV đếm số HS giơ đúng mỗi lượt để biết phần nào cả lớp còn quên.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV phát thẻ, lần lượt đọc: xoá chữ bên trái con trỏ; xoá chữ bên phải con trỏ; sao chép; cắt; dán; lưu với tên mới; chèn ảnh; đặt hiệu ứng chuyển trang."
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS nghe và giơ thẻ."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo",
+          "lines": [
+            "- GV công bố đáp án sau mỗi lượt."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận",
+          "lines": [
+            "- GV ghi lại những lượt nhiều HS giơ sai để ôn kĩ ở Hoạt động 2."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Backspace; Delete; Copy; Cut; Paste; Save As (bảng chọn File); Picture (dải lệnh Insert); dải lệnh Transitions."
+      ]
+    },
+    {
+      "minutes": 10,
+      "muc_tieu": "Hệ thống hoá kiến thức, kĩ năng của Bài 9, 10, 11 thành bảng.",
+      "noi_dung": "Nhóm 4 HS lập bảng ba cột “Bài – Em làm được việc gì – Lệnh/phím dùng” cho Bài 9 (SGK trang 39–42), Bài 10 (trang 43–46), Bài 11 (trang 47–51).",
+      "san_pham": "Bảng hệ thống của mỗi nhóm trên phiếu A3.",
+      "danh_gia": "Các nhóm dán bảng, so sánh chéo; GV bổ sung ô còn thiếu.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV phát phiếu A3 kẻ sẵn ba cột, yêu cầu mỗi nhóm điền ít nhất 3 việc cho mỗi bài, có thể mở SGK để kiểm tra."
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS thảo luận, điền bảng.",
+            "- *Mức cơ bản:* điền đủ cột “Lệnh/phím” cho các việc GV gợi ý.",
+            "- *Mức nâng cao:* thêm cột “Lỗi hay gặp” (ví dụ dùng Save thay cho Save As làm mất tệp cũ)."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo",
+          "lines": [
+            "- Mỗi nhóm trình bày một bài; nhóm khác nhận xét."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận",
+          "lines": [
+            "- GV chốt kiến thức (cột bên phải)."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Bài 9: chọn trang chiếu → dải lệnh Transitions → chọn hiệu ứng; None để bỏ; Effect Options đổi hướng; mỗi trang chỉ một kiểu hiệu ứng.",
+        "- Bài 10: biểu tượng W, nháy đúp để mở Word; Enter xuống dòng, Shift gõ chữ hoa; Delete xoá bên phải, Backspace xoá bên trái con trỏ; chọn rồi xoá cả phần văn bản; File → Save để lưu.",
+        "- Bài 11: File → Open mở tệp; File → Save As lưu tên mới; Copy – Paste sao chép, Cut – Paste di chuyển; Insert → Picture chèn ảnh, kéo nút tròn ở góc để đổi kích thước.",
+        "**Chốt kiến thức** (Bài 9–11, SGK trang 39–51): Trình chiếu cần ngắn gọn và có thể thêm hiệu ứng chuyển trang; văn bản dài soạn bằng Word, sửa bằng xoá, sao chép, di chuyển, làm sinh động bằng hình ảnh và luôn lưu đúng tên, đúng thư mục."
+      ]
+    },
+    {
+      "minutes": 15,
+      "muc_tieu": "Luyện tập dạng câu hỏi đánh giá: trắc nghiệm và thực hành trên máy.",
+      "noi_dung": "Phiếu trắc nghiệm 5 câu và bài thực hành trên tệp Que em (5 yêu cầu).",
+      "san_pham": "Phiếu trắc nghiệm đã tự chấm; tệp QueEm_<tên HS> trong thư mục tên em.",
+      "danh_gia": "HS tự chấm trắc nghiệm theo đáp án GV chiếu; GV kiểm tra tệp thực hành theo 5 yêu cầu.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- Phần A – trắc nghiệm (5 phút):",
+            "- Câu 1. Để xoá kí tự bên trái con trỏ soạn thảo, em nhấn phím: A. Delete; B. Backspace; C. Enter; D. Shift.",
+            "- Câu 2. Nút lệnh có hình cây kéo là: A. Copy; B. Paste; C. Cut; D. Save.",
+            "- Câu 3. Muốn giữ nguyên tệp Bai1 và có thêm tệp Bai2 đã sửa, em dùng lệnh: A. Save; B. Save As; C. Open; D. Picture.",
+            "- Câu 4. Nút lệnh Picture để chèn ảnh nằm trên dải lệnh: A. Home; B. Insert; C. Transitions; D. View.",
+            "- Câu 5. Một trang chiếu có thể có mấy kiểu hiệu ứng chuyển trang? A. 1; B. 2; C. 3; D. Bao nhiêu cũng được.",
+            "- Phần B – thực hành (10 phút) trên tệp Que em: (1) sửa các chữ gõ sai; (2) sao chép câu “Quê em đẹp lắm!” xuống cuối đoạn; (3) di chuyển dòng “(Bài của bạn An)” xuống cuối; (4) chèn một ảnh làng quê; (5) lưu với tên QueEm_<tên em>."
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS làm phiếu rồi làm trên máy.",
+            "- *Mức cơ bản:* hoàn thành yêu cầu (1), (4), (5).",
+            "- *Mức nâng cao:* hoàn thành cả 5 yêu cầu, nếu còn thời gian mở tệp Ho Hoan Kiem đổi hiệu ứng trang 2 bằng Effect Options."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo",
+          "lines": [
+            "- GV chiếu đáp án trắc nghiệm, HS tự chấm; 2 HS chiếu tệp QueEm của mình."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận",
+          "lines": [
+            "- GV chữa nhanh các câu nhiều HS sai, làm mẫu lại thao tác Save As."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Đáp án: Câu 1 – B; Câu 2 – C; Câu 3 – B; Câu 4 – B; Câu 5 – A.",
+        "- Tệp thực hành: không còn lỗi gõ; câu “Quê em đẹp lắm!” xuất hiện thêm ở cuối đoạn (vẫn còn ở chỗ cũ); dòng “(Bài của bạn An)” chỉ còn ở cuối; có một ảnh làng quê; tệp QueEm_<tên em> nằm trong thư mục tên em, tệp Que em gốc không bị sửa."
+      ]
+    },
+    {
+      "minutes": 5,
+      "muc_tieu": "Tự đánh giá mức độ thành thạo và lập kế hoạch ôn tập trước Đánh giá định kỳ 3.",
+      "noi_dung": "Phiếu tự đánh giá 6 kĩ năng (hiệu ứng chuyển trang; gõ tiếng Việt; xoá; mở và lưu tên mới; sao chép, di chuyển; chèn ảnh) theo ba mức Thành thạo – Làm được – Cần luyện thêm.",
+      "san_pham": "Phiếu tự đánh giá và một dòng kế hoạch ôn tập của mỗi HS.",
+      "danh_gia": "GV thu phiếu để chia nhóm hỗ trợ trước giờ đánh giá.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV phát phiếu, hướng dẫn tô màu mức đạt của từng kĩ năng."
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS tự đánh giá, viết một việc sẽ luyện thêm (ví dụ: luyện Cut – Paste với tệp Bai3)."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo",
+          "lines": [
+            "- 2–3 HS đọc kế hoạch của mình."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, dặn dò",
+          "lines": [
+            "- GV dặn tiết sau là Đánh giá định kỳ 3 (trắc nghiệm và thực hành trên máy với Word, PowerPoint)."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Mỗi HS biết kĩ năng nào cần luyện thêm và có việc làm cụ thể để ôn."
+      ]
+    }
+  ],
+  "rubric": [
+    {
+      "tieu_chi": "Hệ thống kiến thức",
+      "T": "Điền đúng, đủ lệnh/phím cho cả ba bài và nêu được lỗi hay gặp.",
+      "H": "Điền đúng phần lớn lệnh/phím, còn thiếu một vài ô.",
+      "C": "Còn nhầm nhiều lệnh/phím giữa các bài."
+    },
+    {
+      "tieu_chi": "Trắc nghiệm",
+      "T": "Đúng 5/5 câu.",
+      "H": "Đúng 3–4 câu.",
+      "C": "Đúng dưới 3 câu."
+    },
+    {
+      "tieu_chi": "Thực hành tệp Que em",
+      "T": "Hoàn thành đủ 5 yêu cầu, lưu đúng tên mới.",
+      "H": "Hoàn thành 3–4 yêu cầu, đã lưu.",
+      "C": "Hoàn thành dưới 3 yêu cầu hoặc chưa lưu."
+    }
+  ]
+}

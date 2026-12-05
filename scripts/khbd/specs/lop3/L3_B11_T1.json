@@ -1,0 +1,313 @@
+{
+  "grade": 3,
+  "classes": [
+    "3A1",
+    "3C1"
+  ],
+  "subject": "Tin học",
+  "duration": 35,
+  "kind": "bai_hoc",
+  "topic": "Chủ đề 5: Ứng dụng tin học",
+  "lesson_no": "11",
+  "lesson_title": "Bài trình chiếu của em",
+  "tiet_in_lesson": 1,
+  "tiet_total": 2,
+  "ppct": 24,
+  "week": 25,
+  "prep_date": "16/01/2027",
+  "teach_dates": {
+    "3A1": "18/01/2027",
+    "3C1": "22/01/2027"
+  },
+  "sgk_pages": "50–51, 54",
+  "output": "KHBD_Tin_học/Lớp_3/Tuần_25/KHBD_Tin_hoc_Lớp_3_Tiet24_Bai_11_Bai_trinh_chieu_cua_em_Tiet_1.docx",
+  "figures_from": "KHBD_Tin_học/Lớp_3/_hinh_SGK/Bai_11/figures.json",
+  "yccd": [
+    "Nhận biết được biểu tượng của phần mềm trình chiếu và khởi động được phần mềm.",
+    "Tạo được tệp trình chiếu, thêm trang chiếu mới, gõ được một vài dòng văn bản đơn giản không dấu, đưa được hình ảnh vào một trang chiếu, lưu và đặt được tên cho tệp trình chiếu."
+  ],
+  "knowledge": [
+    "Biểu tượng phần mềm trình chiếu PowerPoint và cách khởi động bằng nháy đúp chuột trên màn hình nền.",
+    "Các thành phần của màn hình làm việc: dải lệnh, trang chiếu thu nhỏ, vùng soạn thảo, khung văn bản.",
+    "Cách nhập văn bản không dấu vào khung văn bản; xoá chữ gõ sai bằng phím Backspace.",
+    "Cách thêm trang chiếu mới bằng nút lệnh New Slide trên dải lệnh Home.",
+    "Cách lưu bài trình chiếu: File → Save → chọn thư mục, nhập tên tệp → Save."
+  ],
+  "nl_dac_thu": [
+    {
+      "code": "NLa",
+      "text": "Khởi động PowerPoint từ biểu tượng trên màn hình nền, gõ tiêu đề HOA MAI và tên người trình bày vào hai khung văn bản của trang đầu",
+      "acts": [
+        2,
+        3
+      ]
+    },
+    {
+      "code": "NLd",
+      "text": "Thêm trang chiếu thứ hai bằng New Slide và lưu tệp Hoa mai vào thư mục tên em",
+      "acts": [
+        3,
+        4
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "3.1",
+      "desc": 0,
+      "text": "HS tạo tệp trình chiếu hai trang về hoa mai, sửa chữ gõ sai bằng phím Backspace",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "code": "1.3",
+      "desc": 0,
+      "text": "HS chọn đúng thư mục tên mình trong cửa sổ Save As rồi tìm lại tệp Hoa mai qua This PC",
+      "acts": [
+        3,
+        4
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Tự chỉ ra bốn thành phần của màn hình PowerPoint trên máy mình sau khi xem Hình 62",
+      "acts": [
+        2
+      ]
+    },
+    {
+      "name": "Giao tiếp và hợp tác",
+      "text": "Kiểm tra chéo với bạn cùng bàn xem tệp đã được lưu đúng tên Hoa mai, đúng thư mục chưa",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Chăm chỉ",
+      "text": "Gõ cẩn thận từng dòng chữ không dấu, soát lại trước khi thêm trang mới",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Trách nhiệm",
+      "text": "Lưu bài trước khi đóng phần mềm để không làm mất sản phẩm của mình",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Máy tính có Microsoft PowerPoint, máy chiếu; tệp mẫu 2 trang về hoa mai để trình chiếu mở đầu.",
+      "Hình SGK đã trích: Hình 62, 63, 64, 68 (SGK Tin học 3, trang 50–51, 54).",
+      "Bảng kiểm: khởi động được phần mềm; trang 1 đủ hai dòng; có trang 2; lưu đúng tên, đúng thư mục."
+    ],
+    "hs": [
+      "SGK Tin học 3 (Kết nối tri thức với cuộc sống), trang 50–54.",
+      "Máy tính phòng thực hành, thư mục tên em trên ổ D: (đã tạo ở Bài 9)."
+    ]
+  },
+  "methods": [
+    "Dạy học trực quan: so sánh bài trình chiếu của thầy cô với màn hình làm việc của phần mềm.",
+    "Thực hành có hướng dẫn: GV làm mẫu – HS làm theo từng bước.",
+    "Kiểm tra chéo cặp đôi bằng bảng kiểm."
+  ],
+  "activities": [
+    {
+      "minutes": 4,
+      "muc_tieu": "Gợi hứng thú tìm hiểu phần mềm tạo ra các trang chiếu thầy cô dùng hằng ngày.",
+      "noi_dung": "Câu hỏi phần Khởi động (SGK tr.50) và bài trình chiếu mẫu về hoa mai.",
+      "san_pham": "Câu trả lời của HS về những gì có trên các trang chiếu (chữ, hình ảnh, video).",
+      "danh_gia": "Hỏi – đáp nhanh, GV ghi lại các từ HS nêu.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV trình chiếu tệp mẫu 2 trang về hoa mai, hỏi: Trên các trang chiếu này có những gì? Thầy cô dùng phần mềm nào để làm ra chúng?"
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS quan sát, nói với bạn bên cạnh."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- 2–3 HS trả lời."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV giới thiệu phần mềm trình chiếu PowerPoint và nhiệm vụ tiết học: tự làm bài trình chiếu 2 trang về hoa mai."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Trên trang chiếu có chữ (tiêu đề, tên người trình bày), hình ảnh hoa mai.",
+        "- Phần mềm tạo trang chiếu: phần mềm trình chiếu, ví dụ Microsoft PowerPoint."
+      ]
+    },
+    {
+      "minutes": 13,
+      "muc_tieu": "Nhận biết biểu tượng, màn hình làm việc của phần mềm trình chiếu và các bước nhập chữ, thêm trang, lưu bài.",
+      "noi_dung": "Nhiệm vụ 1 (SGK tr.50, Hình 62); Nhiệm vụ 2 Bước 1–2 (SGK tr.51, Hình 63, 64); Nhiệm vụ 3 (SGK tr.54, Hình 68) – GV làm mẫu.",
+      "san_pham": "HS chỉ đúng bốn thành phần của màn hình làm việc; nêu được tên nút New Slide và các bước lưu bài.",
+      "danh_gia": "Câu hỏi nhanh: “Nút thêm trang chiếu nằm ở dải lệnh nào?”, “Muốn lưu bài, em mở bảng chọn nào?”.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV chỉ biểu tượng PowerPoint trên màn hình nền, nháy đúp để khởi động; chiếu Hình 62, yêu cầu HS tìm bốn thành phần.",
+            {
+              "fig": "62"
+            },
+            "- GV làm mẫu nhập chữ vào hai khung văn bản và thêm trang chiếu mới.",
+            {
+              "fig": "63"
+            },
+            {
+              "fig": "64"
+            },
+            "- GV làm mẫu lưu bài trong cửa sổ Save As.",
+            {
+              "fig": "68"
+            }
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS khởi động PowerPoint trên máy mình, chỉ cho bạn bên cạnh bốn thành phần.",
+            "- *Mức cơ bản:* chỉ đúng dải lệnh, trang chiếu thu nhỏ, vùng soạn thảo, khung văn bản.",
+            "- *Mức nâng cao:* nêu thêm: trang đầu tiên có sẵn mấy khung văn bản, trang mới thêm hiện ở đâu."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- 2 HS lên máy GV chỉ các thành phần và nút New Slide."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV chốt kiến thức (cột bên phải)."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Khởi động: nháy đúp biểu tượng PowerPoint trên màn hình nền.",
+        "- Bốn thành phần: dải lệnh (phía trên), trang chiếu thu nhỏ (bên trái), vùng soạn thảo (giữa), các khung văn bản để chứa nội dung.",
+        "- Trang đầu có sẵn 2 khung văn bản: tiêu đề và tên người trình bày; trang mới hiện thêm ở cột trang chiếu thu nhỏ bên trái.",
+        "- Thêm trang: dải lệnh Home → New Slide. Lưu: File → Save → chọn thư mục → nhập tên tệp → Save.",
+        "**Chốt kiến thức** (theo hướng dẫn SGK tr.50–51, 54): Phần mềm trình chiếu giúp tạo các trang chiếu có chữ, hình ảnh. Nháy chuột vào khung văn bản để gõ chữ, dùng New Slide để thêm trang, dùng File → Save để lưu và đặt tên tệp. Gõ sai thì nhấn Backspace để xoá."
+      ]
+    },
+    {
+      "minutes": 13,
+      "muc_tieu": "Tự tạo được bài trình chiếu 2 trang có chữ và lưu đúng tên, đúng thư mục.",
+      "noi_dung": "Thực hành Nhiệm vụ 2 Bước 1–2 và Nhiệm vụ 3 (SGK tr.51, 54): trang 1 HOA MAI và tên em; trang 2 hai dòng thông tin về hoa mai; lưu tệp tên Hoa mai.",
+      "san_pham": "Tệp Hoa mai.pptx gồm 2 trang, lưu trong thư mục tên em.",
+      "danh_gia": "GV đi các máy dùng bảng kiểm 4 mục; HS kiểm tra chéo trước khi báo xong.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV giao: trang 1 gõ tiêu đề HOA MAI và tên em (không dấu); thêm trang 2, gõ hai dòng: Hoa to: 3cm - 5cm; Cao: 100cm - 125cm; lưu với tên Hoa mai vào thư mục tên em."
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS thực hành cá nhân.",
+            "- *Mức cơ bản:* hoàn thành 2 trang và lưu.",
+            "- *Mức nâng cao:* thêm trang 3 tiêu đề Hoa dao với một dòng giới thiệu, lưu lại."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- HS đổi chỗ kiểm tra máy bạn theo bảng kiểm; GV chiếu một bài làm tốt."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV nhận xét, nhắc lỗi hay gặp: gõ chữ khi chưa nháy vào khung văn bản; quên chọn thư mục khi lưu."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Trang 1: HOA MAI và tên HS; trang 2: Hoa to: 3cm - 5cm / Cao: 100cm - 125cm.",
+        "- Tên tệp trên thanh tiêu đề đổi từ Presentation1 thành Hoa mai sau khi lưu.",
+        "- Mức nâng cao: tệp có 3 trang."
+      ]
+    },
+    {
+      "minutes": 5,
+      "muc_tieu": "Tìm lại và mở được tệp trình chiếu đã lưu – liên hệ kĩ năng tìm tệp ở Bài 9.",
+      "noi_dung": "Đóng PowerPoint, mở This PC tìm tệp Hoa mai trong thư mục tên em và nháy đúp để mở lại (liên hệ Nhiệm vụ 3 Bài 9, SGK tr.45).",
+      "san_pham": "Tệp Hoa mai được mở lại đúng nội dung vừa làm.",
+      "danh_gia": "GV quan sát; HS không tìm thấy tệp được bạn hướng dẫn lại đường đi.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV yêu cầu: đóng phần mềm trình chiếu, rồi tìm và mở lại tệp Hoa mai."
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS thực hiện: This PC → ổ D: → thư mục lớp → thư mục tên mình → nháy đúp Hoa mai."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- HS giơ tay khi mở được; 1 HS nói đường đi."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV dặn: tiết sau sẽ chèn ảnh hoa mai vào trang 2 và trình chiếu, nên giữ nguyên tệp."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Tệp mở lại có đủ các trang đã làm, chứng tỏ đã lưu thành công.",
+        "- Nếu đóng phần mềm khi chưa lưu, máy hỏi có lưu không – cần chọn Save để không mất bài."
+      ]
+    }
+  ],
+  "rubric": [
+    {
+      "tieu_chi": "Nhận biết phần mềm và màn hình làm việc",
+      "T": "Tự khởi động, chỉ đúng 4 thành phần, nêu đúng vị trí nút New Slide.",
+      "H": "Chỉ đúng 3 thành phần.",
+      "C": "Chỉ đúng dưới 3 thành phần."
+    },
+    {
+      "tieu_chi": "Tạo trang chiếu, nhập chữ",
+      "T": "Có đủ 2–3 trang, chữ đúng, không lỗi gõ.",
+      "H": "Có 2 trang, còn 1–2 lỗi gõ.",
+      "C": "Chỉ có 1 trang hoặc thiếu nội dung."
+    },
+    {
+      "tieu_chi": "Lưu và mở lại tệp",
+      "T": "Lưu đúng tên Hoa mai, đúng thư mục, tự mở lại được.",
+      "H": "Lưu được nhưng cần nhắc chọn thư mục.",
+      "C": "Chưa lưu được tệp."
+    }
+  ]
+}

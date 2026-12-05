@@ -1,0 +1,27 @@
+{
+ "grade": 6,
+ "grade_label": "lớp 6",
+ "subject": "Tin học",
+ "topic": "Chủ đề 5: Ứng dụng tin học",
+ "lesson_no": "12–14",
+ "kind": "on_tap",
+ "khbd_spec": "scripts/khbd/specs/lop6/L6_OT4.json",
+ "output": "KHBD_Tin_học/Lớp_6/Tuần_34/Slide_Tin_hoc_Lớp_6_Tiet33_On_tap_Danh_gia_dinh_ky_4.pptx",
+ "slides": [
+  {"type": "cover", "title": "Ôn tập Đánh giá định kỳ 4", "lines": ["Bài 12 – Bài 13 – Bài 14", "SGK Tin học 6, trang 59–68"]},
+  {"type": "question", "badge": "Khởi động", "title": "Sổ lưu niệm của lớp đã dùng những gì?", "question": "Mở cuốn **Soluuniem.docx**: trang nào dùng **bảng**? Ô nào được **gộp**? Trang bìa tạo bằng lệnh gì? Tên lớp được sửa thống nhất bằng cách nào?", "hints": ["Bảng danh sách: **Insert → Table**; ô thầy cô: **Merge Cells**", "Trang bìa: **Cover Page**; ghép nội dung: **Text from File**", "Tên lớp: **Replace All**"]},
+  {"type": "summary", "title": "Sơ đồ hệ thống kiến thức", "center": "Ôn tập Đánh giá định kỳ 4", "branches": ["Bài 12: Insert → Table, Insert Table", "Bài 12: Delete, Rows & Columns", "Bài 12: Merge, Cell Size, Alignment", "Bài 13: Home → Editing → Find", "Bài 13: Replace, Replace All", "Bài 14: Text from File, Cover Page"]},
+  {"type": "practice", "title": "Nhóm lập bảng ôn tập 3 cột", "basic": ["Tạo bảng trên Word: **Việc cần làm – Thẻ, nhóm lệnh – Lệnh**", "Ít nhất **10 dòng** thao tác"], "advanced": ["Thêm cột **Lưu ý** (giới hạn 10 cột × 8 hàng; kiểm tra sau Replace All)", "Soạn 2 thẻ câu hỏi để hỏi nhóm bạn"]},
+  {"type": "quiz", "title": "Câu 1", "question": "Ưu điểm chính của việc trình bày thông tin ở dạng bảng là gì?", "options": ["Cô đọng, dễ tìm kiếm, so sánh", "Làm văn bản dài hơn", "Không cần định dạng", "Chỉ để chèn ảnh"], "answer": 0},
+  {"type": "quiz", "title": "Câu 2", "question": "Kéo chuột trong lệnh **Table** tạo được bảng tối đa bao nhiêu cột, hàng?", "options": ["8 cột, 10 hàng", "10 cột, 8 hàng", "10 cột, 10 hàng", "Không giới hạn"], "answer": 1},
+  {"type": "quiz", "title": "Câu 3", "question": "Nhập **Number of columns = 5**, **Number of rows = 12**. Bảng có:", "options": ["12 cột, 5 hàng", "5 cột, 12 hàng", "5 cột, 5 hàng", "12 cột, 12 hàng"], "answer": 1},
+  {"type": "truefalse", "title": "Câu 4–6: Bảng", "items": [["Lệnh tạo bảng nằm ở thẻ Insert, nhóm Tables", true, ""], ["Gộp nhiều ô thành một ô: Split Cells", false, "Merge Cells"], ["Xoá cột đang chọn: Delete Columns", true, ""]]},
+  {"type": "truefalse", "title": "Câu 7–10: Tìm, thay và tổng hợp", "items": [["Tìm một từ trong văn bản: lệnh Find", true, ""], ["Thay tất cả các từ tìm thấy: nút Replace", false, "Nút Replace All"], ["Đưa nội dung tệp khác vào tệp đang mở: Text from File", true, ""], ["Tạo trang bìa: Insert → Cover Page", true, ""]]},
+  {"type": "knowledge", "title": "Em ghi nhớ: Trọng tâm Đánh giá định kỳ 4", "points": ["Bảng trình bày thông tin **cô đọng**; sửa bảng nhờ thẻ **Layout**", "**Find / Replace** giúp sửa văn bản nhanh, không sót – nhớ **kiểm tra** sau khi thay", "**Text from File** và **Cover Page** giúp tổng hợp thành sản phẩm hoàn chỉnh"]},
+  {"type": "practice", "title": "Thực hành: OnTap_DGDK4.docx", "basic": ["(a) Bảng 4 cột × 5 hàng: Tổ | Tháng 1 (kg) | Tháng 2 (kg) | Tổng", "Số liệu: Tổ 1: 12, 15 · Tổ 2: 10, 14 · Tổ 3: 16, 11 · Tổ 4: 9, 13", "(b) Chèn hàng trên cùng, gộp ô, nhập “KẾT QUẢ THU GOM GIẤY VỤN LỚP 6A1”", "(c) Điền cột Tổng"], "advanced": ["(d) Căn giữa các ô số", "(e) Replace All chữ viết tắt thành “học sinh”", "Thêm hàng **Cả lớp** ở cuối bảng"]},
+  {"type": "truefalse", "title": "Kiểm tra kết quả thực hành", "items": [["Tổng Tổ 1: 12 + 15 = 27", true, ""], ["Tổng Tổ 2: 10 + 14 = 25", false, "Bằng 24"], ["Tổng Tổ 4: 9 + 13 = 22", true, ""], ["Hàng Cả lớp: 47 | 53 | 100", true, ""]]},
+  {"type": "apply", "title": "Giúp nhau ôn kĩ năng còn yếu", "situation": "Em đánh dấu **Đã vững / Cần ôn thêm** cho 6 kĩ năng: tạo bảng; chèn, xoá hàng cột; gộp ô; tìm kiếm; thay thế; ghép tệp và tạo trang bìa. Cùng bạn làm lại một thao tác còn yếu.", "tip": "Ghi nơi ôn cho từng kĩ năng: SGK trang 60–62, 65–68 hoặc tệp thực hành cụ thể."},
+  {"type": "selfcheck", "levels": [["Đúng 9–10 câu trắc nghiệm", "Bảng thực hành đúng số liệu, đẹp"], ["Đúng 6–8 câu", "Tạo, gộp ô, điền Tổng được"], ["Đúng dưới 6 câu", "Còn gộp thiếu ô, chèn cột sai phía"]]},
+  {"type": "thanks", "title": "Chúc các em ôn tập thật tốt!", "homework": ["Ôn theo kế hoạch đã lập", "Làm lại Luyện tập SGK trang 63, 66"]}
+ ]
+}

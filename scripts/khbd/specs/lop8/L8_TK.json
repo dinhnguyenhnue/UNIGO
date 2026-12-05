@@ -1,0 +1,244 @@
+{
+  "grade": 8,
+  "kind": "tong_ket",
+  "classes": [
+    "8A1"
+  ],
+  "teach_date": "02/04/2027",
+  "teach_dates": {
+    "8A1": "02/04/2027"
+  },
+  "prep_date": "27/03/2027",
+  "subject": "Tin học",
+  "topic": "",
+  "lesson_no": "",
+  "lesson_title": "Tổng kết năm học",
+  "tiet_total": 1,
+  "tiet_in_lesson": 1,
+  "ppct": 35,
+  "week": 35,
+  "duration": 45,
+  "output": "KHBD_Tin_học/Lớp_8/Tuần_35/KHBD_Tin_hoc_Lớp_8_Tiet35_Tong_ket_nam_hoc.docx",
+  "knowledge": [
+    "Các dự án Tin học lớp 8, tiêu chí tự đánh giá sản phẩm và định hướng học tập lớp 9."
+  ],
+  "figures": {
+    "minh_hoa": {
+      "file": "KHBD_Tin_học\\Lớp_8\\_hinh_SGK\\Bai_12\\Hinh_12_4.png",
+      "caption": "Hình 12.4. Chương trình vẽ hình tam giác đều (SGK Tin học 8, trang 75)",
+      "width_cm": 5,
+      "printed_page": 75,
+      "size": [
+        218,
+        494
+      ]
+    }
+  },
+  "special_batch": true,
+  "sources": [
+    "SGK/SGK_json/thcs-full/08-sgk-tin-hoc-8_full.json",
+    "scripts/khbd/specs/lop8/L8_B12_T2.json"
+  ],
+  "equipment": {
+    "gv": [
+      "Máy chiếu và máy tính có phần mềm phù hợp với sản phẩm của học sinh."
+    ],
+    "hs": [
+      "Vở ghi, phiếu tự đối chiếu và sản phẩm học tập đã lưu trong năm."
+    ]
+  },
+  "activities": [
+    {
+      "minutes": 5,
+      "muc_tieu": "Xác định kiến thức cần dùng để giải thích tình huống.",
+      "noi_dung": "Khi chương trình Scratch vẽ hình chưa khép kín, bằng chứng nào hữu ích hơn nhận xét “chạy sai”?",
+      "san_pham": "Câu trả lời mở đầu có căn cứ.",
+      "danh_gia": "Đối chiếu với kết quả dự kiến; yêu cầu HS nêu căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Khi chương trình Scratch vẽ hình chưa khép kín, bằng chứng nào hữu ích hơn nhận xét “chạy sai”?",
+            "Tìm số lần lặp và góc quay trong chương trình mẫu.",
+            {
+              "fig": "minh_hoa",
+              "width_cm": 6.5
+            }
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS tự ghi câu trả lời trước khi trao đổi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai HS đối chiếu căn cứ, thống nhất điểm còn khác nhau."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV nhận xét dựa trên kết quả dự kiến; HS đánh dấu chỗ cần sửa."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Cần ghi số bước lặp, góc quay và vị trí kết thúc để tìm nguyên nhân."
+      ]
+    },
+    {
+      "minutes": 15,
+      "muc_tieu": "Hệ thống hoá mối liên hệ giữa kiến thức và ví dụ.",
+      "noi_dung": "Chọn một dự án Scratch hoặc bài trình chiếu đã làm, xác định yêu cầu ban đầu và hai tiêu chí quan sát được.",
+      "san_pham": "Phiếu đối chiếu giữa các khái niệm và ví dụ.",
+      "danh_gia": "Đối chiếu với kết quả dự kiến; yêu cầu HS nêu căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Chọn một dự án Scratch hoặc bài trình chiếu đã làm, xác định yêu cầu ban đầu và hai tiêu chí quan sát được."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS tự ghi câu trả lời trước khi trao đổi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai HS đối chiếu căn cứ, thống nhất điểm còn khác nhau."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV nhận xét dựa trên kết quả dự kiến; HS đánh dấu chỗ cần sửa."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Chốt kiến thức: Mỗi tiêu chí gắn với một hành vi hoặc chi tiết cụ thể của sản phẩm được chọn."
+      ]
+    },
+    {
+      "minutes": 17,
+      "muc_tieu": "Kiểm tra kết quả bằng dữ kiện hoặc thao tác thực tế.",
+      "noi_dung": "Thử hai trường hợp, sửa một điểm rồi trình bày phiên bản trước và sau.",
+      "san_pham": "Bài làm đã kiểm tra và ghi chỗ cần sửa.",
+      "danh_gia": "Đối chiếu với kết quả dự kiến; yêu cầu HS nêu căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Thử hai trường hợp, sửa một điểm rồi trình bày phiên bản trước và sau."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "Mức cơ bản: thực hiện nhiệm vụ và ghi kết quả."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Mức nâng cao: kiểm tra kết quả bằng cách thay một dữ kiện."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV nhận xét dựa trên kết quả dự kiến; HS đánh dấu chỗ cần sửa.",
+            "HS ghi một kĩ năng còn cần rèn và minh chứng từ bài làm."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Bảng thử nêu đầu vào hoặc thao tác, kết quả dự kiến, kết quả quan sát và thay đổi đã làm."
+      ]
+    },
+    {
+      "minutes": 8,
+      "muc_tieu": "Giải thích cách điều chỉnh trong tình huống thay đổi.",
+      "noi_dung": "Kĩ năng nào trong dự án có thể dùng lại cho một nghề em biết?",
+      "san_pham": "Lời giải thích cá nhân trong tình huống mới.",
+      "danh_gia": "Đối chiếu với kết quả dự kiến; yêu cầu HS nêu căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Kĩ năng nào trong dự án có thể dùng lại cho một nghề em biết?"
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS tự ghi câu trả lời trước khi trao đổi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai HS đối chiếu căn cứ, thống nhất điểm còn khác nhau."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV nhận xét dựa trên kết quả dự kiến; HS đánh dấu chỗ cần sửa."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Chấp nhận ví dụ có liên hệ rõ giữa nhiệm vụ nghề và kĩ năng như kiểm thử, biểu diễn dữ liệu hoặc thiết kế trình bày."
+      ]
+    }
+  ],
+  "yccd": [
+    "Thử hai trường hợp, sửa một điểm rồi trình bày phiên bản trước và sau."
+  ],
+  "nl_dac_thu": [
+    {
+      "code": "NLc",
+      "text": "Thử hai trường hợp, sửa một điểm rồi trình bày phiên bản trước và sau.",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "5.4",
+      "desc": 0,
+      "text": "Xác định một kĩ năng còn cần rèn sau nhiệm vụ: thử hai trường hợp, sửa một điểm rồi trình bày phiên bản trước và sau.",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Tự phân bổ thời gian cho nhiệm vụ thử hai trường hợp, sửa một điểm rồi trình bày phiên bản trước và sau.",
+      "acts": [
+        2,
+        3
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trung thực",
+      "text": "Ghi đúng kết quả cá nhân trước và sau khi tự kiểm tra trong nhiệm vụ: thử hai trường hợp, sửa một điểm rồi trình bày phiên bản trước và sau.",
+      "acts": [
+        3,
+        4
+      ]
+    }
+  ]
+}

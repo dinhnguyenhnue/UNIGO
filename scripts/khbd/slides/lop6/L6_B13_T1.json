@@ -1,0 +1,28 @@
+{
+ "grade": 6,
+ "grade_label": "lớp 6",
+ "subject": "Tin học",
+ "topic": "Chủ đề 5: Ứng dụng tin học",
+ "lesson_no": "13",
+ "kind": "bai_hoc",
+ "khbd_spec": "scripts/khbd/specs/lop6/L6_B13_T1.json",
+ "figures_from": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_13/figures.json",
+ "output": "KHBD_Tin_học/Lớp_6/Tuần_32/Slide_Tin_hoc_Lớp_6_Tiet31_Bai_13_Thuc_hanh_Tim_kiem_va_thay_the.pptx",
+ "slides": [
+  {"type": "cover", "title": "Bài 13. Thực hành: Tìm kiếm và thay thế", "lines": ["Sửa văn bản nhanh, chính xác", "SGK Tin học 6, trang 64–66"], "fig": "5.22"},
+  {"type": "question", "badge": "Khởi động", "title": "Đổi công thức làm kem", "fig": "5.22", "question": "An muốn đổi công thức **kem sữa chua dưa hấu** thành **kem sữa chua xoài**. Em làm thế nào? Có cách nào sửa nhanh hơn không?", "hints": ["Thay “dưa hấu” bằng “xoài” ở **4 chỗ**", "Thủ công: tìm từng chỗ, chọn, xoá, gõ lại", "Nhanh hơn: **Tìm kiếm và Thay thế**"]},
+  {"type": "question", "badge": "1. Tại sao?", "title": "Nếu là cuốn sách 300 trang?", "question": "Văn bản dài hàng trăm trang, em cần sửa một cụm từ xuất hiện rất nhiều lần. Sửa thủ công sẽ gặp khó khăn gì?", "hints": ["Mất nhiều thời gian, dễ **bỏ sót**", "Công cụ tìm và thay làm **nhanh, chính xác**", "Không bỏ sót chỗ nào"]},
+  {"type": "explore", "badge": "2. Tìm kiếm", "title": "Tìm kiếm: Home → Editing → Find", "fig": "5.23", "tasks": ["Nháy thẻ **Home**", "Nhóm **Editing** → **Find**", "Gõ “dưa hấu” vào ngăn **Navigation** → **Enter**", "Nháy từng kết quả để đến vị trí đó"]},
+  {"type": "explore", "badge": "2. Thay thế", "title": "Thay thế: Editing → Replace", "fig": "5.24", "tasks": ["Nhóm **Editing** → **Replace**", "**Find what**: dưa hấu", "**Replace with**: xoài", "**Replace**: thay từng chỗ · **Replace All**: thay tất cả"]},
+  {"type": "steps", "badge": "Làm theo", "title": "Từ kem dưa hấu sang kem xoài", "steps": ["Nhập công thức, lưu **kemsuachua-duahau.docx**", "**Find** “dưa hấu”: thấy 4 kết quả", "**Replace All** bằng “xoài”", "Lưu tên mới **kemsuachua-xoai.docx**"]},
+  {"type": "knowledge", "title": "Em ghi nhớ: Tìm kiếm và thay thế", "points": ["Công cụ **Tìm kiếm và Thay thế** giúp tìm, thay từ, cụm từ **nhanh, chính xác**, không bỏ sót", "**Find** (Home → Editing): tìm và xem từng vị trí", "**Replace**: thay lần lượt có kiểm soát; **Replace All**: thay tất cả một lần", "Lưu với **tên mới** để giữ nguyên bản gốc"]},
+  {"type": "quiz", "title": "Xem lần lượt kết quả tìm", "question": "An tìm cụm từ “nhóm bạn thân” trong tệp nhiều trang. Làm sao để xem **lần lượt** các kết quả?", "options": ["Tìm lại từ đầu mỗi lần", "Nháy từng kết quả ở ngăn Navigation", "Dùng Replace All", "Cuộn chuột đọc từng trang"], "answer": 1, "explain": "Hoặc nhấn Enter, mũi tên ▲▼ trong ngăn Navigation."},
+  {"type": "quiz", "title": "Sắp xếp các bước thay thế", "question": "a) Gõ cụm từ thay thế · b) Nháy thẻ Home · c) Editing → Replace · d) Gõ cụm từ cần tìm · e) Nháy Replace hoặc Replace All. Thứ tự đúng:", "options": ["b → c → a → d → e", "b → c → d → a → e", "c → b → d → a → e", "d → a → b → c → e"], "answer": 1},
+  {"type": "practice", "title": "Luyện tập", "basic": ["Luyện tập 1: xem lần lượt kết quả tìm “nhóm bạn thân”", "Luyện tập 2: sắp xếp các bước thay thế"], "advanced": ["Mở **BanVeMinh.docx**, đổi tên **Minh** thành **Khoa**", "Thử Replace All – quan sát lỗi, Undo rồi làm lại cho đúng"]},
+  {"type": "truefalse", "title": "“Minh rất thông minh” → ?", "items": [["Replace All đổi mọi chữ “Minh” thành “Khoa” mà không sai chỗ nào", false, "Thành “thông Khoa”"], ["Replace All mặc định không phân biệt chữ hoa, chữ thường", true, ""], ["Dùng Replace và Find Next để bỏ qua chỗ không cần thay", true, ""], ["Thay xong không cần kiểm tra lại", false, "Luôn kiểm tra kết quả"]]},
+  {"type": "apply", "title": "Rà soát sổ lưu niệm", "situation": "Mở **CamNghiVeBan.docx** hoặc tệp của nhóm. Dùng Find, Replace sửa các lỗi hay gặp: “ko”, “dc”, “lớp 6A” chưa đổi thành “lớp 6A1”.", "tip": "Thay “ko” → “không”, “dc” → “được”. Cẩn thận: chữ cần thay có thể nằm trong từ khác – hãy kiểm tra từng chỗ."},
+  {"type": "selfcheck", "levels": [["Tìm, thay đúng, dùng được Replace từng chỗ", "Giải thích được lỗi “thông Khoa”"], ["Dùng được Find và Replace All", "Lưu tệp với tên mới"], ["Còn sửa thủ công từng chỗ", "Chưa mở được ngăn Navigation"]]},
+  {"type": "summary", "center": "Tìm kiếm và Thay thế", "branches": ["Nhanh, chính xác, không sót", "Home → Editing → Find", "Ngăn Navigation", "Editing → Replace", "Replace / Replace All", "Kiểm tra sau khi thay"]},
+  {"type": "thanks", "title": "Các em đã làm rất tốt!", "homework": ["Rà soát nốt các tệp trong thư mục SoLuuNiem_6A1", "Chuẩn bị ảnh, bài viết bổ sung cho Bài 14"]}
+ ]
+}

@@ -1,0 +1,307 @@
+{
+ "grade": 3,
+ "classes": [
+  "3A1",
+  "3C1"
+ ],
+ "subject": "Tin học",
+ "duration": 35,
+ "kind": "bai_hoc",
+ "topic": "Chủ đề 3: Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+ "lesson_no": "8",
+ "lesson_title": "Sơ đồ hình cây. Tổ chức thông tin trong máy tính",
+ "tiet_in_lesson": 2,
+ "tiet_total": 2,
+ "ppct": 20,
+ "week": 21,
+ "prep_date": "19/12/2026",
+ "teach_dates": {
+  "3A1": "21/12/2026",
+  "3C1": "25/12/2026"
+ },
+ "sgk_pages": "39–41",
+ "output": "KHBD_Tin_học/Lớp_3/Tuần_21/KHBD_Tin_hoc_Lớp_3_Tiet20_Bai_8_So_do_hinh_cay_To_chuc_thong_tin_trong_may_tinh_Tiet_2.docx",
+ "figures_from": "KHBD_Tin_học/Lớp_3/_hinh_SGK/Bai_08/figures.json",
+ "yccd": [
+  "Nhận biết được tệp, thư mục và ổ đĩa trong máy tính.",
+  "Mô tả được sơ lược vai trò của cấu trúc cây thư mục trong việc lưu các tệp và các thư mục."
+ ],
+ "knowledge": [
+  "Tệp: nơi lưu một nội dung thông tin trong máy tính (văn bản, hình ảnh, video...), mỗi tệp có tên và biểu tượng riêng.",
+  "Thư mục: nơi sắp xếp các tệp và thư mục con, biểu tượng thường là hình kẹp giấy màu vàng; quy định các thư mục con trong cùng một thư mục không trùng tên.",
+  "Ổ đĩa (C:, D:, E:...): thư mục gốc chứa các thư mục và tệp.",
+  "Cây thư mục: cách tổ chức ổ đĩa, thư mục, tệp dưới dạng sơ đồ hình cây giúp dễ hình dung nơi lưu và dễ tìm thông tin."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLa",
+   "text": "Phân biệt được ba biểu tượng thư mục (Khoa hoc, Tieng Viet, Toan) với ba biểu tượng tệp (Bai tap du an.ppt, Ke hoach hoc tap.docx, Thoi khoa bieu.pdf) trên Hình 48",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "code": "NLc",
+   "text": "Lần theo các nhánh của cây thư mục ổ đĩa Du lieu (D:) và cây thư mục Hoc tap (E:) trên phiếu để chỉ ra thư mục nào chứa tệp hoặc thư mục cần tìm",
+   "acts": [
+    2,
+    3
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "1.3",
+   "desc": 1,
+   "text": "HS chỉ ra trên sơ đồ Hình 50 vị trí của tệp Anh.jpg (trong Truyen tranh) và tệp Danh muc sach.xlsx (nằm ngay trong ổ D:)",
+   "acts": [
+    2,
+    3
+   ]
+  },
+  {
+   "code": "1.3",
+   "desc": 0,
+   "text": "HS đề xuất cách chia nhánh và đặt tên thư mục để lưu ảnh du lịch của gia đình theo từng chuyến đi",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Cùng bạn cặp đôi đối chiếu kết quả phân loại sáu biểu tượng ở Hình 48 và thống nhất dấu hiệu nhận ra thư mục",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "name": "Giải quyết vấn đề và sáng tạo",
+   "text": "Tự nghĩ ra tên thư mục ngắn gọn, không dấu cho từng chuyến du lịch khi vẽ sơ đồ cây thư mục ảnh của gia đình",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Chăm chỉ",
+   "text": "Làm đủ bốn câu trên phiếu cây thư mục Hoc tap (E:) và tự kiểm tra lại bằng cách lần theo từng nhánh",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Trách nhiệm",
+   "text": "Hoàn thành sơ đồ thư mục ảnh du lịch ở nhà và mang đến lớp để dùng cho tiết thực hành Bài 9",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính, máy chiếu; ảnh chụp màn hình nền của máy phòng Tin học có cả biểu tượng thư mục và tệp.",
+   "Hình SGK đã trích: Hình 48, 49, 50 (SGK Tin học 3, trang 39–40).",
+   "Phiếu học tập “Cây thư mục Hoc tap (E:)” (sơ đồ: ổ Hoc tap (E:) chứa thư mục Lop 3 và Anh; Lop 3 chứa Toan (tệp Bang nhan.docx) và Am nhac (tệp Bai hat.mp3); Anh chứa tệp Le khai giang.jpg) kèm 4 câu hỏi."
+  ],
+  "hs": [
+   "SGK Tin học 3 (Kết nối tri thức với cuộc sống), trang 39–41.",
+   "Vở, bút chì, bút màu để vẽ sơ đồ hình cây."
+  ]
+ },
+ "methods": [
+  "Dạy học trực quan: quan sát biểu tượng thật trên màn hình nền và sơ đồ cây thư mục trong SGK.",
+  "Kĩ thuật suy nghĩ – cặp đôi – chia sẻ khi phân loại tệp, thư mục.",
+  "Học tập bằng phiếu: đọc sơ đồ cây thư mục và trả lời câu hỏi có đáp án cụ thể."
+ ],
+ "activities": [
+  {
+   "minutes": 4,
+   "muc_tieu": "Kết nối sơ đồ hình cây đã học ở tiết 1 với cách máy tính cất giữ thông tin.",
+   "noi_dung": "Quan sát ảnh màn hình nền máy phòng Tin học, trả lời: những biểu tượng nào mở ra sẽ thấy nhiều thứ bên trong? Nhớ lại cách sắp xếp giá sách thành sơ đồ hình cây (SGK tr.39).",
+   "san_pham": "Câu trả lời của HS nêu được một vài biểu tượng “chứa đồ” và một vài biểu tượng “là một bài, một ảnh”.",
+   "danh_gia": "Hỏi – đáp nhanh; GV ghi lại các từ HS dùng (ngăn, hộp, túi...) để nối sang khái niệm thư mục.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV chiếu ảnh màn hình nền máy phòng học, hỏi: Ở tiết trước, giá sách được sắp xếp thành sơ đồ hình cây với các ngăn Truyện thơ, Sách vở. Trong máy tính, các bài làm, bức ảnh được cất vào đâu? Biểu tượng nào giống một “ngăn” chứa đồ?"
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS quan sát, trao đổi nhanh với bạn bên cạnh."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2–3 HS chỉ biểu tượng trên màn chiếu và giải thích."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV dẫn dắt: máy tính cũng cất thông tin theo ngăn, ngăn lớn chứa ngăn nhỏ – đó là tệp, thư mục và ổ đĩa, được sắp xếp thành sơ đồ hình cây."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- HS nhận ra có biểu tượng mở ra chứa nhiều thứ (ví dụ thư mục) và biểu tượng chỉ là một nội dung (một bài, một ảnh).",
+    "- HS nêu được giá sách có ngăn lớn chứa ngăn nhỏ, giống cách sắp xếp nhiều tầng."
+   ]
+  },
+  {
+   "minutes": 15,
+   "muc_tieu": "Nhận biết tệp, thư mục, ổ đĩa và hiểu vai trò của cây thư mục trong việc lưu trữ.",
+   "noi_dung": "Hoạt động 2 “Nhận biết biểu tượng” (SGK tr.39, Hình 48); đọc thông tin Tệp, Thư mục, Ổ đĩa và quan sát Hình 49, 50 (SGK tr.40); trả lời hai câu hỏi cuối mục 2 (SGK tr.40).",
+   "san_pham": "Bảng phân loại sáu biểu tượng ở Hình 48; đáp án câu hỏi 1, 2 trang 40.",
+   "danh_gia": "Giơ thẻ A/B/C/D cho câu hỏi 1; GV hỏi lại HS chọn sai để giải thích theo quy định không trùng tên.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV chiếu Hình 48, giao nhiệm vụ cặp đôi: xếp sáu biểu tượng vào hai cột “Thư mục” và “Tệp”.",
+      {
+       "fig": "48"
+      },
+      "- GV yêu cầu HS đọc thông tin Tệp, Thư mục, Ổ đĩa (SGK tr.40), quan sát Hình 49 và sơ đồ Hình 50.",
+      {
+       "fig": "49"
+      },
+      {
+       "fig": "50"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS thảo luận cặp đôi, viết kết quả vào vở.",
+      "- *Mức cơ bản:* xếp đúng sáu biểu tượng; chỉ ra trên Hình 50 đâu là ổ đĩa, đâu là thư mục, đâu là tệp.",
+      "- *Mức nâng cao:* giải thích vì sao phương án D của câu hỏi 1 là đúng (hai tệp cùng tên nằm ở hai thư mục khác nhau)."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- Đại diện 2 cặp báo cáo; cả lớp giơ thẻ chọn đáp án câu hỏi 1; 1 HS lên chỉ trên Hình 50 để trả lời câu hỏi 2."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV nhận xét, chốt kiến thức (cột bên phải); nhấn mạnh: ổ đĩa là gốc, thư mục là nhánh, tệp là lá của cây thư mục."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Hình 48: thư mục là Khoa hoc, Tieng Viet, Toan (hình kẹp giấy màu vàng); tệp là Bai tap du an.ppt, Ke hoach hoc tap.docx, Thoi khoa bieu.pdf.",
+    "- Câu hỏi 1 (tr.40): đáp án C là câu sai, vì các thư mục con trong cùng một thư mục không được trùng tên.",
+    "- Câu hỏi 2 (tr.40): ổ đĩa tên là Du lieu (D:); thư mục Truyen tranh chứa ba thư mục Do-re-mon, Co-nan, Trang Quynh và tệp Anh.jpg.",
+    "**Chốt kiến thức** (theo SGK tr.40): Thông tin trong máy tính được lưu thành các tệp; tệp được xếp vào các thư mục, thư mục nằm trong ổ đĩa. Ổ đĩa, thư mục và tệp được tổ chức thành sơ đồ hình cây nên dễ hình dung nơi lưu và dễ tìm."
+   ]
+  },
+  {
+   "minutes": 11,
+   "muc_tieu": "Đọc được cây thư mục để xác định vị trí của thư mục, tệp.",
+   "noi_dung": "Câu Luyện tập 2 (SGK tr.41): thư mục Co-nan ở Hình 50 nằm trong thư mục nào? Phiếu học tập “Cây thư mục Hoc tap (E:)” gồm 4 câu.",
+   "san_pham": "Phiếu học tập đã điền đáp án.",
+   "danh_gia": "GV chấm nhanh phiếu theo đáp án; HS đổi phiếu cho bạn kiểm tra chéo.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV nêu câu Luyện tập 2 (SGK tr.41), cả lớp trả lời miệng.",
+      "- GV phát phiếu, các câu hỏi: (1) Ổ đĩa tên là gì? (2) Những thư mục nào nằm ngay trong ổ đĩa? (3) Tệp Bai hat.mp3 nằm trong thư mục nào? (4) Có tạo thêm được một thư mục tên Toan trong thư mục Lop 3 không? Vì sao?"
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS làm cá nhân trên phiếu, dùng bút chì tô theo đường đi từ ổ đĩa đến tệp cần tìm.",
+      "- *Mức cơ bản:* làm câu (1), (2), (3).",
+      "- *Mức nâng cao:* làm thêm câu (4) và vẽ thêm vào phiếu một thư mục con Tieng Anh trong Lop 3 có tệp Tu moi.docx."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 3 HS đọc đáp án; HS đổi phiếu kiểm tra chéo."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV nhận xét; lưu ý lỗi hay gặp: nhầm tệp nằm “ngay trong ổ đĩa” với tệp nằm trong thư mục."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Luyện tập 2: thư mục Co-nan nằm trong thư mục Truyen tranh.",
+    "- Phiếu: (1) Hoc tap (E:); (2) Lop 3 và Anh; (3) thư mục Am nhac (trong Lop 3); (4) Không được, vì trong Lop 3 đã có thư mục Toan, các thư mục con cùng một thư mục không trùng tên.",
+    "- Mức nâng cao: nhánh mới Lop 3 → Tieng Anh → Tu moi.docx."
+   ]
+  },
+  {
+   "minutes": 5,
+   "muc_tieu": "Vận dụng cây thư mục để lên kế hoạch sắp xếp ảnh của gia đình.",
+   "noi_dung": "Câu Vận dụng 2 (SGK tr.41): vẽ sơ đồ hình cây biểu diễn tên các thư mục để sắp xếp ảnh chụp khi đi du lịch của gia đình.",
+   "san_pham": "Bản nháp sơ đồ cây thư mục ảnh du lịch của HS (hoàn thiện ở nhà).",
+   "danh_gia": "GV xem nhanh 2–3 bản nháp, nhận xét tên thư mục đã rõ nghĩa, không trùng tên chưa.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV nêu câu Vận dụng 2 (SGK tr.41), gợi ý: gốc là thư mục Anh du lich, mỗi nhánh là một chuyến đi."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS vẽ nháp vào vở trong 3 phút."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 HS chiếu sơ đồ lên máy chiếu vật thể, cả lớp góp ý."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV dặn HS hoàn thiện sơ đồ ở nhà, mang đến lớp: tiết sau (Bài 9) sẽ tạo các thư mục này trên máy tính giống bạn Khoa."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Ví dụ: Anh du lich → Ha Long 2025, Sa Pa 2026; mỗi chuyến chia tiếp Anh gia dinh và Anh phong canh.",
+    "- Tên thư mục ngắn, không dấu, các thư mục con cùng một thư mục không trùng tên."
+   ]
+  }
+ ],
+ "rubric": [
+  {
+   "tieu_chi": "Nhận biết tệp, thư mục, ổ đĩa",
+   "T": "Phân loại đúng cả sáu biểu tượng ở Hình 48, giải thích được dấu hiệu nhận ra.",
+   "H": "Phân loại đúng 4–5 biểu tượng.",
+   "C": "Phân loại đúng dưới 4 biểu tượng."
+  },
+  {
+   "tieu_chi": "Đọc cây thư mục",
+   "T": "Trả lời đúng câu hỏi trang 40, Luyện tập 2 và cả 4 câu trên phiếu.",
+   "H": "Trả lời đúng câu (1)–(3) của phiếu.",
+   "C": "Còn nhầm vị trí tệp, thư mục trên sơ đồ."
+  },
+  {
+   "tieu_chi": "Vẽ sơ đồ thư mục ảnh du lịch",
+   "T": "Sơ đồ có gốc, ít nhất hai nhánh, có nhánh con, tên rõ nghĩa, không trùng tên.",
+   "H": "Sơ đồ có gốc và hai nhánh.",
+   "C": "Chưa vẽ được sơ đồ hoặc thiếu gốc."
+  }
+ ]
+}

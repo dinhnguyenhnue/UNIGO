@@ -1,0 +1,316 @@
+{
+  "grade": 5,
+  "classes": [
+    "5C1"
+  ],
+  "subject": "Tin học",
+  "topic": "Chủ đề 6: Giải quyết vấn đề với sự trợ giúp của máy tính",
+  "kind": "bai_hoc",
+  "lesson_no": "12",
+  "lesson_title": "Thực hành sử dụng lệnh lặp",
+  "tiet_in_lesson": 1,
+  "tiet_total": 2,
+  "ppct": 25,
+  "week": 26,
+  "prep_date": "23/01/2027",
+  "teach_dates": {
+    "5C1": "28/01/2027"
+  },
+  "teach_date": "28/01/2027",
+  "duration": 35,
+  "sgk_pages": "59–60",
+  "output": "KHBD_Tin_học/Lớp_5/Tuần_26/KHBD_Tin_hoc_Lớp_5_Tiet25_Bai_12_Thuc_hanh_su_dung_lenh_lap_Tiet_1.docx",
+  "figures_from": "KHBD_Tin_học/Lớp_5/_hinh_SGK/Bai_12/figures.json",
+  "yccd": [
+    "Sử dụng thuần thục lệnh lặp trong chương trình đơn giản, chạy thử chương trình."
+  ],
+  "knowledge": [
+    "Ý tưởng chương trình vẹt bay: nhân vật vẹt, sân khấu bầu trời, lặp các hành động di chuyển 10 bước – vỗ cánh – đợi 1 giây – bật lại nếu chạm cạnh.",
+    "Khối lệnh được lặp (Hình 78) và lệnh bật lại nếu chạm cạnh trong nhóm Chuyển động.",
+    "Cách dùng lệnh lặp lại 10 (vẹt bay 10 lần) và lệnh liên tục (vẹt bay mãi); lệnh đặt kiểu xoay trái - phải giúp vẹt không bị lộn ngược."
+  ],
+  "nl_dac_thu": [
+    {
+      "code": "NLa",
+      "text": "Xoá nhân vật mèo, thêm nhân vật vẹt Parrot từ chủ đề Động vật và tạo khối 4 lệnh như Hình 78, lưu tệp HanhDongCuaVet",
+      "acts": [
+        2
+      ]
+    },
+    {
+      "code": "NLc",
+      "text": "Bọc khối lệnh Hình 78 bằng lệnh lặp lại 10 rồi bằng lệnh liên tục để tạo hai chương trình VetBay1, VetBay2 theo đúng yêu cầu",
+      "acts": [
+        3,
+        4
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "1.3",
+      "desc": 0,
+      "text": "HS mở lại tệp HanhDongCuaVet làm gốc và lưu mỗi phiên bản chương trình thành một tệp riêng VetBay1, VetBay2",
+      "acts": [
+        3,
+        4
+      ]
+    },
+    {
+      "code": "5.1",
+      "desc": 1,
+      "text": "HS phát hiện vẹt bị lộn ngược khi bật lại ở cạnh sân khấu và khắc phục bằng lệnh đặt kiểu xoay trái - phải",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Tự đọc hướng dẫn Nhiệm vụ 1, 2 trong SGK trang 59–60 và làm theo từng bước trên máy",
+      "acts": [
+        2,
+        3
+      ]
+    },
+    {
+      "name": "Giao tiếp và hợp tác",
+      "text": "Chạy chương trình VetBay1 và VetBay2 cho bạn bên cạnh xem rồi cùng nói điểm khác nhau",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Chăm chỉ",
+      "text": "Hoàn thành đủ ba tệp HanhDongCuaVet, VetBay1, VetBay2 trong tiết học",
+      "acts": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "name": "Trách nhiệm",
+      "text": "Giữ nguyên tệp gốc HanhDongCuaVet, không lưu đè để còn dùng cho tiết thực hành sau",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Máy tính có Scratch 3, máy chiếu; ba tệp mẫu HanhDongCuaVet, VetBay1, VetBay2.",
+      "Hình SGK đã trích: bảng lệnh Nhiệm vụ 1, Hình 78, 79, 80, 81 (SGK Tin học 5, trang 59–60)."
+    ],
+    "hs": [
+      "SGK Tin học 5, trang 59–60.",
+      "Máy tính phòng thực hành, thư mục riêng của em."
+    ]
+  },
+  "methods": [
+    "Thực hành theo nhiệm vụ, từ khối lệnh tuần tự đến chương trình có lệnh lặp.",
+    "Làm mẫu – làm theo – tự làm.",
+    "Quan sát lỗi và sửa lỗi (vẹt lộn ngược)."
+  ],
+  "activities": [
+    {
+      "minutes": 4,
+      "muc_tieu": "Nắm được ý tưởng chương trình vẹt bay của bạn Khoa trước khi lập trình.",
+      "noi_dung": "Đọc ý tưởng ở phần Khởi động (SGK trang 59): nhân vật, sân khấu, bốn hành động được lặp liên tục.",
+      "san_pham": "HS nêu được nhân vật, sân khấu và 4 hành động của vẹt.",
+      "danh_gia": "GV hỏi nhanh từng thành phần của ý tưởng.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV chạy tệp mẫu VetBay2 (vẹt bay qua lại), hỏi: vẹt làm những hành động nào? Những hành động đó có được lặp lại không?"
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS quan sát, đọc ý tưởng trong SGK trang 59."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo",
+          "lines": [
+            "- 2 HS nêu ý tưởng."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận",
+          "lines": [
+            "- GV: tiết này làm khối lệnh trước rồi dùng lệnh lặp để vẹt bay 10 lần và bay liên tục."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Nhân vật vẹt; sân khấu bầu trời hoặc nền mặc định; lặp liên tục: di chuyển 10 bước, vỗ cánh, đợi 1 giây, chạm cạnh thì bật lại."
+      ]
+    },
+    {
+      "minutes": 10,
+      "muc_tieu": "Tạo được khối lệnh tuần tự điều khiển vẹt làm bốn hành động.",
+      "noi_dung": "Nhiệm vụ 1: tạo khối lệnh như Hình 78 theo bảng hành động – lệnh, lưu tệp HanhDongCuaVet (SGK trang 59).",
+      "san_pham": "Tệp HanhDongCuaVet có khối 4 lệnh như Hình 78.",
+      "danh_gia": "GV kiểm tra: đã thay nhân vật vẹt, đủ 4 lệnh đúng thứ tự, lưu đúng tên.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV hướng dẫn xoá mèo (thùng rác ở ô nhân vật), chọn nhân vật Parrot trong chủ đề Động vật; chiếu bảng lệnh:",
+            {
+              "fig": "bang_NV1"
+            }
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS ghép khối lệnh, nháy chuột vào khối để chạy thử từng lần, lưu HanhDongCuaVet.",
+            "- *Mức cơ bản:* ghép đủ 4 lệnh như Hình 78.",
+            "- *Mức nâng cao:* nháy vào khối nhiều lần, đếm sau bao nhiêu lần vẹt chạm cạnh và bật lại."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo",
+          "lines": [
+            "- 1 HS chạy trên máy chiếu; cả lớp nhận xét: mỗi lần nháy vẹt chỉ bay một chút."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận",
+          "lines": [
+            "- GV chốt kiến thức (cột bên phải).",
+            {
+              "fig": "78",
+              "width_cm": 4
+            }
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Khối lệnh: di chuyển 10 bước → trang phục kế tiếp (vỗ cánh) → đợi 1 giây → bật lại nếu chạm cạnh.",
+        "- Mỗi lần nháy vào khối, vẹt bay 10 bước và vỗ cánh một lần; muốn bay nhiều lần phải nháy nhiều lần.",
+        "**Chốt kiến thức** (theo SGK trang 59–60): Muốn nhân vật làm đi làm lại một nhóm hành động, trước hết ghép các lệnh đó thành một khối tuần tự, sau đó đặt khối vào trong lệnh lặp phù hợp."
+      ]
+    },
+    {
+      "minutes": 12,
+      "muc_tieu": "Dùng được lệnh lặp với số lần biết trước để vẹt bay 10 lần.",
+      "noi_dung": "Nhiệm vụ 2a: sửa HanhDongCuaVet thành chương trình vẹt bay 10 lần, thêm đặt kiểu xoay trái - phải, lưu VetBay1 (SGK trang 60, Hình 79, 80).",
+      "san_pham": "Tệp VetBay1 chạy đúng như Hình 80.",
+      "danh_gia": "GV bấm cờ xanh trên máy HS, đếm đủ 10 lần bay, kiểm tra vẹt không lộn ngược và tệp đã lưu tên VetBay1.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV làm mẫu: kéo lệnh lặp lại vào, sửa thành 10, bọc khối lệnh (Hình 79).",
+            {
+              "fig": "79",
+              "width_cm": 4
+            },
+            "- GV chạy thử để HS thấy vẹt lộn ngược khi bật lại, rồi thêm lệnh cờ xanh và lệnh đặt kiểu xoay trái - phải (Hình 80).",
+            {
+              "fig": "80",
+              "width_cm": 4.5
+            }
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS mở HanhDongCuaVet, sửa theo Hình 80, chạy thử, lưu với tên VetBay1.",
+            "- *Mức cơ bản:* chương trình chạy đúng Hình 80.",
+            "- *Mức nâng cao:* tính trước vẹt bay tổng bao nhiêu bước, mất bao nhiêu giây rồi bấm cờ kiểm chứng."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo",
+          "lines": [
+            "- 2 HS trình bày; cả lớp đếm 10 lần vẹt vỗ cánh."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận",
+          "lines": [
+            "- GV nhấn mạnh: đặt kiểu xoay phải nằm trước lệnh lặp vì chỉ cần làm một lần."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Chương trình: Khi bấm vào lá cờ xanh → đặt kiểu xoay trái - phải → lặp lại 10 { di chuyển 10 bước; trang phục kế tiếp; đợi 1 giây; bật lại nếu chạm cạnh }.",
+        "- Vẹt bay 10 lần, tổng 100 bước, khoảng 10 giây rồi dừng.",
+        "- Không có lệnh đặt kiểu xoay, vẹt quay đầu ngược (lộn ngược) khi bật lại ở cạnh trái/phải."
+      ]
+    },
+    {
+      "minutes": 9,
+      "muc_tieu": "Chuyển được chương trình sang lệnh lặp liên tục và phân biệt hai cách lặp qua kết quả chạy.",
+      "noi_dung": "Nhiệm vụ 2b: tạo chương trình vẹt bay liên tục như Hình 81, lưu VetBay2 (SGK trang 60).",
+      "san_pham": "Tệp VetBay2; câu trả lời so sánh VetBay1 và VetBay2.",
+      "danh_gia": "GV kiểm tra tệp VetBay2 và hỏi từng HS: chương trình nào tự dừng, chương trình nào phải bấm nút đỏ?",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV: mở lại HanhDongCuaVet, dùng lệnh liên tục thay cho lặp lại 10, thêm đặt kiểu xoay như câu a.",
+            {
+              "fig": "81",
+              "width_cm": 4.5
+            }
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS tự làm, chạy thử, lưu VetBay2.",
+            "- *Mức cơ bản:* chương trình chạy đúng Hình 81, biết bấm nút đỏ để dừng.",
+            "- *Mức nâng cao:* đổi đợi 1 giây thành 0.2 giây để vẹt bay mượt hơn và giải thích vì sao."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo",
+          "lines": [
+            "- Cặp đôi chạy VetBay1 và VetBay2 cho nhau xem, nói điểm khác."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, dặn dò",
+          "lines": [
+            "- GV chốt: lặp lại 10 tự dừng sau 10 lần; liên tục chạy mãi. Dặn giữ ba tệp; sau tuần ôn tập và đánh giá sẽ học tiếp tiết 2 (lặp có điều kiện, SGK trang 61)."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Chương trình: Khi bấm vào lá cờ xanh → đặt kiểu xoay trái - phải → liên tục { 4 lệnh của Hình 78 }.",
+        "- VetBay2: vẹt bay qua lại giữa hai cạnh sân khấu mãi, chỉ dừng khi bấm nút đỏ; VetBay1 tự dừng sau 10 lần.",
+        "- Đợi 0.2 giây: vẹt vỗ cánh nhanh hơn, chuyển động mượt hơn vì thời gian dừng giữa các bước ngắn."
+      ]
+    }
+  ],
+  "rubric": [
+    {
+      "tieu_chi": "Tạo khối lệnh HanhDongCuaVet",
+      "T": "Tự đổi nhân vật, ghép đúng 4 lệnh, lưu đúng tên.",
+      "H": "Ghép đúng khi có bạn hoặc GV nhắc.",
+      "C": "Thiếu lệnh hoặc chưa lưu."
+    },
+    {
+      "tieu_chi": "Dùng lệnh lặp lại 10 (VetBay1)",
+      "T": "Chạy đúng 10 lần, có đặt kiểu xoay, tính đúng 100 bước.",
+      "H": "Chạy đúng 10 lần nhưng vẹt còn lộn ngược.",
+      "C": "Lệnh lặp đặt sai, không chạy."
+    },
+    {
+      "tieu_chi": "Dùng lệnh liên tục (VetBay2)",
+      "T": "Chạy đúng, nêu được khác biệt với VetBay1 và chỉnh tốc độ.",
+      "H": "Chạy đúng Hình 81.",
+      "C": "Chưa tạo được chương trình."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+ "grade": 6,
+ "grade_label": "lớp 6",
+ "subject": "Tin học",
+ "topic": "Chủ đề 5: Ứng dụng tin học",
+ "lesson_no": "11",
+ "kind": "bai_hoc",
+ "khbd_spec": "scripts/khbd/specs/lop6/L6_B11_T2.json",
+ "figures_from": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_11/figures.json",
+ "output": "KHBD_Tin_học/Lớp_6/Tuần_26/Slide_Tin_hoc_Lớp_6_Tiet26_Bai_11_Dinh_dang_van_ban_Tiet_2.pptx",
+ "slides": [
+  {"type": "cover", "title": "Bài 11. Định dạng văn bản", "lines": ["Tiết 2 – Thực hành: Định dạng văn bản", "SGK Tin học 6, trang 57–58"], "fig": "5.8"},
+  {"type": "question", "badge": "Khởi động", "title": "Bài viết của bạn An", "fig": "5.8", "question": "Bài của An có những phần nào được **căn giữa**? Phần nào **căn thẳng hai lề**? Trang đặt **hướng** gì?", "hints": ["Căn giữa: tiêu đề, ảnh, dòng “Tớ là An”", "Căn thẳng hai lề: ba đoạn nội dung", "Hướng trang: **đứng** (Portrait)"]},
+  {"type": "steps", "badge": "Nhiệm vụ", "title": "Soạn bài cảm nghĩ: 5 việc em cần làm", "steps": ["Nhập nội dung, **chèn ảnh**", "**Căn lề** các đoạn", "Chọn **hướng trang, lề trang**", "**Xem trang in** để điều chỉnh", "**Lưu tệp**"]},
+  {"type": "steps", "badge": "Làm theo", "title": "a) Khởi động Word, nhập nội dung", "steps": ["Nháy đúp biểu tượng **Word** trên màn hình nền", "Nhập tiêu đề và các đoạn cảm nghĩ", "**Insert → Picture** → chọn tệp ảnh → Insert"]},
+  {"type": "explore", "badge": "b) Căn lề đoạn", "title": "Căn giữa tiêu đề, ảnh và dòng giới thiệu", "fig": "11.a", "tasks": ["**Chọn** tiêu đề, ảnh và dòng “Tớ là An”", "**Home** → nút **căn giữa**", "Các đoạn nội dung: **căn thẳng hai lề**"]},
+  {"type": "explore", "badge": "c) Hướng trang", "title": "Chọn hướng trang đứng", "fig": "5.9", "tasks": ["Nháy **Page Layout**", "Tìm nhóm **Page Setup**", "**Orientation → Portrait**"]},
+  {"type": "explore", "badge": "c) Lề trang", "title": "Chọn lề trang Normal", "fig": "5.10", "tasks": ["**Page Layout → Page Setup**", "Nháy **Margins**", "Chọn mẫu **Normal**"]},
+  {"type": "quiz", "title": "Lỗi ở đâu?", "question": "Hà bấm nút căn giữa nhưng **ảnh vẫn nằm lệch trái**, chỉ tiêu đề vào giữa. Vì sao?", "options": ["Ảnh quá to", "Chưa chọn ảnh trước khi bấm", "Chưa lưu tệp", "Đặt sai hướng trang"], "answer": 1, "explain": "Muốn định dạng phần nào, phải chọn phần đó trước."},
+  {"type": "knowledge", "title": "Em ghi nhớ: Trình bày một trang văn bản", "points": ["Thứ tự: **nhập nội dung, chèn ảnh → căn lề đoạn → hướng, lề trang → xem trang in → lưu tệp**", "Muốn định dạng phần nào phải **chọn phần đó trước**", "Dùng **nút căn giữa**, không nhấn nhiều phím cách", "Lưu: **File → Save** → **CamNghiVeBan.docx**"]},
+  {"type": "practice", "title": "Luyện tập", "basic": ["Hoàn thiện bài cảm nghĩ", "**File → Print**: xem trước, điều chỉnh", "Lưu tệp **CamNghiVeBan.docx**"], "advanced": ["Soạn **Đơn xin nghỉ học**", "Quốc hiệu, tên đơn: căn giữa", "Nội dung: căn thẳng hai lề", "Ngày tháng, chữ kí: căn phải"]},
+  {"type": "truefalse", "title": "Lá đơn trình bày đúng chưa?", "items": [["Quốc hiệu, tiêu ngữ và “ĐƠN XIN NGHỈ HỌC” căn giữa", true, ""], ["Phần kính gửi và nội dung căn thẳng hai lề", true, ""], ["Dòng ngày tháng và chữ kí căn trái", false, "Căn phải"], ["Nhấn nhiều phím cách để đưa chữ vào giữa", false, "Dùng nút căn giữa"]]},
+  {"type": "apply", "title": "Thêm trang cho sổ lưu niệm", "situation": "Nhóm em nhận một nhánh của sơ đồ Sổ lưu niệm (bài cảm nghĩ, hoạt động – sự kiện, giáo viên). Mỗi bạn soạn **một bài**, chèn ảnh, căn lề, định dạng trang và lưu tệp.", "tip": "Trình bày giống bài cảm nghĩ: trang đứng, lề Normal, tiêu đề căn giữa, nội dung căn thẳng hai lề. Lưu vào thư mục **SoLuuNiem_6A1**, tên không dấu, ví dụ **HoatDong_DaNgoai.docx**."},
+  {"type": "selfcheck", "levels": [["Bài cảm nghĩ đúng mọi yêu cầu", "Soạn và trình bày được lá đơn"], ["Căn lề, hướng trang, lưu tệp đúng", "Cần nhắc khi xem trang in"], ["Còn dùng phím cách để căn", "Ảnh còn tràn lề"]]},
+  {"type": "summary", "center": "Thực hành định dạng", "branches": ["Insert → Picture", "Chọn trước, định dạng sau", "Căn giữa / căn hai lề", "Orientation → Portrait", "Margins → Normal", "File → Save .docx"]},
+  {"type": "thanks", "title": "Các em đã làm rất tốt!", "homework": ["Soạn bài theo phân công của nhóm, chèn ảnh minh hoạ", "Định dạng và lưu vào thư mục SoLuuNiem_6A1"]}
+ ]
+}

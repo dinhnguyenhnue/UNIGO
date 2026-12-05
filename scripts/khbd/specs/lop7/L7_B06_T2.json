@@ -1,0 +1,263 @@
+{
+  "grade": 7,
+  "kind": "bai_hoc",
+  "classes": [
+    "7A1"
+  ],
+  "teach_dates": {
+    "7A1": "03/11/2026"
+  },
+  "teach_date": "03/11/2026",
+  "prep_date": "31/10/2026",
+  "subject": "Tin học",
+  "topic": "Chủ đề 4: Ứng dụng tin học",
+  "lesson_no": "6",
+  "lesson_title": "Làm quen với phần mềm bảng tính",
+  "tiet_in_lesson": 2,
+  "tiet_total": 2,
+  "ppct": 14,
+  "week": 14,
+  "duration": 45,
+  "sgk_pages": "31–32",
+  "output": "KHBD_Tin_học/Lớp_7/Tuần_14/KHBD_Tin_hoc_Lớp_7_Tiet14_Bai_6_Lam_quen_voi_phan_mem_bang_tinh_Tiet_2.docx",
+  "knowledge": [
+    "Các kiểu dữ liệu trong ô tính gồm số, văn bản và ngày tháng.",
+    "Cách định dạng hiển thị dữ liệu và lưu bảng tính."
+  ],
+  "yccd": [
+    "Phân biệt giá trị ô với cách hiển thị khi thay đổi định dạng ngày."
+  ],
+  "figures": {
+    "6118c0155b9c49ff30cb7cf97a1042683907361933b1c0b1722eb0de566ebe12": {
+      "file": "KHBD_Tin_học/Lớp_7/_hinh_SGK/Bai_06/t2_6118c0155b9c.jpg",
+      "caption": "Trích SGK Tin học 7, trang 31."
+    },
+    "4e5b57d32b792b8ee42304cd64709c3c8c252fc1c466f29119b17ecb315c0925": {
+      "file": "KHBD_Tin_học/Lớp_7/_hinh_SGK/Bai_06/t2_4e5b57d32b79.jpg",
+      "caption": "Trích SGK Tin học 7, trang 32."
+    }
+  },
+  "batch_version": 1,
+  "sources": {
+    "sgk": "SGK/SGK_json/thcs-full/07-sgk-tin-hoc-7_full.json",
+    "lesson_id": "VN_GDPT2018_G7_TINHOC_BAI06",
+    "exercise": "Tình huống và đáp án do giáo viên thiết kế theo nội dung bài."
+  },
+  "nl_dac_thu": [
+    {
+      "code": "NLc",
+      "text": "Phân biệt giá trị ô với cách hiển thị khi thay đổi định dạng ngày",
+      "acts": [
+        3,
+        4
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "3.1",
+      "desc": 0,
+      "text": "Phân biệt giá trị ô với cách hiển thị khi thay đổi định dạng ngày; minh chứng là tệp theo dõi có ba kiểu dữ liệu, lưu và mở lại được",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Tự hoàn thiện và kiểm tra sản phẩm: Tệp theo dõi có ba kiểu dữ liệu, lưu và mở lại được",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Giao tiếp và hợp tác",
+      "text": "Trao đổi với bạn về tình huống “Ngày hiển thị thành dãy dấu # khi cột quá hẹp. Em thử gì trước khi nhập lại dữ liệu” và bảo vệ kết luận bằng dữ kiện",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trung thực",
+      "text": "Ghi kết quả quan sát của bản thân khi thực hiện nhiệm vụ “Phân biệt giá trị ô với cách hiển thị khi thay đổi định dạng ngày”, đánh dấu chỗ đã sửa sau khi đối chiếu",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Trách nhiệm",
+      "text": "Kiểm tra đủ các chi tiết trước khi nộp sản phẩm: Tệp theo dõi có ba kiểu dữ liệu, lưu và mở lại được",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Máy tính giáo viên, máy chiếu và máy tính cho học sinh thực hành theo cặp."
+    ],
+    "hs": [
+      "SGK Tin học 7, tr. 31–32. Hình trích theo bài, phiếu ghi kết quả và vở học sinh."
+    ]
+  },
+  "activities": [
+    {
+      "minutes": 5,
+      "muc_tieu": "Nêu được nhận xét ban đầu về các kiểu dữ liệu trong ô tính gồm số, văn bản và ngày tháng.",
+      "noi_dung": "Nhập dữ liệu số, văn bản và ngày tháng vào đúng ô. (SGK Tin học 7, tr. 31–32).",
+      "san_pham": "Bảng có dữ liệu theo yêu cầu.",
+      "danh_gia": "GV nghe lí do và ghi lại điểm HS còn phân vân.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Nhập dữ liệu số, văn bản và ngày tháng vào đúng ô."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS ghi dự đoán trước khi trao đổi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai HS so sánh căn cứ đã dùng."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV liên hệ dự đoán với nội dung cần khám phá: Các kiểu dữ liệu trong ô tính gồm số, văn bản và ngày tháng."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Bảng có dữ liệu theo yêu cầu.",
+        "Căn cứ thảo luận: Các kiểu dữ liệu trong ô tính gồm số, văn bản và ngày tháng."
+      ]
+    },
+    {
+      "minutes": 17,
+      "muc_tieu": "Giải thích được các kiểu dữ liệu trong ô tính gồm số, văn bản và ngày tháng.",
+      "noi_dung": "Chỉnh định dạng hiển thị theo loại dữ liệu và mục đích. (SGK Tin học 7, tr. 31–32).",
+      "san_pham": "Bảng có dữ liệu theo yêu cầu.",
+      "danh_gia": "GV đối chiếu câu trả lời với kiến thức cần chốt và yêu cầu HS giải thích bằng ví dụ của tiết học.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "GV giao nhiệm vụ. Chỉnh định dạng hiển thị theo loại dữ liệu và mục đích."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            {
+              "fig": "6118c0155b9c49ff30cb7cf97a1042683907361933b1c0b1722eb0de566ebe12",
+              "width_cm": 7.4
+            },
+            {
+              "fig": "4e5b57d32b792b8ee42304cd64709c3c8c252fc1c466f29119b17ecb315c0925",
+              "width_cm": 7.4
+            },
+            "HS đối chiếu hình với nội dung đang học; ghi lại một chi tiết giúp giải thích kết quả."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Khi đổi định dạng một ô ngày, điều gì có thể thay đổi dù không nhập lại dữ liệu?",
+            "HS chỉ vào chi tiết của hình hoặc kết quả thao tác làm căn cứ cho câu trả lời."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV đối chiếu câu trả lời với SGK và chốt ý chính."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Câu hỏi đối chiếu: Khi đổi định dạng một ô ngày, điều gì có thể thay đổi dù không nhập lại dữ liệu?",
+        "Chốt kiến thức: Cách hiển thị có thể đổi trong khi giá trị ngày vẫn còn. Cần phân biệt kiểu dữ liệu, định dạng hiển thị và thao tác lưu tệp."
+      ]
+    },
+    {
+      "minutes": 15,
+      "muc_tieu": "Phân biệt giá trị ô với cách hiển thị khi thay đổi định dạng ngày.",
+      "noi_dung": "Tạo một dòng theo dõi gồm tên nhóm, số cây và ngày trồng; đổi cách hiển thị ngày rồi lưu và mở lại tệp. (Vận dụng nội dung SGK Tin học 7, tr. 31–32).",
+      "san_pham": "Tệp theo dõi có ba kiểu dữ liệu, lưu và mở lại được.",
+      "danh_gia": "Đối chiếu bài làm với đáp án và yêu cầu HS giải thích một quyết định.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Tạo một dòng theo dõi gồm tên nhóm, số cây và ngày trồng; đổi cách hiển thị ngày rồi lưu và mở lại tệp."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "Mức cơ bản: HS thực hiện nhiệm vụ, ghi kết quả và căn cứ."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Các cặp kiểm tra chéo sản phẩm. Mức nâng cao: dự đoán kết quả trong tình huống tiếp theo. Ngày hiển thị thành dãy dấu # khi cột quá hẹp. Em thử gì trước khi nhập lại dữ liệu?"
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV đối chiếu kết quả; HS chỉ rõ điểm đã sửa nếu có."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Ba ô chứa văn bản, số và ngày hợp lệ. Thay đổi định dạng ngày chỉ đổi cách hiển thị. Bản mở lại phải còn dữ liệu đã nhập."
+      ]
+    },
+    {
+      "minutes": 8,
+      "muc_tieu": "Vận dụng quy tắc đã học để giải thích một trường hợp mới.",
+      "noi_dung": "Ngày hiển thị thành dãy dấu # khi cột quá hẹp. Em thử gì trước khi nhập lại dữ liệu? (Liên hệ SGK Tin học 7, tr. 31–32).",
+      "san_pham": "Câu trả lời cá nhân có căn cứ cho trường hợp thay đổi.",
+      "danh_gia": "Đạt khi kết luận phù hợp với tình huống và có căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Ngày hiển thị thành dãy dấu # khi cột quá hẹp. Em thử gì trước khi nhập lại dữ liệu?"
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS suy nghĩ độc lập, đánh dấu dữ kiện thay đổi so với bài luyện tập."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Một HS trình bày; bạn khác kiểm tra bằng ví dụ hoặc thao tác."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV xác nhận đáp án, yêu cầu HS ghi điều kiện để kết luận đúng."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Kéo rộng cột và kiểm tra lại giá trị trong ô hoặc trên thanh công thức."
+      ]
+    }
+  ]
+}

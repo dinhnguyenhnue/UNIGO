@@ -1,0 +1,72 @@
+{
+ "83": {
+  "file": "KHBD_Tin_học\\Lớp_5\\_hinh_SGK\\Bai_13\\Hinh_83.png",
+  "caption": "Hình 83. Đèn tín hiệu giao thông (SGK Tin học 5, trang 62)",
+  "width_cm": 9,
+  "printed_page": 62,
+  "size": [
+   290,
+   435
+  ]
+ },
+ "hai_dang": {
+  "file": "KHBD_Tin_học\\Lớp_5\\_hinh_SGK\\Bai_13\\Hinh_hai_dang.png",
+  "caption": "Hai dạng cấu trúc rẽ nhánh (hộp kiến thức) (SGK Tin học 5, trang 63)",
+  "width_cm": 9,
+  "printed_page": 63,
+  "size": [
+   1700,
+   572
+  ]
+ },
+ "bang_re_nhanh": {
+  "file": "KHBD_Tin_học\\Lớp_5\\_hinh_SGK\\Bai_13\\Hinh_bang_re_nhanh.png",
+  "caption": "Bảng hai lệnh rẽ nhánh trong nhóm lệnh Điều khiển (SGK Tin học 5, trang 64)",
+  "width_cm": 9,
+  "printed_page": 64,
+  "size": [
+   1842,
+   1397
+  ]
+ },
+ "CH_ABC": {
+  "file": "KHBD_Tin_học\\Lớp_5\\_hinh_SGK\\Bai_13\\Hinh_CH_ABC.png",
+  "caption": "Ba đoạn chương trình A, B, C (câu hỏi) (SGK Tin học 5, trang 65)",
+  "width_cm": 9,
+  "printed_page": 65,
+  "size": [
+   1700,
+   760
+  ]
+ },
+ "NV_lenh": {
+  "file": "KHBD_Tin_học\\Lớp_5\\_hinh_SGK\\Bai_13\\Hinh_NV_lenh.png",
+  "caption": "Các lệnh và điều kiện cần ghép (Nhiệm vụ) (SGK Tin học 5, trang 65)",
+  "width_cm": 9,
+  "printed_page": 65,
+  "size": [
+   1717,
+   273
+  ]
+ },
+ "NV_ct": {
+  "file": "KHBD_Tin_học\\Lớp_5\\_hinh_SGK\\Bai_13\\Hinh_NV_ct.png",
+  "caption": "Chương trình Mèo đổi màu (SGK Tin học 5, trang 65)",
+  "width_cm": 9,
+  "printed_page": 65,
+  "size": [
+   1843,
+   660
+  ]
+ },
+ "LT_ABC": {
+  "file": "KHBD_Tin_học\\Lớp_5\\_hinh_SGK\\Bai_13\\Hinh_LT_ABC.png",
+  "caption": "Ba khối lệnh A, B, C (Luyện tập) (SGK Tin học 5, trang 66)",
+  "width_cm": 9,
+  "printed_page": 66,
+  "size": [
+   973,
+   1647
+  ]
+ }
+}

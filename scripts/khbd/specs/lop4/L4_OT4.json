@@ -1,0 +1,294 @@
+{
+ "grade": 4,
+ "kind": "on_tap",
+ "classes": [
+  "4C1"
+ ],
+ "teach_dates": {
+  "4C1": "15/03/2027"
+ },
+ "subject": "Tin học",
+ "topic": "Chủ đề 6: Giải quyết vấn đề với sự trợ giúp của máy tính",
+ "lesson_no": "13–14",
+ "lesson_title": "Ôn tập Đánh giá định kỳ 4",
+ "tiet_in_lesson": 1,
+ "tiet_total": 1,
+ "ppct": 32,
+ "week": 33,
+ "prep_date": "13/03/2027",
+ "duration": 35,
+ "sgk_pages": "59–67",
+ "output": "KHBD_Tin_học/Lớp_4/Tuần_33/KHBD_Tin_hoc_Lớp_4_Tiet32_On_tap_Danh_gia_dinh_ky_4.docx",
+ "yccd": [
+  "Hệ thống hóa kiến thức chuẩn bị Đánh giá định kỳ 4.",
+  "Ôn lại: chương trình máy tính, các vùng của màn hình Scratch, mở – chạy – dừng – thoát (Bài 13); nhóm lệnh và lệnh, kéo thả, xoá, ghép lệnh thành khối lệnh, tạo chương trình đơn giản (Bài 14)."
+ ],
+ "knowledge": [
+  "Chương trình máy tính: các câu lệnh viết bằng ngôn ngữ lập trình, xếp theo thứ tự xác định.",
+  "Màn hình Scratch: nhóm lệnh, vùng tạo chương trình, sân khấu, vùng tạo nhân vật, vùng tạo phông nền; nút cờ xanh và nút tròn đỏ.",
+  "Nhóm lệnh và màu: Sự kiện (vàng), Chuyển động (xanh lam), Điều khiển (cam), Hiển thị (tím), Bút vẽ (xanh lục, nhóm mở rộng).",
+  "Thao tác: kéo thả, ghép, xoá lệnh; sửa số trong lệnh; lưu bằng Tập tin → Lưu về máy tính."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLa",
+   "text": "Tạo, chạy và lưu chương trình Scratch vẽ hình chữ nhật có cạnh 150 bước và 80 bước vào thư mục tên em",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "code": "NLc",
+   "text": "Xác định số bước, góc quay và số lần lặp nhóm lệnh để mèo vẽ được hình chữ nhật",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "3.4",
+   "desc": 0,
+   "text": "HS viết ra giấy dãy lệnh Scratch cho hình chữ nhật trước khi kéo thả trên máy",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "code": "5.4",
+   "desc": 0,
+   "text": "HS chỉ ra thao tác Scratch mình còn lúng túng (thêm nhóm mở rộng, sửa số trong ô, lưu tệp) để luyện thêm",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Cả nhóm vẽ sơ đồ tư duy về Scratch và cử bạn trình bày nhánh các vùng màn hình",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "name": "Tự chủ và tự học",
+   "text": "Nhận ra lệnh theo màu sắc để nói nhanh tên nhóm lệnh trong trò chơi đầu giờ",
+   "acts": [
+    1
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Trung thực",
+   "text": "Chạy chương trình để tự kiểm tra hình vẽ và báo đúng khi hình chưa khép kín",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Trách nhiệm",
+   "text": "Nhắc nhau thoát Scratch và sắp xếp chuột, bàn phím gọn gàng khi hết giờ",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính có Scratch 3, máy chiếu; ảnh chụp các lệnh Scratch để chiếu trong trò chơi đầu giờ.",
+   "Giấy A3, bút màu cho nhóm vẽ sơ đồ tư duy; phiếu trắc nghiệm, phiếu tự đánh giá."
+  ],
+  "hs": [
+   "SGK Tin học 4, trang 59–67.",
+   "Máy tính phòng thực hành; tệp Robot 2 trong thư mục tên em."
+  ]
+ },
+ "methods": [
+  "Trò chơi “Màu nào – nhóm nấy”.",
+  "Sơ đồ tư duy theo nhóm.",
+  "Luyện tập dạng đề đánh giá: trắc nghiệm và lập trình trên máy; tự đánh giá."
+ ],
+ "activities": [
+  {
+   "minutes": 5,
+   "muc_tieu": "Nhớ lại nhóm lệnh qua màu sắc và công dụng của lệnh.",
+   "noi_dung": "Trò chơi “Màu nào – nhóm nấy”: GV chiếu từng lệnh Scratch đã học, HS nói tên nhóm lệnh và tác dụng.",
+   "san_pham": "Câu trả lời cho 6 lệnh.",
+   "danh_gia": "GV đếm số HS trả lời đúng mỗi lệnh.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV chiếu lần lượt: Khi bấm vào cờ xanh; di chuyển 10 bước; đợi 1 giây; đặt bút; nói Xin chào!; phát âm thanh Meow đến hết."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS giơ tay trả lời."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- HS trả lời, lớp nhận xét."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV: màu của lệnh giúp tìm nhanh lệnh trong nhóm."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Sự kiện (vàng): chạy khi nháy cờ xanh; Chuyển động (xanh lam): đi 10 bước; Điều khiển (cam): chờ 1 giây; Bút vẽ (xanh lục): bắt đầu vẽ; Hiển thị (tím): hiện lời nói; Âm thanh (hồng): phát tiếng Meow."
+   ]
+  },
+  {
+   "minutes": 10,
+   "muc_tieu": "Hệ thống hoá kiến thức Bài 13, 14 bằng sơ đồ tư duy.",
+   "noi_dung": "Nhóm 4 HS vẽ sơ đồ tư duy “Scratch” gồm ba nhánh: Chương trình máy tính (SGK trang 60), Màn hình Scratch (trang 61), Thao tác (trang 61–62, 64–67).",
+   "san_pham": "Sơ đồ tư duy của mỗi nhóm.",
+   "danh_gia": "Các nhóm trưng bày, góp ý chéo bằng dấu tích; GV bổ sung.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV giao ba nhánh chính, mỗi nhánh có ít nhất 3 ý."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS thảo luận, vẽ sơ đồ, được mở SGK.",
+      "- *Mức cơ bản:* hoàn thành nhánh Màn hình Scratch và nhánh Thao tác.",
+      "- *Mức nâng cao:* thêm ví dụ khối lệnh vẽ hình vuông, giải thích vì sao lệnh trong khối chạy từ trên xuống."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- Mỗi nhóm cử một bạn trình bày một nhánh."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV chốt kiến thức (cột bên phải)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Nhánh 1: ngôn ngữ lập trình, câu lệnh, chương trình là các câu lệnh theo thứ tự; trò chơi máy tính được tạo bằng chương trình.",
+    "- Nhánh 2: nhóm lệnh, các lệnh của nhóm, vùng tạo chương trình, sân khấu và nhân vật, vùng tạo nhân vật, vùng tạo phông nền, nút cờ xanh, nút tròn đỏ.",
+    "- Nhánh 3: mở (Tập tin → Mở từ máy tính), chạy, dừng, thoát (X → Leave); kéo thả, ghép, xoá lệnh; thêm nhóm mở rộng; sửa số trong ô; lưu (Tập tin → Lưu về máy tính).",
+    "**Chốt kiến thức** (Bài 13–14, SGK trang 59–67): Để điều khiển nhân vật Scratch, em chọn lệnh trong nhóm lệnh cùng màu, kéo thả và ghép thành khối theo đúng thứ tự, chạy bằng cờ xanh và lưu chương trình vào thư mục của mình."
+   ]
+  },
+  {
+   "minutes": 15,
+   "muc_tieu": "Luyện tập dạng câu hỏi đánh giá: trắc nghiệm và tạo chương trình trên máy.",
+   "noi_dung": "Phiếu trắc nghiệm 5 câu; bài thực hành: chương trình mèo vẽ hình chữ nhật cạnh 150 bước và 80 bước, lưu tên ChuNhat_<tên em>.",
+   "san_pham": "Phiếu trắc nghiệm đã tự chấm; tệp ChuNhat_<tên em>.",
+   "danh_gia": "HS tự chấm trắc nghiệm; GV chạy thử chương trình của từng HS.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- Phần A – trắc nghiệm (5 phút):",
+      "- Câu 1. Chương trình máy tính là: A. một trò chơi; B. các câu lệnh sắp xếp theo thứ tự xác định; C. một nhân vật; D. một phông nền.",
+      "- Câu 2. Nút tròn màu đỏ trên màn hình Scratch dùng để: A. chạy chương trình; B. chọn ngôn ngữ; C. dừng chương trình; D. lưu tệp.",
+      "- Câu 3. Lệnh “đợi 1 giây” thuộc nhóm lệnh: A. Chuyển động; B. Sự kiện; C. Điều khiển; D. Bút vẽ.",
+      "- Câu 4. Muốn xoá một lệnh khỏi chương trình, em: A. kéo lệnh trả lại khu vực nhóm lệnh; B. nháy cờ xanh; C. nháy nút tròn đỏ; D. chọn Leave.",
+      "- Câu 5. Để mèo vẽ hình tam giác đều, sau mỗi cạnh mèo cần xoay: A. 60 độ; B. 90 độ; C. 120 độ; D. 180 độ.",
+      "- Phần B – thực hành (10 phút): tạo chương trình mèo vẽ hình chữ nhật, cạnh dài 150 bước, cạnh ngắn 80 bước; chạy thử; lưu với tên ChuNhat_<tên em>."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS viết dãy lệnh ra nháp rồi kéo thả trên máy.",
+      "- *Mức cơ bản:* mở tệp Robot 2, sửa số bước cạnh thứ nhất và thứ ba thành 150, cạnh thứ hai và thứ tư thành 80, lưu tên mới.",
+      "- *Mức nâng cao:* tạo chương trình mới từ đầu, thêm lệnh đặt kiểu xoay trái - phải và lệnh nói “Hình chữ nhật đây!”."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- GV chiếu đáp án trắc nghiệm, HS tự chấm; 2 HS chạy chương trình trên máy chiếu."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV chữa lỗi hay gặp: quên đặt bút, quay sai chiều, đặt hai cạnh dài liền nhau."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Đáp án: Câu 1 – B; Câu 2 – C; Câu 3 – C; Câu 4 – A; Câu 5 – C.",
+    "- Chương trình mẫu: Khi bấm vào cờ xanh, Xoá tất cả, đặt bút, di chuyển 150 bước, xoay 90 độ, di chuyển 80 bước, xoay 90 độ, di chuyển 150 bước, xoay 90 độ, di chuyển 80 bước, xoay 90 độ, nhấc bút; các lần xoay cùng một chiều, tổng 4 × 90 = 360 độ nên hình khép kín.",
+    "- Tệp ChuNhat_<tên em> nằm trong thư mục tên em."
+   ]
+  },
+  {
+   "minutes": 5,
+   "muc_tieu": "Tự đánh giá kĩ năng lập trình Scratch và lập kế hoạch ôn trước Đánh giá định kỳ 4.",
+   "noi_dung": "Phiếu tự đánh giá 5 kĩ năng (mở – chạy – dừng – thoát; gọi tên vùng màn hình; tìm lệnh theo nhóm; ghép – xoá lệnh; sửa số, thêm nhóm mở rộng, lưu tệp).",
+   "san_pham": "Phiếu tự đánh giá có ghi một kĩ năng cần luyện thêm.",
+   "danh_gia": "GV thu phiếu, ghép cặp bạn giỏi hỗ trợ bạn cần luyện thêm.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV phát phiếu, hướng dẫn tô mức Thành thạo – Làm được – Cần luyện thêm."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS tự đánh giá, viết kế hoạch ôn."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- 2 HS đọc kế hoạch."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, dặn dò",
+     "lines": [
+      "- GV dặn tiết sau Đánh giá định kỳ 4 (trắc nghiệm và tạo chương trình Scratch); nhắc thoát Scratch, xếp gọn chuột, bàn phím."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Mỗi HS xác định được kĩ năng Scratch cần luyện thêm và cách luyện (ví dụ: thêm lại nhóm Bút vẽ, tự lưu tệp với tên mới)."
+   ]
+  }
+ ],
+ "rubric": [
+  {
+   "tieu_chi": "Hệ thống kiến thức Scratch",
+   "T": "Sơ đồ đủ ba nhánh, mỗi nhánh đúng từ 3 ý trở lên.",
+   "H": "Sơ đồ đủ hai nhánh đúng.",
+   "C": "Sơ đồ còn thiếu hoặc sai nhiều ý."
+  },
+  {
+   "tieu_chi": "Trắc nghiệm",
+   "T": "Đúng 5/5 câu.",
+   "H": "Đúng 3–4 câu.",
+   "C": "Đúng dưới 3 câu."
+  },
+  {
+   "tieu_chi": "Chương trình hình chữ nhật",
+   "T": "Tự tạo chương trình, mèo vẽ đúng hình chữ nhật, lưu đúng tên.",
+   "H": "Sửa từ Robot 2 vẽ đúng hình chữ nhật, đã lưu.",
+   "C": "Hình chưa khép kín hoặc chưa lưu tệp."
+  }
+ ]
+}

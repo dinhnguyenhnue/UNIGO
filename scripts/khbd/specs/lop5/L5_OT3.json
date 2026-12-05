@@ -1,0 +1,298 @@
+{
+ "grade": 5,
+ "classes": [
+  "5C1"
+ ],
+ "subject": "Tin học",
+ "topic": "Chủ đề 5: Ứng dụng tin học; Chủ đề 6: Giải quyết vấn đề với sự trợ giúp của máy tính",
+ "kind": "on_tap",
+ "lesson_no": "ÔN TẬP",
+ "lesson_title": "Chuẩn bị Đánh giá định kỳ 3",
+ "tiet_in_lesson": 1,
+ "tiet_total": 1,
+ "ppct": 26,
+ "week": 27,
+ "prep_date": "30/01/2027",
+ "teach_dates": {
+  "5C1": "04/02/2027"
+ },
+ "teach_date": "04/02/2027",
+ "duration": 35,
+ "sgk_pages": "43–45, 52–60",
+ "output": "KHBD_Tin_học/Lớp_5/Tuần_27/KHBD_Tin_hoc_Lớp_5_Tiet26_On_tap_Danh_gia_dinh_ky_3.docx",
+ "yccd": [
+  "Hệ thống hóa kiến thức chuẩn bị Đánh giá định kỳ 3.",
+  "Sử dụng phần mềm đồ họa tạo sản phẩm số (Bài 9A).",
+  "Nêu ví dụ cụ thể mô tả cấu trúc tuần tự, cấu trúc lặp; sử dụng cấu trúc tuần tự và lệnh lặp trong chương trình Scratch đơn giản (Bài 10, 11, 12)."
+ ],
+ "knowledge": [
+  "Các bước làm thiệp chúc mừng bằng Paint: khung (Rectangle), trang trí (Heart), lời chúc (Text), lưu tệp.",
+  "Cấu trúc tuần tự: lệnh ghép nối tiếp, thực hiện lần lượt từ trên xuống.",
+  "Cấu trúc lặp và ba lệnh lặp của Scratch: lặp lại n lần, liên tục, lặp lại cho đến khi; lệnh đặt kiểu xoay trái - phải."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLc",
+   "text": "Lập bảng hệ thống Bài 9A đến Bài 12 (tiết 1) gồm ý chính và lệnh, công cụ tiêu biểu của mỗi bài",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "code": "NLa",
+   "text": "Tạo chương trình OnTap3 kết hợp lệnh lặp lại 5 và lệnh nói theo đúng thứ tự trong thời gian quy định",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "5.4",
+   "desc": 0,
+   "text": "HS đánh dấu vào phiếu tự đánh giá những thao tác Paint, Scratch mình còn chậm hoặc chưa làm được để ôn thêm",
+   "acts": [
+    4
+   ]
+  },
+  {
+   "code": "3.4",
+   "desc": 0,
+   "text": "HS liệt kê thứ tự lệnh của chương trình mèo đi 5 lần rồi nói “Xong rồi!” trước khi ghép trên máy",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Cùng nhóm lập sơ đồ ôn tập và thống nhất ví dụ minh hoạ cho cấu trúc tuần tự, cấu trúc lặp",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "name": "Tự chủ và tự học",
+   "text": "Tự lập kế hoạch ôn ở nhà theo các mục còn yếu trên phiếu tự đánh giá",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Trung thực",
+   "text": "Tự chấm bài trắc nghiệm theo đáp án GV công bố và ghi đúng số câu đúng của mình",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Trách nhiệm",
+   "text": "Chuẩn bị đầy đủ các tệp đã làm (ThiepMungSinhNhat, XinChao, MeoDiChuyen, VetBay1, VetBay2) để ôn trước buổi đánh giá",
+   "acts": [
+    1,
+    4
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính có Paint, Scratch 3, máy chiếu; bộ thẻ T/L (tuần tự/lặp).",
+   "Phiếu trắc nghiệm 6 câu và phiếu tự đánh giá in sẵn."
+  ],
+  "hs": [
+   "SGK Tin học 5, trang 43–45 và 52–60.",
+   "Các tệp sản phẩm đã lưu từ Bài 9A đến Bài 12 (tiết 1)."
+  ]
+ },
+ "methods": [
+  "Trò chơi khởi động, sơ đồ hoá kiến thức theo nhóm.",
+  "Luyện tập trắc nghiệm và thực hành trên máy kiểu đề đánh giá.",
+  "Tự đánh giá bằng phiếu."
+ ],
+ "activities": [
+  {
+   "minutes": 5,
+   "muc_tieu": "Khơi lại kiến thức về cấu trúc tuần tự và cấu trúc lặp qua tình huống quen thuộc.",
+   "noi_dung": "Trò chơi “Tuần tự hay lặp?”: GV đọc 6 tình huống, HS giơ thẻ T hoặc L (ôn SGK trang 52–57).",
+   "san_pham": "Kết quả giơ thẻ của cả lớp.",
+   "danh_gia": "GV đếm thẻ đúng, ghi nhận nội dung nhiều HS còn nhầm.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV đọc: (1) Rửa tay: làm ướt tay – xoa xà phòng – rửa sạch – lau khô. (2) Nhảy dây 50 cái. (3) Kim giây quay liên tục. (4) Pha nước chanh. (5) Chép mỗi từ mới 3 lần. (6) Mặc áo – đi giày – đến trường."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS giơ thẻ."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- HS giải thích các câu có nhiều bạn chọn sai."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV giới thiệu nội dung ôn: Bài 9A, 10, 11 và tiết 1 của Bài 12."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- (1) T; (2) L (biết trước 50 lần); (3) L (liên tục); (4) T; (5) L (3 lần); (6) T."
+   ]
+  },
+  {
+   "minutes": 10,
+   "muc_tieu": "Hệ thống hoá kiến thức trọng tâm từ Bài 9A đến Bài 12 (tiết 1).",
+   "noi_dung": "Nhóm lập bảng ôn tập 3 cột: Bài – Ý chính – Lệnh/công cụ và tệp đã làm (dựa SGK trang 43–45, 52–60).",
+   "san_pham": "Bảng ôn tập của mỗi nhóm trên giấy A3.",
+   "danh_gia": "Các nhóm dán bảng, nhận xét chéo; GV bổ sung chỗ thiếu.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV phát giấy A3 kẻ sẵn 3 cột, mỗi nhóm điền 4 dòng: Bài 9A, Bài 10, Bài 11, Bài 12 (tiết 1)."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- Nhóm 4 điền bảng, xem lại SGK và tệp đã lưu.",
+      "- *Mức cơ bản:* điền đúng ý chính mỗi bài.",
+      "- *Mức nâng cao:* thêm ví dụ đời sống cho cấu trúc tuần tự và cấu trúc lặp."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- 2 nhóm trình bày, nhóm khác bổ sung."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV chốt bảng chuẩn (cột bên phải)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Bài 9A: thiệp có hình ảnh + lời chúc; Rectangle, Heart, Text; tệp ThiepMungSinhNhat.",
+    "- Bài 10: tuần tự – lệnh ghép nối tiếp chạy từ trên xuống; tệp XinChao, MeoDiChuyen.",
+    "- Bài 11: lặp – khối lệnh được lặp nằm trong lệnh lặp; lặp lại n, liên tục, lặp lại cho đến khi.",
+    "- Bài 12 (tiết 1): khối Hình 78 trong lặp lại 10 (VetBay1) và liên tục (VetBay2); đặt kiểu xoay trái - phải.",
+    "**Chốt kiến thức**: Chương trình là dãy lệnh; ghép nối tiếp thì máy làm lần lượt (tuần tự); bọc khối lệnh trong lệnh lặp thì khối được làm lại nhiều lần – chọn lệnh lặp theo số lần biết trước, lặp mãi hay theo điều kiện."
+   ]
+  },
+  {
+   "minutes": 15,
+   "muc_tieu": "Luyện tập dạng câu hỏi trắc nghiệm và bài thực hành như đề đánh giá.",
+   "noi_dung": "Phiếu 6 câu trắc nghiệm và bài thực hành OnTap3 trên Scratch.",
+   "san_pham": "Phiếu trắc nghiệm đã chấm; tệp OnTap3.",
+   "danh_gia": "HS tự chấm theo đáp án; GV kiểm tra tệp OnTap3 bằng bảng kiểm (đủ lệnh, đúng thứ tự, đúng số lần).",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- Trắc nghiệm (6 phút): C1. Trong chương trình có cấu trúc tuần tự, các lệnh được thực hiện: A. ngẫu nhiên; B. lần lượt từ trên xuống; C. cùng lúc; D. từ dưới lên.",
+      "- C2. Việc nào lặp với số lần biết trước? A. Chạy 5 vòng sân; B. Đi học; C. Ăn sáng rồi đi học; D. Nếu mưa thì mang áo mưa.",
+      "- C3. Lệnh liên tục thuộc nhóm lệnh: A. Chuyển động; B. Hiển thị; C. Điều khiển; D. Sự kiện.",
+      "- C4. Khối lặp lại 4 { di chuyển 10 bước } làm nhân vật đi tổng: A. 10; B. 14; C. 40; D. 4 bước.",
+      "- C5. Để vẹt không lộn ngược khi bật lại ở cạnh, dùng lệnh: A. đặt kiểu xoay trái - phải; B. trang phục kế tiếp; C. đợi 1 giây; D. xoay phải 15 độ.",
+      "- C6. Trong Paint, công cụ vẽ hình trái tim là: A. Rectangle; B. Heart; C. Text; D. Fill.",
+      "- Thực hành (9 phút): Tạo chương trình: bấm cờ xanh, mèo lặp lại 5 lần {di chuyển 20 bước, trang phục kế tiếp, đợi 0.5 giây} rồi nói “Xong rồi!” trong 2 giây; lưu OnTap3."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS làm cá nhân.",
+      "- *Mức cơ bản:* hoàn thành trắc nghiệm và chương trình có lệnh lặp đúng.",
+      "- *Mức nâng cao:* thêm đặt kiểu xoay trái - phải và bật lại nếu chạm cạnh, đổi lặp lại 5 thành liên tục và giải thích vì sao khi đó mèo không bao giờ nói “Xong rồi!”."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- GV công bố đáp án, HS tự chấm; 1 HS trình chiếu OnTap3."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV chữa các câu sai nhiều; nhắc lệnh đặt sau lệnh liên tục không bao giờ được chạy."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Đáp án: C1 – B; C2 – A; C3 – C; C4 – C (4 × 10 = 40); C5 – A; C6 – B.",
+    "- OnTap3: Khi bấm cờ xanh → lặp lại 5 { di chuyển 20 bước; trang phục kế tiếp; đợi 0.5 giây } → nói Xong rồi! trong 2 giây.",
+    "- Kết quả chạy: mèo bước 5 lần, tổng 100 bước, khoảng 2,5 giây, rồi nói “Xong rồi!” 2 giây.",
+    "- Dùng liên tục: lệnh lặp không kết thúc nên lệnh nói phía sau không được thực hiện."
+   ]
+  },
+  {
+   "minutes": 5,
+   "muc_tieu": "Tự đánh giá mức độ nắm kiến thức, kĩ năng và lập kế hoạch ôn tập.",
+   "noi_dung": "Phiếu tự đánh giá 5 mục (làm thiệp Paint; nêu ví dụ tuần tự; nêu ví dụ lặp; dùng lệnh lặp lại; dùng lệnh liên tục) và kế hoạch ôn ở nhà.",
+   "san_pham": "Phiếu tự đánh giá có kế hoạch ôn tập của từng HS.",
+   "danh_gia": "GV thu phiếu, thống kê mục nhiều HS chưa tự tin để hỗ trợ trước buổi đánh giá.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV phát phiếu: mỗi mục đánh dấu Làm tốt / Làm được / Cần ôn thêm; ghi 1–2 việc sẽ ôn."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS tự đánh giá."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- 2 HS chia sẻ kế hoạch."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, dặn dò",
+     "lines": [
+      "- GV dặn: ôn bảng hệ thống, chạy lại các tệp đã làm; tiết sau Đánh giá định kỳ 3."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Mỗi HS có phiếu đánh dấu đủ 5 mục và kế hoạch cụ thể (ví dụ: làm lại VetBay1, VetBay2 không nhìn SGK)."
+   ]
+  }
+ ],
+ "rubric": [
+  {
+   "tieu_chi": "Hệ thống hoá kiến thức",
+   "T": "Bảng ôn tập đủ 4 bài, có ví dụ đời sống.",
+   "H": "Bảng đủ ý chính, còn thiếu ví dụ.",
+   "C": "Bảng thiếu từ 2 bài trở lên."
+  },
+  {
+   "tieu_chi": "Trắc nghiệm",
+   "T": "Đúng 6/6 câu.",
+   "H": "Đúng 4–5 câu.",
+   "C": "Đúng dưới 4 câu."
+  },
+  {
+   "tieu_chi": "Thực hành OnTap3",
+   "T": "Chạy đúng, giải thích được trường hợp dùng liên tục.",
+   "H": "Chạy đúng yêu cầu cơ bản.",
+   "C": "Chưa dùng được lệnh lặp đúng chỗ."
+  }
+ ]
+}

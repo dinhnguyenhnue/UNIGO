@@ -1,0 +1,263 @@
+{
+  "grade": 7,
+  "kind": "bai_hoc",
+  "classes": [
+    "7A1"
+  ],
+  "teach_dates": {
+    "7A1": "20/10/2026"
+  },
+  "teach_date": "20/10/2026",
+  "prep_date": "17/10/2026",
+  "subject": "Tin học",
+  "topic": "Chủ đề 3: Đạo đức, pháp luật và văn hoá trong môi trường số",
+  "lesson_no": "5",
+  "lesson_title": "Ứng xử trên mạng",
+  "tiet_in_lesson": 2,
+  "tiet_total": 2,
+  "ppct": 12,
+  "week": 12,
+  "duration": 45,
+  "sgk_pages": "26–27",
+  "output": "KHBD_Tin_học/Lớp_7/Tuần_12/KHBD_Tin_hoc_Lớp_7_Tiet12_Bai_5_Ung_xu_tren_mang_Tiet_2.docx",
+  "knowledge": [
+    "Các tình huống giao tiếp trên mạng và hậu quả của bắt nạt trực tuyến.",
+    "Biện pháp tự bảo vệ và kênh hỗ trợ khi bị bắt nạt trực tuyến."
+  ],
+  "yccd": [
+    "Lựa chọn cách bảo vệ bản thân khi bị xúc phạm trực tuyến."
+  ],
+  "figures": {
+    "1ecc8742b59ccd8619ff80db28ef228eae40eb24bc64f4c79e38ff2367be06e6": {
+      "file": "KHBD_Tin_học/Lớp_7/_hinh_SGK/Bai_05/t2_1ecc8742b59c.jpg",
+      "caption": "Trích SGK Tin học 7, trang 26."
+    },
+    "c5b28122b30385a8f4394831b61e2b965aad9de9f0b2f0d81acc4fc1df7c4c71": {
+      "file": "KHBD_Tin_học/Lớp_7/_hinh_SGK/Bai_05/t2_c5b28122b303.jpg",
+      "caption": "Trích SGK Tin học 7, trang 27."
+    }
+  },
+  "batch_version": 1,
+  "sources": {
+    "sgk": "SGK/SGK_json/thcs-full/07-sgk-tin-hoc-7_full.json",
+    "lesson_id": "VN_GDPT2018_G7_TINHOC_BAI05",
+    "exercise": "Tình huống và đáp án do giáo viên thiết kế theo nội dung bài."
+  },
+  "nl_dac_thu": [
+    {
+      "code": "NLb",
+      "text": "Lựa chọn cách bảo vệ bản thân khi bị xúc phạm trực tuyến",
+      "acts": [
+        3,
+        4
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "4.3",
+      "desc": 1,
+      "text": "Lựa chọn cách bảo vệ bản thân khi bị xúc phạm trực tuyến; minh chứng là phương án lưu bằng chứng, chặn, báo cáo và nhờ hỗ trợ",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Tự hoàn thiện và kiểm tra sản phẩm: Phương án lưu bằng chứng, chặn, báo cáo và nhờ hỗ trợ",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Giao tiếp và hợp tác",
+      "text": "Trao đổi với bạn về tình huống “Một bạn nhờ em đăng công khai ảnh chụp tin nhắn xúc phạm để bênh bạn. Em phản hồi thế nào” và bảo vệ kết luận bằng dữ kiện",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trung thực",
+      "text": "Ghi kết quả quan sát của bản thân khi thực hiện nhiệm vụ “Lựa chọn cách bảo vệ bản thân khi bị xúc phạm trực tuyến”, đánh dấu chỗ đã sửa sau khi đối chiếu",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Trách nhiệm",
+      "text": "Kiểm tra đủ các chi tiết trước khi nộp sản phẩm: Phương án lưu bằng chứng, chặn, báo cáo và nhờ hỗ trợ",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Máy tính giáo viên, máy chiếu và máy tính cho học sinh thực hành theo cặp."
+    ],
+    "hs": [
+      "SGK Tin học 7, tr. 26–27. Hình trích theo bài, phiếu ghi kết quả và vở học sinh."
+    ]
+  },
+  "activities": [
+    {
+      "minutes": 5,
+      "muc_tieu": "Nêu được nhận xét ban đầu về các tình huống giao tiếp trên mạng và hậu quả của bắt nạt trực tuyến.",
+      "noi_dung": "Nhận biết dấu hiệu bắt nạt trực tuyến trong tình huống mô phỏng. (SGK Tin học 7, tr. 26–27).",
+      "san_pham": "Dấu hiệu được chỉ ra.",
+      "danh_gia": "GV nghe lí do và ghi lại điểm HS còn phân vân.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Nhận biết dấu hiệu bắt nạt trực tuyến trong tình huống mô phỏng."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS ghi dự đoán trước khi trao đổi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai HS so sánh căn cứ đã dùng."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV liên hệ dự đoán với nội dung cần khám phá: Các tình huống giao tiếp trên mạng và hậu quả của bắt nạt trực tuyến."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Dấu hiệu được chỉ ra.",
+        "Căn cứ thảo luận: Các tình huống giao tiếp trên mạng và hậu quả của bắt nạt trực tuyến."
+      ]
+    },
+    {
+      "minutes": 17,
+      "muc_tieu": "Giải thích được các tình huống giao tiếp trên mạng và hậu quả của bắt nạt trực tuyến.",
+      "noi_dung": "Chọn phản ứng an toàn: không đáp trả gây hại, lưu bằng chứng phù hợp, chặn/báo cáo. (SGK Tin học 7, tr. 26–27).",
+      "san_pham": "Dấu hiệu được chỉ ra.",
+      "danh_gia": "GV đối chiếu câu trả lời với kiến thức cần chốt và yêu cầu HS giải thích bằng ví dụ của tiết học.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "GV giao nhiệm vụ. Chọn phản ứng an toàn: không đáp trả gây hại, lưu bằng chứng phù hợp, chặn/báo cáo."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            {
+              "fig": "1ecc8742b59ccd8619ff80db28ef228eae40eb24bc64f4c79e38ff2367be06e6",
+              "width_cm": 7.4
+            },
+            {
+              "fig": "c5b28122b30385a8f4394831b61e2b965aad9de9f0b2f0d81acc4fc1df7c4c71",
+              "width_cm": 7.4
+            },
+            "HS đối chiếu hình với nội dung đang học; ghi lại một chi tiết giúp giải thích kết quả."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Khi bị xúc phạm lặp lại trên mạng, em cần bảo vệ mình và lưu bằng chứng thế nào?",
+            "HS chỉ vào chi tiết của hình hoặc kết quả thao tác làm căn cứ cho câu trả lời."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV đối chiếu câu trả lời với SGK và chốt ý chính."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Câu hỏi đối chiếu: Khi bị xúc phạm lặp lại trên mạng, em cần bảo vệ mình và lưu bằng chứng thế nào?",
+        "Chốt kiến thức: Không tiếp tục đôi co; giữ bằng chứng cần thiết, chặn hoặc báo cáo tài khoản và nhờ người lớn tin cậy hỗ trợ. Hạn chế phát tán lại nội dung gây hại."
+      ]
+    },
+    {
+      "minutes": 15,
+      "muc_tieu": "Lựa chọn cách bảo vệ bản thân khi bị xúc phạm trực tuyến.",
+      "noi_dung": "Một tài khoản liên tục gửi tin nhắn xúc phạm bạn trong nhóm học tập. Xếp các việc cần làm và giải thích vì sao không chuyển tiếp tin nhắn cho cả lớp. (Vận dụng nội dung SGK Tin học 7, tr. 26–27).",
+      "san_pham": "Phương án lưu bằng chứng, chặn, báo cáo và nhờ hỗ trợ.",
+      "danh_gia": "Đối chiếu bài làm với đáp án và yêu cầu HS giải thích một quyết định.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Một tài khoản liên tục gửi tin nhắn xúc phạm bạn trong nhóm học tập. Xếp các việc cần làm và giải thích vì sao không chuyển tiếp tin nhắn cho cả lớp."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "Mức cơ bản: HS thực hiện nhiệm vụ, ghi kết quả và căn cứ."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Các cặp kiểm tra chéo sản phẩm. Mức nâng cao: dự đoán kết quả trong tình huống tiếp theo. Một bạn nhờ em đăng công khai ảnh chụp tin nhắn xúc phạm để bênh bạn. Em phản hồi thế nào?"
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV đối chiếu kết quả; HS chỉ rõ điểm đã sửa nếu có."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Lưu bằng chứng cần thiết, chặn hoặc báo cáo tài khoản, tìm người lớn tin cậy hỗ trợ. Chuyển tiếp rộng rãi có thể làm tổn thương thêm người bị nhắm tới."
+      ]
+    },
+    {
+      "minutes": 8,
+      "muc_tieu": "Vận dụng quy tắc đã học để giải thích một trường hợp mới.",
+      "noi_dung": "Một bạn nhờ em đăng công khai ảnh chụp tin nhắn xúc phạm để bênh bạn. Em phản hồi thế nào? (Liên hệ SGK Tin học 7, tr. 26–27).",
+      "san_pham": "Câu trả lời cá nhân có căn cứ cho trường hợp thay đổi.",
+      "danh_gia": "Đạt khi kết luận phù hợp với tình huống và có căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Một bạn nhờ em đăng công khai ảnh chụp tin nhắn xúc phạm để bênh bạn. Em phản hồi thế nào?"
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS suy nghĩ độc lập, đánh dấu dữ kiện thay đổi so với bài luyện tập."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Một HS trình bày; bạn khác kiểm tra bằng ví dụ hoặc thao tác."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV xác nhận đáp án, yêu cầu HS ghi điều kiện để kết luận đúng."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Giữ bằng chứng và chuyển riêng cho người hỗ trợ phù hợp, tránh phát tán lại nội dung gây hại."
+      ]
+    }
+  ]
+}

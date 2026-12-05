@@ -1,0 +1,1061 @@
+[
+ {
+  "grade": 3,
+  "ppct": 20,
+  "lesson": "Bài 8: Sơ đồ hình cây. Tổ chức thông tin trong máy tính (Tiết 2)",
+  "kind": "bai_hoc",
+  "week": 21,
+  "prep_date": "19/12/2026",
+  "classes": {
+   "3C1": "25/12/2026",
+   "3A1": "21/12/2026"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_3\\Tuần_21\\KHBD_Tin_hoc_Lớp_3_Tiet20_Bai_8_So_o_hinh_cay_To_chuc_thong_tin_trong_may_tinh_Tiet_2.docx"
+ },
+ {
+  "grade": 3,
+  "ppct": 21,
+  "lesson": "Bài 9: Thực hành với tệp và thư mục trong máy tính (Tiết 1)",
+  "kind": "bai_hoc",
+  "week": 22,
+  "prep_date": "26/12/2026",
+  "classes": {
+   "3C1": "01/01/2027",
+   "3A1": "28/12/2026"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_3\\Tuần_22\\KHBD_Tin_hoc_Lớp_3_Tiet21_Bai_9_Thuc_hanh_voi_tep_va_thu_muc_trong_may_tinh_Tiet_1.docx"
+ },
+ {
+  "grade": 3,
+  "ppct": 22,
+  "lesson": "Bài 9: Thực hành với tệp và thư mục trong máy tính (Tiết 2)",
+  "kind": "bai_hoc",
+  "week": 23,
+  "prep_date": "02/01/2027",
+  "classes": {
+   "3C1": "08/01/2027",
+   "3A1": "04/01/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_3\\Tuần_23\\KHBD_Tin_hoc_Lớp_3_Tiet22_Bai_9_Thuc_hanh_voi_tep_va_thu_muc_trong_may_tinh_Tiet_2.docx"
+ },
+ {
+  "grade": 3,
+  "ppct": 23,
+  "lesson": "Bài 10: Bảo vệ thông tin khi dùng máy tính",
+  "kind": "bai_hoc",
+  "week": 24,
+  "prep_date": "09/01/2027",
+  "classes": {
+   "3C1": "15/01/2027",
+   "3A1": "11/01/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_3\\Tuần_24\\KHBD_Tin_hoc_Lớp_3_Tiet23_Bai_10_Bao_ve_thong_tin_khi_dung_may_tinh.docx"
+ },
+ {
+  "grade": 3,
+  "ppct": 24,
+  "lesson": "Bài 11: Bài trình chiếu của em (Tiết 1)",
+  "kind": "bai_hoc",
+  "week": 25,
+  "prep_date": "16/01/2027",
+  "classes": {
+   "3C1": "22/01/2027",
+   "3A1": "18/01/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_3\\Tuần_25\\KHBD_Tin_hoc_Lớp_3_Tiet24_Bai_11_Bai_trinh_chieu_cua_em_Tiet_1.docx"
+ },
+ {
+  "grade": 3,
+  "ppct": 25,
+  "lesson": "Bài 11: Bài trình chiếu của em (Tiết 2)",
+  "kind": "bai_hoc",
+  "week": 26,
+  "prep_date": "23/01/2027",
+  "classes": {
+   "3C1": "29/01/2027",
+   "3A1": "25/01/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_3\\Tuần_26\\KHBD_Tin_hoc_Lớp_3_Tiet25_Bai_11_Bai_trinh_chieu_cua_em_Tiet_2.docx"
+ },
+ {
+  "grade": 3,
+  "ppct": 26,
+  "lesson": "Ôn tập Đánh giá định kỳ 3",
+  "kind": "on_tap",
+  "week": 27,
+  "prep_date": "30/01/2027",
+  "classes": {
+   "3C1": "05/02/2027",
+   "3A1": "01/02/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_3\\Tuần_27\\KHBD_Tin_hoc_Lớp_3_Tiet26_On_tap_anh_gia_inh_ky_3.docx"
+ },
+ {
+  "grade": 3,
+  "ppct": 27,
+  "lesson": "Đánh giá định kỳ 3",
+  "kind": "danh_gia",
+  "week": 28,
+  "prep_date": "06/02/2027",
+  "classes": {
+   "3C1": "12/02/2027",
+   "3A1": "08/02/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_3\\Tuần_28\\KHBD_Tin_hoc_Lớp_3_Tiet27_anh_gia_inh_ky_3.docx"
+ },
+ {
+  "grade": 3,
+  "ppct": 28,
+  "lesson": "Bài 12: Tìm hiểu về thế giới tự nhiên",
+  "kind": "bai_hoc",
+  "week": 29,
+  "prep_date": "13/02/2027",
+  "classes": {
+   "3C1": "19/02/2027",
+   "3A1": "15/02/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_3\\Tuần_29\\KHBD_Tin_hoc_Lớp_3_Tiet28_Bai_12_Tim_hieu_ve_the_gioi_tu_nhien.docx"
+ },
+ {
+  "grade": 3,
+  "ppct": 29,
+  "lesson": "Bài 13: Luyện tập sử dụng chuột",
+  "kind": "bai_hoc",
+  "week": 30,
+  "prep_date": "20/02/2027",
+  "classes": {
+   "3C1": "26/02/2027",
+   "3A1": "22/02/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_3\\Tuần_30\\KHBD_Tin_hoc_Lớp_3_Tiet29_Bai_13_Luyen_tap_su_dung_chuot.docx"
+ },
+ {
+  "grade": 3,
+  "ppct": 30,
+  "lesson": "Bài 14: Em thực hiện công việc như thế nào? (Tiết 1)",
+  "kind": "bai_hoc",
+  "week": 31,
+  "prep_date": "27/02/2027",
+  "classes": {
+   "3C1": "05/03/2027",
+   "3A1": "01/03/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_3\\Tuần_31\\KHBD_Tin_hoc_Lớp_3_Tiet30_Bai_14_Em_thuc_hien_cong_viec_nhu_the_nao_Tiet_1.docx"
+ },
+ {
+  "grade": 3,
+  "ppct": 31,
+  "lesson": "Bài 14: Em thực hiện công việc như thế nào? (Tiết 2)",
+  "kind": "bai_hoc",
+  "week": 32,
+  "prep_date": "06/03/2027",
+  "classes": {
+   "3C1": "12/03/2027",
+   "3A1": "08/03/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_3\\Tuần_32\\KHBD_Tin_hoc_Lớp_3_Tiet31_Bai_14_Em_thuc_hien_cong_viec_nhu_the_nao_Tiet_2.docx"
+ },
+ {
+  "grade": 3,
+  "ppct": 32,
+  "lesson": "Ôn tập Đánh giá định kỳ 4",
+  "kind": "on_tap",
+  "week": 33,
+  "prep_date": "13/03/2027",
+  "classes": {
+   "3C1": "19/03/2027",
+   "3A1": "15/03/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_3\\Tuần_33\\KHBD_Tin_hoc_Lớp_3_Tiet32_On_tap_anh_gia_inh_ky_4.docx"
+ },
+ {
+  "grade": 3,
+  "ppct": 33,
+  "lesson": "Đánh giá định kỳ 4",
+  "kind": "danh_gia",
+  "week": 34,
+  "prep_date": "20/03/2027",
+  "classes": {
+   "3C1": "26/03/2027",
+   "3A1": "22/03/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_3\\Tuần_34\\KHBD_Tin_hoc_Lớp_3_Tiet33_anh_gia_inh_ky_4.docx"
+ },
+ {
+  "grade": 3,
+  "ppct": 34,
+  "lesson": "Tổng kết năm học",
+  "kind": "bai_hoc",
+  "week": 35,
+  "prep_date": "27/03/2027",
+  "classes": {
+   "3C1": "02/04/2027",
+   "3A1": "29/03/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_3\\Tuần_35\\KHBD_Tin_hoc_Lớp_3_Tiet34_Tong_ket_nam_hoc.docx"
+ },
+ {
+  "grade": 4,
+  "ppct": 20,
+  "lesson": "Bài 9: Hiệu ứng chuyển trang (Tiết 1)",
+  "kind": "bai_hoc",
+  "week": 21,
+  "prep_date": "19/12/2026",
+  "classes": {
+   "4C1": "21/12/2026"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_4\\Tuần_21\\KHBD_Tin_hoc_Lớp_4_Tiet20_Bai_9_Hieu_ung_chuyen_trang_Tiet_1.docx"
+ },
+ {
+  "grade": 4,
+  "ppct": 21,
+  "lesson": "Bài 9: Hiệu ứng chuyển trang (Tiết 2)",
+  "kind": "bai_hoc",
+  "week": 22,
+  "prep_date": "26/12/2026",
+  "classes": {
+   "4C1": "28/12/2026"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_4\\Tuần_22\\KHBD_Tin_hoc_Lớp_4_Tiet21_Bai_9_Hieu_ung_chuyen_trang_Tiet_2.docx"
+ },
+ {
+  "grade": 4,
+  "ppct": 22,
+  "lesson": "Bài 10: Phần mềm soạn thảo văn bản (Tiết 1)",
+  "kind": "bai_hoc",
+  "week": 23,
+  "prep_date": "02/01/2027",
+  "classes": {
+   "4C1": "04/01/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_4\\Tuần_23\\KHBD_Tin_hoc_Lớp_4_Tiet22_Bai_10_Phan_mem_soan_thao_van_ban_Tiet_1.docx"
+ },
+ {
+  "grade": 4,
+  "ppct": 23,
+  "lesson": "Bài 10: Phần mềm soạn thảo văn bản (Tiết 2)",
+  "kind": "bai_hoc",
+  "week": 24,
+  "prep_date": "09/01/2027",
+  "classes": {
+   "4C1": "11/01/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_4\\Tuần_24\\KHBD_Tin_hoc_Lớp_4_Tiet23_Bai_10_Phan_mem_soan_thao_van_ban_Tiet_2.docx"
+ },
+ {
+  "grade": 4,
+  "ppct": 24,
+  "lesson": "Bài 11: Chỉnh sửa văn bản (Tiết 1)",
+  "kind": "bai_hoc",
+  "week": 25,
+  "prep_date": "16/01/2027",
+  "classes": {
+   "4C1": "18/01/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_4\\Tuần_25\\KHBD_Tin_hoc_Lớp_4_Tiet24_Bai_11_Chinh_sua_van_ban_Tiet_1.docx"
+ },
+ {
+  "grade": 4,
+  "ppct": 25,
+  "lesson": "Bài 11: Chỉnh sửa văn bản (Tiết 2)",
+  "kind": "bai_hoc",
+  "week": 26,
+  "prep_date": "23/01/2027",
+  "classes": {
+   "4C1": "25/01/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_4\\Tuần_26\\KHBD_Tin_hoc_Lớp_4_Tiet25_Bai_11_Chinh_sua_van_ban_Tiet_2.docx"
+ },
+ {
+  "grade": 4,
+  "ppct": 26,
+  "lesson": "Ôn tập Đánh giá định kỳ 3",
+  "kind": "on_tap",
+  "week": 27,
+  "prep_date": "30/01/2027",
+  "classes": {
+   "4C1": "01/02/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_4\\Tuần_27\\KHBD_Tin_hoc_Lớp_4_Tiet26_On_tap_anh_gia_inh_ky_3.docx"
+ },
+ {
+  "grade": 4,
+  "ppct": 27,
+  "lesson": "Đánh giá định kỳ 3",
+  "kind": "danh_gia",
+  "week": 28,
+  "prep_date": "06/02/2027",
+  "classes": {
+   "4C1": "08/02/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_4\\Tuần_28\\KHBD_Tin_hoc_Lớp_4_Tiet27_anh_gia_inh_ky_3.docx"
+ },
+ {
+  "grade": 4,
+  "ppct": 28,
+  "lesson": "Bài 13: Chơi với máy tính (Tiết 1)",
+  "kind": "bai_hoc",
+  "week": 29,
+  "prep_date": "13/02/2027",
+  "classes": {
+   "4C1": "15/02/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_4\\Tuần_29\\KHBD_Tin_hoc_Lớp_4_Tiet28_Bai_13_Choi_voi_may_tinh_Tiet_1.docx"
+ },
+ {
+  "grade": 4,
+  "ppct": 29,
+  "lesson": "Bài 13: Chơi với máy tính (Tiết 2)",
+  "kind": "bai_hoc",
+  "week": 30,
+  "prep_date": "20/02/2027",
+  "classes": {
+   "4C1": "22/02/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_4\\Tuần_30\\KHBD_Tin_hoc_Lớp_4_Tiet29_Bai_13_Choi_voi_may_tinh_Tiet_2.docx"
+ },
+ {
+  "grade": 4,
+  "ppct": 30,
+  "lesson": "Bài 14: Khám phá môi trường lập trình trực quan (Tiết 1)",
+  "kind": "bai_hoc",
+  "week": 31,
+  "prep_date": "27/02/2027",
+  "classes": {
+   "4C1": "01/03/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_4\\Tuần_31\\KHBD_Tin_hoc_Lớp_4_Tiet30_Bai_14_Kham_pha_moi_truong_lap_trinh_truc_quan_Tiet_1.docx"
+ },
+ {
+  "grade": 4,
+  "ppct": 31,
+  "lesson": "Bài 14: Khám phá môi trường lập trình trực quan (Tiết 2)",
+  "kind": "bai_hoc",
+  "week": 32,
+  "prep_date": "06/03/2027",
+  "classes": {
+   "4C1": "08/03/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_4\\Tuần_32\\KHBD_Tin_hoc_Lớp_4_Tiet31_Bai_14_Kham_pha_moi_truong_lap_trinh_truc_quan_Tiet_2.docx"
+ },
+ {
+  "grade": 4,
+  "ppct": 32,
+  "lesson": "Ôn tập Đánh giá định kỳ 4",
+  "kind": "on_tap",
+  "week": 33,
+  "prep_date": "13/03/2027",
+  "classes": {
+   "4C1": "15/03/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_4\\Tuần_33\\KHBD_Tin_hoc_Lớp_4_Tiet32_On_tap_anh_gia_inh_ky_4.docx"
+ },
+ {
+  "grade": 4,
+  "ppct": 33,
+  "lesson": "Đánh giá định kỳ 4",
+  "kind": "danh_gia",
+  "week": 34,
+  "prep_date": "20/03/2027",
+  "classes": {
+   "4C1": "22/03/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_4\\Tuần_34\\KHBD_Tin_hoc_Lớp_4_Tiet33_anh_gia_inh_ky_4.docx"
+ },
+ {
+  "grade": 4,
+  "ppct": 34,
+  "lesson": "Tổng kết năm học",
+  "kind": "bai_hoc",
+  "week": 35,
+  "prep_date": "27/03/2027",
+  "classes": {
+   "4C1": "29/03/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_4\\Tuần_35\\KHBD_Tin_hoc_Lớp_4_Tiet34_Tong_ket_nam_hoc.docx"
+ },
+ {
+  "grade": 5,
+  "ppct": 20,
+  "lesson": "Bài 9A: Sử dụng phần mềm đồ hoạ tạo sản phẩm số",
+  "kind": "bai_hoc",
+  "week": 21,
+  "prep_date": "19/12/2026",
+  "classes": {
+   "5C1": "24/12/2026"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_5\\Tuần_20\\KHBD_Tin_hoc_Lớp_5_Tiet20_Bai_9A_Su_dung_phan_mem_o_hoa_tao_san_pham_so.docx"
+ },
+ {
+  "grade": 5,
+  "ppct": 21,
+  "lesson": "Bài 10: Cấu trúc tuần tự (Tiết 1)",
+  "kind": "bai_hoc",
+  "week": 22,
+  "prep_date": "26/12/2026",
+  "classes": {
+   "5C1": "31/12/2026"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_5\\Tuần_21\\KHBD_Tin_hoc_Lớp_5_Tiet21_Bai_10_Cau_truc_tuan_tu_Tiet_1.docx"
+ },
+ {
+  "grade": 5,
+  "ppct": 22,
+  "lesson": "Bài 10: Cấu trúc tuần tự (Tiết 2)",
+  "kind": "bai_hoc",
+  "week": 23,
+  "prep_date": "02/01/2027",
+  "classes": {
+   "5C1": "07/01/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_5\\Tuần_22\\KHBD_Tin_hoc_Lớp_5_Tiet22_Bai_10_Cau_truc_tuan_tu_Tiet_2.docx"
+ },
+ {
+  "grade": 5,
+  "ppct": 23,
+  "lesson": "Bài 11: Cấu trúc lặp (Tiết 1)",
+  "kind": "bai_hoc",
+  "week": 24,
+  "prep_date": "09/01/2027",
+  "classes": {
+   "5C1": "14/01/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_5\\Tuần_23\\KHBD_Tin_hoc_Lớp_5_Tiet23_Bai_11_Cau_truc_lap_Tiet_1.docx"
+ },
+ {
+  "grade": 5,
+  "ppct": 24,
+  "lesson": "Bài 11: Cấu trúc lặp (Tiết 2)",
+  "kind": "bai_hoc",
+  "week": 25,
+  "prep_date": "16/01/2027",
+  "classes": {
+   "5C1": "21/01/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_5\\Tuần_24\\KHBD_Tin_hoc_Lớp_5_Tiet24_Bai_11_Cau_truc_lap_Tiet_2.docx"
+ },
+ {
+  "grade": 5,
+  "ppct": 25,
+  "lesson": "Bài 12: Thực hành sử dụng lệnh lặp (Tiết 1)",
+  "kind": "bai_hoc",
+  "week": 26,
+  "prep_date": "23/01/2027",
+  "classes": {
+   "5C1": "28/01/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_5\\Tuần_25\\KHBD_Tin_hoc_Lớp_5_Tiet25_Bai_12_Thuc_hanh_su_dung_lenh_lap_Tiet_1.docx"
+ },
+ {
+  "grade": 5,
+  "ppct": 26,
+  "lesson": "Ôn tập Đánh giá định kỳ 3",
+  "kind": "on_tap",
+  "week": 27,
+  "prep_date": "30/01/2027",
+  "classes": {
+   "5C1": "04/02/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_5\\Tuần_26\\KHBD_Tin_hoc_Lớp_5_Tiet26_Bai_12_Thuc_hanh_su_dung_lenh_lap_Tiet_2.docx"
+ },
+ {
+  "grade": 5,
+  "ppct": 27,
+  "lesson": "Đánh giá định kỳ 3",
+  "kind": "danh_gia",
+  "week": 28,
+  "prep_date": "06/02/2027",
+  "classes": {
+   "5C1": "11/02/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_5\\Tuần_27\\KHBD_Tin_hoc_Lớp_5_Tiet27_On_tap_anh_gia_inh_ky_3.docx"
+ },
+ {
+  "grade": 5,
+  "ppct": 28,
+  "lesson": "Bài 12: Thực hành sử dụng lệnh lặp (Tiết 2)",
+  "kind": "bai_hoc",
+  "week": 29,
+  "prep_date": "13/02/2027",
+  "classes": {
+   "5C1": "18/02/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_5\\Tuần_28\\KHBD_Tin_hoc_Lớp_5_Tiet28_anh_gia_inh_ky_3.docx"
+ },
+ {
+  "grade": 5,
+  "ppct": 29,
+  "lesson": "Bài 13: Cấu trúc rẽ nhánh (Tiết 1)",
+  "kind": "bai_hoc",
+  "week": 30,
+  "prep_date": "20/02/2027",
+  "classes": {
+   "5C1": "25/02/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_5\\Tuần_29\\KHBD_Tin_hoc_Lớp_5_Tiet29_Bai_13_Cau_truc_re_nhanh_Tiet_1.docx"
+ },
+ {
+  "grade": 5,
+  "ppct": 30,
+  "lesson": "Bài 13: Cấu trúc rẽ nhánh (Tiết 2)",
+  "kind": "bai_hoc",
+  "week": 31,
+  "prep_date": "27/02/2027",
+  "classes": {
+   "5C1": "04/03/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_5\\Tuần_30\\KHBD_Tin_hoc_Lớp_5_Tiet30_Bai_13_Cau_truc_re_nhanh_Tiet_2.docx"
+ },
+ {
+  "grade": 5,
+  "ppct": 31,
+  "lesson": "Bài 14: Sử dụng biến trong chương trình (Tiết 1)",
+  "kind": "bai_hoc",
+  "week": 32,
+  "prep_date": "06/03/2027",
+  "classes": {
+   "5C1": "11/03/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_5\\Tuần_31\\KHBD_Tin_hoc_Lớp_5_Tiet31_Bai_14_Su_dung_bien_trong_chuong_trinh_Tiet_1.docx"
+ },
+ {
+  "grade": 5,
+  "ppct": 32,
+  "lesson": "Ôn tập Đánh giá định kỳ 4",
+  "kind": "on_tap",
+  "week": 33,
+  "prep_date": "13/03/2027",
+  "classes": {
+   "5C1": "18/03/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_5\\Tuần_32\\KHBD_Tin_hoc_Lớp_5_Tiet32_Bai_14_Su_dung_bien_trong_chuong_trinh_Tiet_2.docx"
+ },
+ {
+  "grade": 5,
+  "ppct": 33,
+  "lesson": "Đánh giá định kỳ 4",
+  "kind": "danh_gia",
+  "week": 34,
+  "prep_date": "20/03/2027",
+  "classes": {
+   "5C1": "25/03/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_5\\Tuần_33\\KHBD_Tin_hoc_Lớp_5_Tiet33_On_tap_anh_gia_inh_ky_4.docx"
+ },
+ {
+  "grade": 5,
+  "ppct": 34,
+  "lesson": "Bài 14: Sử dụng biến trong chương trình (Tiết 2)",
+  "kind": "bai_hoc",
+  "week": 35,
+  "prep_date": "27/03/2027",
+  "classes": {
+   "5C1": "01/04/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_5\\Tuần_34\\KHBD_Tin_hoc_Lớp_5_Tiet34_anh_gia_inh_ky_4.docx"
+ },
+ {
+  "grade": 6,
+  "ppct": 21,
+  "lesson": "Bài 9. An toàn thông tin trên Internet (Tiết 1)",
+  "kind": "bai_hoc",
+  "week": 22,
+  "prep_date": "26/12/2026",
+  "classes": {
+   "6A1": "01/01/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_6\\Tuần_22\\KHBD_Tin_hoc_Lớp_6_Tiet21_Bai_9_An_toan_thong_tin_tren_Internet_Tiet_1.docx"
+ },
+ {
+  "grade": 6,
+  "ppct": 22,
+  "lesson": "Bài 9. An toàn thông tin trên Internet (Tiết 2)",
+  "kind": "bai_hoc",
+  "week": 22,
+  "prep_date": "26/12/2026",
+  "classes": {
+   "6A1": "01/01/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_6\\Tuần_22\\KHBD_Tin_hoc_Lớp_6_Tiet22_Bai_9_An_toan_thong_tin_tren_Internet_Tiet_2.docx"
+ },
+ {
+  "grade": 6,
+  "ppct": 23,
+  "lesson": "Bài 10. Sơ đồ tư duy (Tiết 1)",
+  "kind": "bai_hoc",
+  "week": 24,
+  "prep_date": "09/01/2027",
+  "classes": {
+   "6A1": "15/01/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_6\\Tuần_24\\KHBD_Tin_hoc_Lớp_6_Tiet23_Bai_10_So_o_tu_duy_Tiet_1.docx"
+ },
+ {
+  "grade": 6,
+  "ppct": 24,
+  "lesson": "Bài 10. Sơ đồ tư duy (Tiết 2)",
+  "kind": "bai_hoc",
+  "week": 24,
+  "prep_date": "09/01/2027",
+  "classes": {
+   "6A1": "15/01/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_6\\Tuần_24\\KHBD_Tin_hoc_Lớp_6_Tiet24_Bai_10_So_o_tu_duy_Tiet_2.docx"
+ },
+ {
+  "grade": 6,
+  "ppct": 25,
+  "lesson": "Bài 11. Định dạng văn bản (Tiết 1)",
+  "kind": "bai_hoc",
+  "week": 26,
+  "prep_date": "23/01/2027",
+  "classes": {
+   "6A1": "29/01/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_6\\Tuần_26\\KHBD_Tin_hoc_Lớp_6_Tiet25_Bai_11_inh_dang_van_ban_Tiet_1.docx"
+ },
+ {
+  "grade": 6,
+  "ppct": 26,
+  "lesson": "Bài 11. Định dạng văn bản (Tiết 2)",
+  "kind": "bai_hoc",
+  "week": 26,
+  "prep_date": "23/01/2027",
+  "classes": {
+   "6A1": "29/01/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_6\\Tuần_26\\KHBD_Tin_hoc_Lớp_6_Tiet26_Bai_11_inh_dang_van_ban_Tiet_2.docx"
+ },
+ {
+  "grade": 6,
+  "ppct": 27,
+  "lesson": "Ôn tập Đánh giá định kỳ 3",
+  "kind": "on_tap",
+  "week": 28,
+  "prep_date": "06/02/2027",
+  "classes": {
+   "6A1": "12/02/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_6\\Tuần_28\\KHBD_Tin_hoc_Lớp_6_Tiet27_On_tap_anh_gia_inh_ky_3.docx"
+ },
+ {
+  "grade": 6,
+  "ppct": 28,
+  "lesson": "Đánh giá định kỳ 3",
+  "kind": "danh_gia",
+  "week": 28,
+  "prep_date": "06/02/2027",
+  "classes": {
+   "6A1": "12/02/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_6\\Tuần_28\\KHBD_Tin_hoc_Lớp_6_Tiet28_anh_gia_inh_ky_3.docx"
+ },
+ {
+  "grade": 6,
+  "ppct": 29,
+  "lesson": "Bài 12. Trình bày thông tin ở dạng bảng (Tiết 1)",
+  "kind": "bai_hoc",
+  "week": 30,
+  "prep_date": "20/02/2027",
+  "classes": {
+   "6A1": "26/02/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_6\\Tuần_30\\KHBD_Tin_hoc_Lớp_6_Tiet29_Bai_12_Trinh_bay_thong_tin_o_dang_bang_Tiet_1.docx"
+ },
+ {
+  "grade": 6,
+  "ppct": 30,
+  "lesson": "Bài 12. Trình bày thông tin ở dạng bảng (Tiết 2)",
+  "kind": "bai_hoc",
+  "week": 30,
+  "prep_date": "20/02/2027",
+  "classes": {
+   "6A1": "26/02/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_6\\Tuần_30\\KHBD_Tin_hoc_Lớp_6_Tiet30_Bai_12_Trinh_bay_thong_tin_o_dang_bang_Tiet_2.docx"
+ },
+ {
+  "grade": 6,
+  "ppct": 31,
+  "lesson": "Bài 13. Thực hành: Tìm kiếm và thay thế",
+  "kind": "bai_hoc",
+  "week": 32,
+  "prep_date": "06/03/2027",
+  "classes": {
+   "6A1": "12/03/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_6\\Tuần_32\\KHBD_Tin_hoc_Lớp_6_Tiet31_Bai_13_Thuc_hanh_Tim_kiem_va_thay_the.docx"
+ },
+ {
+  "grade": 6,
+  "ppct": 32,
+  "lesson": "Bài 14. Thực hành tổng hợp",
+  "kind": "bai_hoc",
+  "week": 32,
+  "prep_date": "06/03/2027",
+  "classes": {
+   "6A1": "12/03/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_6\\Tuần_32\\KHBD_Tin_hoc_Lớp_6_Tiet32_Bai_14_Thuc_hanh_tong_hop.docx"
+ },
+ {
+  "grade": 6,
+  "ppct": 33,
+  "lesson": "Ôn tập Đánh giá định kỳ 4",
+  "kind": "on_tap",
+  "week": 34,
+  "prep_date": "20/03/2027",
+  "classes": {
+   "6A1": "26/03/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_6\\Tuần_34\\KHBD_Tin_hoc_Lớp_6_Tiet33_On_tap_anh_gia_inh_ky_4.docx"
+ },
+ {
+  "grade": 6,
+  "ppct": 34,
+  "lesson": "Đánh giá định kỳ 4",
+  "kind": "danh_gia",
+  "week": 34,
+  "prep_date": "20/03/2027",
+  "classes": {
+   "6A1": "26/03/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_6\\Tuần_34\\KHBD_Tin_hoc_Lớp_6_Tiet34_anh_gia_inh_ky_4.docx"
+ },
+ {
+  "grade": 7,
+  "ppct": 21,
+  "lesson": "Bài 9. Trình bày bảng tính (Tiết 1)",
+  "kind": "bai_hoc",
+  "week": 22,
+  "prep_date": "26/12/2026",
+  "classes": {
+   "7A1": "29/12/2026"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_7\\Tuần_22\\KHBD_Tin_hoc_Lớp_7_Tiet21_Bai_9_Trinh_bay_bang_tinh_Tiet_1.docx"
+ },
+ {
+  "grade": 7,
+  "ppct": 22,
+  "lesson": "Bài 9. Trình bày bảng tính (Tiết 2)",
+  "kind": "bai_hoc",
+  "week": 22,
+  "prep_date": "26/12/2026",
+  "classes": {
+   "7A1": "29/12/2026"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_7\\Tuần_22\\KHBD_Tin_hoc_Lớp_7_Tiet22_Bai_9_Trinh_bay_bang_tinh_Tiet_2.docx"
+ },
+ {
+  "grade": 7,
+  "ppct": 23,
+  "lesson": "Bài 10. Hoàn thiện bảng tính (Tiết 1)",
+  "kind": "bai_hoc",
+  "week": 24,
+  "prep_date": "09/01/2027",
+  "classes": {
+   "7A1": "12/01/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_7\\Tuần_24\\KHBD_Tin_hoc_Lớp_7_Tiet23_Bai_10_Hoan_thien_bang_tinh_Tiet_1.docx"
+ },
+ {
+  "grade": 7,
+  "ppct": 24,
+  "lesson": "Bài 10. Hoàn thiện bảng tính (Tiết 2)",
+  "kind": "bai_hoc",
+  "week": 24,
+  "prep_date": "09/01/2027",
+  "classes": {
+   "7A1": "12/01/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_7\\Tuần_24\\KHBD_Tin_hoc_Lớp_7_Tiet24_Bai_10_Hoan_thien_bang_tinh_Tiet_2.docx"
+ },
+ {
+  "grade": 7,
+  "ppct": 25,
+  "lesson": "Bài 11. Tạo bài trình chiếu (Tiết 1)",
+  "kind": "bai_hoc",
+  "week": 26,
+  "prep_date": "23/01/2027",
+  "classes": {
+   "7A1": "26/01/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_7\\Tuần_26\\KHBD_Tin_hoc_Lớp_7_Tiet25_Bai_11_Tao_bai_trinh_chieu_Tiet_1.docx"
+ },
+ {
+  "grade": 7,
+  "ppct": 26,
+  "lesson": "Bài 11. Tạo bài trình chiếu (Tiết 2)",
+  "kind": "bai_hoc",
+  "week": 26,
+  "prep_date": "23/01/2027",
+  "classes": {
+   "7A1": "26/01/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_7\\Tuần_26\\KHBD_Tin_hoc_Lớp_7_Tiet26_Bai_11_Tao_bai_trinh_chieu_Tiet_2.docx"
+ },
+ {
+  "grade": 7,
+  "ppct": 27,
+  "lesson": "Ôn tập Đánh giá định kỳ 3",
+  "kind": "on_tap",
+  "week": 28,
+  "prep_date": "06/02/2027",
+  "classes": {
+   "7A1": "09/02/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_7\\Tuần_28\\KHBD_Tin_hoc_Lớp_7_Tiet27_On_tap_anh_gia_inh_ky_3.docx"
+ },
+ {
+  "grade": 7,
+  "ppct": 28,
+  "lesson": "Đánh giá định kỳ 3",
+  "kind": "danh_gia",
+  "week": 28,
+  "prep_date": "06/02/2027",
+  "classes": {
+   "7A1": "09/02/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_7\\Tuần_28\\KHBD_Tin_hoc_Lớp_7_Tiet28_anh_gia_inh_ky_3.docx"
+ },
+ {
+  "grade": 7,
+  "ppct": 29,
+  "lesson": "Bài 12. Định dạng đối tượng trên trang chiếu (Tiết 1)",
+  "kind": "bai_hoc",
+  "week": 30,
+  "prep_date": "20/02/2027",
+  "classes": {
+   "7A1": "23/02/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_7\\Tuần_30\\KHBD_Tin_hoc_Lớp_7_Tiet29_Bai_12_inh_dang_oi_tuong_tren_trang_chieu_Tiet_1.docx"
+ },
+ {
+  "grade": 7,
+  "ppct": 30,
+  "lesson": "Bài 12. Định dạng đối tượng trên trang chiếu (Tiết 2)",
+  "kind": "bai_hoc",
+  "week": 30,
+  "prep_date": "20/02/2027",
+  "classes": {
+   "7A1": "23/02/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_7\\Tuần_30\\KHBD_Tin_hoc_Lớp_7_Tiet30_Bai_12_inh_dang_oi_tuong_tren_trang_chieu_Tiet_2.docx"
+ },
+ {
+  "grade": 7,
+  "ppct": 31,
+  "lesson": "Bài 13. Thực hành tổng hợp: Hoàn thiện bài trình chiếu",
+  "kind": "bai_hoc",
+  "week": 32,
+  "prep_date": "06/03/2027",
+  "classes": {
+   "7A1": "09/03/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_7\\Tuần_32\\KHBD_Tin_hoc_Lớp_7_Tiet31_Bai_13_Thuc_hanh_tong_hop_Hoan_thien_bai_trinh_chieu.docx"
+ },
+ {
+  "grade": 7,
+  "ppct": 32,
+  "lesson": "Bài 14. Thuật toán tìm kiếm tuần tự",
+  "kind": "bai_hoc",
+  "week": 32,
+  "prep_date": "06/03/2027",
+  "classes": {
+   "7A1": "09/03/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_7\\Tuần_32\\KHBD_Tin_hoc_Lớp_7_Tiet32_Bai_14_Thuat_toan_tim_kiem_tuan_tu.docx"
+ },
+ {
+  "grade": 7,
+  "ppct": 33,
+  "lesson": "Ôn tập Đánh giá định kỳ 4",
+  "kind": "on_tap",
+  "week": 34,
+  "prep_date": "20/03/2027",
+  "classes": {
+   "7A1": "23/03/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_7\\Tuần_34\\KHBD_Tin_hoc_Lớp_7_Tiet33_On_tap_anh_gia_inh_ky_4.docx"
+ },
+ {
+  "grade": 7,
+  "ppct": 34,
+  "lesson": "Đánh giá định kỳ 4",
+  "kind": "danh_gia",
+  "week": 34,
+  "prep_date": "20/03/2027",
+  "classes": {
+   "7A1": "23/03/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_7\\Tuần_34\\KHBD_Tin_hoc_Lớp_7_Tiet34_anh_gia_inh_ky_4.docx"
+ },
+ {
+  "grade": 8,
+  "ppct": 21,
+  "lesson": "Bài 9a. Tạo đầu trang, chân trang cho văn bản (Tiết 2)",
+  "kind": "bai_hoc",
+  "week": 22,
+  "prep_date": "26/12/2026",
+  "classes": {
+   "8A1": "01/01/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_8\\Tuần_22\\KHBD_Tin_hoc_Lớp_8_Tiet21_Bai_9a_Tao_au_trang_chan_trang_cho_van_ban_Tiet_2.docx"
+ },
+ {
+  "grade": 8,
+  "ppct": 22,
+  "lesson": "Bài 10a. Định dạng nâng cao cho trang chiếu (Tiết 1)",
+  "kind": "bai_hoc",
+  "week": 22,
+  "prep_date": "26/12/2026",
+  "classes": {
+   "8A1": "01/01/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_8\\Tuần_22\\KHBD_Tin_hoc_Lớp_8_Tiet22_Bai_10a_inh_dang_nang_cao_cho_trang_chieu_Tiet_1.docx"
+ },
+ {
+  "grade": 8,
+  "ppct": 23,
+  "lesson": "Bài 10a. Định dạng nâng cao cho trang chiếu (Tiết 2)",
+  "kind": "bai_hoc",
+  "week": 24,
+  "prep_date": "09/01/2027",
+  "classes": {
+   "8A1": "15/01/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_8\\Tuần_24\\KHBD_Tin_hoc_Lớp_8_Tiet23_Bai_10a_inh_dang_nang_cao_cho_trang_chieu_Tiet_2.docx"
+ },
+ {
+  "grade": 8,
+  "ppct": 24,
+  "lesson": "Bài 11a. Sử dụng bản mẫu cho bài trình chiếu (Tiết 1)",
+  "kind": "bai_hoc",
+  "week": 24,
+  "prep_date": "09/01/2027",
+  "classes": {
+   "8A1": "15/01/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_8\\Tuần_24\\KHBD_Tin_hoc_Lớp_8_Tiet24_Bai_11a_Su_dung_ban_mau_cho_bai_trinh_chieu_Tiet_1.docx"
+ },
+ {
+  "grade": 8,
+  "ppct": 25,
+  "lesson": "Bài 11a. Sử dụng bản mẫu cho bài trình chiếu (Tiết 2)",
+  "kind": "bai_hoc",
+  "week": 26,
+  "prep_date": "23/01/2027",
+  "classes": {
+   "8A1": "29/01/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_8\\Tuần_26\\KHBD_Tin_hoc_Lớp_8_Tiet25_Bai_11a_Su_dung_ban_mau_cho_bai_trinh_chieu_Tiet_2.docx"
+ },
+ {
+  "grade": 8,
+  "ppct": 26,
+  "lesson": "Bài 12. Từ thuật toán đến chương trình (Tiết 1)",
+  "kind": "bai_hoc",
+  "week": 26,
+  "prep_date": "23/01/2027",
+  "classes": {
+   "8A1": "29/01/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_8\\Tuần_26\\KHBD_Tin_hoc_Lớp_8_Tiet26_Bai_12_Tu_thuat_toan_en_chuong_trinh_Tiet_1.docx"
+ },
+ {
+  "grade": 8,
+  "ppct": 27,
+  "lesson": "Ôn tập Đánh giá định kỳ 3",
+  "kind": "on_tap",
+  "week": 28,
+  "prep_date": "06/02/2027",
+  "classes": {
+   "8A1": "12/02/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_8\\Tuần_28\\KHBD_Tin_hoc_Lớp_8_Tiet27_On_tap_anh_gia_inh_ky_3.docx"
+ },
+ {
+  "grade": 8,
+  "ppct": 28,
+  "lesson": "Đánh giá định kỳ 3",
+  "kind": "danh_gia",
+  "week": 28,
+  "prep_date": "06/02/2027",
+  "classes": {
+   "8A1": "12/02/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_8\\Tuần_28\\KHBD_Tin_hoc_Lớp_8_Tiet28_anh_gia_inh_ky_3.docx"
+ },
+ {
+  "grade": 8,
+  "ppct": 29,
+  "lesson": "Bài 12. Từ thuật toán đến chương trình (Tiết 2)",
+  "kind": "bai_hoc",
+  "week": 30,
+  "prep_date": "20/02/2027",
+  "classes": {
+   "8A1": "26/02/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_8\\Tuần_30\\KHBD_Tin_hoc_Lớp_8_Tiet29_Bai_12_Tu_thuat_toan_en_chuong_trinh_Tiet_2.docx"
+ },
+ {
+  "grade": 8,
+  "ppct": 30,
+  "lesson": "Bài 13. Biểu diễn dữ liệu (Tiết 1)",
+  "kind": "bai_hoc",
+  "week": 30,
+  "prep_date": "20/02/2027",
+  "classes": {
+   "8A1": "26/02/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_8\\Tuần_30\\KHBD_Tin_hoc_Lớp_8_Tiet30_Bai_13_Bieu_dien_du_lieu_Tiet_1.docx"
+ },
+ {
+  "grade": 8,
+  "ppct": 31,
+  "lesson": "Bài 13. Biểu diễn dữ liệu (Tiết 2)",
+  "kind": "bai_hoc",
+  "week": 32,
+  "prep_date": "06/03/2027",
+  "classes": {
+   "8A1": "12/03/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_8\\Tuần_32\\KHBD_Tin_hoc_Lớp_8_Tiet31_Bai_13_Bieu_dien_du_lieu_Tiet_2.docx"
+ },
+ {
+  "grade": 8,
+  "ppct": 32,
+  "lesson": "Bài 16. Tin học với nghề nghiệp",
+  "kind": "bai_hoc",
+  "week": 32,
+  "prep_date": "06/03/2027",
+  "classes": {
+   "8A1": "12/03/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_8\\Tuần_32\\KHBD_Tin_hoc_Lớp_8_Tiet32_Bai_16_Tin_hoc_voi_nghe_nghiep.docx"
+ },
+ {
+  "grade": 8,
+  "ppct": 33,
+  "lesson": "Ôn tập Đánh giá định kỳ 4",
+  "kind": "on_tap",
+  "week": 34,
+  "prep_date": "20/03/2027",
+  "classes": {
+   "8A1": "26/03/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_8\\Tuần_34\\KHBD_Tin_hoc_Lớp_8_Tiet33_On_tap_anh_gia_inh_ky_4.docx"
+ },
+ {
+  "grade": 8,
+  "ppct": 34,
+  "lesson": "Đánh giá định kỳ 4",
+  "kind": "danh_gia",
+  "week": 34,
+  "prep_date": "20/03/2027",
+  "classes": {
+   "8A1": "26/03/2027"
+  },
+  "existing": "KHBD_Tin_học\\Lớp_8\\Tuần_34\\KHBD_Tin_hoc_Lớp_8_Tiet34_anh_gia_inh_ky_4.docx"
+ }
+]

@@ -1,0 +1,12 @@
+{
+ "book": "Tin học 7",
+ "out_dir": "KHBD_Tin_học/Lớp_7/_hinh_SGK/Bai_10",
+ "figures": {
+  "10.1": {"src": "SGK/Lớp_7/all_extracted_images/p52_img1_1140x1600.jpeg", "box": [172, 860, 1006, 1046], "printed_page": 51, "caption": "Hình 10.1a. Dữ liệu trong phần mềm bảng tính; Hình 10.1b. Dữ liệu khi in ra"},
+  "10.2": {"src": "SGK/Lớp_7/all_extracted_images/p52_img1_1140x1600.jpeg", "box": [306, 1248, 892, 1308], "printed_page": 51, "caption": "Hình 10.2. Tạo trang tính mới"},
+  "10.3": {"src": "SGK/Lớp_7/all_extracted_images/p53_img1_1140x1600.jpeg", "box": [226, 266, 914, 620], "printed_page": 52, "caption": "Hình 10.3. Cửa sổ Move or Copy"},
+  "10.4": {"src": "SGK/Lớp_7/all_extracted_images/p53_img1_1140x1600.jpeg", "box": [106, 893, 1034, 1322], "printed_page": 52, "caption": "Hình 10.4. Cửa sổ Format Cells, trang Border"},
+  "10.5": {"src": "SGK/Lớp_7/all_extracted_images/p54_img1_1140x1600.jpeg", "box": [102, 492, 1038, 1030], "printed_page": 53, "caption": "Hình 10.5. Nhập các thông số để in và xem kết quả trước khi in"},
+  "10.6": {"src": "SGK/Lớp_7/all_extracted_images/p55_img1_1140x1600.jpeg", "box": [104, 536, 1036, 952], "printed_page": 54, "caption": "Hình 10.6. Hoàn thiện dữ liệu dự án Trường học xanh", "width_cm": 15}
+ }
+}

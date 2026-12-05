@@ -1,0 +1,238 @@
+{
+  "grade": 6,
+  "kind": "on_tap",
+  "classes": [
+    "6A1"
+  ],
+  "teach_date": "04/12/2026",
+  "teach_dates": {
+    "6A1": "04/12/2026"
+  },
+  "prep_date": "28/11/2026",
+  "subject": "Tin học",
+  "topic": "",
+  "lesson_no": "",
+  "lesson_title": "Ôn tập đánh giá định kỳ 2",
+  "tiet_total": 1,
+  "tiet_in_lesson": 1,
+  "ppct": 18,
+  "week": 18,
+  "duration": 45,
+  "output": "KHBD_Tin_học/Lớp_6/Tuần_18/KHBD_Tin_hoc_Lớp_6_Tiet18_On_tap_anh_gia_inh_ky_2.docx",
+  "knowledge": [
+    "Các kiến thức trọng tâm về mạng Internet, World Wide Web, kỹ thuật tìm kiếm thông tin và dịch vụ thư điện tử."
+  ],
+  "figures": {
+    "minh_hoa": {
+      "file": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_08/t2_8ab29ffb868e.jpg",
+      "caption": "Trích SGK Tin học 6, trang 39."
+    }
+  },
+  "special_batch": true,
+  "sources": [
+    "Kiemtra_danhgia/Cuoi_ki_1_Tin_hoc/De_cuong_on_tap_Cuoi_ki_1/De_cuong_on_tap_Cuoi_ki_1_Tin_hoc_Lop_6.docx",
+    "scripts/khbd/specs/lop6/L6_B08_T2.json"
+  ],
+  "equipment": {
+    "gv": [
+      "Máy chiếu và máy tính có phần mềm phù hợp với sản phẩm của học sinh."
+    ],
+    "hs": [
+      "Vở ghi, phiếu tự đối chiếu và đề cương ôn tập Tin học 6 tương ứng với kì đánh giá."
+    ]
+  },
+  "activities": [
+    {
+      "minutes": 5,
+      "muc_tieu": "Xác định kiến thức cần dùng để giải thích tình huống.",
+      "noi_dung": "Một liên kết trong thư dẫn tới trang web. Hộp thư, trình duyệt và Internet giữ vai trò gì?",
+      "san_pham": "Câu trả lời mở đầu có căn cứ.",
+      "danh_gia": "Đối chiếu với kết quả dự kiến; yêu cầu HS nêu căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Một liên kết trong thư dẫn tới trang web. Hộp thư, trình duyệt và Internet giữ vai trò gì?"
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS tự ghi câu trả lời trước khi trao đổi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai HS đối chiếu căn cứ, thống nhất điểm còn khác nhau."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV nhận xét dựa trên kết quả dự kiến; HS đánh dấu chỗ cần sửa."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Hộp thư tiếp nhận thư; trình duyệt truy cập trang; Internet kết nối các mạng để truyền dữ liệu."
+      ]
+    },
+    {
+      "minutes": 15,
+      "muc_tieu": "Hệ thống hoá mối liên hệ giữa kiến thức và ví dụ.",
+      "noi_dung": "So sánh hai truy vấn tìm giờ mở cửa thư viện. Ghi truy vấn hẹp hơn, nguồn cung cấp và ngày áp dụng.",
+      "san_pham": "Phiếu đối chiếu giữa các khái niệm và ví dụ.",
+      "danh_gia": "Đối chiếu với kết quả dự kiến; yêu cầu HS nêu căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "So sánh hai truy vấn tìm giờ mở cửa thư viện. Ghi truy vấn hẹp hơn, nguồn cung cấp và ngày áp dụng."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS tự ghi câu trả lời trước khi trao đổi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai HS đối chiếu căn cứ, thống nhất điểm còn khác nhau."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV nhận xét dựa trên kết quả dự kiến; HS đánh dấu chỗ cần sửa."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Chốt kiến thức: Truy vấn có tên thư viện và địa điểm; kết luận căn cứ vào giờ hoạt động do thư viện công bố."
+      ]
+    },
+    {
+      "minutes": 17,
+      "muc_tieu": "Kiểm tra kết quả bằng dữ kiện hoặc thao tác thực tế.",
+      "noi_dung": "Soạn thư nháp báo lịch cho bạn, có tiêu đề, nội dung, nguồn tham khảo và tệp đính kèm giả định của lớp.",
+      "san_pham": "Bài làm đã kiểm tra và ghi chỗ cần sửa.",
+      "danh_gia": "Đối chiếu với kết quả dự kiến; yêu cầu HS nêu căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Soạn thư nháp báo lịch cho bạn, có tiêu đề, nội dung, nguồn tham khảo và tệp đính kèm giả định của lớp.",
+            "Chỉ dấu hiệu giúp nhận biết tệp đã được đính kèm trong giao diện thư.",
+            {
+              "fig": "minh_hoa",
+              "width_cm": 6.5
+            }
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "Mức cơ bản: thực hiện nhiệm vụ và ghi kết quả."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Mức nâng cao: kiểm tra kết quả bằng cách thay một dữ kiện."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV nhận xét dựa trên kết quả dự kiến; HS đánh dấu chỗ cần sửa.",
+            "HS ghi một kĩ năng còn cần rèn và minh chứng từ bài làm."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Thư ghi đúng người nhận, nêu rõ lịch và nguồn; tệp đính kèm mở được trước khi gửi."
+      ]
+    },
+    {
+      "minutes": 8,
+      "muc_tieu": "Giải thích cách điều chỉnh trong tình huống thay đổi.",
+      "noi_dung": "Hai nguồn cho giờ khác nhau. Em viết gì trong thư nếu chưa xác minh được?",
+      "san_pham": "Lời giải thích cá nhân trong tình huống mới.",
+      "danh_gia": "Đối chiếu với kết quả dự kiến; yêu cầu HS nêu căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Hai nguồn cho giờ khác nhau. Em viết gì trong thư nếu chưa xác minh được?"
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS tự ghi câu trả lời trước khi trao đổi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai HS đối chiếu căn cứ, thống nhất điểm còn khác nhau."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV nhận xét dựa trên kết quả dự kiến; HS đánh dấu chỗ cần sửa."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Nêu điểm chưa thống nhất, đối chiếu nguồn chính thức rồi mới khẳng định giờ."
+      ]
+    }
+  ],
+  "yccd": [
+    "Soạn thư nháp báo lịch cho bạn, có tiêu đề, nội dung, nguồn tham khảo và tệp đính kèm giả định của lớp."
+  ],
+  "nl_dac_thu": [
+    {
+      "code": "NLc",
+      "text": "Soạn thư nháp báo lịch cho bạn, có tiêu đề, nội dung, nguồn tham khảo và tệp đính kèm giả định của lớp.",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "5.4",
+      "desc": 0,
+      "text": "Xác định một kĩ năng còn cần rèn sau nhiệm vụ: soạn thư nháp báo lịch cho bạn, có tiêu đề, nội dung, nguồn tham khảo và tệp đính kèm giả định của lớp.",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Tự phân bổ thời gian cho nhiệm vụ soạn thư nháp báo lịch cho bạn, có tiêu đề, nội dung, nguồn tham khảo và tệp đính kèm giả định của lớp.",
+      "acts": [
+        2,
+        3
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trung thực",
+      "text": "Ghi đúng kết quả cá nhân trước và sau khi tự kiểm tra trong nhiệm vụ: soạn thư nháp báo lịch cho bạn, có tiêu đề, nội dung, nguồn tham khảo và tệp đính kèm giả định của lớp.",
+      "acts": [
+        3,
+        4
+      ]
+    }
+  ]
+}

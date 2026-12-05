@@ -1,0 +1,311 @@
+{
+ "grade": 7,
+ "kind": "bai_hoc",
+ "classes": [
+  "7A1"
+ ],
+ "teach_dates": {
+  "7A1": "09/03/2027"
+ },
+ "subject": "Tin học",
+ "topic": "Chủ đề 4: Ứng dụng tin học",
+ "lesson_no": "13",
+ "lesson_title": "Thực hành tổng hợp: Hoàn thiện bài trình chiếu",
+ "tiet_in_lesson": 1,
+ "tiet_total": 1,
+ "ppct": 31,
+ "week": 32,
+ "prep_date": "06/03/2027",
+ "duration": 45,
+ "sgk_pages": "68–70",
+ "output": "KHBD_Tin_học/Lớp_7/Tuần_32/KHBD_Tin_hoc_Lớp_7_Tiet31_Bai_13_Thuc_hanh_tong_hop_Hoan_thien_bai_trinh_chieu.docx",
+ "figures_from": "KHBD_Tin_học/Lớp_7/_hinh_SGK/Bai_13/figures.json",
+ "yccd": [
+  "Tạo hiệu ứng động hợp lý; tổng hợp, sắp xếp nội dung thành bài trình chiếu hoàn chỉnh."
+ ],
+ "knowledge": [
+  "Khái niệm hiệu ứng động: cách thức và thời điểm xuất hiện của trang chiếu và các đối tượng trên trang khi trình chiếu.",
+  "Hai loại hiệu ứng động: hiệu ứng cho đối tượng (thẻ Animations) và hiệu ứng chuyển trang chiếu (thẻ Transitions).",
+  "Các tuỳ chọn của hiệu ứng: Effect Options, Start (On Click, With Previous, After Previous), Duration, Delay, Reorder Animation, Preview; Sound, Apply To All.",
+  "Nguyên tắc dùng hiệu ứng hợp lí và các việc cần làm để hoàn thiện bài trình chiếu (rà soát bố cục, sắp xếp đối tượng, lưu tệp)."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLa",
+   "text": "Đặt hiệu ứng Fly In cho tiêu đề, Appear cho từng ý cấp 1 và hiệu ứng chuyển trang Fade áp dụng cho mọi trang của Truonghocxanh.pptx bằng thẻ Animations, Transitions",
+   "acts": [
+    2,
+    3
+   ]
+  },
+  {
+   "code": "NLc",
+   "text": "Đánh giá một trang chiếu dùng quá nhiều hiệu ứng và âm thanh, chỉ ra hiệu ứng nào làm người xem mất tập trung và nên bỏ",
+   "acts": [
+    1,
+    4
+   ]
+  },
+  {
+   "code": "NLe",
+   "text": "Cùng nhóm rà soát thứ tự trang, thống nhất hiệu ứng và tập thuyết trình bài báo cáo dự án Trường học xanh trước lớp",
+   "acts": [
+    3,
+    4
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "3.1",
+   "desc": 1,
+   "text": "HS hoàn thiện bài trình chiếu báo cáo dự án như một sản phẩm số hoàn chỉnh mang dấu ấn của nhóm (bố cục, hình ảnh, hiệu ứng thống nhất)",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "code": "5.4",
+   "desc": 0,
+   "text": "HS tự nhận xét kĩ năng trình chiếu của bản thân sau khi thuyết trình thử và nêu một điểm cần cải thiện trong thao tác hiệu ứng",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Thuyết trình thử 1 phút phần việc của mình trong bài báo cáo, nói rõ ràng và điều khiển hiệu ứng đúng lúc",
+   "acts": [
+    4
+   ]
+  },
+  {
+   "name": "Tự chủ và tự học",
+   "text": "Tự dùng nút Preview kiểm tra từng hiệu ứng và chỉnh Duration, Delay cho phù hợp mà không cần GV nhắc",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Giải quyết vấn đề và sáng tạo",
+   "text": "Sắp xếp lại thứ tự xuất hiện các đối tượng bằng Move Earlier, Move Later để khớp với lời thuyết trình",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Trách nhiệm",
+   "text": "Hoàn thiện đúng phần trang chiếu được giao để bài báo cáo của nhóm đầy đủ trước buổi trình bày",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Nhân ái",
+   "text": "Nhận xét bài thuyết trình của nhóm bạn bằng một lời khen và một góp ý cụ thể",
+   "acts": [
+    4
+   ]
+  },
+  {
+   "name": "Chăm chỉ",
+   "text": "Xem lại toàn bộ bài ở chế độ trình chiếu, sửa từng lỗi nhỏ về căn lề, vị trí ảnh trước khi lưu",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính có Microsoft PowerPoint, máy chiếu, loa; hai phiên bản trang chiếu “Kế hoạch” cùng nội dung (một không có hiệu ứng, một có hiệu ứng) và một trang chiếu “quá tải hiệu ứng” có âm thanh.",
+   "Hình SGK đã trích: Hình 13.1, 13.2 (SGK Tin học 7, trang 69–70).",
+   "Phiếu ghép cột A – cột B (SGK tr.69); phiếu nhận xét thuyết trình 3 tiêu chí."
+  ],
+  "hs": [
+   "SGK Tin học 7, trang 68–70.",
+   "Tệp Truonghocxanh.pptx của nhóm đã làm ở Bài 12; tệp Baitaptinhoc7.pptx."
+  ]
+ },
+ "methods": [
+  "Dạy học trực quan: so sánh trang chiếu có và không có hiệu ứng.",
+  "Thực hành tổng hợp theo nhóm, hoàn thiện sản phẩm dự án.",
+  "Thuyết trình thử và nhận xét đồng đẳng."
+ ],
+ "activities": [
+  {
+   "minutes": 5,
+   "muc_tieu": "Cảm nhận tác dụng và mặt trái của hiệu ứng động qua hai trang chiếu cùng nội dung (Hoạt động 1, SGK tr.68).",
+   "noi_dung": "Xem hai phiên bản trang chiếu “Kế hoạch” và trang chiếu quá tải hiệu ứng; trả lời 3 câu hỏi Hoạt động 1.",
+   "san_pham": "Câu trả lời của HS cho 3 câu hỏi.",
+   "danh_gia": "Hỏi – đáp; GV ghi các lưu ý HS nêu được về việc dùng hiệu ứng.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV trình chiếu lần lượt: trang “Kế hoạch” không hiệu ứng; cùng trang đó có các ý xuất hiện lần lượt; một trang mỗi dòng bay vào theo một kiểu khác nhau kèm tiếng vỗ tay.",
+      "- GV hỏi (Hoạt động 1, SGK tr.68): Em thích xem trang nào hơn? Vì sao? Dùng hiệu ứng động cần lưu ý gì?"
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS quan sát, ghi nhanh ý kiến vào nháp."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 3 HS trả lời; GV hỏi thêm: trang thứ ba có giúp em nhớ nội dung hơn không?"
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV nêu nhiệm vụ của tiết: thêm hiệu ứng hợp lí và hoàn thiện bài trình chiếu báo cáo dự án."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Trang có các ý xuất hiện lần lượt dễ theo dõi hơn: người nghe tập trung vào ý đang nói.",
+    "- Trang quá nhiều kiểu bay và âm thanh gây rối mắt, ồn, làm người xem quên nội dung.",
+    "- Lưu ý: dùng ít hiệu ứng, thống nhất, chỉ dùng khi giúp truyền đạt nội dung; hạn chế âm thanh."
+   ]
+  },
+  {
+   "minutes": 12,
+   "muc_tieu": "Hình thành khái niệm, hai loại hiệu ứng động, cách tạo hiệu ứng cho đối tượng, hiệu ứng chuyển trang và nguyên tắc dùng hiệu ứng hợp lí.",
+   "noi_dung": "Đọc mục 1 (SGK tr.68–69), làm bài ghép cột; quan sát Hình 13.1, 13.2 và hướng dẫn 2a – 2c (SGK tr.69–70).",
+   "san_pham": "Phiếu ghép cột có đáp án; các bước tạo hai loại hiệu ứng ghi vào vở.",
+   "danh_gia": "Chấm nhanh phiếu ghép cột; câu hỏi: “Muốn hiệu ứng chuyển trang giống nhau cho mọi trang thì chọn nút nào?”.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV yêu cầu đọc mục 1 (SGK tr.68–69) và làm bài ghép cột A – cột B (SGK tr.69).",
+      "- GV làm mẫu tạo hiệu ứng cho tiêu đề trang tiêu đề theo 6 bước:",
+      {
+       "fig": "13.1"
+      },
+      "- GV làm mẫu tạo hiệu ứng chuyển trang:",
+      {
+       "fig": "13.2"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS làm phiếu, ghi các bước vào vở, đọc 4 lưu ý ở mục 2c (SGK tr.70).",
+      "- *Mức cơ bản:* phân biệt được thẻ Animations và Transitions.",
+      "- *Mức nâng cao:* giải thích khác nhau giữa On Click, With Previous, After Previous."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 1 HS đọc đáp án ghép cột; 1 HS nâng cao giải thích 3 kiểu Start."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt kiến thức (cột bên phải)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "**1. Hiệu ứng động** (SGK tr.68–69)",
+    "- Hai loại: hiệu ứng cho đối tượng (văn bản, hình ảnh, biểu đồ... trên trang) và hiệu ứng chuyển trang chiếu.",
+    "- Ghép cột: 1 – b; 2 – d; 3 – a; 4 – c.",
+    "**Chốt kiến thức** (theo hộp kiến thức SGK tr.69): Hiệu ứng động là cách thức, thời điểm xuất hiện của trang chiếu và đối tượng khi trình chiếu; giúp bài sinh động, thu hút, truyền đạt tốt hơn; cần dùng có chọn lọc.",
+    "**2. Tạo hiệu ứng** (SGK tr.69–70)",
+    "- Đối tượng: chọn đối tượng → Animations → chọn hiệu ứng (Appear, Fade, Fly In, Float In, Split, Wipe...) → Effect Options, Start, Duration, Delay → Reorder Animation (Move Earlier, Move Later) → Preview.",
+    "- Chuyển trang: chọn trang → Transitions → chọn hiệu ứng (Cut, Fade, Push, Wipe...) → Sound, Duration → Apply To All nếu áp dụng cho cả bài → Preview.",
+    "- On Click: xuất hiện khi nháy chuột; With Previous: cùng lúc với hiệu ứng trước; After Previous: tự xuất hiện ngay sau hiệu ứng trước.",
+    "- Dùng hợp lí: trình bày đơn giản, rõ ràng; một kiểu chuyển trang cho tất cả các trang; chọn lọc hiệu ứng đối tượng; chỉ dùng âm thanh khi thật cần thiết."
+   ]
+  },
+  {
+   "minutes": 20,
+   "muc_tieu": "Tạo hiệu ứng hợp lí và hoàn thiện bài trình chiếu báo cáo dự án Trường học xanh của nhóm (Luyện tập, SGK tr.70).",
+   "noi_dung": "Thực hành mục 2a – 2d (SGK tr.69–70) trên Truonghocxanh.pptx: sắp xếp thứ tự trang, thêm hiệu ứng chuyển trang và hiệu ứng đối tượng, rà soát bố cục, lưu tệp.",
+   "san_pham": "Tệp Truonghocxanh.pptx hoàn chỉnh của nhóm, trình chiếu được từ đầu đến cuối.",
+   "danh_gia": "GV kiểm tra theo 5 điểm: thứ tự trang hợp lí; một kiểu chuyển trang cho mọi trang; mỗi trang không quá 2 kiểu hiệu ứng đối tượng; không có âm thanh thừa; tệp đã lưu.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV giao: (a) sắp xếp trang theo thứ tự Tiêu đề → Nội dung trình bày → Ý tưởng → Kế hoạch → Dự kiến kết quả → Kết luận; (b) chọn Fade, Duration 01.00, Apply To All; (c) tiêu đề mỗi trang Fly In – After Previous, các ý cấp 1 Appear – On Click; (d) xem lại bố cục, căn lề, ảnh; lưu tệp."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- Nhóm phân công mỗi bạn làm hiệu ứng cho trang mình phụ trách trên tệp chung; nhóm trưởng làm (a), (b).",
+      "- *Mức cơ bản:* hoàn thành (a), (b), (c).",
+      "- *Mức nâng cao:* trên trang Dự kiến kết quả, cho ảnh xuất hiện With Previous cùng bảng số liệu, dùng Reorder Animation đổi thứ tự và chỉnh Delay 00.50."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- Các nhóm nhấn F5 trình chiếu thử; GV đi kiểm tra theo 5 điểm."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV nhận xét lỗi hay gặp: mỗi trang một kiểu chuyển trang, hiệu ứng tự chạy quá nhanh khi người nói chưa kịp nói."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Ngăn hiển thị trang bên trái có kí hiệu hiệu ứng (ngôi sao) ở tất cả các trang sau khi Apply To All.",
+    "- Khi trình chiếu: tiêu đề tự bay vào, mỗi lần nháy chuột một ý cấp 1 xuất hiện; chuyển trang mờ dần đồng nhất.",
+    "- Tệp Truonghocxanh.pptx gồm 6 trang, đã lưu trong thư mục nhóm."
+   ]
+  },
+  {
+   "minutes": 8,
+   "muc_tieu": "Thuyết trình thử bài báo cáo dự án và vận dụng cách dùng hiệu ứng hợp lí vào bài trình chiếu cá nhân (Vận dụng, SGK tr.70).",
+   "noi_dung": "Hai nhóm thuyết trình thử, mỗi nhóm 2 phút; lớp nhận xét theo 3 tiêu chí: nội dung rõ ràng, hiệu ứng hợp lí, người nói điều khiển trình chiếu đúng lúc.",
+   "san_pham": "Phiếu nhận xét của các nhóm; kế hoạch bổ sung hiệu ứng cho Baitaptinhoc7.pptx.",
+   "danh_gia": "Phiếu nhận xét 3 tiêu chí do HS đánh giá chéo; GV tổng hợp và góp ý.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV mời 2 nhóm thuyết trình; phát phiếu nhận xét cho các nhóm còn lại."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- Nhóm thuyết trình; các nhóm khác nghe, ghi 1 lời khen, 1 góp ý."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- Đại diện 2 nhóm đọc nhận xét; nhóm thuyết trình phản hồi."
+     ]
+    },
+    {
+     "name": "Bước 4. Giao nhiệm vụ về nhà",
+     "lines": [
+      "- Vận dụng (SGK tr.70): bổ sung hiệu ứng động cho Baitaptinhoc7.pptx, xem lại nội dung, định dạng, hiệu ứng từng trang để hoàn thiện.",
+      "- Ôn lại cấu trúc lặp trong sơ đồ khối để chuẩn bị Bài 14."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Nhận xét đạt yêu cầu khi nêu được chi tiết cụ thể, ví dụ: “Hiệu ứng từng ý giúp dễ theo dõi”, “Trang Kết luận nên bỏ âm thanh tiếng vỗ tay”.",
+    "- Baitaptinhoc7.pptx sau khi bổ sung: một kiểu chuyển trang cho cả bài, hiệu ứng đối tượng chỉ dùng cho các ý chính."
+   ]
+  }
+ ]
+}

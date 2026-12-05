@@ -1,0 +1,262 @@
+{
+  "grade": 6,
+  "kind": "bai_hoc",
+  "classes": [
+    "6A1"
+  ],
+  "teach_dates": {
+    "6A1": "28/08/2026"
+  },
+  "teach_date": "28/08/2026",
+  "prep_date": "22/08/2026",
+  "subject": "Tin học",
+  "topic": "Chủ đề 1: Máy tính và cộng đồng",
+  "lesson_no": "2",
+  "lesson_title": "Xử lí thông tin",
+  "tiet_in_lesson": 1,
+  "tiet_total": 2,
+  "ppct": 3,
+  "week": 4,
+  "duration": 45,
+  "sgk_pages": "9–10",
+  "output": "KHBD_Tin_học/Lớp_6/Tuần_04/KHBD_Tin_hoc_Lớp_6_Tiet03_Bai_2_Xu_li_thong_tin_Tiet_1.docx",
+  "knowledge": [
+    "Các bước cơ bản trong quá trình xử lí thông tin: thu nhận, lưu trữ, xử lí và truyền đạt thông tin."
+  ],
+  "yccd": [
+    "Mô tả bốn hoạt động xử lí thông tin bằng một tình huống cụ thể."
+  ],
+  "figures": {
+    "03539c16293df0149713f635abff775bd3d8c59f932e6a9c1c9012076ec699b5": {
+      "file": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_02/t1_03539c16293d.jpg",
+      "caption": "Trích SGK Tin học 6, trang 9."
+    },
+    "16e62ec6c5b2054f489177f5fc84242023edac07aeaf8207797a5ddbc1d2bcb2": {
+      "file": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_02/t1_16e62ec6c5b2.jpg",
+      "caption": "Trích SGK Tin học 6, trang 10."
+    }
+  },
+  "batch_version": 1,
+  "sources": {
+    "sgk": "SGK/SGK_json/thcs-full/06-sgk-tin-hoc-6_full.json",
+    "lesson_id": "VN_GDPT2018_G6_TINHOC_BAI02",
+    "exercise": "Tình huống và đáp án do giáo viên thiết kế theo nội dung bài."
+  },
+  "nl_dac_thu": [
+    {
+      "code": "NLc",
+      "text": "Mô tả bốn hoạt động xử lí thông tin bằng một tình huống cụ thể",
+      "acts": [
+        3,
+        4
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "3.1",
+      "desc": 0,
+      "text": "Mô tả bốn hoạt động xử lí thông tin bằng một tình huống cụ thể; minh chứng là sơ đồ bốn nhãn có ví dụ tương ứng",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Tự hoàn thiện và kiểm tra sản phẩm: Sơ đồ bốn nhãn có ví dụ tương ứng",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Giao tiếp và hợp tác",
+      "text": "Trao đổi với bạn về tình huống “Thủ môn nhìn bảng điểm rồi ra hiệu đổi chiến thuật. Phần nào của tình huống thể hiện xử lí” và bảo vệ kết luận bằng dữ kiện",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trung thực",
+      "text": "Ghi kết quả quan sát của bản thân khi thực hiện nhiệm vụ “Mô tả bốn hoạt động xử lí thông tin bằng một tình huống cụ thể”, đánh dấu chỗ đã sửa sau khi đối chiếu",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Trách nhiệm",
+      "text": "Kiểm tra đủ các chi tiết trước khi nộp sản phẩm: Sơ đồ bốn nhãn có ví dụ tương ứng",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Máy tính giáo viên, máy chiếu và máy tính cho học sinh thực hành theo cặp."
+    ],
+    "hs": [
+      "SGK Tin học 6, tr. 9–10. Hình trích theo bài, phiếu ghi kết quả và vở học sinh."
+    ]
+  },
+  "activities": [
+    {
+      "minutes": 5,
+      "muc_tieu": "Nêu được nhận xét ban đầu về các bước cơ bản trong quá trình xử lí thông tin: thu nhận, lưu trữ, xử lí và truyền đạt thông tin.",
+      "noi_dung": "Phân tích ví dụ thực tế trong SGK qua sơ đồ bốn hoạt động. (SGK Tin học 6, tr. 9–10).",
+      "san_pham": "Sơ đồ bốn bước xử lí thông tin trong tình huống cầu thủ.",
+      "danh_gia": "GV nghe lí do và ghi lại điểm HS còn phân vân.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Phân tích ví dụ thực tế trong SGK qua sơ đồ bốn hoạt động."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS ghi dự đoán trước khi trao đổi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai HS so sánh căn cứ đã dùng."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV liên hệ dự đoán với nội dung cần khám phá: Các bước cơ bản trong quá trình xử lí thông tin: thu nhận, lưu trữ, xử lí và truyền đạt thông tin."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Sơ đồ bốn bước xử lí thông tin trong tình huống cầu thủ.",
+        "Căn cứ thảo luận: Các bước cơ bản trong quá trình xử lí thông tin: thu nhận, lưu trữ, xử lí và truyền đạt thông tin."
+      ]
+    },
+    {
+      "minutes": 17,
+      "muc_tieu": "Giải thích được các bước cơ bản trong quá trình xử lí thông tin: thu nhận, lưu trữ, xử lí và truyền đạt thông tin.",
+      "noi_dung": "Sắp xếp và giải thích bốn bước thu nhận, lưu trữ, xử lí, truyền đạt. (SGK Tin học 6, tr. 9–10).",
+      "san_pham": "Phiếu mô tả một quy trình xử lí thông tin.",
+      "danh_gia": "GV đối chiếu câu trả lời với kiến thức cần chốt và yêu cầu HS giải thích bằng ví dụ của tiết học.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "GV giao nhiệm vụ. Sắp xếp và giải thích bốn bước thu nhận, lưu trữ, xử lí, truyền đạt."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            {
+              "fig": "03539c16293df0149713f635abff775bd3d8c59f932e6a9c1c9012076ec699b5",
+              "width_cm": 7.4
+            },
+            {
+              "fig": "16e62ec6c5b2054f489177f5fc84242023edac07aeaf8207797a5ddbc1d2bcb2",
+              "width_cm": 7.4
+            },
+            "HS đối chiếu hình với nội dung đang học; ghi lại một chi tiết giúp giải thích kết quả."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Khi cầu thủ nhìn bóng, nhớ vị trí đồng đội, chọn hướng và ra hiệu chuyền, hành động nào thể hiện quyết định?",
+            "HS chỉ vào chi tiết của hình hoặc kết quả thao tác làm căn cứ cho câu trả lời."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV đối chiếu câu trả lời với SGK và chốt ý chính."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Câu hỏi đối chiếu: Khi cầu thủ nhìn bóng, nhớ vị trí đồng đội, chọn hướng và ra hiệu chuyền, hành động nào thể hiện quyết định?",
+        "Chốt kiến thức: Chọn hướng chuyền là xử lí. Nhìn bóng là thu nhận, ghi nhớ vị trí là lưu trữ, ra hiệu là truyền thông tin."
+      ]
+    },
+    {
+      "minutes": 15,
+      "muc_tieu": "Mô tả bốn hoạt động xử lí thông tin bằng một tình huống cụ thể.",
+      "noi_dung": "Trên một trang chiếu, dùng bốn nhãn để mô tả cầu thủ nhìn bóng, nhớ vị trí đồng đội, chọn người chuyền và ra hiệu. Đổi chỗ hai nhãn để bạn phát hiện lỗi. (Vận dụng nội dung SGK Tin học 6, tr. 9–10).",
+      "san_pham": "Sơ đồ bốn nhãn có ví dụ tương ứng.",
+      "danh_gia": "Đối chiếu bài làm với đáp án và yêu cầu HS giải thích một quyết định.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Trên một trang chiếu, dùng bốn nhãn để mô tả cầu thủ nhìn bóng, nhớ vị trí đồng đội, chọn người chuyền và ra hiệu. Đổi chỗ hai nhãn để bạn phát hiện lỗi."
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "Mức cơ bản: HS thực hiện nhiệm vụ, ghi kết quả và căn cứ."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Các cặp kiểm tra chéo sản phẩm. Mức nâng cao: dự đoán kết quả trong tình huống tiếp theo. Thủ môn nhìn bảng điểm rồi ra hiệu đổi chiến thuật. Phần nào của tình huống thể hiện xử lí?"
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV đối chiếu kết quả; HS chỉ rõ điểm đã sửa nếu có."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Nhìn bóng ứng với thu nhận, nhớ vị trí ứng với lưu trữ, chọn người chuyền ứng với xử lí, ra hiệu ứng với truyền thông tin. Kiểm tra nhãn theo hành động, chấp nhận cách bố trí khác."
+      ]
+    },
+    {
+      "minutes": 8,
+      "muc_tieu": "Vận dụng quy tắc đã học để giải thích một trường hợp mới.",
+      "noi_dung": "Thủ môn nhìn bảng điểm rồi ra hiệu đổi chiến thuật. Phần nào của tình huống thể hiện xử lí? (Liên hệ SGK Tin học 6, tr. 9–10).",
+      "san_pham": "Câu trả lời cá nhân có căn cứ cho trường hợp thay đổi.",
+      "danh_gia": "Đạt khi kết luận phù hợp với tình huống và có căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Thủ môn nhìn bảng điểm rồi ra hiệu đổi chiến thuật. Phần nào của tình huống thể hiện xử lí?"
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS suy nghĩ độc lập, đánh dấu dữ kiện thay đổi so với bài luyện tập."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Một HS trình bày; bạn khác kiểm tra bằng ví dụ hoặc thao tác."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV xác nhận đáp án, yêu cầu HS ghi điều kiện để kết luận đúng."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Việc cân nhắc tỉ số để chọn chiến thuật là xử lí; động tác ra hiệu là truyền đạt."
+      ]
+    }
+  ]
+}

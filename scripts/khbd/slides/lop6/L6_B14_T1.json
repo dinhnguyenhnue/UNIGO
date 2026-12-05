@@ -1,0 +1,27 @@
+{
+ "grade": 6,
+ "grade_label": "lớp 6",
+ "subject": "Tin học",
+ "topic": "Chủ đề 5: Ứng dụng tin học",
+ "lesson_no": "14",
+ "kind": "bai_hoc",
+ "khbd_spec": "scripts/khbd/specs/lop6/L6_B14_T1.json",
+ "figures_from": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_14/figures.json",
+ "output": "KHBD_Tin_học/Lớp_6/Tuần_32/Slide_Tin_hoc_Lớp_6_Tiet32_Bai_14_Thuc_hanh_tong_hop.pptx",
+ "slides": [
+  {"type": "cover", "title": "Bài 14. Thực hành tổng hợp: Hoàn thiện sổ lưu niệm", "lines": ["Ghép tệp, tạo trang bìa, hoàn thiện cuốn sổ", "SGK Tin học 6, trang 67–68"], "fig": "5.27"},
+  {"type": "question", "badge": "Khởi động", "title": "Cuốn sổ lưu niệm của lớp", "fig": "5.27", "question": "Nhóm em đã có những tệp nào từ Bài 10–13? So với sơ đồ **SoLuuNiem.emm**, còn thiếu phần nào?", "hints": ["Đã có: sơ đồ tư duy, bài cảm nghĩ, danh sách lớp…", "Thường thiếu: **Giáo viên**, **Hoạt động – sự kiện**", "Và **trang bìa** cho cuốn sổ"]},
+  {"type": "steps", "badge": "Nhiệm vụ", "title": "4 bước hoàn thiện sổ lưu niệm", "steps": ["**Tập hợp** nội dung đã có", "**Bổ sung** nội dung còn thiếu", "Tạo **trang bìa**", "**Xem lại** nội dung"]},
+  {"type": "explore", "badge": "Bước 1", "title": "Tập hợp nội dung vào một tệp", "fig": "5.25", "tasks": ["Tạo tệp **Soluuniem.docx**, đặt **con trỏ** đúng chỗ", "**Insert → Text → Object → Text from File...**", "Chọn tệp (ví dụ CamNghiVeBan.docx) → **Insert**"]},
+  {"type": "quiz", "title": "Tệp bị chèn nhầm chỗ!", "question": "Nhóm Lan chèn bài cảm nghĩ nhưng nội dung lại nằm **giữa** bảng danh sách lớp. Vì sao?", "options": ["Chọn sai tệp", "Đặt con trỏ sai chỗ", "Chưa tạo trang bìa", "Chưa lưu tệp"], "answer": 1, "explain": "Text from File chèn nội dung vào đúng vị trí con trỏ."},
+  {"type": "steps", "badge": "Bước 2", "title": "Bổ sung nội dung: phân công trong nhóm", "steps": ["1 bạn **ghép tệp**", "1–2 bạn **soạn phần còn thiếu**", "1 bạn **chèn ảnh, chỉnh định dạng**", "1 bạn **rà soát chính tả**"]},
+  {"type": "explore", "badge": "Bước 3", "title": "Tạo trang bìa: Insert → Cover Page", "fig": "5.26", "tasks": ["**Insert** → nhóm **Pages** → **Cover Page**", "Chọn một **mẫu** trang bìa", "Sửa tiêu đề “Sổ lưu niệm lớp 6A1”, năm học; **thay hình**"]},
+  {"type": "knowledge", "title": "Em ghi nhớ: Hoàn thiện một sản phẩm văn bản", "points": ["**Text from File** đưa toàn bộ nội dung một tệp vào **vị trí con trỏ**", "**Cover Page** tạo nhanh trang bìa theo mẫu, luôn ở **đầu** văn bản", "Phối hợp: định dạng chữ, căn lề, hướng và lề trang, chèn ảnh, bảng, tìm và thay thế", "**Xem lại**, chia sẻ, góp ý để hoàn thiện"]},
+  {"type": "practice", "title": "Hoàn thiện Soluuniem.docx", "basic": ["Ghép đúng thứ tự các tệp, có trang bìa", "Đạt ít nhất **4/6** mục bảng kiểm"], "advanced": ["Đạt đủ **6/6** mục bảng kiểm", "Thêm bảng **lịch hoạt động – sự kiện**", "Mục lục đơn giản ở trang 2"]},
+  {"type": "truefalse", "title": "Sổ của nhóm em đã thống nhất chưa?", "items": [["Cả cuốn sổ dùng cùng phông, cỡ chữ nội dung", true, ""], ["Tiêu đề căn giữa, nội dung căn thẳng hai lề", true, ""], ["Mỗi trang đặt một hướng, một kiểu lề khác nhau cho đẹp", false, "Trang đứng, lề Normal"], ["Dùng Replace để thống nhất tên lớp “6A1”", true, ""]]},
+  {"type": "apply", "title": "50 năm sau, họp lớp", "situation": "Tưởng tượng 50 năm sau cả lớp họp lại, cùng xem cuốn sổ. Nhóm em trình chiếu sổ trong 2 phút và trả lời: **Tại sao chúng ta đưa nội dung này vào sổ?**", "tip": "Để lưu giữ kỉ niệm, nhớ về bạn bè, thầy cô khi trưởng thành. Các bạn khác đặt câu hỏi, góp ý và bình chọn."},
+  {"type": "selfcheck", "levels": [["Sổ đủ 6/6 mục bảng kiểm", "Trình bày rõ, trả lời được câu hỏi"], ["Sổ đạt 4–5 mục bảng kiểm", "Ghép tệp, tạo bìa đúng"], ["Sổ còn thiếu phần, định dạng chưa thống nhất", "Chưa ghép được tệp"]]},
+  {"type": "summary", "center": "Sổ lưu niệm lớp 6A1", "branches": ["Sơ đồ tư duy (Bài 10)", "Định dạng văn bản (Bài 11)", "Bảng danh sách (Bài 12)", "Tìm và thay thế (Bài 13)", "Text from File", "Cover Page"]},
+  {"type": "thanks", "title": "Cuốn sổ của chúng mình thật đẹp!", "homework": ["Sửa sổ theo góp ý của lớp", "Ôn tập Bài 12–14 chuẩn bị tiết Ôn tập Đánh giá định kỳ 4"]}
+ ]
+}

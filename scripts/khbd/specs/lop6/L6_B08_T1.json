@@ -1,0 +1,263 @@
+{
+  "grade": 6,
+  "kind": "bai_hoc",
+  "classes": [
+    "6A1"
+  ],
+  "teach_dates": {
+    "6A1": "04/12/2026"
+  },
+  "teach_date": "04/12/2026",
+  "prep_date": "28/11/2026",
+  "subject": "Tin học",
+  "topic": "Chủ đề 3: Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+  "lesson_no": "8",
+  "lesson_title": "Thư điện tử",
+  "tiet_in_lesson": 1,
+  "tiet_total": 2,
+  "ppct": 17,
+  "week": 18,
+  "duration": 45,
+  "sgk_pages": "36–37",
+  "output": "KHBD_Tin_học/Lớp_6/Tuần_18/KHBD_Tin_hoc_Lớp_6_Tiet17_Bai_8_Thu_ien_tu_Tiet_1.docx",
+  "knowledge": [
+    "Khái niệm thư điện tử và ưu điểm so với thư truyền thống.",
+    "Cấu trúc của địa chỉ thư điện tử."
+  ],
+  "yccd": [
+    "Nhận biết địa chỉ thư điện tử hợp lệ về cấu trúc và lựa chọn kênh trao đổi."
+  ],
+  "figures": {
+    "45a6441ae8a697d4750608a758dd101d1bdd18fa7d62e0f5b55eb6201d87f7ef": {
+      "file": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_08/t1_45a6441ae8a6.jpg",
+      "caption": "Trích SGK Tin học 6, trang 36."
+    },
+    "82917eed4f8bc3e4f4c25c7eedca9bbbdc2c0a6a009860ff87eef13f5a766851": {
+      "file": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_08/t1_82917eed4f8b.jpg",
+      "caption": "Trích SGK Tin học 6, trang 37."
+    }
+  },
+  "batch_version": 1,
+  "sources": {
+    "sgk": "SGK/SGK_json/thcs-full/06-sgk-tin-hoc-6_full.json",
+    "lesson_id": "VN_GDPT2018_G6_TINHOC_BAI08",
+    "exercise": "Tình huống và đáp án do giáo viên thiết kế theo nội dung bài."
+  },
+  "nl_dac_thu": [
+    {
+      "code": "NLc",
+      "text": "Nhận biết địa chỉ thư điện tử hợp lệ về cấu trúc và lựa chọn kênh trao đổi",
+      "acts": [
+        3,
+        4
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "2.1",
+      "desc": 1,
+      "text": "Nhận biết địa chỉ thư điện tử hợp lệ về cấu trúc và lựa chọn kênh trao đổi; minh chứng là lời giải thích về tên hộp thư, tên miền và mục đích gửi",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Tự hoàn thiện và kiểm tra sản phẩm: Lời giải thích về tên hộp thư, tên miền và mục đích gửi",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Giao tiếp và hợp tác",
+      "text": "Trao đổi với bạn về tình huống “Một thư gửi sai tên hộp nhưng đúng tên miền có chắc đến đúng bạn không” và bảo vệ kết luận bằng dữ kiện",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Trung thực",
+      "text": "Ghi kết quả quan sát của bản thân khi thực hiện nhiệm vụ “Nhận biết địa chỉ thư điện tử hợp lệ về cấu trúc và lựa chọn kênh trao đổi”, đánh dấu chỗ đã sửa sau khi đối chiếu",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Trách nhiệm",
+      "text": "Kiểm tra đủ các chi tiết trước khi nộp sản phẩm: Lời giải thích về tên hộp thư, tên miền và mục đích gửi",
+      "acts": [
+        3
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Máy tính giáo viên, máy chiếu và máy tính cho học sinh thực hành theo cặp."
+    ],
+    "hs": [
+      "SGK Tin học 6, tr. 36–37. Hình trích theo bài, phiếu ghi kết quả và vở học sinh."
+    ]
+  },
+  "activities": [
+    {
+      "minutes": 5,
+      "muc_tieu": "Nêu được nhận xét ban đầu về khái niệm thư điện tử và ưu điểm so với thư truyền thống.",
+      "noi_dung": "khái niệm và ưu điểm thư điện tử (SGK Tin học 6, tr. 36–37).",
+      "san_pham": "Bảng so sánh thư.",
+      "danh_gia": "GV nghe lí do và ghi lại điểm HS còn phân vân.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "khái niệm và ưu điểm thư điện tử"
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS ghi dự đoán trước khi trao đổi."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Hai HS so sánh căn cứ đã dùng."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV liên hệ dự đoán với nội dung cần khám phá: Khái niệm thư điện tử và ưu điểm so với thư truyền thống."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Bảng so sánh thư.",
+        "Căn cứ thảo luận: Khái niệm thư điện tử và ưu điểm so với thư truyền thống."
+      ]
+    },
+    {
+      "minutes": 17,
+      "muc_tieu": "Giải thích được khái niệm thư điện tử và ưu điểm so với thư truyền thống.",
+      "noi_dung": "cấu trúc địa chỉ email (SGK Tin học 6, tr. 36–37).",
+      "san_pham": "Bảng so sánh thư.",
+      "danh_gia": "GV đối chiếu câu trả lời với kiến thức cần chốt và yêu cầu HS giải thích bằng ví dụ của tiết học.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "GV giao nhiệm vụ. cấu trúc địa chỉ email"
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            {
+              "fig": "45a6441ae8a697d4750608a758dd101d1bdd18fa7d62e0f5b55eb6201d87f7ef",
+              "width_cm": 7.4
+            },
+            {
+              "fig": "82917eed4f8bc3e4f4c25c7eedca9bbbdc2c0a6a009860ff87eef13f5a766851",
+              "width_cm": 7.4
+            },
+            "HS đối chiếu hình với nội dung đang học; ghi lại một chi tiết giúp giải thích kết quả."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Trong địa chỉ lop6@example.org, phần trước và sau dấu @ có ý nghĩa gì?",
+            "HS chỉ vào chi tiết của hình hoặc kết quả thao tác làm căn cứ cho câu trả lời."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV đối chiếu câu trả lời với SGK và chốt ý chính."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Câu hỏi đối chiếu: Trong địa chỉ lop6@example.org, phần trước và sau dấu @ có ý nghĩa gì?",
+        "Chốt kiến thức: Phần trước là tên hộp thư, phần sau là tên miền của dịch vụ. Thư điện tử cho phép người gửi và người nhận trao đổi ở những thời điểm khác nhau."
+      ]
+    },
+    {
+      "minutes": 15,
+      "muc_tieu": "Nhận biết địa chỉ thư điện tử hợp lệ về cấu trúc và lựa chọn kênh trao đổi.",
+      "noi_dung": "Trong hai chuỗi lop6@example.org và lop6.example.org, chuỗi nào có cấu trúc địa chỉ thư điện tử? Khi nào em chọn gửi thư thay cho gọi trực tiếp? (Vận dụng nội dung SGK Tin học 6, tr. 36–37).",
+      "san_pham": "Lời giải thích về tên hộp thư, tên miền và mục đích gửi.",
+      "danh_gia": "Đối chiếu bài làm với đáp án và yêu cầu HS giải thích một quyết định.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Trong hai chuỗi lop6@example.org và lop6.example.org, chuỗi nào có cấu trúc địa chỉ thư điện tử? Khi nào em chọn gửi thư thay cho gọi trực tiếp?"
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "Mức cơ bản: HS thực hiện nhiệm vụ, ghi kết quả và căn cứ."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Các cặp kiểm tra chéo sản phẩm. Mức nâng cao: dự đoán kết quả trong tình huống tiếp theo. Một thư gửi sai tên hộp nhưng đúng tên miền có chắc đến đúng bạn không?"
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV đối chiếu kết quả; HS chỉ rõ điểm đã sửa nếu có."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Chuỗi thứ nhất có tên hộp thư, dấu @ và tên miền. Thư phù hợp khi người nhận có thể đọc sau hoặc cần nhận kèm tài liệu."
+      ]
+    },
+    {
+      "minutes": 8,
+      "muc_tieu": "Vận dụng quy tắc đã học để giải thích một trường hợp mới.",
+      "noi_dung": "Một thư gửi sai tên hộp nhưng đúng tên miền có chắc đến đúng bạn không? (Liên hệ SGK Tin học 6, tr. 36–37).",
+      "san_pham": "Câu trả lời cá nhân có căn cứ cho trường hợp thay đổi.",
+      "danh_gia": "Đạt khi kết luận phù hợp với tình huống và có căn cứ.",
+      "steps": [
+        {
+          "name": "Bước 1. Chuyển giao nhiệm vụ",
+          "lines": [
+            "Một thư gửi sai tên hộp nhưng đúng tên miền có chắc đến đúng bạn không?"
+          ]
+        },
+        {
+          "name": "Bước 2. Thực hiện nhiệm vụ",
+          "lines": [
+            "HS suy nghĩ độc lập, đánh dấu dữ kiện thay đổi so với bài luyện tập."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "Một HS trình bày; bạn khác kiểm tra bằng ví dụ hoặc thao tác."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "GV xác nhận đáp án, yêu cầu HS ghi điều kiện để kết luận đúng."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "Không. Cả tên hộp thư và tên miền phải chính xác; kiểm tra địa chỉ trước khi gửi."
+      ]
+    }
+  ]
+}

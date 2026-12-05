@@ -1,0 +1,300 @@
+{
+ "grade": 7,
+ "kind": "on_tap",
+ "classes": [
+  "7A1"
+ ],
+ "teach_dates": {
+  "7A1": "23/03/2027"
+ },
+ "subject": "Tin học",
+ "topic": "Chủ đề 4: Ứng dụng tin học; Chủ đề 5: Giải quyết vấn đề với sự trợ giúp của máy tính",
+ "lesson_no": "12–14",
+ "lesson_title": "Ôn tập Đánh giá định kỳ 4",
+ "tiet_in_lesson": 1,
+ "tiet_total": 1,
+ "ppct": 33,
+ "week": 34,
+ "prep_date": "20/03/2027",
+ "duration": 45,
+ "sgk_pages": "61–73",
+ "output": "KHBD_Tin_học/Lớp_7/Tuần_34/KHBD_Tin_hoc_Lớp_7_Tiet33_On_tap_Danh_gia_dinh_ky_4.docx",
+ "yccd": [
+  "Hệ thống hóa kiến thức chuẩn bị Đánh giá định kỳ 4."
+ ],
+ "knowledge": [
+  "Bài 12: sao chép dữ liệu từ tệp văn bản sang trang chiếu; lưu ý định dạng văn bản (phông, cỡ, màu, số dòng); mẫu định dạng; chèn và định dạng hình ảnh (đổi lớp, kích thước, viền); bản quyền hình ảnh.",
+  "Bài 13: hiệu ứng cho đối tượng (Animations), hiệu ứng chuyển trang (Transitions), các tuỳ chọn Start, Duration, Apply To All; nguyên tắc dùng hiệu ứng hợp lí.",
+  "Bài 14: bài toán tìm kiếm, thuật toán tìm kiếm tuần tự, hai điều kiện dừng, sơ đồ khối và mô phỏng bằng bảng các lần lặp.",
+  "Dạng câu hỏi trắc nghiệm, bài mô phỏng thuật toán trên giấy và bài thực hành trình chiếu của Đánh giá định kỳ 4."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLa",
+   "text": "Sửa tệp OnTap4.pptx: dán đoạn văn từ OnTap4.docx, định dạng lại chữ, đưa ảnh xuống dưới chữ, áp dụng một theme và một kiểu chuyển trang cho cả bài",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "code": "NLc",
+   "text": "Mô phỏng tìm kiếm tuần tự trên dãy số 12, 5, 8, 20, 7 cho trường hợp tìm thấy và không tìm thấy, đếm đúng số lần so sánh",
+   "acts": [
+    1,
+    3
+   ]
+  },
+  {
+   "code": "NLd",
+   "text": "Lập bảng hệ thống ba bài 12, 13, 14 theo mẫu “thao tác – lệnh – lỗi hay gặp” để tự ôn trước Đánh giá định kỳ 4",
+   "acts": [
+    2
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "5.4",
+   "desc": 1,
+   "text": "HS chỉ ra nguồn tự luyện cụ thể (tệp Truonghocxanh.pptx, Baitaptinhoc7.pptx, bài tập SGK tr.67, 70, 73) cho từng kĩ năng còn yếu trước kì đánh giá",
+   "acts": [
+    4
+   ]
+  },
+  {
+   "code": "3.2",
+   "desc": 0,
+   "text": "HS chỉnh sửa, tinh gọn trang chiếu ôn tập có sẵn lỗi định dạng thành trang chiếu mới rõ ràng, thống nhất",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Tự chủ và tự học",
+   "text": "Tự chấm bài trắc nghiệm, ghi lại số câu sai theo từng bài 12, 13, 14 để biết phần cần ôn",
+   "acts": [
+    3,
+    4
+   ]
+  },
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Cùng nhóm điền bảng hệ thống một bài và trình bày lại cho hai nhóm còn lại",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "name": "Giải quyết vấn đề và sáng tạo",
+   "text": "Phát hiện và sửa bốn lỗi trên trang chiếu ôn tập (chữ bị ảnh che, ảnh méo, nhiều kiểu chuyển trang, âm thanh thừa)",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Trung thực",
+   "text": "Báo đúng kết quả tự chấm và số lỗi chưa sửa được trên trang chiếu ôn tập",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Chăm chỉ",
+   "text": "Hoàn thành cả phần mô phỏng thuật toán và phần thực hành trình chiếu trong thời gian luyện tập",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "name": "Trách nhiệm",
+   "text": "Thực hiện đủ các buổi ôn tập đã tự lập kế hoạch trước ngày Đánh giá định kỳ 4",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính, máy chiếu; tệp OnTap4.docx (đoạn văn giới thiệu câu lạc bộ đọc sách) và OnTap4.pptx (3 trang chiếu có sẵn lỗi: ảnh che chữ, ảnh bị kéo méo, mỗi trang một kiểu chuyển trang, hiệu ứng có âm thanh).",
+   "Bộ 8 câu trắc nghiệm trình chiếu; mẫu bảng hệ thống 3 cột cho 3 nhóm.",
+   "Phiếu tự đánh giá 9 kĩ năng và mẫu kế hoạch ôn tập."
+  ],
+  "hs": [
+   "SGK Tin học 7, trang 61–73; vở ghi Bài 12, 13, 14.",
+   "Tệp Truonghocxanh.pptx, Baitaptinhoc7.pptx trong thư mục lớp 7A1."
+  ]
+ },
+ "methods": [
+  "Trò chơi mô phỏng thuật toán bằng thẻ số.",
+  "Dạy học hợp tác: mỗi nhóm hệ thống một bài và chia sẻ lại.",
+  "Luyện tập theo dạng đề đánh giá: trắc nghiệm, mô phỏng trên giấy, thực hành trên máy."
+ ],
+ "activities": [
+  {
+   "minutes": 5,
+   "muc_tieu": "Gợi nhớ thuật toán tìm kiếm tuần tự và thao tác trình chiếu bằng một trò chơi nhanh.",
+   "noi_dung": "Trò chơi “Hàng số”: 5 HS cầm thẻ số 12, 5, 8, 20, 7 đứng thành hàng; lớp đếm số lần so sánh khi tìm 20 và khi tìm 9.",
+   "san_pham": "Số lần so sánh của hai lượt tìm do cả lớp đếm.",
+   "danh_gia": "GV kiểm tra HS nêu đúng điều kiện dừng ở từng lượt.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV gọi 5 HS cầm thẻ; 1 HS làm “máy tính” hỏi từng bạn từ trái sang phải: “Bạn có phải số 20 không?”. Lượt 2 tìm số 9."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- Cả lớp đếm số lần hỏi và ghi lại điều kiện làm “máy tính” dừng."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 HS nêu kết quả hai lượt."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV nêu mục tiêu tiết ôn tập: Bài 12, 13, 14 và cấu trúc bài Đánh giá định kỳ 4."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Tìm 20: 4 lần so sánh, dừng vì tìm thấy ở vị trí 4.",
+    "- Tìm 9: 5 lần so sánh, dừng vì hết danh sách, kết luận không tìm thấy."
+   ]
+  },
+  {
+   "minutes": 12,
+   "muc_tieu": "Hệ thống hoá kiến thức Bài 12, 13, 14 bằng bảng do HS tự lập.",
+   "noi_dung": "Ba nhóm lập bảng “Thao tác – Lệnh/cách làm – Lỗi hay gặp”: nhóm 1 Bài 12, nhóm 2 Bài 13, nhóm 3 Bài 14 (với Bài 14 thay cột Lệnh bằng “Bước thuật toán”).",
+   "san_pham": "Ba bảng hệ thống trên giấy A0, mỗi bảng ít nhất 4 dòng.",
+   "danh_gia": "GV đối chiếu với danh sách kiến thức trọng tâm; các nhóm bổ sung chéo.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV chia nhóm, phát mẫu bảng, yêu cầu dùng SGK (tr.61–73) và vở ghi."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- Nhóm điền bảng.",
+      "- *Mức cơ bản:* ghi đủ thao tác và lệnh.",
+      "- *Mức nâng cao:* ghi thêm cột “lỗi hay gặp” cho mỗi thao tác."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- Mỗi nhóm trình bày 2 phút; các nhóm khác hỏi lại 1 câu."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt kiến thức (cột bên phải)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "**Bài 12:** Copy (Ctrl + C) ở Word → Paste (Ctrl + V) ở PowerPoint rồi biên tập; tiêu đề cỡ 40–50, nội dung ≥ 18, 5–7 dòng/trang, màu chữ tương phản nền; Design → Themes; Insert/Pictures; Format/Arrange/Send Backward, Bring Forward; kéo nút góc giữ tỉ lệ; Picture Border. Lỗi hay gặp: ảnh che chữ, ảnh méo, dùng ảnh không rõ nguồn.",
+    "**Bài 13:** Animations (Appear, Fade, Fly In...), Start On Click/With Previous/After Previous, Duration, Delay, Reorder Animation; Transitions + Apply To All; Preview. Lỗi hay gặp: mỗi trang một kiểu chuyển trang, lạm dụng âm thanh.",
+    "**Bài 14:** xét phần tử đầu → so sánh với giá trị cần tìm → đúng thì báo tìm thấy, sai thì kiểm tra hết danh sách → chưa hết thì xét phần tử tiếp theo. Lỗi hay gặp: quên điều kiện hết danh sách, đếm sai số lần lặp.",
+    "**Chốt kiến thức:** Trang chiếu hiệu quả là trang cô đọng, định dạng thống nhất, ảnh phù hợp và hợp lệ, hiệu ứng có chọn lọc; tìm kiếm tuần tự xét lần lượt từng phần tử và dừng khi tìm thấy hoặc hết danh sách."
+   ]
+  },
+  {
+   "minutes": 20,
+   "muc_tieu": "Luyện tập theo dạng câu hỏi của bài Đánh giá định kỳ 4: trắc nghiệm, mô phỏng thuật toán và thực hành trên máy.",
+   "noi_dung": "Phần A: 6 câu trắc nghiệm (6 phút). Phần B: mô phỏng tìm kiếm tuần tự trên giấy (5 phút). Phần C: sửa tệp OnTap4.pptx (9 phút).",
+   "san_pham": "Bài trắc nghiệm tự chấm; bảng mô phỏng; tệp OnTap4.pptx đã sửa.",
+   "danh_gia": "HS tự chấm phần A, B theo đáp án; GV kiểm tra phần C ở 4 điểm: chữ không bị che, ảnh không méo, một theme, một kiểu chuyển trang và không còn âm thanh.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- Phần A (chiếu lần lượt):",
+      "- Câu 1. Cỡ chữ nên dùng cho nội dung trang chiếu là: A. 8–10 B. 12–14 C. từ 18 trở lên D. từ 60 trở lên.",
+      "- Câu 2. Ảnh che mất tiêu đề trang chiếu, em chọn ảnh rồi dùng: A. Bring Forward B. Send Backward C. Picture Border D. Crop.",
+      "- Câu 3. Muốn phóng to ảnh mà ảnh không bị méo, em kéo: A. nút ở giữa cạnh trên B. nút ở giữa cạnh phải C. nút ở góc theo đường chéo D. nút xoay.",
+      "- Câu 4. Hiệu ứng chuyển trang được tạo ở thẻ: A. Animations B. Design C. Insert D. Transitions.",
+      "- Câu 5. Lời khuyên KHÔNG đúng khi dùng hiệu ứng: A. Dùng một kiểu chuyển trang cho tất cả các trang B. Chỉ dùng âm thanh khi thật cần thiết C. Mỗi đối tượng một hiệu ứng khác nhau cho thật sinh động D. Trình bày đơn giản, rõ ràng.",
+      "- Câu 6. Thuật toán tìm kiếm tuần tự dừng lại khi: A. Đã xét phần tử đầu tiên B. Tìm thấy hoặc đã hết danh sách C. Danh sách đã được sắp xếp D. Đã xét được một nửa danh sách.",
+      "- Phần B: danh sách học sinh trực nhật: Mai, Hùng, Lan, Tú, Ngọc, Bảo. Kẻ bảng các lần lặp tìm Ngọc; sau đó tìm Minh.",
+      "- Phần C: mở OnTap4.pptx; dán đoạn giới thiệu từ OnTap4.docx vào trang 2 và rút còn 4 dòng; trang 1 đưa ảnh xuống dưới chữ, kéo nút góc cho ảnh hết méo; áp dụng một theme cho cả bài; chọn Fade + Apply To All, bỏ âm thanh."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS làm phần A, B trên giấy, phần C trên máy.",
+      "- *Mức cơ bản:* phần C sửa trang 1 và chuyển trang.",
+      "- *Mức nâng cao:* làm đủ phần C, thêm hiệu ứng Appear – On Click cho từng dòng ở trang 2."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- GV công bố đáp án phần A, B; 1 HS trình chiếu tệp OnTap4.pptx đã sửa, lớp nhận xét."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV nhắc lỗi hay gặp: chọn Apply To All trước khi đổi kiểu chuyển trang, quên bỏ âm thanh ở mục Sound."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Phần A: 1C; 2B; 3C; 4D; 5C; 6B.",
+    "- Phần B (tìm Ngọc): Lần 1 Mai – Sai – Sai; Lần 2 Hùng – Sai – Sai; Lần 3 Lan – Sai – Sai; Lần 4 Tú – Sai – Sai; Lần 5 Ngọc – Đúng → Tìm thấy ở vị trí 5. Tìm Minh: 6 lần lặp, lần 6 Bảo – Sai – Đúng (hết danh sách) → Không tìm thấy.",
+    "- Phần C: trang 1 chữ nằm trên ảnh, ảnh đúng tỉ lệ; trang 2 có 4 dòng, cỡ chữ ≥ 18; cả bài một theme, chuyển trang Fade, Sound: [No Sound]."
+   ]
+  },
+  {
+   "minutes": 8,
+   "muc_tieu": "Tự đánh giá kĩ năng của giai đoạn Bài 12 – 14 và lập kế hoạch ôn tập có nguồn luyện tập cụ thể.",
+   "noi_dung": "Phiếu tự đánh giá 9 kĩ năng (3 kĩ năng mỗi bài) theo 3 mức; kế hoạch ôn tập ghi rõ tệp hoặc bài tập SGK dùng để luyện.",
+   "san_pham": "Phiếu tự đánh giá và kế hoạch ôn tập trong vở.",
+   "danh_gia": "GV thu phiếu, tổng hợp kĩ năng nhiều HS còn yếu để ôn bổ sung.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV phát phiếu: Bài 12 (sao chép – biên tập văn bản, chèn – định dạng ảnh, theme); Bài 13 (hiệu ứng đối tượng, chuyển trang, dùng hiệu ứng hợp lí); Bài 14 (nêu bài toán, mô phỏng bằng bảng, đếm số lần lặp)."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS tự đánh giá, chọn 2 kĩ năng yếu nhất và ghi nguồn luyện tập cho từng kĩ năng."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 HS chia sẻ kế hoạch; GV góp ý."
+     ]
+    },
+    {
+     "name": "Bước 4. Giao nhiệm vụ về nhà",
+     "lines": [
+      "- Thực hiện kế hoạch ôn tập; làm lại Luyện tập Bài 14 (SGK tr.73) với tên nước Germany và hoàn thiện Baitaptinhoc7.pptx."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Ví dụ kế hoạch: Buổi 1 – Luyện tập 1, 3 Bài 12 (SGK tr.67) trên Truonghocxanh.pptx; Buổi 2 – thêm hiệu ứng cho Baitaptinhoc7.pptx theo lưu ý SGK tr.70; Buổi 3 – mô phỏng tìm kiếm tuần tự với danh sách 10 tên bạn trong tổ."
+   ]
+  }
+ ]
+}

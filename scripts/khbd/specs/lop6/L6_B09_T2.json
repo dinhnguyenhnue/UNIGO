@@ -1,0 +1,333 @@
+{
+ "grade": 6,
+ "kind": "bai_hoc",
+ "classes": [
+  "6A1"
+ ],
+ "teach_dates": {
+  "6A1": "01/01/2027"
+ },
+ "teach_date": "01/01/2027",
+ "subject": "Tin học",
+ "topic": "Chủ đề 4: Đạo đức, pháp luật và văn hoá trong môi trường số",
+ "lesson_no": "9",
+ "lesson_title": "An toàn thông tin trên Internet",
+ "tiet_in_lesson": 2,
+ "tiet_total": 2,
+ "ppct": 22,
+ "week": 22,
+ "prep_date": "26/12/2026",
+ "duration": 45,
+ "sgk_pages": "44–46",
+ "output": "KHBD_Tin_học/Lớp_6/Tuần_22/KHBD_Tin_hoc_Lớp_6_Tiet22_Bai_9_An_toan_thong_tin_tren_Internet_Tiet_2.docx",
+ "figures_from": "KHBD_Tin_học/Lớp_6/_hinh_SGK/Bai_09/figures.json",
+ "yccd": [
+  "Biết tác hại/nguy cơ khi sử dụng Internet; nêu và thực hiện biện pháp phòng ngừa.",
+  "Trình bày tầm quan trọng của sự an toàn và hợp pháp của thông tin cá nhân/tập thể.",
+  "Bảo vệ thông tin/tài khoản cá nhân; nhận diện thông điệp lừa đảo hoặc nội dung xấu."
+ ],
+ "knowledge": [
+  "Tầm quan trọng của sự an toàn và hợp pháp của thông tin cá nhân, tập thể; thông tin cá nhân, tập thể được pháp luật bảo vệ.",
+  "Biện pháp bảo vệ thông tin và tài khoản cá nhân: đăng xuất sau khi dùng, mật khẩu mạnh (đủ dài, có chữ hoa, chữ thường, chữ số, kí tự đặc biệt), che khi nhập mật khẩu, phần mềm diệt virus, hạn chế mạng công cộng, không mở liên kết và tệp đính kèm lạ.",
+  "Dấu hiệu của thông điệp lừa đảo hoặc mang nội dung xấu: thư, tin nhắn giả mạo, lời mời kết bạn, mời vào câu lạc bộ lạ nhằm lấy thông tin cá nhân, tài khoản, mật khẩu.",
+  "Nguyên tắc chia sẻ thông tin an toàn, hợp pháp: chỉ chia sẻ với người biết rõ ngoài đời thực khi cần thiết, xác minh lại bằng điện thoại hoặc gặp trực tiếp, không lan truyền tin chưa kiểm chứng, tin giả."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLa",
+   "text": "Đăng xuất đúng cách hộp thư điện tử trên máy phòng thực hành và đánh giá 6 mật khẩu mẫu theo 4 tiêu chí mật khẩu mạnh của SGK",
+   "acts": [
+    2,
+    3
+   ]
+  },
+  {
+   "code": "NLb",
+   "text": "Từ chối cho bạn quen qua mạng số điện thoại, địa chỉ nhà và không đăng lại tin xấu về bạn cùng lớp, giải thích được lí do dựa trên tính ẩn danh của Internet",
+   "acts": [
+    2,
+    4
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "4.2",
+   "desc": 0,
+   "text": "HS giải thích vì sao tài khoản thư của Minh bị người khác dùng gửi nội dung không hay và nêu các bước bảo vệ: đăng xuất, đổi sang mật khẩu mạnh, che bàn phím khi nhập",
+   "acts": [
+    2,
+    3
+   ]
+  },
+  {
+   "code": "1.2",
+   "desc": 0,
+   "text": "HS soi từng dấu hiệu (người gửi lạ, hứa trúng thưởng, giục bấm liên kết, đòi mật khẩu hoặc mã OTP) trong 4 thông điệp mẫu để kết luận thông điệp nào là lừa đảo",
+   "acts": [
+    3
+   ]
+  },
+  {
+   "code": "2.6",
+   "desc": 1,
+   "text": "HS đề xuất cách bảo vệ danh tính trực tuyến khi tài khoản của người quen nhắn hỏi thông tin hoặc mượn tiền: gọi điện hoặc gặp trực tiếp để xác nhận trước khi trả lời",
+   "acts": [
+    3,
+    4
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Đóng vai theo cặp: một bạn giả làm người lạ xin thông tin cá nhân, bạn kia từ chối lịch sự và nói sẽ hỏi ý kiến bố mẹ",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "name": "Giải quyết vấn đề và sáng tạo",
+   "text": "Đưa ra các bước xử lí khi phát hiện bạn bè hoặc người thân có nguy cơ bị hại trên mạng: giữ lại bằng chứng, chặn tài khoản xấu, báo người lớn",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Nhân ái",
+   "text": "Không chia sẻ, bình luận tin xấu về bạn cùng lớp, bảo vệ bạn khỏi bị tổn thương trên mạng",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "name": "Trách nhiệm",
+   "text": "Cùng bố mẹ đặt lại mật khẩu thư điện tử của mình theo tiêu chí mật khẩu mạnh và lập bản cam kết 5 việc bảo vệ tài khoản",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính phòng thực hành có trình duyệt, máy chiếu; tài khoản thư điện tử dùng thử của lớp (đã dùng ở Bài 8) để làm mẫu đăng xuất.",
+   "Hình SGK đã trích: hộp kiến thức Một số biện pháp bảo vệ thông tin, tài khoản cá nhân và chia sẻ thông tin an toàn (SGK Tin học 6, tr.46).",
+   "Phiếu học tập: bảng đánh giá 6 mật khẩu mẫu; 4 thông điệp mẫu cần nhận diện lừa đảo."
+  ],
+  "hs": [
+   "SGK Tin học 6 (Kết nối tri thức với cuộc sống), trang 44–46.",
+   "Bảng tự theo dõi thời gian dùng Internet và thẻ nhắc nhở quy tắc an toàn (nhiệm vụ của tiết 1)."
+  ]
+ },
+ "methods": [
+  "Dạy học dựa trên tình huống (Hoạt động 3, Hoạt động 4 SGK); đóng vai.",
+  "Thực hành trên máy: đăng xuất tài khoản; đánh giá mật khẩu theo tiêu chí.",
+  "Kĩ thuật “soi dấu hiệu” để nhận diện thông điệp lừa đảo; thảo luận cặp đôi."
+ ],
+ "activities": [
+  {
+   "minutes": 5,
+   "muc_tieu": "Nhận ra hậu quả của việc quên đăng xuất tài khoản qua tình huống của bạn Minh (Hoạt động 3, SGK tr.44).",
+   "noi_dung": "Kiểm tra nhanh bảng theo dõi thời gian dùng Internet; thảo luận câu 1 Hoạt động 3 (SGK tr.44): Minh quên đăng xuất thư điện tử ở phòng máy, điều gì có thể xảy ra?",
+   "san_pham": "Danh sách hậu quả có thể xảy ra với Minh do các cặp HS nêu.",
+   "danh_gia": "Hỏi – đáp; GV ghi nhận các ý đúng lên bảng, hỏi thêm: “Lỗi bắt đầu từ việc làm nào?”.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV gọi 2 HS báo cáo nhanh bảng theo dõi thời gian dùng Internet của tiết trước.",
+      "- GV kể tình huống ở câu 1 Hoạt động 3 (SGK tr.44) và hỏi: Theo em, điều gì có thể xảy ra với Minh?"
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- Cặp đôi liệt kê trong 1 phút ít nhất 2 hậu quả."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 3 cặp nêu ý kiến, không lặp ý của cặp trước."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV nêu vấn đề: thông tin và tài khoản cá nhân rất quan trọng; cần biết cách bảo vệ chúng và chia sẻ thông tin an toàn – nội dung của tiết này."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Người nhận thư hiểu lầm, giận Minh; Minh bị mất uy tín, có thể bị nhà trường nhắc nhở dù không phải lỗi của mình.",
+    "- Kẻ xấu có thể đọc thư, lấy danh bạ, đổi mật khẩu chiếm luôn tài khoản của Minh.",
+    "- Nguyên nhân: Minh không đăng xuất tài khoản sau khi dùng máy chung."
+   ]
+  },
+  {
+   "minutes": 20,
+   "muc_tieu": "Hình thành hiểu biết về tầm quan trọng của an toàn thông tin cá nhân, cách bảo vệ tài khoản và cách chia sẻ thông tin an toàn, hợp pháp.",
+   "noi_dung": "Nhiệm vụ 1: câu 2, 3 Hoạt động 3 và mục 3 (SGK tr.44–45), đánh giá 6 mật khẩu mẫu, thực hành đăng xuất. Nhiệm vụ 2: Hoạt động 4 Chia sẻ thông tin an toàn (SGK tr.45), đóng vai từ chối cung cấp thông tin.",
+   "san_pham": "Phiếu đánh giá 6 mật khẩu; thao tác đăng xuất đúng trên máy; câu trả lời 2 câu hỏi Hoạt động 4.",
+   "danh_gia": "GV chấm phiếu mật khẩu theo đáp án; quan sát thao tác đăng xuất của từng máy; nhận xét màn đóng vai của 2 cặp.",
+   "steps": [
+    {
+     "name": "Nhiệm vụ 1. Bảo vệ thông tin và tài khoản cá nhân (11 phút)",
+     "lines": []
+    },
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV nêu câu 2, 3 Hoạt động 3 (SGK tr.44): gặp đường liên kết, thư có chủ đề gây tò mò từ người lạ thì em làm gì? Nêu cách bảo vệ tài khoản thư điện tử.",
+      "- GV phát phiếu: đánh dấu từng mật khẩu đạt tiêu chí nào (đủ dài từ 8 kí tự; có chữ hoa; chữ thường; chữ số; kí tự đặc biệt): 123456 · minh2012 · matkhau · Ngay1/1 · Minh@6A1 · M!nh_Lop6A1#2026."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS đọc mục 3 (SGK tr.45), làm phiếu theo cặp.",
+      "- *Mức cơ bản:* xác định mật khẩu yếu nhất và mạnh nhất.",
+      "- *Mức nâng cao:* chỉ ra vì sao Minh@6A1 tuy đủ loại kí tự vẫn chưa an toàn và tự đặt một mật khẩu mạnh dễ nhớ theo “câu gợi nhớ”.",
+      "- HS đăng nhập tài khoản thư dùng thử, thực hành đăng xuất và kiểm tra lại bằng cách tải lại trang."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 cặp báo cáo phiếu; GV gọi 1 HS thao tác đăng xuất trên máy GV cho cả lớp quan sát."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chốt tầm quan trọng của thông tin cá nhân, tập thể và các biện pháp bảo vệ (cột bên phải)."
+     ]
+    },
+    {
+     "name": "Nhiệm vụ 2. Chia sẻ thông tin an toàn (9 phút)",
+     "lines": []
+    },
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV nêu 2 câu hỏi Hoạt động 4 (SGK tr.45): Bạn quen trên mạng xin số điện thoại, địa chỉ để gặp nói chuyện, em có nên cho không? Nhận được tin không tốt về một bạn cùng lớp, em có nên đăng lên mạng không?",
+      "- Yêu cầu các cặp đóng vai câu 1 trong 2 phút."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS đọc đoạn thông tin SGK tr.45 về tính ẩn danh của Internet, chuẩn bị lời thoại từ chối."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 cặp đóng vai trước lớp; lớp nhận xét lời từ chối đã đủ dứt khoát, lịch sự chưa."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV chiếu hộp kiến thức SGK tr.46 và chốt:",
+      {
+       "fig": "9.e"
+      }
+     ]
+    }
+   ],
+   "ket_qua": [
+    "**3. An toàn thông tin** (SGK tr.44–45)",
+    "- Câu 2 HĐ3: không nhấn vào liên kết, không mở thư, tệp đính kèm; xoá thư hoặc báo người lớn.",
+    "- Câu 3 HĐ3: đăng xuất khi dùng xong; đặt mật khẩu mạnh, không cho người khác biết; che khi nhập mật khẩu; không đăng nhập ở máy lạ, mạng công cộng.",
+    "- Phiếu mật khẩu: 123456, matkhau – yếu nhất (một loại kí tự, dễ đoán); minh2012 – yếu (thiếu chữ hoa, kí tự đặc biệt, chứa tên và năm sinh); Ngay1/1 – đủ loại nhưng chỉ 7 kí tự; Minh@6A1 – đủ tiêu chí nhưng chứa tên, lớp nên người quen dễ đoán; M!nh_Lop6A1#2026 – mạnh nhất (16 kí tự, đủ 4 loại).",
+    "- Thông tin cá nhân, tập thể rơi vào tay kẻ xấu có thể bị lợi dụng gây nguy hiểm; thông tin đó được pháp luật bảo vệ, khi cần có thể yêu cầu pháp luật can thiệp.",
+    "**4. Chia sẻ thông tin an toàn** (SGK tr.45)",
+    "- Câu 1 HĐ4: không cho, vì trên mạng không biết chắc người đứng sau tài khoản là ai (tính ẩn danh); nên chặn và báo bố mẹ, thầy cô.",
+    "- Câu 2 HĐ4: không đăng, vì đó là tin chưa kiểm chứng, có thể làm tổn thương bạn; nên báo thầy cô chủ nhiệm.",
+    "**Chốt kiến thức** (diễn đạt theo hộp kiến thức SGK tr.46): Bảo vệ thông tin, tài khoản bằng phần mềm chống virus luôn cập nhật, mật khẩu mạnh được giữ kín, đăng xuất sau khi dùng, hạn chế mạng công cộng, tránh liên kết, thư, tệp, lời kết bạn của người lạ; chỉ chia sẻ thông tin đã kiểm chứng và không lan truyền tin giả."
+   ]
+  },
+  {
+   "minutes": 13,
+   "muc_tieu": "Củng cố cách nhận biết việc làm có nguy cơ và nhận diện thông điệp lừa đảo trên mạng.",
+   "noi_dung": "Câu hỏi SGK tr.46 (lời khuyên sai); Luyện tập 1, 2 (SGK tr.46); phiếu nhận diện 4 thông điệp mẫu.",
+   "san_pham": "Đáp án câu hỏi tr.46, Luyện tập 1, 2 và phiếu nhận diện thông điệp có ghi dấu hiệu lừa đảo.",
+   "danh_gia": "Chữa chung theo đáp án; HS tự chấm chéo phiếu nhận diện; GV hỏi thêm dấu hiệu ở thông điệp (d).",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- *Mức cơ bản:* câu hỏi tr.46 (lời khuyên nào sai), Luyện tập 1 (việc làm nào có nguy cơ bị hại), Luyện tập 2 (tình huống nào là rủi ro).",
+      "- *Mức nâng cao:* phiếu 4 thông điệp, chỉ ra dấu hiệu và cách xử lí: (a) “Chúc mừng bạn trúng điện thoại, bấm vào liên kết và nhập mật khẩu mạng xã hội để nhận quà”; (b) thư của cô chủ nhiệm gửi nhóm lớp nhắc lịch kiểm tra, không kèm liên kết; (c) “Tài khoản của bạn sẽ bị khoá sau 24 giờ, hãy gửi mã OTP vừa nhận để xác minh”; (d) tài khoản của bạn thân nhắn: “Cho tớ mượn 200 nghìn, chuyển gấp vào số tài khoản này nhé”."
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- HS làm cá nhân 6 phút, gạch chân các từ ngữ là dấu hiệu lừa đảo."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- HS trả lời bằng thẻ A–F; đại diện 2 HS trình bày phiếu thông điệp, lớp bổ sung."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, nhận định",
+     "lines": [
+      "- GV tổng kết các dấu hiệu chung của thông điệp lừa đảo: phần thưởng hấp dẫn bất ngờ, giục làm gấp, đòi mật khẩu, mã OTP, tiền."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Câu hỏi tr.46: lời khuyên sai là C (máy tính đã có sẵn bảo vệ nên không cần làm gì).",
+    "- Luyện tập 1: A, B, D, E (riêng C – định kì đổi mật khẩu – là việc nên làm).",
+    "- Luyện tập 2: A, B, C, D, E là rủi ro; F (học ngoại ngữ trực tuyến) không phải rủi ro.",
+    "- Thông điệp (a), (c): lừa đảo – không bấm liên kết, không gửi mã; (b): đáng tin – nguồn quen, không đòi thông tin; (d): đáng nghi – tài khoản bạn có thể bị chiếm, phải gọi điện hoặc hỏi trực tiếp bạn trước khi làm gì."
+   ]
+  },
+  {
+   "minutes": 7,
+   "muc_tieu": "Vận dụng các biện pháp an toàn để giúp người khác và bảo vệ tài khoản của chính mình.",
+   "noi_dung": "Vận dụng 1, 2, 3 (SGK tr.46): nêu cách nhận diện trò lừa đảo; xử lí khi bạn bè, người thân có nguy cơ bị hại; lập cam kết bảo vệ tài khoản cá nhân.",
+   "san_pham": "Các bước xử lí khi người thân có nguy cơ bị hại (thảo luận tại lớp); bản cam kết 5 việc bảo vệ tài khoản (làm ở nhà).",
+   "danh_gia": "GV nhận xét các bước xử lí của 2 nhóm; kiểm tra bản cam kết có chữ kí phụ huynh ở tiết sau.",
+   "steps": [
+    {
+     "name": "Bước 1. Chuyển giao nhiệm vụ học tập",
+     "lines": [
+      "- GV nêu câu 2 Vận dụng (SGK tr.46): em gái em đang được một người lạ trên mạng hứa tặng quà và hỏi địa chỉ nhà, em sẽ làm gì?"
+     ]
+    },
+    {
+     "name": "Bước 2. Học sinh thực hiện nhiệm vụ",
+     "lines": [
+      "- Nhóm 4 bạn thảo luận 3 phút, sắp xếp các bước xử lí theo thứ tự."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo, thảo luận",
+     "lines": [
+      "- 2 nhóm trình bày; các nhóm khác góp ý về thứ tự các bước."
+     ]
+    },
+    {
+     "name": "Bước 4. Giao nhiệm vụ về nhà",
+     "lines": [
+      "- Làm câu 1, 3 Vận dụng: viết bản cam kết 5 việc bảo vệ thông tin, tài khoản; cùng bố mẹ đổi mật khẩu thư điện tử theo tiêu chí mật khẩu mạnh.",
+      "- Chuẩn bị cho Bài 10: ghi ra giấy các ý chính của Bài 9 để tiết sau tập trình bày bằng sơ đồ tư duy."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Các bước xử lí: khuyên em dừng trò chuyện, không gửi địa chỉ → chụp lại tin nhắn làm bằng chứng → chặn tài khoản lạ → báo bố mẹ (hoặc thầy cô) để được giúp đỡ.",
+    "- Cách nhận diện lừa đảo: người gửi lạ hoặc tài khoản giả danh; lời mời, phần thưởng quá hấp dẫn; yêu cầu thông tin cá nhân, mật khẩu, mã OTP, tiền; giục làm ngay.",
+    "- Bản cam kết đạt yêu cầu khi có đủ: mật khẩu mạnh, không chia sẻ mật khẩu, đăng xuất, không mở liên kết lạ, báo người lớn khi gặp sự cố."
+   ]
+  }
+ ]
+}

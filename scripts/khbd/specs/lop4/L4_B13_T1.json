@@ -1,0 +1,298 @@
+{
+ "grade": 4,
+ "kind": "bai_hoc",
+ "classes": [
+  "4C1"
+ ],
+ "teach_dates": {
+  "4C1": "15/02/2027"
+ },
+ "subject": "Tin học",
+ "topic": "Chủ đề 6: Giải quyết vấn đề với sự trợ giúp của máy tính",
+ "lesson_no": "13",
+ "lesson_title": "Chơi với máy tính",
+ "tiet_in_lesson": 1,
+ "tiet_total": 2,
+ "ppct": 28,
+ "week": 29,
+ "prep_date": "13/02/2027",
+ "duration": 35,
+ "sgk_pages": "59–62",
+ "output": "KHBD_Tin_học/Lớp_4/Tuần_29/KHBD_Tin_hoc_Lớp_4_Tiet28_Bai_13_Choi_voi_may_tinh_Tiet_1.docx",
+ "figures_from": "KHBD_Tin_học/Lớp_4/_hinh_SGK/Bai_13/figures.json",
+ "yccd": [
+  "Nhận ra chương trình máy tính qua các trò chơi.",
+  "Nhận biết các vùng cơ bản trong cửa sổ lập trình trực quan (Scratch).",
+  "Thao tác mở, chạy chương trình và đóng phần mềm."
+ ],
+ "knowledge": [
+  "Ngôn ngữ lập trình: ngôn ngữ riêng để chỉ dẫn cho nhân vật trong máy tính; mỗi chỉ dẫn là một câu lệnh.",
+  "Chương trình máy tính: các câu lệnh sắp xếp theo thứ tự xác định; trò chơi trên máy tính được tạo ra bằng cách viết chương trình.",
+  "Sự tương ứng giữa chỉ dẫn bằng lời và câu lệnh Scratch (Hình 62).",
+  "Biểu tượng Scratch 3 và cách chọn hiển thị tiếng Việt bằng biểu tượng quả địa cầu."
+ ],
+ "nl_dac_thu": [
+  {
+   "code": "NLc",
+   "text": "Đưa ra dãy chỉ dẫn di chuyển, quay trái, quay phải để điều khiển bạn đóng vai rô-bốt trong trò chơi",
+   "acts": [
+    1
+   ]
+  },
+  {
+   "code": "NLa",
+   "text": "Khởi động Scratch 3 từ biểu tượng trên màn hình nền và chuyển giao diện sang tiếng Việt bằng biểu tượng quả địa cầu",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "nls": [
+  {
+   "code": "3.4",
+   "desc": 0,
+   "text": "HS liệt kê các chỉ dẫn của Hình 62a theo đúng thứ tự và chỉ ra câu lệnh Scratch tương ứng ở Hình 62b",
+   "acts": [
+    2
+   ]
+  },
+  {
+   "code": "5.3",
+   "desc": 1,
+   "text": "HS lần theo 13 chỉ dẫn để suy ra bạn rô-bốt đi theo hình vuông ở câu hỏi trang 61",
+   "acts": [
+    2
+   ]
+  }
+ ],
+ "nl_chung": [
+  {
+   "name": "Giao tiếp và hợp tác",
+   "text": "Nói chỉ dẫn rõ ràng, ngắn gọn để bạn đóng vai rô-bốt làm đúng trong 2 phút",
+   "acts": [
+    1
+   ]
+  },
+  {
+   "name": "Tự chủ và tự học",
+   "text": "Tự chọn được ngôn ngữ Tiếng Việt trong danh sách ngôn ngữ của Scratch mà không cần bạn làm hộ",
+   "acts": [
+    3
+   ]
+  }
+ ],
+ "pham_chat": [
+  {
+   "name": "Trung thực",
+   "text": "Ghi đúng số chỉ dẫn mà cặp chơi thực hiện chính xác khi làm thư kí trò chơi",
+   "acts": [
+    1
+   ]
+  },
+  {
+   "name": "Trách nhiệm",
+   "text": "Nêu được thời gian chơi trò chơi trên máy tính hợp lí để không ảnh hưởng tới việc học và sức khoẻ",
+   "acts": [
+    4
+   ]
+  }
+ ],
+ "equipment": {
+  "gv": [
+   "Máy tính có phần mềm Scratch 3 (bản cài trên máy), máy chiếu; khoảng trống trước lớp có dán băng dính kẻ ô để chơi trò rô-bốt.",
+   "Hình SGK đã trích: Hình 61, Hình 62 (SGK Tin học 4, trang 59–60).",
+   "Đồng hồ bấm giờ; bảng ghi chỉ dẫn của các cặp; thẻ a/b/c/d."
+  ],
+  "hs": [
+   "SGK Tin học 4, trang 59–62.",
+   "Máy tính phòng thực hành."
+  ]
+ },
+ "methods": [
+  "Trò chơi đóng vai “Điều khiển rô-bốt”.",
+  "Dạy học trực quan: đối chiếu chỉ dẫn bằng lời với câu lệnh Scratch.",
+  "Thực hành có hướng dẫn; giơ thẻ trả lời nhanh."
+ ],
+ "activities": [
+  {
+   "minutes": 7,
+   "muc_tieu": "Trải nghiệm việc đưa ra chỉ dẫn chính xác để điều khiển một “rô-bốt”.",
+   "noi_dung": "Trò chơi “Điều khiển rô-bốt” trong phần Khởi động (SGK trang 59), Hình 61.",
+   "san_pham": "Dãy chỉ dẫn của mỗi cặp được ghi trên bảng; cặp thắng cuộc.",
+   "danh_gia": "HS thư kí đếm số chỉ dẫn được thực hiện chính xác của mỗi cặp; GV xác nhận cặp thắng.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV giới thiệu luật chơi: rô-bốt chỉ biết đi về phía trước từng bước và quay trái hoặc phải 90 độ; mỗi cặp chơi 2 phút; một HS ghi chỉ dẫn lên bảng.",
+      {
+       "fig": "61"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- 2–3 cặp lên chơi trên ô kẻ trước lớp; HS 1 đưa chỉ dẫn, HS 2 đóng vai rô-bốt."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- Thư kí đọc lại dãy chỉ dẫn của từng cặp và số chỉ dẫn làm đúng."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV nêu câu hỏi của Hoạt động trang 60: nếu rô-bốt là một nhân vật trong máy tính thì em điều khiển nó bằng cách nào?"
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Ví dụ dãy chỉ dẫn ghi được: “Di chuyển 10 bước. Quay trái 90 độ. Dừng lại 1 giây. Di chuyển 10 bước.”",
+    "- Cặp thắng là cặp có nhiều chỉ dẫn được thực hiện chính xác hơn trong 2 phút."
+   ]
+  },
+  {
+   "minutes": 12,
+   "muc_tieu": "Biết thế nào là ngôn ngữ lập trình, câu lệnh và chương trình máy tính.",
+   "noi_dung": "Mục 1 “Chương trình máy tính”: đoạn giải thích, Hình 62, hộp kiến thức (SGK trang 60); câu hỏi trắc nghiệm (SGK trang 61).",
+   "san_pham": "Bảng đối chiếu chỉ dẫn – câu lệnh do HS nêu; đáp án câu hỏi trang 61.",
+   "danh_gia": "Giơ thẻ a/b/c/d; GV hỏi HS chọn sai vẽ lại đường đi trên bảng.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV chiếu Hình 62, yêu cầu HS nối chỉ dẫn ở hình a) với khối lệnh ở hình b):",
+      {
+       "fig": "62"
+      }
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS đọc SGK trang 60, làm việc theo cặp.",
+      "- *Mức cơ bản:* nói được nhóm ba chỉ dẫn “Di chuyển 100 bước – Quay trái 90 độ – Dừng lại 1 giây” lặp lại mấy lần và câu lệnh ứng với chỉ dẫn 13.",
+      "- *Mức nâng cao:* chỉ ra các lệnh ở hình b) không có trong chỉ dẫn (xoá tất cả, đặt bút, chọn bút màu, nhấc bút) và đoán tác dụng của chúng."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- HS trình bày; cả lớp giơ thẻ cho câu hỏi “bạn học sinh sẽ đi như thế nào?” (SGK trang 61)."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV chốt kiến thức (cột bên phải)."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Để điều khiển nhân vật trong máy tính, em phải dùng ngôn ngữ lập trình; mỗi chỉ dẫn viết bằng ngôn ngữ lập trình là một câu lệnh.",
+    "- Nhóm ba chỉ dẫn lặp lại 4 lần, ứng với 4 nhóm lệnh di chuyển 100 bước – xoay 90 độ – đợi 1 giây; chỉ dẫn 13 ứng với lệnh nói “Xin chào các bạn!”.",
+    "- Các lệnh bút vẽ giúp mèo vẽ lại đường đi trên sân khấu.",
+    "- Câu hỏi trang 61: đáp án C – đi theo một hình vuông (bốn lần đi thẳng, mỗi lần quay trái 90 độ).",
+    "**Chốt kiến thức** (theo SGK trang 60): Trò chơi trên máy tính được tạo ra bằng chương trình viết trong một ngôn ngữ lập trình; chương trình là các câu lệnh xếp theo thứ tự xác định."
+   ]
+  },
+  {
+   "minutes": 11,
+   "muc_tieu": "Khởi động được Scratch và chọn hiển thị tiếng Việt; củng cố hiểu biết về chương trình máy tính.",
+   "noi_dung": "Nhiệm vụ 1, Bước 1–2 (SGK trang 61): khởi động Scratch 3, chọn ngôn ngữ Tiếng Việt; Luyện tập 1 (SGK trang 62).",
+   "san_pham": "Màn hình Scratch hiển thị tiếng Việt trên máy của mỗi HS; đáp án Luyện tập 1.",
+   "danh_gia": "GV quan sát màn hình các máy; HS giơ tay khi đã thấy tên nhóm lệnh bằng tiếng Việt.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV làm mẫu: nháy đúp biểu tượng Scratch 3 trên màn hình nền; nháy biểu tượng quả địa cầu ở góc trên bên trái, chọn Tiếng Việt."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS làm trên máy, đọc to tên một vài nhóm lệnh đã chuyển sang tiếng Việt.",
+      "- *Mức cơ bản:* khởi động được Scratch và chọn đúng Tiếng Việt.",
+      "- *Mức nâng cao:* đổi thử sang English rồi chọn lại Tiếng Việt, nói nhóm lệnh “Motion” tên tiếng Việt là gì."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- HS trả lời Luyện tập 1 (SGK trang 62): chọn các câu đúng trong a), b), c), d)."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận",
+     "lines": [
+      "- GV nhận xét; để nguyên màn hình Scratch, tiết sau mở chương trình trò chơi."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Thanh trên cùng hiện Tập tin, Chỉnh sửa...; các nhóm lệnh hiện Chuyển động, Hiển thị, Âm thanh, Sự kiện, Điều khiển...; “Motion” là Chuyển động.",
+    "- Luyện tập 1: đúng a), b), d); c) sai vì máy tính thực hiện được trò chơi khi có chương trình."
+   ]
+  },
+  {
+   "minutes": 5,
+   "muc_tieu": "Liên hệ kiến thức về chương trình với các trò chơi máy tính quen thuộc.",
+   "noi_dung": "Câu hỏi chia sẻ dựa trên hộp kiến thức (SGK trang 60): kể tên một trò chơi trên máy tính em biết; trò chơi đó được tạo ra như thế nào; nên chơi bao lâu mỗi ngày?",
+   "san_pham": "Câu trả lời của 2–3 HS.",
+   "danh_gia": "GV nhận xét câu trả lời có dùng đúng từ “chương trình”, “câu lệnh”.",
+   "steps": [
+    {
+     "name": "Bước 1. Giao nhiệm vụ",
+     "lines": [
+      "- GV nêu câu hỏi chia sẻ."
+     ]
+    },
+    {
+     "name": "Bước 2. HS thực hiện",
+     "lines": [
+      "- HS suy nghĩ 1 phút."
+     ]
+    },
+    {
+     "name": "Bước 3. Báo cáo",
+     "lines": [
+      "- 2–3 HS chia sẻ."
+     ]
+    },
+    {
+     "name": "Bước 4. Kết luận, dặn dò",
+     "lines": [
+      "- GV nhắc: chơi có giới hạn thời gian, nghỉ mắt sau mỗi lượt chơi; tiết sau mở và chạy chương trình trò chơi “Điều khiển rô-bốt” trong Scratch."
+     ]
+    }
+   ],
+   "ket_qua": [
+    "- Ví dụ: trò chơi xếp hình được người lập trình viết bằng các câu lệnh theo thứ tự; em chỉ nên chơi ít phút sau khi học xong, có sự đồng ý của bố mẹ."
+   ]
+  }
+ ],
+ "rubric": [
+  {
+   "tieu_chi": "Đưa chỉ dẫn trong trò chơi",
+   "T": "Đưa chỉ dẫn rõ ràng, đúng khả năng của rô-bốt, bạn thực hiện chính xác.",
+   "H": "Đưa được chỉ dẫn nhưng đôi lúc chưa rõ số bước hoặc hướng quay.",
+   "C": "Chưa đưa được chỉ dẫn phù hợp."
+  },
+  {
+   "tieu_chi": "Hiểu chương trình máy tính",
+   "T": "Nêu đúng khái niệm câu lệnh, chương trình; đối chiếu đúng Hình 62; chọn đúng C.",
+   "H": "Chọn đúng C, đối chiếu được một phần Hình 62.",
+   "C": "Chưa đối chiếu được chỉ dẫn với câu lệnh."
+  },
+  {
+   "tieu_chi": "Thao tác với Scratch",
+   "T": "Tự khởi động Scratch và chọn đúng Tiếng Việt.",
+   "H": "Làm được khi có bạn hoặc GV hỗ trợ.",
+   "C": "Chưa khởi động được Scratch."
+  }
+ ]
+}

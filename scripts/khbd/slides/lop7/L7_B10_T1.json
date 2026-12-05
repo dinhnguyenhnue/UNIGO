@@ -1,0 +1,199 @@
+{
+ "grade": 7,
+ "grade_label": "lớp 7",
+ "subject": "Tin học",
+ "topic": "Chủ đề 4: Ứng dụng tin học",
+ "lesson_no": "10",
+ "kind": "bai_hoc",
+ "khbd_spec": "scripts/khbd/specs/lop7/L7_B10_T1.json",
+ "figures_from": "KHBD_Tin_học/Lớp_7/_hinh_SGK/Bai_10/figures.json",
+ "output": "KHBD_Tin_học/Lớp_7/Tuần_24/Slide_Tin_hoc_Lớp_7_Tiet23_Bai_10_Hoan_thien_bang_tinh_Tiet_1.pptx",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Bài 10. Hoàn thiện bảng tính",
+   "lines": [
+    "Tiết 1 – Trang tính, kẻ khung và in",
+    "SGK Tin học 7, trang 51–53"
+   ],
+   "fig": "10.1"
+  },
+  {
+   "type": "question",
+   "badge": "Khởi động",
+   "title": "Đường kẻ đi đâu mất rồi?",
+   "question": "Bạn An thấy bảng có đường kẻ trên màn hình nhưng **bản in lại không có**. Em có biết vì sao không?",
+   "fig": "10.1",
+   "hints": [
+    "Đường lưới chỉ giúp nhìn và nhập dữ liệu trên màn hình",
+    "Mặc định đường lưới **không được in ra**",
+    "Muốn có đường kẻ: phải tự **kẻ đường viền** và khung"
+   ]
+  },
+  {
+   "type": "explore",
+   "badge": "1. Trang tính",
+   "title": "Tạo mới, xoá, chèn trang tính",
+   "fig": "10.2",
+   "tasks": [
+    "Nháy dấu **(+)** cạnh tên trang tính: tạo trang tính mới",
+    "Nháy nút phải chuột vào tên → **Delete**: xoá",
+    "Nháy nút phải chuột → **Insert/Worksheet** → OK: chèn trước trang tính đó"
+   ]
+  },
+  {
+   "type": "steps",
+   "badge": "1. Trang tính",
+   "title": "Đổi tên, đổi thứ tự, sao chép",
+   "fig": "10.3",
+   "steps": [
+    "Nháy đúp vào tên, gõ tên mới, **Enter**",
+    "Kéo thả tên sang trái/phải để đổi thứ tự",
+    "**Move or Copy…** → chọn vị trí → tích **Create a copy** → OK"
+   ]
+  },
+  {
+   "type": "quiz",
+   "title": "Quên một dấu tích!",
+   "question": "Em muốn sao chép trang tính Dữ liệu 1 nhưng quên tích **Create a copy**. Điều gì xảy ra?",
+   "options": [
+    "Bị di chuyển, không có bản sao",
+    "Có bản sao Dữ liệu 1 (2)",
+    "Trang tính bị xoá",
+    "Phần mềm báo lỗi"
+   ],
+   "answer": 0,
+   "explain": "Phải tích Create a copy mới tạo được bản sao “Dữ liệu 1 (2)”."
+  },
+  {
+   "type": "steps",
+   "badge": "1. Kẻ khung",
+   "title": "Trang Border trong Format Cells",
+   "fig": "10.4",
+   "steps": [
+    "Chọn vùng → nháy nút phải chuột → **Format Cells** → **Border**",
+    "Chọn **Style** (kiểu nét), **Color** (màu) trước",
+    "**Outline**: khung ngoài · **Inside**: đường bên trong · **None**: bỏ kẻ"
+   ]
+  },
+  {
+   "type": "steps",
+   "badge": "Làm theo",
+   "title": "Khung ngoài nét đậm, đường trong nét mảnh",
+   "steps": [
+    "Chọn vùng **A1:D5**",
+    "Mở **Format Cells → Border**",
+    "Chọn nét mảnh → nháy **Inside**",
+    "Chọn nét đậm → nháy **Outline** → OK"
+   ]
+  },
+  {
+   "type": "explore",
+   "badge": "2. In dữ liệu",
+   "title": "Ba bước in trang tính",
+   "fig": "10.5",
+   "tasks": [
+    "**Bước 1:** Chọn vùng dữ liệu cần in",
+    "**Bước 2:** **File/Print**, nhập thông số: số bản, máy in, vùng in, số trang, hướng giấy, khổ giấy",
+    "**Bước 3:** Nháy nút **Print**"
+   ]
+  },
+  {
+   "type": "knowledge",
+   "title": "Em ghi nhớ: Hoàn thiện bảng tính",
+   "points": [
+    "Có thể **tạo mới, chèn, đổi tên, sao chép, di chuyển, xoá** trang tính",
+    "Đường lưới **không được in** → cần kẻ đường viền, khung trước khi in",
+    "Vùng in: **Print Selection** (vùng chọn), **Print Active Sheets** (trang tính hiện thời), **Print Entire Workbook** (cả bảng tính)",
+    "Xem **bản xem trước** bên phải hộp thoại Print trước khi in"
+   ]
+  },
+  {
+   "type": "truefalse",
+   "title": "Đúng hay sai?",
+   "items": [
+    [
+     "Đường lưới trên trang tính được in ra mặc định.",
+     false,
+     "Phải tự kẻ khung"
+    ],
+    [
+     "Nút Outline kẻ đường viền các ô bên trong.",
+     false,
+     "Outline là khung ngoài"
+    ],
+    [
+     "Print Entire Workbook in toàn bộ bảng tính.",
+     true,
+     ""
+    ]
+   ]
+  },
+  {
+   "type": "question",
+   "badge": "Luyện tập 1",
+   "title": "In trang tính khác in văn bản ở điểm nào?",
+   "question": "Em hãy so sánh lệnh in trang tính với lệnh in văn bản đã học ở lớp 6.",
+   "hints": [
+    "Trang tính: in **vùng đang chọn**, trang tính hiện thời hoặc **cả bảng tính**",
+    "Trang tính: đường lưới không tự in → phải kẻ khung",
+    "Văn bản: in cả tệp, trang hiện tại hoặc theo số trang; bảng in ra vẫn có đường kẻ"
+   ]
+  },
+  {
+   "type": "practice",
+   "title": "Thực hành trên tệp THXanh.xlsx",
+   "basic": [
+    "Sao chép trang tính **Dữ liệu 1** đặt cuối cùng, đổi tên bản sao thành **Bang2_In**",
+    "Kẻ đường viền nét mảnh, khung nét đậm cho **A1:D5**",
+    "Mở File/Print xem trước (không in ra giấy)"
+   ],
+   "advanced": [
+    "Chọn **Print Selection** để xem trước",
+    "Đổi màu khung sang **xanh lá**",
+    "Thử **Landscape** và so sánh bản xem trước"
+   ]
+  },
+  {
+   "type": "apply",
+   "title": "Giúp lớp trưởng in bảng trực nhật",
+   "situation": "Bảng phân công trực nhật tháng 1 (vùng **A1:G8**, 7 cột rộng). Xem trước ở hướng giấy dọc thì cột thứ 7 bị đẩy sang trang 2 và không có đường kẻ. Cần in **2 bản**, mỗi bản gọn trên **một trang A4**. Em sẽ làm thế nào?",
+   "tip": "Chọn A1:G8 → Border: **Inside** và **Outline**. File/Print: **Copies = 2**, Print Selection, **Landscape**, A4. Vẫn tràn: thu hẹp cột hoặc chọn **Fit Sheet on One Page**."
+  },
+  {
+   "type": "selfcheck",
+   "levels": [
+    [
+     "Làm đủ thao tác trang tính, kẻ khung đúng thứ tự Inside – Outline",
+     "Chọn đúng vùng in và hướng giấy"
+    ],
+    [
+     "Sao chép, đổi tên được; kẻ khung còn cần xem lại Hình 10.4"
+    ],
+    [
+     "Quên tích Create a copy",
+     "Chọn kiểu nét sau khi đã nháy Outline"
+    ]
+   ]
+  },
+  {
+   "type": "summary",
+   "center": "Hoàn thiện bảng tính",
+   "branches": [
+    "Tạo, xoá, chèn trang tính",
+    "Đổi tên, đổi thứ tự, sao chép",
+    "Kẻ khung: Outline, Inside, None",
+    "In: chọn vùng → File/Print → Print",
+    "Xem trước khi in"
+   ]
+  },
+  {
+   "type": "thanks",
+   "title": "Các em đã làm rất tốt!",
+   "homework": [
+    "Lập Bảng phân công trực nhật của tổ trong trang tính mới tên **TrucNhat**, kẻ khung và xem trước khi in",
+    "Đọc trước mục 3 Thực hành (SGK tr.53–54), mang tệp THXanh.xlsx"
+   ]
+  }
+ ]
+}

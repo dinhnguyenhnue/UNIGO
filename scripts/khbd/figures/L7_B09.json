@@ -1,0 +1,16 @@
+{
+ "book": "Tin học 7",
+ "out_dir": "KHBD_Tin_học/Lớp_7/_hinh_SGK/Bai_09",
+ "figures": {
+  "9.1": {"src": "SGK/Lớp_7/all_extracted_images/p46_img1_1140x1600.jpeg", "box": [100, 728, 1040, 908], "printed_page": 45, "caption": "Hình 9.1. Một bảng dữ liệu của dự án Trường học xanh"},
+  "9.2": {"src": "SGK/Lớp_7/all_extracted_images/p47_img1_1140x1600.jpeg", "box": [170, 105, 1060, 700], "printed_page": 46, "caption": "Hình 9.2. Cửa sổ Format Cells"},
+  "9.3-9.4": {"src": "SGK/Lớp_7/all_extracted_images/p47_img1_1140x1600.jpeg", "box": [100, 955, 1040, 1170], "printed_page": 46, "caption": "Hình 9.3. Cột E tính theo công thức = Số cây đã trồng/Số cây dự kiến; Hình 9.4. Sau khi định dạng kiểu phần trăm"},
+  "9.5": {"src": "SGK/Lớp_7/all_extracted_images/p48_img1_1140x1600.jpeg", "box": [100, 108, 1045, 728], "printed_page": 47, "caption": "Hình 9.5. Cách thiết lập hiển thị ngày tháng của Việt Nam"},
+  "9.6": {"src": "SGK/Lớp_7/all_extracted_images/p48_img1_1140x1600.jpeg", "box": [100, 860, 1045, 1045], "printed_page": 47, "caption": "Hình 9.6. Dữ liệu ngày tháng với các phép toán cộng, trừ"},
+  "9.7": {"src": "SGK/Lớp_7/all_extracted_images/p49_img1_1140x1600.jpeg", "box": [100, 515, 1030, 700], "printed_page": 48, "caption": "Hình 9.7. Ẩn hàng và cột"},
+  "9.8-9.9": {"src": "SGK/Lớp_7/all_extracted_images/p49_img1_1140x1600.jpeg", "box": [100, 885, 1040, 1115], "printed_page": 48, "caption": "Hình 9.8. Trước khi gộp ô; Hình 9.9. Sau khi gộp ô"},
+  "9.10-9.11": {"src": "SGK/Lớp_7/all_extracted_images/p49_img1_1140x1600.jpeg", "box": [180, 1225, 970, 1395], "printed_page": 48, "caption": "Hình 9.10. Chọn vùng A2:B3; Hình 9.11. Sau khi gộp, ô đã gộp có địa chỉ là A2"},
+  "9.12": {"src": "SGK/Lớp_7/all_extracted_images/p50_img1_1140x1600.jpeg", "box": [130, 415, 1060, 628], "printed_page": 49, "caption": "Hình 9.12. Dữ liệu và tiến độ thực tế"},
+  "9.13": {"src": "SGK/Lớp_7/all_extracted_images/p51_img1_1140x1600.jpeg", "box": [110, 555, 1030, 1032], "printed_page": 50, "caption": "Hình 9.13. Trang tính 5. Tổng kết"}
+ }
+}

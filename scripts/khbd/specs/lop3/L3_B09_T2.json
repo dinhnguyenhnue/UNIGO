@@ -1,0 +1,308 @@
+{
+  "grade": 3,
+  "classes": [
+    "3A1",
+    "3C1"
+  ],
+  "subject": "Tin học",
+  "duration": 35,
+  "kind": "bai_hoc",
+  "topic": "Chủ đề 3: Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+  "lesson_no": "9",
+  "lesson_title": "Thực hành với tệp và thư mục trong máy tính",
+  "tiet_in_lesson": 2,
+  "tiet_total": 2,
+  "ppct": 22,
+  "week": 23,
+  "prep_date": "02/01/2027",
+  "teach_dates": {
+    "3A1": "04/01/2027",
+    "3C1": "08/01/2027"
+  },
+  "sgk_pages": "45",
+  "output": "KHBD_Tin_học/Lớp_3/Tuần_23/KHBD_Tin_hoc_Lớp_3_Tiet22_Bai_9_Thuc_hanh_voi_tep_va_thu_muc_trong_may_tinh_Tiet_2.docx",
+  "figures_from": "KHBD_Tin_học/Lớp_3/_hinh_SGK/Bai_09/figures.json",
+  "yccd": [
+    "Tìm hiểu được cấu trúc cây của một thư mục để biết nó chứa những thư mục con nào, những tệp nào.",
+    "Thực hiện được việc tạo, xoá, đổi tên thư mục; tìm được tệp ở thư mục cho trước theo yêu cầu."
+  ],
+  "knowledge": [
+    "Cách tìm tệp ở thư mục cho trước: mở This PC, lần lượt mở các thư mục theo đường đi trên cây thư mục cho tới tệp cần tìm.",
+    "Hai cách mở thư mục khi tìm tệp: mở ở khung bên trái hoặc nháy đúp ở khung bên phải.",
+    "Cách tạo một cây thư mục theo sơ đồ hình cây cho trước và chỉnh sửa cây đó (đổi tên, xoá)."
+  ],
+  "nl_dac_thu": [
+    {
+      "code": "NLa",
+      "text": "Lần lượt mở ổ D: và thư mục Truyen tranh để tìm thấy tệp Anh.jpg theo đường đi trên Hình 58",
+      "acts": [
+        2
+      ]
+    },
+    {
+      "code": "NLd",
+      "text": "Tạo cây thư mục GIA SACH CUA EM gồm 2 nhánh, 5 thư mục con rồi đổi tên Truyen co tich, xoá Vo viet theo Luyện tập 1",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "code": "NLc",
+      "text": "Tự thiết kế và tạo thư mục Anh chup với các thư mục con phù hợp để cất ảnh của mình",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "nls": [
+    {
+      "code": "1.1",
+      "desc": 1,
+      "text": "HS di chuyển qua lại giữa khung bên trái và khung bên phải của cửa sổ This PC để đến được tệp Anh.jpg và tệp Lich thi dau.docx",
+      "acts": [
+        2,
+        3
+      ]
+    },
+    {
+      "code": "1.3",
+      "desc": 1,
+      "text": "HS xếp các thư mục con Gia dinh, Truong hoc, Du lich vào đúng thư mục Anh chup để sau này cất ảnh đúng chỗ",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "nl_chung": [
+    {
+      "name": "Tự chủ và tự học",
+      "text": "Tự đối chiếu cây thư mục vừa tạo trên máy với sơ đồ GIA SACH CUA EM để phát hiện thư mục đặt sai chỗ",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Giao tiếp và hợp tác",
+      "text": "Giới thiệu với bạn bên cạnh cách mình chia thư mục Anh chup và lắng nghe góp ý của bạn",
+      "acts": [
+        4
+      ]
+    }
+  ],
+  "pham_chat": [
+    {
+      "name": "Chăm chỉ",
+      "text": "Hoàn thành cả hai câu Luyện tập 1 và 2, xong sớm thì làm thêm phần Mức nâng cao",
+      "acts": [
+        3
+      ]
+    },
+    {
+      "name": "Trách nhiệm",
+      "text": "Giữ nguyên các tệp mẫu Anh.jpg, Lich thi dau.docx trên máy để lớp học sau còn dùng, đóng cửa sổ This PC khi xong",
+      "acts": [
+        2,
+        3
+      ]
+    }
+  ],
+  "equipment": {
+    "gv": [
+      "Máy tính, máy chiếu; GV chép sẵn lên mỗi máy HS: tệp Anh.jpg trong D:\\Truyen tranh và tệp Lich thi dau.docx trong D:\\Tin hoc 3\\Tuan 23.",
+      "Hình SGK đã trích: Hình 58 và sơ đồ Luyện tập 1 (SGK Tin học 3, trang 45).",
+      "Bảng kiểm Luyện tập 1: đủ 8 thư mục; đổi tên Truyen thieu nhi; xoá Vo viet."
+    ],
+    "hs": [
+      "SGK Tin học 3 (Kết nối tri thức với cuộc sống), trang 45.",
+      "Thư mục tên em đã có cây Truyen tranh, Truyen co tich tạo ở tiết 1; sơ đồ thư mục ảnh du lịch đã vẽ."
+    ]
+  },
+  "methods": [
+    "Thực hành theo nhiệm vụ: tìm tệp – tạo cây thư mục – thiết kế thư mục của riêng mình.",
+    "Trò chơi “Đi tìm kho báu” (tìm tệp theo đường đi trên cây thư mục).",
+    "Tự kiểm tra bằng bảng kiểm và nhận xét chéo."
+  ],
+  "activities": [
+    {
+      "minutes": 4,
+      "muc_tieu": "Ôn lại thao tác mở thư mục bằng sản phẩm của chính HS ở tiết 1.",
+      "noi_dung": "Mở This PC, tìm lại thư mục Truyen tranh đã tạo ở tiết trước (Nhiệm vụ 2, SGK tr.43–44) và cho biết bên trong có gì.",
+      "san_pham": "Câu trả lời của HS kèm màn hình đang mở đúng thư mục.",
+      "danh_gia": "GV quan sát nhanh các máy; ghi nhận HS còn lúng túng để hỗ trợ ở Hoạt động 2.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV hỏi: Tiết trước em đã đổi tên và xoá thư mục nào? Hãy mở lại thư mục Truyen tranh của em xem bên trong còn những gì."
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS mở This PC → ổ D: → thư mục lớp → thư mục tên mình → Truyen tranh."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- 2 HS trả lời."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV dẫn dắt: biết đường đi trên cây thư mục thì tìm thấy nhanh thư mục, tệp cần tìm – nội dung Nhiệm vụ 3."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Trong Truyen tranh còn hai thư mục Hoang tu Ech và Trang Quynh (Do-re-mon đã đổi tên, Co-nan đã xoá)."
+      ]
+    },
+    {
+      "minutes": 10,
+      "muc_tieu": "Biết cách tìm một tệp ở thư mục cho trước bằng cách mở lần lượt các thư mục.",
+      "noi_dung": "Nhiệm vụ 3 “Tìm tệp ở thư mục cho trước theo yêu cầu” (SGK tr.45, Hình 58).",
+      "san_pham": "HS mở được tệp Anh.jpg trên máy; nêu được đường đi đến tệp.",
+      "danh_gia": "GV hỏi kiểm tra: “Tệp Danh muc sach.xlsx ở Hình 58 cần mở thư mục nào?”; quan sát máy HS.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV chiếu Hình 58, hỏi: Muốn tìm tệp Anh.jpg phải đi qua những đâu?",
+            {
+              "fig": "58"
+            },
+            "- GV làm mẫu hai bước: nháy ổ D: ở khung bên trái → nháy đúp Truyen tranh ở khung bên phải."
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS thực hiện trên máy, tìm thấy tệp Anh.jpg (GV đã chép sẵn) và nháy đúp mở ảnh.",
+            "- *Mức cơ bản:* tìm được Anh.jpg theo hướng dẫn.",
+            "- *Mức nâng cao:* nói đường đi tới tệp Danh muc sach.xlsx trên Hình 58 và tự tìm lại Anh.jpg chỉ bằng khung bên trái."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- 1 HS thao tác trên máy GV cho cả lớp xem; HS khác nói lại đường đi."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV chốt kiến thức (cột bên phải)."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Đường đi tới Anh.jpg: This PC → ổ D: → Truyen tranh → Anh.jpg.",
+        "- Tệp Danh muc sach.xlsx nằm ngay trong ổ D:, không phải mở thư mục nào.",
+        "**Chốt kiến thức** (theo SGK tr.45): Muốn tìm một tệp, mở cửa sổ This PC rồi lần lượt mở từng thư mục theo nhánh của cây thư mục cho tới khi thấy tệp; có thể mở ở khung bên trái hoặc nháy đúp ở khung bên phải. Mỗi máy có tên thư mục, tệp khác nhau nên cần làm theo hướng dẫn của thầy cô."
+      ]
+    },
+    {
+      "minutes": 14,
+      "muc_tieu": "Thành thạo tạo, đổi tên, xoá thư mục theo sơ đồ cho trước và tìm tệp trên máy đang dùng.",
+      "noi_dung": "Luyện tập 1 và 2 (SGK tr.45): tạo cây thư mục GIA SACH CUA EM, đổi tên Truyen co tich thành Truyen thieu nhi, xoá Vo viet; tìm tệp Lich thi dau.docx do GV chuẩn bị.",
+      "san_pham": "Cây thư mục GIA SACH CUA EM đã chỉnh sửa trong thư mục tên em; câu trả lời đường đi tới tệp Lich thi dau.docx.",
+      "danh_gia": "Bảng kiểm 3 mục; HS tự kiểm tra bằng cách mở từng nhánh trước khi báo GV.",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV chiếu sơ đồ Luyện tập 1, giao yêu cầu: tạo cây thư mục trong thư mục tên em, sau đó đổi tên Truyen co tich thành Truyen thieu nhi và xoá Vo viet.",
+            {
+              "fig": "LT1"
+            },
+            "- Luyện tập 2: tìm tệp Lich thi dau.docx trong ổ D: và cho biết nó nằm trong thư mục nào."
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS làm cá nhân trên máy.",
+            "- *Mức cơ bản:* hoàn thành Luyện tập 1.",
+            "- *Mức nâng cao:* hoàn thành thêm Luyện tập 2 và đếm xem sau khi xoá Vo viet cây còn bao nhiêu thư mục."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- GV chiếu bài 2 HS (một bài đúng, một bài có lỗi đặt sai chỗ) để cả lớp nhận xét."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV nhận xét, tuyên dương; nhắc: tạo thư mục con thì phải mở thư mục mẹ trước."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Cây sau chỉnh sửa: GIA SACH CUA EM → Truyen tho (Tho hoc tro, Truyen thieu nhi, Truyen tranh) và Sach vo (Sach giao khoa).",
+        "- Số thư mục còn lại: 7 (1 thư mục gốc + 2 nhánh + 4 thư mục con).",
+        "- Luyện tập 2: tệp Lich thi dau.docx nằm trong thư mục Tuan 23, thư mục này nằm trong Tin hoc 3 trên ổ D:."
+      ]
+    },
+    {
+      "minutes": 7,
+      "muc_tieu": "Tạo thư mục để sắp xếp ảnh của bản thân một cách hợp lí.",
+      "noi_dung": "Câu Vận dụng (SGK tr.45): tạo thư mục Anh chup và các thư mục con để lưu ảnh của mình, dựa vào sơ đồ đã vẽ ở Bài 8.",
+      "san_pham": "Thư mục Anh chup có ít nhất 3 thư mục con trong thư mục tên em.",
+      "danh_gia": "Nhận xét chéo cặp đôi theo hai câu: tên thư mục có rõ nghĩa không? có thư mục nào trùng tên không?",
+      "steps": [
+        {
+          "name": "Bước 1. Giao nhiệm vụ",
+          "lines": [
+            "- GV gợi ý: chia ảnh theo chủ đề (gia đình, trường học, du lịch) hoặc theo năm."
+          ]
+        },
+        {
+          "name": "Bước 2. HS thực hiện",
+          "lines": [
+            "- HS tạo thư mục trên máy, có thể làm tiếp nhánh con Du lich → Ha Long theo sơ đồ đã vẽ ở nhà."
+          ]
+        },
+        {
+          "name": "Bước 3. Báo cáo, thảo luận",
+          "lines": [
+            "- 2 HS giới thiệu cây thư mục của mình trên máy chiếu."
+          ]
+        },
+        {
+          "name": "Bước 4. Kết luận, nhận định",
+          "lines": [
+            "- GV kết luận: sắp xếp tệp vào thư mục hợp lí giúp tìm nhanh; dặn HS kể với bố mẹ cách sắp xếp ảnh trên máy ở nhà."
+          ]
+        }
+      ],
+      "ket_qua": [
+        "- Ví dụ: Anh chup → Gia dinh, Truong hoc, Du lich; Du lich → Ha Long, Sa Pa.",
+        "- Tên thư mục ngắn, rõ nghĩa, không trùng tên trong cùng một thư mục."
+      ]
+    }
+  ],
+  "rubric": [
+    {
+      "tieu_chi": "Tìm tệp theo yêu cầu",
+      "T": "Tự tìm được Anh.jpg và Lich thi dau.docx, nói đúng đường đi.",
+      "H": "Tìm được Anh.jpg theo hướng dẫn.",
+      "C": "Chưa tìm được tệp."
+    },
+    {
+      "tieu_chi": "Tạo và chỉnh sửa cây GIA SACH CUA EM",
+      "T": "Cây đúng cả 7 thư mục sau khi đổi tên, xoá.",
+      "H": "Cây đúng, còn 1 lỗi đặt sai chỗ hoặc sai tên.",
+      "C": "Từ 2 lỗi trở lên hoặc chưa hoàn thành."
+    },
+    {
+      "tieu_chi": "Thư mục Anh chup",
+      "T": "Có từ 3 thư mục con, có nhánh cấp 2, tên rõ nghĩa.",
+      "H": "Có 2–3 thư mục con.",
+      "C": "Chỉ tạo được thư mục Anh chup."
+    }
+  ]
+}

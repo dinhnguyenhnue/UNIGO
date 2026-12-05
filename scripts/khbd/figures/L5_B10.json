@@ -1,0 +1,83 @@
+{
+ "book": "Tin học 5",
+ "out_dir": "KHBD_Tin_học/Lớp_5/_hinh_SGK/Bai_10",
+ "figures": {
+  "72": {
+   "src": "SGK/Lớp_5/all_extracted_images/p52_img1_2280x3201.jpeg",
+   "box": [
+    1242,
+    1212,
+    2030,
+    1675
+   ],
+   "printed_page": 52,
+   "caption": "Hình 72. Hướng dẫn định dạng văn bản"
+  },
+  "HD_XinChao": {
+   "src": "SGK/Lớp_5/all_extracted_images/p52_img1_2280x3201.jpeg",
+   "box": [
+    250,
+    2495,
+    2020,
+    2830
+   ],
+   "printed_page": 52,
+   "caption": "Các lệnh cần sắp xếp trong Hoạt động “Chương trình Xin chào!”"
+  },
+  "73": {
+   "src": "SGK/Lớp_5/all_extracted_images/p53_img1_2280x3201.jpeg",
+   "box": [
+    1415,
+    195,
+    2070,
+    830
+   ],
+   "printed_page": 53,
+   "caption": "Hình 73. Chương trình “Xin chào!”"
+  },
+  "bang_NV1": {
+   "src": "SGK/Lớp_5/all_extracted_images/p54_img1_2280x3201.jpeg",
+   "box": [
+    425,
+    495,
+    1825,
+    1300
+   ],
+   "printed_page": 54,
+   "caption": "Bảng hành động – lệnh của Nhiệm vụ 1"
+  },
+  "bang_NV2": {
+   "src": "SGK/Lớp_5/all_extracted_images/p55_img1_2280x3201.jpeg",
+   "box": [
+    262,
+    212,
+    1505,
+    942
+   ],
+   "printed_page": 55,
+   "caption": "Bảng hành động – lệnh của Nhiệm vụ 2"
+  },
+  "74": {
+   "src": "SGK/Lớp_5/all_extracted_images/p55_img1_2280x3201.jpeg",
+   "box": [
+    1620,
+    205,
+    2075,
+    1418
+   ],
+   "printed_page": 55,
+   "caption": "Hình 74. Chương trình mèo di chuyển"
+  },
+  "75": {
+   "src": "SGK/Lớp_5/all_extracted_images/p55_img1_2280x3201.jpeg",
+   "box": [
+    1395,
+    1805,
+    2075,
+    2392
+   ],
+   "printed_page": 55,
+   "caption": "Hình 75. Chương trình điều khiển nhân vật mèo"
+  }
+ }
+}
