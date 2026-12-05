@@ -1552,7 +1552,7 @@ function gMatch(s){
       clearTimeout(clearError);rejected=null;ab.forEach(b=>b.classList.remove("is-wrong"));const xp=s.ans(t,true,1);streak++;left--;matched.push(t);
       [qb.get(t),ab.get(t)].forEach(b=>{b.classList.remove("sel");b.classList.add("ok");b.style.setProperty("--match-color",colors[set.indexOf(t)]);b.setAttribute("aria-pressed","false");b.querySelector(".match-label").textContent=(set.indexOf(t)+1)+" ✓";b.disabled=true});sel=null;
       announce("Nối đúng! +"+xp+" XP."+(streak>1?" Em đã ghép đúng "+streak+" cặp liên tiếp!":""),"ok");progress();redraw();
-      if(!left){const f=el("div","fb ok"),nb=el("button","btn",s.ok.size===s.n?"Mở báu vật ▶":"Lượt tiếp theo ▶");nb.type="button";nb.onclick=()=>{if(s.ok.size===s.n){nb.disabled=true;nb.textContent="✨ Đang mở báu vật…";nb.setAttribute("aria-busy","true")}round()};f.append(el("b",null,"✨ Đã nối trọn vẹn "+set.length+" cặp!"),nb);fb.append(f);nb.focus({preventScroll:true})}
+      if(!left){const f=el("div","fb ok"),nb=el("button","btn",s.ok.size===s.n?"Xem kết quả ▶":"Lượt tiếp theo ▶");nb.type="button";nb.onclick=()=>{if(s.ok.size===s.n){nb.disabled=true;nb.textContent="✨ Đang tính kết quả…";nb.setAttribute("aria-busy","true")}round()};f.append(el("b",null,"✨ Đã nối trọn vẹn "+set.length+" cặp!"),nb);fb.append(f);nb.focus({preventScroll:true})}
       else cq.querySelector(".opt:not(:disabled)").focus({preventScroll:true});
     };
     set.forEach((q,j)=>{
