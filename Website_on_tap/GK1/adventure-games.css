@@ -81,7 +81,7 @@
 @keyframes gm-oar{to{transform:rotate(28deg)}}
 @media(max-width:480px){.gm-scene-caption{font-size:.78rem;padding:8px 10px}.gm-scene-status{font-size:.82rem;padding:8px 10px}.gm-scene>svg{min-height:168px}.gm-target-tag{top:2px}.nc{min-width:0}.node{grid-template-columns:42px minmax(0,1fr);gap:10px}.pin{width:42px;height:42px}.node:not(:last-child)::before{left:19px}}
 @media(max-width:560px){.gm-checkpoint-dialog{place-items:end center;padding:12px}.gm-checkpoint-dialog .adv-qc{max-height:76dvh}.gm-obstacle{grid-template-columns:minmax(0,1fr)}.gm-obstacle .btn{grid-column:1;grid-row:auto;justify-self:start}}
-@media(prefers-reduced-motion:reduce){.gm-scene *,.adv-foe svg{animation:none!important;transition:none!important}}
+@media(prefers-reduced-motion:reduce){.gm-scene :not(.gm-target *),.adv-foe svg{animation:none!important;transition:none!important}}
 
 /* Mảnh ghép: tranh bí mật phủ kín khung */
 .pz-pic{position:absolute;inset:0}
@@ -117,3 +117,24 @@
 @keyframes vr-pulse{50%{opacity:.55}}
 @keyframes vr-hurt{0%,60%{stroke:#ef4444;opacity:1}}
 @keyframes vr-flow{to{stroke-dashoffset:-70}}
+.pz-hint{margin:0 auto 10px;max-width:480px;text-align:center;font-weight:700;color:var(--ac-deep,#0f3d7a)}
+.pz-sway{animation:pz-sway 3s ease-in-out infinite}
+@keyframes pz-sway{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+.pz-burst{animation:pz-burst 1.8s ease-out infinite}
+@keyframes pz-burst{0%{transform:scale(.2);opacity:0}30%{opacity:1}100%{transform:scale(1.15);opacity:0}}
+.pz-snow{animation:pz-fall 6s linear infinite}.pz-snow.b{animation-delay:-3s}
+@keyframes pz-fall{0%{transform:translateY(-30px);opacity:0}15%,85%{opacity:1}100%{transform:translateY(70px);opacity:0}}
+.pz-hop{animation:pz-hop 1.4s ease-in-out infinite}
+@keyframes pz-hop{0%,60%,100%{transform:translateY(0)}30%{transform:translateY(-14px)}}
+.pz-float{animation:pz-float 3s ease-in-out infinite}
+@keyframes pz-float{50%{transform:translate(8px,-10px)}}
+.pz-swim{animation:pz-swim 6s ease-in-out infinite alternate}
+@keyframes pz-swim{to{transform:translateX(-50px)}}
+.pz-rise{animation:pz-rise 4s linear infinite}
+@keyframes pz-rise{0%{transform:translateY(40px);opacity:0}20%{opacity:.9}100%{transform:translateY(-90px);opacity:0}}
+.pz-glow{animation:pz-glow 3s ease-in-out infinite}
+@keyframes pz-glow{50%{opacity:.08}}
+.pz-flame{transform-box:fill-box;transform-origin:top center;animation:pz-flame .25s ease-in-out infinite alternate}
+@keyframes pz-flame{to{transform:scaleY(1.4)}}
+.pz-spin{animation:pz-spin 30s linear infinite}
+.dl1{animation-delay:-0.5s}.dl2{animation-delay:-1.0s}.dl3{animation-delay:-1.5s}.dl4{animation-delay:-2.0s}.dl5{animation-delay:-2.5s}.dl6{animation-delay:-3.0s}.dl7{animation-delay:-3.5s}.dl8{animation-delay:-4.0s}

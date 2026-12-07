@@ -131,7 +131,7 @@ body{background:radial-gradient(900px 420px at 90% -8%,var(--g1),transparent 62%
 @media (max-width:480px){.topbar{flex-direction:column;align-items:stretch}.tools{justify-content:flex-start;gap:6px}.tools .btn{flex:1 1 auto;padding:6px 10px;font-size:.84rem}.idgrid{grid-template-columns:1fr}.grades{gap:8px}.grade{min-height:56px;font-size:1.4rem}}
 .qimg{display:block;margin:.7rem 0 .15rem}.qimg svg{display:block;max-width:100%;height:auto;border-radius:8px}.match-card .qimg{margin:.35rem 0 0}.match-card .qimg svg{max-height:64px;width:auto}
 </style>
-<link rel="stylesheet" href="adventure-games.css?v=virus-1">
+<link rel="stylesheet" href="adventure-games.css?v=pz-themes-1">
 <link rel="stylesheet" href="matching-game.css">
 </head>
 <body>
@@ -1081,7 +1081,7 @@ function checkpointRoute(s,kind,art,labels,setup){
 // Mỗi con giữ một câu hỏi cố định. Chia khu để hình và nút chạm đủ lớn trên điện thoại.
 function playAnimalScene(s,kind,art,config,setup){
   const L=lvShell(s),scene=el("div","gm-scene gm-scene-"+kind);
-  const stage=el("div","gm-animal-stage"),panel=el("div","gm-q");
+  const stage=el("div","gm-animal-stage");
   stage.innerHTML='<svg class="gm-landscape" viewBox="0 0 720 340" aria-hidden="true">'+GAME_SKY+art+'</svg>';
   const svg=stage.firstElementChild,actor=svg.querySelector(".gm-actor"),draw=setup(svg);
   actor.setAttribute("visibility","hidden");
@@ -1094,12 +1094,13 @@ function playAnimalScene(s,kind,art,config,setup){
   // Hiện tất cả con vật cùng lúc: tự chia lưới theo số câu của màn.
   const cols=s.n<=4?2:s.n<=9?3:4,rowCount=Math.ceil(s.n/cols),[y0,y1]=config.rows;
   const spread=cols===2&&rowCount<=2?1:rowCount>=3||cols>=4?.66:.8;
-  const colX=cols===2?[300,560]:Array.from({length:cols},(_,c)=>290+c*(340/(cols-1)));
+  const colX=cols===2?[300,560]:Array.from({length:cols},(_,c)=>300+c*(300/(cols-1)));
   const rowY=rowCount<2?[y1]:Array.from({length:rowCount},(_,r)=>(rowCount>2?y0-24:y0)+r*((y1-(rowCount>2?y0-24:y0))/(rowCount-1)));
-  const sway=cols===2?46:cols===3?24:14;
+  // Cả hàng bơi/đi cùng nhịp nên có thể đi xa mà không đè lên con bên cạnh.
+  const sway=cols===2?70:cols===3?55:38;
   const steadyTarget=matchMedia("(hover: hover)").matches
     ?".gm-target:is(:hover,:focus-visible)":".gm-target:focus-visible";
-  let active=null,paused=reduce,elapsed=0,last=0,frame=0,animating=false;
+  let active=null,paused=false,elapsed=0,last=0,frame=0,animating=false;
   const colors=["#fbbf24","#fb923c","#5eead4","#fda4af"];
   const size=(kind==="fish"?1.02:.8)*spread;
   const animals=s.pool.map((q,index)=>{
@@ -1126,12 +1127,12 @@ function playAnimalScene(s,kind,art,config,setup){
     pause.setAttribute("aria-pressed",String(paused));stage.classList.toggle("is-paused",paused);
   }
   pause.onclick=()=>{paused=!paused;paintPause();if(!paused)startMotion()};
-  if(!reduce)controls.append(pause);
+  controls.append(pause);
   caption.append(el("span",null,config.route),count);
   scene.append(stage,caption,status);
   L.card.append(scene);
   if(controls.childElementCount)L.card.append(controls);
-  L.card.append(panel);view(L.w,L.h);
+  view(L.w,L.h);
   paintPause();renderTargets();updateCount();startMotion();
 
   function setStatus(message,state=""){
@@ -1140,14 +1141,14 @@ function playAnimalScene(s,kind,art,config,setup){
   function updateCount(){count.textContent=s.ok.size+"/"+s.n+" "+config.counter}
   function place(item){
     const col=(item.n-1)%cols,row=Math.floor((item.n-1)/cols);
-    const wave=elapsed*(kind==="fish"?.00125:.00155)+item.n*1.37;
+    const wave=elapsed*(kind==="fish"?.0016:.0012)+row*1.9;
     const x=colX[col];
     const y=rowY[row];
     const recovery=item.escape?Math.max(0,1-(elapsed-item.escape.at)/1300):0;
     const motion=Math.sin(wave);
     const dir=recovery>.45?item.escape.dir:paused&&elapsed===0?1:Math.cos(wave)>0?-1:1;
     const idleX=x+motion*sway;
-    item.pose={idleX,x:idleX+(item.escape?.dx||0)*recovery,y:y+Math.sin(wave*1.9)*4,dir};
+    item.pose={idleX,x:idleX+(item.escape?.dx||0)*recovery,y:y+Math.sin(wave*1.9+item.n*1.37)*6,dir};
     item.button.style.left=(item.pose.x+item.offsetX*dir)/7.2+"%";
     item.button.style.top=(item.pose.y+item.offsetY)/3.4+"%";
     item.sprite.classList.toggle("faces-right",dir<0);
@@ -1175,11 +1176,6 @@ function playAnimalScene(s,kind,art,config,setup){
     };
     frame=requestAnimationFrame(tick);
   }
-  function focusNext(){
-    panel.replaceChildren();
-    const next=animals.find(item=>!item.button.hidden);
-    if(next){next.button.focus({preventScroll:true});scene.scrollIntoView({block:"nearest"})}
-  }
   function openQuestion(item){
     if(active||animating||s.ok.has(item.q.i))return;
     laugh.hidden=true;
@@ -1188,41 +1184,14 @@ function playAnimalScene(s,kind,art,config,setup){
     item.button.classList.add("is-selected");
     const name=config.animal+" số "+item.n;
     setStatus("Em đã chọn "+name.toLowerCase()+".");
-    const h=qh(item.q),feedback=el("div");
-    h.tabIndex=-1;
-    const options=(item.q.practice?qPractice:qOpts)(item.q,correct=>{
-      back.remove();
-      const xp=s.ans(item.q,correct,true);
-      const nextLabel=correct?(s.ok.size===s.n?"Xem kết quả":"Chọn con khác"):"Thử lại "+name.toLowerCase();
-      const [result,next]=fbk(item.q,correct,xp,nextLabel,()=>{
-        if(correct){
-          if(s.ok.size===s.n)lvWin(s);else focusNext();
-        }else{clearSelection();openQuestion(item)}
-      }," Em có thể thử lại con này.");
-      feedback.replaceChildren(result);
-      let choose;
-      if(!correct){
-        choose=el("button","btn sec","Chọn con khác");
-        choose.type="button";choose.onclick=()=>{clearSelection();focusNext()};
-        result.append(choose);
-      }
-      next.disabled=true;
-      if(choose)choose.disabled=true;
-      animateAttempt(item,correct,()=>{
-        next.disabled=false;
-        if(choose)choose.disabled=false;
-        next.focus({preventScroll:s.ok.size!==s.n});
+    qDlg(s,item.q,config.icon+" "+name,r=>{
+      if(r==null){clearSelection();setStatus(config.start);item.button.focus({preventScroll:true});return}
+      animateAttempt(item,r,()=>{
+        if(r&&s.ok.size===s.n){lvWin(s);return}
+        (r?animals.find(a=>!a.button.hidden):item)?.button.focus({preventScroll:true});
       });
-    });
-    const back=el("button","btn sec sm","Chọn con khác");
-    back.type="button";back.onclick=()=>{clearSelection();setStatus(config.start);focusNext()};
-    panel.replaceChildren(el("span","chip",name),h,options.box,back,feedback);
-    panel.onkeydown=event=>{
-      if(options.locked())return;
-      if(event.key==="Escape"){event.preventDefault();back.click();return}
-      keyPick(event,options.pick);
-    };
-    (item.q.practice?panel.querySelector(".gm-practice-input"):h).focus();say(item.q.s);
+    },{evaluate:ok=>s.ans(item.q,ok,true),onDefer:()=>{},
+      action:ok=>ok?config.pull:"Đóng",retryText:" Em có thể chọn lại con này."});
   }
   function clearSelection(){
     if(active)active.button.classList.remove("is-selected");
@@ -1259,14 +1228,14 @@ function playAnimalScene(s,kind,art,config,setup){
       scene.classList.remove("is-moving","is-escape");
       actor.setAttribute("visibility","hidden");
       draw(null,0,0);
-      if(!correct&&!reduce&&!paused)item.escape={dx:origin.x-origin.idleX+flight,at:elapsed,dir:escapeDir};
+      if(!correct&&!paused)item.escape={dx:origin.x-origin.idleX+flight,at:elapsed,dir:escapeDir};
       animating=false;clearSelection();updateCount();
       const complete=s.ok.size===s.n;
       scene.classList.toggle("is-complete",complete);
       if(correct)setStatus(complete?config.end:config.success(item.n),"success");
       done();
     };
-    if(reduce||paused){finish();return}
+    if(paused){finish();return}
     draw(origin,0,0);
     scene.scrollIntoView({block:"nearest"});
     const move=now=>{
@@ -1322,7 +1291,7 @@ function gFish(s){
   <path class="gm-splash" d="M17-25l-6-9m26 5 6-10M-9-12l-10-4m80 2 9-6" stroke="#e0f2fe" stroke-width="4" stroke-linecap="round"/>
   </g></g>
   <path d="M182 211h39l-6 18h-28z" fill="#d97706" stroke="#78350f" stroke-width="3"/><path d="M189 211q5-17 14-17t12 17" fill="none" stroke="#78350f" stroke-width="3"/>
-  `,{animal:"Cá",counter:"cá trong giỏ",bounds:[-14,-32,96,64],rows:[216,307],route:"Hồ cá",start:"Chọn một con cá để mở câu hỏi.",moving:n=>"ROBO đang giằng co với cá số "+n+"…",success:n=>"Đã đưa cá số "+n+" vào giỏ!",retry:n=>"Hehe, hụt rồi! Cá số "+n+" đã xổng ra. Em có thể câu lại.",end:"Tất cả cá đã vào giỏ!"},svg=>{
+  `,{animal:"Cá",icon:"🎣",pull:"Kéo cá vào giỏ ▶",counter:"cá trong giỏ",bounds:[-14,-32,96,64],rows:[216,307],route:"Hồ cá",start:"Chọn một con cá để mở câu hỏi.",moving:n=>"ROBO đang giằng co với cá số "+n+"…",success:n=>"Đã đưa cá số "+n+" vào giỏ!",retry:n=>"Hehe, hụt rồi! Cá số "+n+" đã xổng ra. Em có thể câu lại.",end:"Tất cả cá đã vào giỏ!"},svg=>{
     const actor=svg.querySelector(".gm-actor"),rod=svg.querySelector(".gm-rod"),line=svg.querySelector(".gm-line");
     return(from,p,t,attached=true)=>{
       const tipX=282-35*p-24*t,tipY=104-18*p+28*t;
@@ -1369,7 +1338,7 @@ function gCow(s){
   <path d="M-27-18h4m12 0h4" stroke="#493a34" stroke-width="3" stroke-linecap="round"/><circle cx="-13" cy="-36" r="3.5" fill="#332a23"/>
   <path d="M5-33 17-17" stroke="#d97706" stroke-width="5"/><circle cx="10" cy="-25" r="4" fill="#fff0c0" stroke="#754322" stroke-width="2"/>
   <g class="gm-dust" fill="#f7dfab"><circle cx="73" cy="27" r="10"/><circle cx="90" cy="22" r="7"/><circle cx="3" cy="27" r="6"/></g></g></g>
-  `,{animal:"Bò",counter:"bò về chuồng",bounds:[-38,-70,157,104],rows:[198,310],route:"Đồng cỏ",start:"Chọn một con bò để mở câu hỏi.",moving:n=>"Dây căng rồi… ROBO đang giằng co với bò số "+n+"!",success:n=>"Bò số "+n+" đã về chuồng!",retry:n=>"Hehe, hụt rồi! Bò số "+n+" đã xổng ra. Em có thể bắt lại.",end:"Tất cả bò đã về chuồng!",lasso:true},svg=>{
+  `,{animal:"Bò",icon:"🐄",pull:"Kéo bò về chuồng ▶",counter:"bò về chuồng",bounds:[-38,-70,157,104],rows:[198,310],route:"Đồng cỏ",start:"Chọn một con bò để mở câu hỏi.",moving:n=>"Dây căng rồi… ROBO đang giằng co với bò số "+n+"!",success:n=>"Bò số "+n+" đã về chuồng!",retry:n=>"Hehe, hụt rồi! Bò số "+n+" đã xổng ra. Em có thể bắt lại.",end:"Tất cả bò đã về chuồng!",lasso:true},svg=>{
     const actor=svg.querySelector(".gm-actor"),arm=svg.querySelector(".gm-pull-arm");
     const ropes=svg.querySelectorAll(".gm-line,.gm-rope-shadow");
     const loop=svg.querySelector(".gm-lasso"),tug=svg.querySelector(".gm-tug"),knob=svg.querySelector(".gm-tug-knob");
@@ -1520,17 +1489,142 @@ function gRace(s){
   });
 }
 // Tranh bí mật phủ kín khung: tia sáng xoay, rương báu nhún, ROBO vẫy tay, tên báu vật trên dải băng
-function pzArt(i){
-  const h=(i*47+195)%360,rays=Array.from({length:12},(_,k)=>`<path d="M240 185 L${240+420*Math.cos(k*Math.PI/6)} ${185+420*Math.sin(k*Math.PI/6)} L${240+420*Math.cos(k*Math.PI/6+.26)} ${185+420*Math.sin(k*Math.PI/6+.26)}Z"/>`).join("");
+// Tranh bí mật cho Mảnh ghép: mỗi lần chơi bốc ngẫu nhiên một chủ đề (không lặp lại bức vừa xem).
+const pzRays=(cx,cy,n=12)=>Array.from({length:n},(_,k)=>{const a=k*2*Math.PI/n,b=a+Math.PI/n*.55,p=t=>(cx+500*Math.cos(t)).toFixed(1)+" "+(cy+500*Math.sin(t)).toFixed(1);return`<path d="M${cx} ${cy}L${p(a)}L${p(b)}Z"/>`}).join("");
+const pzFlower=(x,y,r,c,k="#f59e0b")=>`<g transform="translate(${x} ${y})">${[0,72,144,216,288].map(a=>`<ellipse rx="${r*.55}" ry="${r}" cy="${-r*.8}" transform="rotate(${a})" fill="${c}"/>`).join("")}<circle r="${r*.42}" fill="${k}"/></g>`;
+const pzBurst=(x,y,r,c,d=0)=>`<g class="pz-burst${pzD(d)}" transform-origin="${x} ${y}" stroke="${c}" stroke-width="3" stroke-linecap="round">${Array.from({length:12},(_,k)=>{const a=k*Math.PI/6;return`<path d="M${(x+r*.35*Math.cos(a)).toFixed(1)} ${(y+r*.35*Math.sin(a)).toFixed(1)}L${(x+r*Math.cos(a)).toFixed(1)} ${(y+r*Math.sin(a)).toFixed(1)}"/>`}).join("")}</g>`;
+const pzLantern=(x,y,s,c="#dc2626",d=0,top=0)=>`<g class="pz-sway${pzD(d)}" transform-origin="${x} ${top}"><path d="M${x} ${top}V${y-22*s}" stroke="#fbbf24" stroke-width="2"/><rect x="${x-9*s}" y="${y-24*s}" width="${18*s}" height="${6*s}" rx="2" fill="#f59e0b"/><ellipse cx="${x}" cy="${y}" rx="${22*s}" ry="${19*s}" fill="${c}" stroke="#7f1d1d" stroke-width="2"/><path d="M${x} ${y-19*s}V${y+19*s}M${x-12*s} ${y-15*s}Q${x-20*s} ${y} ${x-12*s} ${y+15*s}M${x+12*s} ${y-15*s}Q${x+20*s} ${y} ${x+12*s} ${y+15*s}" fill="none" stroke="#fbbf24" stroke-width="1.6" opacity=".8"/><rect x="${x-9*s}" y="${y+18*s}" width="${18*s}" height="${6*s}" rx="2" fill="#f59e0b"/><path d="M${x} ${y+24*s}v${16*s}" stroke="#fbbf24" stroke-width="${3*s}"/></g>`;
+const pzStarPath=(x,y,R,r=R*.45)=>"M"+Array.from({length:10},(_,k)=>{const a=-Math.PI/2+k*Math.PI/5,d=k%2?r:R;return(x+d*Math.cos(a)).toFixed(1)+" "+(y+d*Math.sin(a)).toFixed(1)}).join("L")+"Z";
+const pzDots=(n,c,maxY=330,cls="pz-star")=>Array.from({length:n},(_,k)=>`<circle class="${cls}${k%2?" b":""}" cx="${(k*97+31)%480}" cy="${(k*61+17)%maxY}" r="${1.2+k%3}" fill="${c}"/>`).join("");
+const pzBanner=(t,c)=>`<path d="M90 20h300l-16 23 16 23H90l16-23Z" fill="${c}" stroke="#fff" stroke-width="2"/><text x="240" y="51" text-anchor="middle" font-size="22" font-weight="800" fill="#fff" font-family="'Be Vietnam Pro',system-ui,sans-serif">${t}</text>`;
+const pzD=d=>" dl"+Math.round(Math.abs(d)*2)%9;
+const pzSvg=body=>`<svg viewBox="0 0 480 360" preserveAspectRatio="xMidYMid slice">${body}</svg>`;
+function pzTreasure(i){
+  const h=(i*47+195)%360,name=LOOT[i%LOOT.length].replace(/[<&]/g,"");
   const dots=Array.from({length:26},(_,k)=>`<circle cx="${(k*97)%480}" cy="${(k*61)%330}" r="${3+k%4}" fill="${["#fde68a","#6ee7b7","#7dd3fc","#fdba74"][k%4]}"/>`).join("");
-  const name=LOOT[i%LOOT.length].replace(/[<&]/g,"");
-  return`<svg viewBox="0 0 480 360" preserveAspectRatio="xMidYMid slice"><defs><radialGradient id="pz-sky${i}"><stop offset="0" stop-color="hsl(${h} 85% 72%)"/><stop offset="1" stop-color="hsl(${h} 70% 32%)"/></radialGradient></defs>
-  <rect width="480" height="360" fill="url(#pz-sky${i})"/><g class="pz-rays" fill="#fff" opacity=".16">${rays}</g><g class="pz-dots">${dots}</g>
+  return pzSvg(`<defs><radialGradient id="pz-sky${i}"><stop offset="0" stop-color="hsl(${h} 85% 72%)"/><stop offset="1" stop-color="hsl(${h} 70% 32%)"/></radialGradient></defs>
+  <rect width="480" height="360" fill="url(#pz-sky${i})"/><g class="pz-rays" fill="#fff" opacity=".16">${pzRays(240,185)}</g><g class="pz-dots">${dots}</g>
   <path d="M0 290Q120 245 240 270T480 262V360H0Z" fill="#047857"/><path d="M0 312Q140 282 270 300T480 296V360H0Z" fill="#065f46"/>
   <g class="pz-chest"><ellipse cx="240" cy="292" rx="88" ry="12" fill="#022c22" opacity=".35"/>${CHEST(1).replace("<svg ",'<svg x="160" y="160" width="160" height="133" ')}</g>
   <g class="pz-bot">${BOT("happy").innerHTML.replace('width="72" height="84"','x="40" y="180" width="96" height="112"')}</g>
-  <g fill="#fde68a"><path class="pz-star" d="M392 120l8 18 19 2-14 13 4 19-17-10-17 10 4-19-14-13 19-2z"/><path class="pz-star b" d="M80 70l6 13 14 2-10 9 3 14-13-7-12 7 2-14-10-9 14-2z"/></g>
-  <path d="M110 22h260l-16 22 16 22H110l16-22Z" fill="#b45309"/><text x="240" y="51" text-anchor="middle" font-size="22" font-weight="800" fill="#fff" font-family="'Be Vietnam Pro',system-ui,sans-serif">${name}</text></svg>`;
+  <g fill="#fde68a"><path class="pz-star" d="${pzStarPath(392,140,20)}"/><path class="pz-star b" d="${pzStarPath(80,90,15)}"/></g>
+  ${pzBanner(name,"#b45309")}`);
+}
+function pzTet(){
+  const mai=[[70,118,10],[104,98,9],[138,126,9],[40,150,8],[160,96,8],[88,150,8],[26,116,7],[120,74,7]].map(([x,y,r])=>pzFlower(x,y,r,"#facc15","#ea580c")).join("");
+  const dao=[[410,118,10],[378,98,9],[446,150,9],[350,128,8],[428,84,8],[392,150,8],[456,110,7]].map(([x,y,r])=>pzFlower(x,y,r,"#f9a8d4","#be185d")).join("");
+  const envelope=(x,y,r)=>`<g transform="translate(${x} ${y}) rotate(${r})"><rect x="-17" y="-23" width="34" height="46" rx="3" fill="#dc2626" stroke="#fde68a" stroke-width="2.5"/><path d="M-17-10 0 2 17-10" fill="none" stroke="#fde68a" stroke-width="2"/><circle cy="2" r="7" fill="#fbbf24"/><circle cy="2" r="3" fill="#dc2626"/></g>`;
+  return pzSvg(`<defs><radialGradient id="pz-tet" cx=".5" cy=".35"><stop offset="0" stop-color="#f87171"/><stop offset="1" stop-color="#7f1d1d"/></radialGradient></defs>
+  <rect width="480" height="360" fill="url(#pz-tet)"/><g class="pz-rays" fill="#fde68a" opacity=".12">${pzRays(240,150)}</g>
+  ${pzBurst(240,128,34,"#fde047")}${pzBurst(160,200,20,"#fb923c",.6)}${pzBurst(330,196,22,"#fef9c3",1.1)}
+  <g stroke="#78350f" stroke-linecap="round" fill="none"><path d="M90 246Q82 190 70 118M90 246Q112 180 160 96M88 214Q60 184 40 150M96 204Q122 166 138 126M86 190Q100 140 104 98M70 118Q60 112 26 116M104 98 120 74" stroke-width="4"/>
+  <path d="M390 246Q398 190 410 118M390 246Q366 180 350 128M392 214Q420 184 446 150M386 200Q372 140 378 98M410 118Q420 96 428 84M410 118 456 110M392 186Q394 166 392 150" stroke-width="4"/></g>
+  <g class="pz-sway" transform-origin="90 246">${mai}</g><g class="pz-sway${pzD(-1.5)}" transform-origin="390 246">${dao}</g>
+  ${pzLantern(196,112,1,"#dc2626",0,66)}${pzLantern(284,112,1,"#dc2626",-1.4,66)}
+  <path d="M0 288h480v72H0Z" fill="#7c2d12"/><path d="M0 288h480v9H0Z" fill="#9a3412"/>
+  <path d="M68 292q-10-30 8-50h28q18 20 8 50Z" fill="#1d4ed8" stroke="#1e3a8a" stroke-width="3"/><path d="M372 292q-10-30 8-50h28q18 20 8 50Z" fill="#0f766e" stroke="#134e4a" stroke-width="3"/>
+  <g class="pz-chest"><rect x="204" y="226" width="72" height="62" rx="5" fill="#15803d" stroke="#14532d" stroke-width="3"/><path d="M228 226v62M252 226v62M204 247h72M204 267h72" stroke="#fef3c7" stroke-width="3"/></g>
+  ${envelope(158,268,-14)}${envelope(322,268,12)}${envelope(296,300,-6)}
+  ${pzBanner("Chúc mừng năm mới","#b91c1c")}`);
+}
+function pzXmas(){
+  const snow=cls=>`<g class="pz-snow${cls}" fill="#fff">${Array.from({length:22},(_,k)=>`<circle cx="${(k*83+(cls?40:11))%480}" cy="${(k*47+(cls?25:70))%270}" r="${1.6+k%3}"/>`).join("")}</g>`;
+  const ornaments=[[300,140,"#ef4444"],[338,150,"#facc15"],[285,186,"#38bdf8"],[352,196,"#f472b6"],[320,176,"#facc15"],[266,238,"#facc15"],[300,228,"#ef4444"],[344,240,"#38bdf8"],[378,232,"#f472b6"]].map(([x,y,c],k)=>`<circle class="pz-star${k%2?" b":""}" cx="${x}" cy="${y}" r="6.5" fill="${c}" stroke="#fff" stroke-width="1.5"/>`).join("");
+  const gift=(x,y,w,h,c,r)=>`<g><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="3" fill="${c}" stroke="#1e293b" stroke-width="2"/><path d="M${x+w/2} ${y}v${h}M${x} ${y+h*.4}h${w}" stroke="${r}" stroke-width="5"/><path d="M${x+w/2} ${y}q-14-14-16 0zm0 0q14-14 16 0z" fill="${r}"/></g>`;
+  return pzSvg(`<defs><linearGradient id="pz-xmas" x2="0" y2="1"><stop stop-color="#0b1d4a"/><stop offset="1" stop-color="#1e40af"/></linearGradient></defs>
+  <rect width="480" height="360" fill="url(#pz-xmas)"/>${pzDots(24,"#fef9c3",200)}
+  <circle cx="64" cy="104" r="28" fill="#fef3c7"/><circle cx="76" cy="96" r="25" fill="#0f2357"/>
+  ${snow("")}${snow(" b")}
+  <path d="M0 276Q120 250 240 268T480 262V360H0Z" fill="#f8fafc"/><path d="M0 310Q160 288 300 304T480 298V360H0Z" fill="#dbeafe"/>
+  <rect x="308" y="256" width="24" height="30" fill="#78350f"/>
+  <path d="M320 84 268 160H372Z" fill="#16a34a" stroke="#14532d" stroke-width="3"/><path d="M320 118 254 210H386Z" fill="#15803d" stroke="#14532d" stroke-width="3"/><path d="M320 156 238 262H402Z" fill="#166534" stroke="#14532d" stroke-width="3"/>
+  <path d="M290 148Q320 166 352 150M272 200Q320 222 368 198M256 250Q320 272 386 246" fill="none" stroke="#fde047" stroke-width="3" stroke-dasharray="2 5" stroke-linecap="round"/>
+  ${ornaments}<path class="pz-star" d="${pzStarPath(320,80,18)}" fill="#facc15" stroke="#fff" stroke-width="2"/>
+  ${gift(226,256,40,34,"#dc2626","#facc15")}${gift(392,262,34,28,"#2563eb","#fff")}${gift(268,272,30,24,"#a855f7","#fde047")}
+  <g class="pz-float"><circle cx="120" cy="264" r="34" fill="#fff" stroke="#cbd5e1" stroke-width="3"/><circle cx="120" cy="214" r="25" fill="#fff" stroke="#cbd5e1" stroke-width="3"/><circle cx="120" cy="174" r="19" fill="#fff" stroke="#cbd5e1" stroke-width="3"/>
+  <rect x="100" y="152" width="40" height="6" rx="2" fill="#1e293b"/><rect x="108" y="126" width="24" height="28" rx="2" fill="#1e293b"/><rect x="108" y="146" width="24" height="5" fill="#dc2626"/>
+  <circle cx="113" cy="170" r="2.6" fill="#1e293b"/><circle cx="127" cy="170" r="2.6" fill="#1e293b"/><path d="M120 176l16 4-16 3Z" fill="#f97316"/>
+  <path d="M100 192q20 10 40 0l3 9q-23 9-46 0Z" fill="#dc2626"/><path d="M134 198l8 22-9 2-5-20Z" fill="#b91c1c"/>
+  <circle cx="120" cy="208" r="3" fill="#1e293b"/><circle cx="120" cy="222" r="3" fill="#1e293b"/><path d="M96 210 66 190m4 4-8 2m110 18 30-20m-4 4 8 2" stroke="#78350f" stroke-width="4" stroke-linecap="round"/></g>
+  ${pzBanner("Giáng sinh an lành","#b91c1c")}`);
+}
+function pzEaster(){
+  const egg=(x,y,s,c1,c2,r)=>`<g transform="translate(${x} ${y}) rotate(${r}) scale(${s})"><ellipse rx="16" ry="21" fill="${c1}" stroke="#475569" stroke-width="1.5"/><path d="M-15-4-10-9-5-4 0-9 5-4 10-9 15-4" fill="none" stroke="${c2}" stroke-width="3" stroke-linejoin="round"/><circle cx="-7" cy="8" r="2.6" fill="${c2}"/><circle cy="10" r="2.6" fill="${c2}"/><circle cx="7" cy="8" r="2.6" fill="${c2}"/><path d="M-11-13h22" stroke="#fff" stroke-width="2.5" opacity=".7"/></g>`;
+  const flowers=[[30,300,"#f472b6"],[64,318,"#facc15"],[214,312,"#a78bfa"],[452,312,"#fb7185"],[420,326,"#facc15"],[246,330,"#f472b6"]].map(([x,y,c],k)=>`<g class="pz-sway${pzD(-k*.5)}" transform-origin="${x} ${y+30}"><path d="M${x} ${y}v30" stroke="#15803d" stroke-width="3"/>${pzFlower(x,y,8,c,"#fde047")}</g>`).join("");
+  const fly=(x,y,c,d)=>`<g class="pz-float${pzD(d)}"><path d="M${x} ${y}q-14-16-18 0 4 12 18 0zm0 0q14-16 18 0-4 12-18 0z" fill="${c}" stroke="#4c1d95" stroke-width="1.5"/><path d="M${x} ${y-6}v12" stroke="#4c1d95" stroke-width="2.5"/></g>`;
+  return pzSvg(`<defs><linearGradient id="pz-easter" x2="0" y2="1"><stop stop-color="#bae6fd"/><stop offset="1" stop-color="#fef9c3"/></linearGradient></defs>
+  <rect width="480" height="360" fill="url(#pz-easter)"/>
+  <g class="pz-spin" transform-origin="410 110" fill="#fde047" opacity=".35">${pzRays(410,110,10)}</g><circle cx="410" cy="110" r="30" fill="#fde047" stroke="#facc15" stroke-width="4"/>
+  <path d="M40 120q10-14 26-6 14-8 22 6 10 2 6 12H34q-6-8 6-12Z" fill="#fff" opacity=".9"/><path d="M250 92q10-12 24-5 12-7 20 5 9 2 5 10h-55q-5-7 6-10Z" fill="#fff" opacity=".85"/>
+  <path d="M0 232Q120 196 240 224T480 214V360H0Z" fill="#86efac"/><path d="M0 276Q150 246 300 268T480 258V360H0Z" fill="#4ade80"/>
+  ${fly(330,150,"#f9a8d4",0)}${fly(200,130,"#fde68a",-1.2)}
+  <g class="pz-hop"><ellipse cx="140" cy="294" rx="30" ry="6" fill="#166534" opacity=".25"/><ellipse cx="140" cy="262" rx="34" ry="30" fill="#fff" stroke="#cbd5e1" stroke-width="3"/><circle cx="174" cy="270" r="10" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+  <ellipse cx="127" cy="176" rx="8" ry="26" transform="rotate(-10 127 176)" fill="#fff" stroke="#cbd5e1" stroke-width="3"/><ellipse cx="127" cy="178" rx="3.5" ry="18" transform="rotate(-10 127 178)" fill="#f9a8d4"/>
+  <ellipse cx="153" cy="176" rx="8" ry="26" transform="rotate(10 153 176)" fill="#fff" stroke="#cbd5e1" stroke-width="3"/><ellipse cx="153" cy="178" rx="3.5" ry="18" transform="rotate(10 153 178)" fill="#f9a8d4"/>
+  <circle cx="140" cy="216" r="24" fill="#fff" stroke="#cbd5e1" stroke-width="3"/><circle cx="131" cy="212" r="3.2" fill="#1e293b"/><circle cx="149" cy="212" r="3.2" fill="#1e293b"/>
+  <path d="M136 221h8l-4 4Z" fill="#f472b6"/><circle cx="125" cy="223" r="4" fill="#fbcfe8"/><circle cx="155" cy="223" r="4" fill="#fbcfe8"/><path d="M140 225v4m-6 0q6 4 12 0" fill="none" stroke="#64748b" stroke-width="1.5"/>
+  <ellipse cx="124" cy="290" rx="12" ry="6" fill="#fff" stroke="#cbd5e1" stroke-width="2"/><ellipse cx="156" cy="290" rx="12" ry="6" fill="#fff" stroke="#cbd5e1" stroke-width="2"/></g>
+  <path d="M262 250q38-54 76 0" fill="none" stroke="#92400e" stroke-width="5"/>
+  ${egg(280,252,1,"#f472b6","#fff",-14)}${egg(300,246,1,"#38bdf8","#fde047",4)}${egg(320,252,1,"#a3e635","#7c3aed",16)}
+  <path d="M252 254h96l-10 44h-76Z" fill="#b45309" stroke="#78350f" stroke-width="3"/><path d="M256 268h88M259 282h82M280 254l-4 44M300 254v44M320 254l4 44" stroke="#92400e" stroke-width="2"/>
+  ${egg(390,300,1.05,"#facc15","#ef4444",-8)}${egg(428,292,.9,"#c084fc","#fff",12)}${egg(212,282,.85,"#fb923c","#2563eb",-18)}
+  ${flowers}
+  ${pzBanner("Lễ Phục sinh vui vẻ","#7c3aed")}`);
+}
+function pzMid(){
+  const cake=(x,y)=>`<g transform="translate(${x} ${y})">${Array.from({length:10},(_,k)=>`<circle cx="${(24*Math.cos(k*Math.PI/5)).toFixed(1)}" cy="${(17*Math.sin(k*Math.PI/5)).toFixed(1)}" r="8" fill="#d97706"/>`).join("")}<ellipse rx="25" ry="18" fill="#f59e0b" stroke="#92400e" stroke-width="2"/><ellipse rx="15" ry="10" fill="none" stroke="#92400e" stroke-width="2"/><path d="M-7 0h14M0-5v10" stroke="#92400e" stroke-width="2"/></g>`;
+  return pzSvg(`<defs><radialGradient id="pz-mid" cx=".7" cy=".3"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#1e1b4b"/></radialGradient></defs>
+  <rect width="480" height="360" fill="url(#pz-mid)"/>${pzDots(26,"#fef9c3",240)}
+  <circle class="pz-glow" cx="352" cy="138" r="76" fill="#fde68a" opacity=".22"/><circle cx="352" cy="138" r="54" fill="#fde68a"/>
+  <g fill="#eab308" opacity=".55"><circle cx="334" cy="122" r="7"/><circle cx="372" cy="154" r="9"/><circle cx="360" cy="116" r="4"/></g>
+  <path d="M346 172q-2-20 4-30m-2 10q-12-4-16-12m18 8q10-6 14-14" fill="none" stroke="#a16207" stroke-width="3" stroke-linecap="round"/><ellipse cx="350" cy="140" rx="18" ry="10" fill="#ca8a04" opacity=".75"/>
+  <path d="M220 108q14-14 32-6 16-10 28 4 12 0 10 12h-80q-6-8 10-10Z" fill="#c4b5fd" opacity=".5"/>
+  ${pzLantern(40,120,1.1,"#ef4444",0)}${pzLantern(448,96,1,"#f97316",-1.2)}
+  <path d="M0 262Q140 226 260 250T480 240V360H0Z" fill="#312e81"/><path d="M0 300Q170 272 320 290T480 286V360H0Z" fill="#1e1b4b"/>
+  <g class="pz-sway" transform-origin="134 300"><path d="M134 300 140 210" stroke="#a16207" stroke-width="5" stroke-linecap="round"/>
+  <path d="${pzStarPath(140,180,46)}" fill="#ef4444" stroke="#facc15" stroke-width="4" stroke-linejoin="round"/><path d="${pzStarPath(140,180,22)}" fill="#fde047" opacity=".7"/>
+  <path d="M120 224q-4 18 2 30m38-30q4 18-2 30" stroke="#facc15" stroke-width="3" fill="none"/></g>
+  <ellipse cx="270" cy="308" rx="78" ry="16" fill="#e2e8f0" stroke="#94a3b8" stroke-width="3"/>${cake(240,294)}${cake(298,298)}
+  ${pzBanner("Vui Tết Trung thu","#c2410c")}`);
+}
+function pzSea(){
+  const fish=(x,y,s,c,d)=>`<g class="pz-swim${pzD(d)}"><g transform="translate(${x} ${y}) scale(${s})"><path d="M22 0 40-12v24Z" fill="${c}" stroke="#1e293b" stroke-width="2"/><ellipse rx="26" ry="15" fill="${c}" stroke="#1e293b" stroke-width="2"/><path d="M-4-14v28M6-13v26" stroke="#fff" stroke-width="3" opacity=".6"/><circle cx="-15" cy="-3" r="4" fill="#fff"/><circle cx="-16" cy="-3" r="2" fill="#0f172a"/></g></g>`;
+  const weed=(x,h,d)=>`<path class="pz-sway${pzD(d)}" transform-origin="${x} 320" d="M${x} 320q-12-${h*.25} 0-${h*.5}t0-${h*.5}" fill="none" stroke="#16a34a" stroke-width="7" stroke-linecap="round"/>`;
+  const bubbles=Array.from({length:12},(_,k)=>`<circle class="pz-rise${pzD(-k*.35)}" cx="${(k*71+40)%460}" cy="${200+(k*37)%110}" r="${3+k%4}" fill="none" stroke="#e0f2fe" stroke-width="2"/>`).join("");
+  return pzSvg(`<defs><linearGradient id="pz-sea" x2="0" y2="1"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#0c4a6e"/></linearGradient></defs>
+  <rect width="480" height="360" fill="url(#pz-sea)"/>
+  <g class="pz-glow" fill="#fff" opacity=".1"><path d="M60 0h40L40 360H0Z"/><path d="M200 0h30l-60 360h-40Z"/><path d="M340 0h44l-30 360h-60Z"/></g>
+  <path d="M0 300Q120 280 240 296T480 290V360H0Z" fill="#fcd34d"/><path d="M0 330Q160 312 320 326T480 320V360H0Z" fill="#fbbf24"/>
+  ${weed(40,120,0)}${weed(62,90,-1)}${weed(430,130,-.5)}${weed(452,96,-1.6)}
+  <g stroke="#f472b6" stroke-width="8" stroke-linecap="round" fill="none"><path d="M120 308V250M120 280l-20-24M120 268l18-26M100 256v-14M138 242v-12"/></g>
+  <g stroke="#fb923c" stroke-width="7" stroke-linecap="round" fill="none"><path d="M360 304v-48M360 282l16-20M360 270l-16-18"/></g>
+  <path d="${pzStarPath(250,316,16,7)}" fill="#f97316" stroke="#9a3412" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M300 322q12-22 24 0Z" fill="#fda4af" stroke="#9f1239" stroke-width="2"/><path d="M306 322l6-14 6 14" fill="none" stroke="#9f1239" stroke-width="1.5"/>
+  ${fish(150,140,1,"#facc15",0)}${fish(320,110,.8,"#fb7185",-2)}${fish(250,210,1.1,"#2dd4bf",-4)}${fish(110,232,.7,"#a78bfa",-1)}${fish(370,200,.75,"#fb923c",-3)}
+  ${bubbles}
+  ${pzBanner("Khám phá đại dương","#0369a1")}`);
+}
+function pzSpace(){
+  return pzSvg(`<defs><radialGradient id="pz-space" cx=".4" cy=".4"><stop offset="0" stop-color="#3730a3"/><stop offset="1" stop-color="#020617"/></radialGradient></defs>
+  <rect width="480" height="360" fill="url(#pz-space)"/>${pzDots(40,"#fff",360)}
+  <path d="M30 96 100 76" stroke="#fff" stroke-width="2" opacity=".6" stroke-linecap="round"/><circle cx="102" cy="75" r="4" fill="#fff"/>
+  <g transform="rotate(-18 380 160)"><ellipse cx="380" cy="160" rx="72" ry="16" fill="none" stroke="#fde68a" stroke-width="7" opacity=".55"/></g>
+  <circle cx="380" cy="160" r="40" fill="#f59e0b"/><path d="M344 146q36 8 72-4M342 166q38 8 76-4" stroke="#b45309" stroke-width="5" fill="none" opacity=".6"/>
+  <path d="M313 182Q380 160 447 138" stroke="#fde68a" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <circle cx="92" cy="262" r="40" fill="#2563eb"/><path d="M66 238q16-6 22 6t-6 18q-14 2-18-8M102 270q14-8 22 4-4 16-18 12Z" fill="#22c55e"/><circle cx="92" cy="262" r="40" fill="none" stroke="#bfdbfe" stroke-width="3"/>
+  <circle cx="420" cy="290" r="16" fill="#cbd5e1"/><circle cx="414" cy="286" r="4" fill="#94a3b8"/><circle cx="426" cy="296" r="3" fill="#94a3b8"/>
+  <g class="pz-float"><g transform="rotate(20 240 200)">
+  <path class="pz-flame" d="M228 270q12 40 24 0Z" fill="#f97316"/><path class="pz-flame" d="M233 270q7 24 14 0Z" fill="#fde047"/>
+  <path d="M222 240 198 274h24ZM258 240l24 34h-24Z" fill="#ef4444" stroke="#7f1d1d" stroke-width="2"/>
+  <path d="M240 120q-26 36-22 150h44q4-114-22-150Z" fill="#f8fafc" stroke="#475569" stroke-width="3"/><path d="M240 120q-12 16-17 34h34q-5-18-17-34Z" fill="#ef4444"/>
+  <circle cx="240" cy="190" r="14" fill="#38bdf8" stroke="#475569" stroke-width="3"/><circle cx="236" cy="186" r="4" fill="#e0f2fe"/><path d="M232 270h16v8h-16Z" fill="#64748b"/></g></g>
+  ${pzBanner("Du hành vũ trụ","#4338ca")}`);
+}
+const PZ_THEMES=[pzTreasure,pzTet,pzXmas,pzEaster,pzMid,pzSea,pzSpace];
+let pzLast=-1;
+function pzArt(i){
+  let k;do k=Math.floor(Math.random()*PZ_THEMES.length);while(k===pzLast);
+  pzLast=k;return PZ_THEMES[k](i);
 }
 function gPuzzle(s){
   const L=lvShell(s),cols=s.n>9?4:3,pz=el("div","gm-pz"),pic=el("div","pz-pic"),grid=el("div","gm-tiles");
@@ -1545,7 +1639,7 @@ function gPuzzle(s){
     grid.append(t);
   }
   const rem=s.n%cols;if(rem)grid.lastChild.style.gridColumn="span "+(cols-rem+1);
-  pz.append(pic,grid);L.card.append(pz);view(L.w,L.h);
+  pz.append(pic,grid);L.card.append(el("p","pz-hint","🎁 Mỗi lần chơi là một bức tranh bất ngờ: Tết, Giáng sinh, Phục sinh, Trung thu, đại dương, vũ trụ… Trả lời đúng để lật mở!"),pz);view(L.w,L.h);
 }
 function gMatch(s){
   const L=lvShell(s),game=el("div","match-game"),toolbar=el("div","match-toolbar"),counter=el("span","chip"),combo=el("span","match-combo"),dots=el("span","match-round-dots"),help=el("p","match-help","Kéo từ câu hỏi sang đáp án. Trên điện thoại, kéo chấm tròn ở mép thẻ hoặc chạm lần lượt hai thẻ. Bàn phím: 1–3 chọn câu hỏi, A–C chọn đáp án; Escape bỏ chọn."),area=el("div","match-board"),status=el("p","match-status"),fb=el("div");
