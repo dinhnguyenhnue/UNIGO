@@ -760,7 +760,7 @@ const CHEST=o=>'<svg viewBox="0 0 48 40" aria-hidden="true">'+(o?'<path d="M7 17
 const rng=a=>()=>{a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
 const md=(a,b)=>Math.abs(a%AW-b%AW)+Math.abs((a/AW|0)-(b/AW|0));
 const replay=e=>{e.classList.remove("sk");void e.offsetWidth;e.classList.add("sk")};
-const keyPick=(e,p)=>{const x="abcd".indexOf(e.key.toLowerCase()),j=x>=0?x:/^[1-4]$/.test(e.key)?+e.key-1:-1;if(j>=0&&!e.ctrlKey&&!e.metaKey&&!e.altKey){e.preventDefault();p(j)}};
+const keyPick=(e,p)=>{if(e.target.closest?.("input,textarea,select,[contenteditable]"))return;const x="abcd".indexOf(e.key.toLowerCase()),j=x>=0?x:/^[1-4]$/.test(e.key)?+e.key-1:-1;if(j>=0&&!e.ctrlKey&&!e.metaKey&&!e.altKey){e.preventDefault();p(j)}};
 // Loang theo chiều rộng từ ô s; trả về Map ô → ô trước (thứ tự thêm vào = thứ tự gần → xa)
 function bfs(ok,s){const prev=new Map([[s,-1]]),Q=[s];while(Q.length){const c=Q.shift(),x=c%AW,y=c/AW|0;for(const[dx,dy]of N4){const nx=x+dx,ny=y+dy,k=ny*AW+nx;if(nx<0||ny<0||nx>=AW||ny>=AH||prev.has(k)||!ok(k))continue;prev.set(k,c);Q.push(k)}}return prev}
 // Sinh bản đồ cố định theo seed: 0 cỏ, 1 cây, 2 đá, 3 nước; bảo đảm mọi trạm và kho báu đều tới được
@@ -832,6 +832,23 @@ function fbk(q,ok,g,lab,go,retryText=" Câu này sẽ quay lại để em làm l
   f.append(el("b",null,ok?"Đúng rồi!"+(g==null?"":" +"+g+" XP"):"Chưa đúng, không sao cả. Đáp án: "+answer),el("p",null,(q.practice?why:q.k>=0?"Vì sao: "+why:why)+(ok?"":retryText)),b);
   say((ok?"Đúng rồi. ":"Chưa đúng. ")+"Đáp án: "+answer);return[f,b];
 }
+// Câu thực hành nhập đáp án (dùng chung cho hộp thoại và cảnh câu cá/kéo bò).
+function qPractice(q,submit){
+  const form=el("div","gm-practice-form"),guide=el("p","mu",q.kind==="grid"?"Bảng tính mô phỏng · Nhập công thức vào ô "+q.cell:q.kind==="fields"?"Biểu mẫu mô phỏng · Điền đủ các ô bắt buộc.":q.kind==="sequence"?"Nhập các bước theo đúng thứ tự.":"Nhập câu trả lời ngắn vào ô bên dưới.");
+  if(q.kind==="grid"){
+    const table=el("table","gm-sheet"),body=el("tbody");
+    q.sheet.forEach((row,i)=>{const tr=el("tr");row.forEach(value=>tr.append(el(i?"td":"th",null,value)));body.append(tr)});table.append(body);form.append(table);
+  }
+  const inputs=[];
+  if(q.kind==="fields")q.practice.fields.forEach(field=>{const label=el("label","fld"),input=el("input","inp gm-practice-input");input.setAttribute("aria-label",field.label);input.placeholder=field.label;label.append(el("span","mu",field.label),input);form.append(label);inputs.push(input)});
+  else{const input=el(q.kind==="sequence"?"textarea":"input","inp gm-practice-input");input.setAttribute("aria-label",q.kind==="grid"?"Công thức tại ô "+q.cell:"Câu trả lời ngắn");input.placeholder=q.kind==="grid"?"Nhập công thức, ví dụ =SUM(A1:A3)":"Nhập câu trả lời của em";form.append(input);inputs.push(input)}
+  const check=el("button","btn","Kiểm tra đáp án");check.type="button";const feedback=el("p","gm-practice-error");feedback.hidden=true;
+  const norm=v=>String(v||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/g,"d").replace(/Đ/g,"D").toLowerCase().replace(/->/g,"").replace(/[\s,→]/g,"");
+  check.onclick=()=>{const values=inputs.map(input=>norm(input.value));if(values.some(value=>!value)){feedback.hidden=false;feedback.textContent="Em hãy điền đủ câu trả lời trước nhé.";inputs[values.findIndex(value=>!value)]?.focus();return}const ok=q.kind==="fields"?q.practice.fields.every((field,i)=>field.accepted.some(a=>norm(a)===values[i])):q.practice.accepted.some(a=>norm(a)===values[0]);feedback.hidden=true;check.disabled=true;inputs.forEach(input=>input.disabled=true);submit(ok)};
+  form.insertBefore(guide,form.firstChild);form.append(check,feedback);
+  inputs.forEach(input=>input.addEventListener("keydown",e=>{if(e.key==="Enter"&&q.kind!=="sequence"){e.preventDefault();check.click()}}));
+  return{box:form,locked:()=>check.disabled,pick:()=>{}};
+}
 // Hộp thoại câu hỏi. Khi đóng, null nghĩa là em chưa trả lời.
 function qDlg(s,q,lab,done,settings={}){
   const dlg=el("div","adv-dlg"+(settings.scene?" gm-checkpoint-dialog":"")),box=el("section","card adv-qc");
@@ -849,22 +866,7 @@ function qDlg(s,q,lab,done,settings={}){
     if(settings.detail)f.insertBefore(el("p","gm-streak-detail",settings.detail()),b);
     fb.append(f);b.focus();
   };
-  let O;
-  if(q.practice){
-    const form=el("div","gm-practice-form"),guide=el("p","mu",q.kind==="grid"?"Bảng tính mô phỏng · Nhập công thức vào ô "+q.cell:q.kind==="fields"?"Biểu mẫu mô phỏng · Điền đủ các ô bắt buộc.":q.kind==="sequence"?"Nhập các bước theo đúng thứ tự.":"Nhập câu trả lời ngắn vào ô bên dưới.");
-    if(q.kind==="grid"){
-      const table=el("table","gm-sheet"),body=el("tbody");
-      q.sheet.forEach((row,i)=>{const tr=el("tr");row.forEach(value=>tr.append(el(i?"td":"th",null,value)));body.append(tr)});table.append(body);form.append(table);
-    }
-    const inputs=[];
-    if(q.kind==="fields")q.practice.fields.forEach(field=>{const label=el("label","fld"),input=el("input","inp gm-practice-input");input.setAttribute("aria-label",field.label);input.placeholder=field.label;label.append(el("span","mu",field.label),input);form.append(label);inputs.push(input)});
-    else{const input=el(q.kind==="sequence"?"textarea":"input","inp gm-practice-input");input.setAttribute("aria-label",q.kind==="grid"?"Công thức tại ô "+q.cell:"Câu trả lời ngắn");input.placeholder=q.kind==="grid"?"Nhập công thức, ví dụ =SUM(A1:A3)":"Nhập câu trả lời của em";form.append(input);inputs.push(input)}
-    const check=el("button","btn","Kiểm tra đáp án");check.type="button";const feedback=el("p","gm-practice-error");feedback.hidden=true;
-    const norm=v=>String(v||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/g,"d").replace(/Đ/g,"D").toLowerCase().replace(/->/g,"").replace(/[\s,→]/g,"");
-    check.onclick=()=>{const values=inputs.map(input=>norm(input.value));if(values.some(value=>!value)){feedback.hidden=false;feedback.textContent="Em hãy điền đủ câu trả lời trước nhé.";inputs[values.findIndex(value=>!value)]?.focus();return}const ok=q.kind==="fields"?q.practice.fields.every((field,i)=>field.accepted.some(a=>norm(a)===values[i])):q.practice.accepted.some(a=>norm(a)===values[0]);feedback.hidden=true;check.disabled=true;inputs.forEach(input=>input.disabled=true);submit(ok)};
-    form.insertBefore(guide,form.firstChild);form.append(check,feedback);O={box:form,locked:()=>check.disabled,pick:()=>{}};
-    inputs.forEach(input=>input.addEventListener("keydown",e=>{if(e.key==="Enter"&&q.kind!=="sequence"){e.preventDefault();check.click()}}));
-  }else O=qOpts(q,submit);
+  const O=(q.practice?qPractice:qOpts)(q,submit);
   box.append(lead,hq,O.box,later,fb);dlg.append(box);
   dlg.onkeydown=e=>{
     if(e.key==="Escape"&&!O.locked()){e.preventDefault();later.click();return}
@@ -1088,19 +1090,24 @@ function playAnimalScene(s,kind,art,config,setup){
   const caption=el("div","gm-scene-caption"),count=el("strong");
   const status=el("p","gm-scene-status",config.start);
   status.setAttribute("role","status");status.setAttribute("aria-live","polite");
-  const controls=el("div","row gm-animal-controls"),zones=el("select","inp"),pause=el("button","btn sec sm");
-  const perZone=4,zoneCount=Math.ceil(s.n/perZone);
+  const controls=el("div","row gm-animal-controls"),pause=el("button","btn sec sm");
+  // Hiện tất cả con vật cùng lúc: tự chia lưới theo số câu của màn.
+  const cols=s.n<=4?2:s.n<=9?3:4,rowCount=Math.ceil(s.n/cols),[y0,y1]=config.rows;
+  const spread=cols===2&&rowCount<=2?1:rowCount>=3||cols>=4?.66:.8;
+  const colX=cols===2?[300,560]:Array.from({length:cols},(_,c)=>290+c*(340/(cols-1)));
+  const rowY=rowCount<2?[y1]:Array.from({length:rowCount},(_,r)=>(rowCount>2?y0-24:y0)+r*((y1-(rowCount>2?y0-24:y0))/(rowCount-1)));
+  const sway=cols===2?46:cols===3?24:14;
   const steadyTarget=matchMedia("(hover: hover)").matches
     ?".gm-target:is(:hover,:focus-visible)":".gm-target:focus-visible";
-  let zone=0,active=null,paused=reduce,elapsed=0,last=0,frame=0,animating=false;
+  let active=null,paused=reduce,elapsed=0,last=0,frame=0,animating=false;
   const colors=["#fbbf24","#fb923c","#5eead4","#fda4af"];
-  const size=kind==="fish"?1.02:.8;
+  const size=(kind==="fish"?1.02:.8)*spread;
   const animals=s.pool.map((q,index)=>{
     const n=index+1,button=el("button","gm-target"),tag=el("span","gm-target-tag",String(n));
     button.type="button";
     button.dataset.animal=n;
     button.setAttribute("aria-label",config.animal+" số "+n);
-    button.style.setProperty("--animal-color",colors[index%perZone]);
+    button.style.setProperty("--animal-color",colors[index%colors.length]);
     const [left,top,width,height]=config.bounds;
     const sprite=document.createElementNS(svg.namespaceURI,"svg");
     sprite.setAttribute("viewBox",config.bounds.join(" "));
@@ -1109,23 +1116,16 @@ function playAnimalScene(s,kind,art,config,setup){
     button.style.width="max(44px,"+(100*width*size/720)+"%)";
     button.style.height="max(44px,"+(100*height*size/340)+"%)";
     button.append(sprite,tag);stage.append(button);
-    const item={q,n,button,sprite,offsetX:(left+width/2)*size,offsetY:(top+height/2)*size,color:colors[index%perZone]};
+    const item={q,n,button,sprite,offsetX:(left+width/2)*size,offsetY:(top+height/2)*size,color:colors[index%colors.length]};
     button.onclick=()=>openQuestion(item);
     return item;
   });
-  zones.setAttribute("aria-label","Chọn khu "+config.animal.toLowerCase());
-  for(let i=0;i<zoneCount;i++){
-    const option=el("option",null,config.animal+" "+(i*perZone+1)+"–"+Math.min(s.n,(i+1)*perZone));
-    option.value=i;zones.append(option);
-  }
-  zones.onchange=()=>{zone=Number(zones.value);laugh.hidden=true;renderTargets();setStatus(config.start)};
   pause.type="button";
   function paintPause(){
     pause.textContent=paused?"Bật chuyển động":"Dừng chuyển động";
     pause.setAttribute("aria-pressed",String(paused));stage.classList.toggle("is-paused",paused);
   }
   pause.onclick=()=>{paused=!paused;paintPause();if(!paused)startMotion()};
-  if(zoneCount>1)controls.append(zones);
   if(!reduce)controls.append(pause);
   caption.append(el("span",null,config.route),count);
   scene.append(stage,caption,status);
@@ -1139,24 +1139,23 @@ function playAnimalScene(s,kind,art,config,setup){
   }
   function updateCount(){count.textContent=s.ok.size+"/"+s.n+" "+config.counter}
   function place(item){
-    const slot=(item.n-1)%perZone,col=slot%2,row=slot>>1;
+    const col=(item.n-1)%cols,row=Math.floor((item.n-1)/cols);
     const wave=elapsed*(kind==="fish"?.00125:.00155)+item.n*1.37;
-    const x=col?560:300;
-    const y=config.rows[row];
+    const x=colX[col];
+    const y=rowY[row];
     const recovery=item.escape?Math.max(0,1-(elapsed-item.escape.at)/1300):0;
     const motion=Math.sin(wave);
     const dir=recovery>.45?item.escape.dir:paused&&elapsed===0?1:Math.cos(wave)>0?-1:1;
-    const idleX=x+motion*46;
+    const idleX=x+motion*sway;
     item.pose={idleX,x:idleX+(item.escape?.dx||0)*recovery,y:y+Math.sin(wave*1.9)*4,dir};
     item.button.style.left=(item.pose.x+item.offsetX*dir)/7.2+"%";
     item.button.style.top=(item.pose.y+item.offsetY)/3.4+"%";
     item.sprite.classList.toggle("faces-right",dir<0);
   }
   function renderTargets(){
-    zones.disabled=Boolean(active)||animating||s.ok.size===s.n;
     pause.disabled=animating;
     animals.forEach((item,index)=>{
-      const visible=Math.floor(index/perZone)===zone&&!s.ok.has(item.q.i)&&!(animating&&item===active);
+      const visible=!s.ok.has(item.q.i)&&!(animating&&item===active);
       item.button.hidden=!visible;
       item.button.disabled=Boolean(active)||animating;
       if(visible)place(item);
@@ -1178,11 +1177,7 @@ function playAnimalScene(s,kind,art,config,setup){
   }
   function focusNext(){
     panel.replaceChildren();
-    let next=animals.find(item=>!item.button.hidden);
-    if(!next){
-      next=animals.find(item=>!s.ok.has(item.q.i));
-      if(next){zone=Math.floor((next.n-1)/perZone);zones.value=zone;renderTargets()}
-    }
+    const next=animals.find(item=>!item.button.hidden);
     if(next){next.button.focus({preventScroll:true});scene.scrollIntoView({block:"nearest"})}
   }
   function openQuestion(item){
@@ -1195,7 +1190,7 @@ function playAnimalScene(s,kind,art,config,setup){
     setStatus("Em đã chọn "+name.toLowerCase()+".");
     const h=qh(item.q),feedback=el("div");
     h.tabIndex=-1;
-    const options=qOpts(item.q,correct=>{
+    const options=(item.q.practice?qPractice:qOpts)(item.q,correct=>{
       back.remove();
       const xp=s.ans(item.q,correct,true);
       const nextLabel=correct?(s.ok.size===s.n?"Xem kết quả":"Chọn con khác"):"Thử lại "+name.toLowerCase();
@@ -1227,7 +1222,7 @@ function playAnimalScene(s,kind,art,config,setup){
       if(event.key==="Escape"){event.preventDefault();back.click();return}
       keyPick(event,options.pick);
     };
-    h.focus();say(item.q.s);
+    (item.q.practice?panel.querySelector(".gm-practice-input"):h).focus();say(item.q.s);
   }
   function clearSelection(){
     if(active)active.button.classList.remove("is-selected");
@@ -1566,7 +1561,9 @@ function gMatch(s){
   const round=()=>{
     clearTimeout(clearError);drag=null;fb.replaceChildren();if(s.ok.size===s.n)return lvWin(s);
     const set=[],seen=new Set(),limit=matchMedia("(max-width:560px)").matches?2:3;
-    for(let j=0;j<s.pool.length&&set.length<limit;){const q=s.pool[j],a=q.o[q.a];if(seen.has(a)){j++;continue}seen.add(a);set.push(q);s.pool.splice(j,1)}
+    for(let j=0;j<s.pool.length&&set.length<limit;){const q=s.pool[j];if(q.practice){j++;continue}const a=q.o[q.a];if(seen.has(a)){j++;continue}seen.add(a);set.push(q);s.pool.splice(j,1)}
+    // Câu thực hành nhập đáp án không ghép cặp được: mở bằng hộp thoại khi các cặp đã xong.
+    if(!set.length){const k=s.pool.findIndex(q=>q.practice);if(k>=0){const q=s.pool.splice(k,1)[0];qDlg(s,q,"✍️ Câu thực hành",()=>round());return}}
     let sel=null,left=set.length,rejected=null,suppressUntil=0;roundNo++;
     const grid=el("div","gm-match"),cq=el("div","gm-col"),ca=el("div","gm-col"),qb=new Map(),ab=new Map(),matched=[],colors=["#047857","#1d4ed8","#b45309"],svg=document.createElementNS("http://www.w3.org/2000/svg","svg");
     svg.classList.add("match-wires");svg.setAttribute("aria-hidden","true");
