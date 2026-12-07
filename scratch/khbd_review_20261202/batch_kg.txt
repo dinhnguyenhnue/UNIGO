@@ -1,0 +1,56 @@
+6|2|Các dạng dữ liệu cơ bản.|Mối quan hệ giữa dữ liệu, thông tin và vật mang tin.|Vai trò của vật mang tin trong lưu trữ và truyền dữ liệu.
+6|4|Các hoạt động thu nhận, lưu trữ, xử lí và truyền thông tin trong thực tiễn.|Nguyên lí hoạt động cơ bản của máy tính số.
+6|5|Hai kí hiệu 0 và 1 trong biểu diễn thông tin. Bit là đơn vị nhỏ nhất trong lưu trữ thông tin.|Quy tắc mã hoá các số từ 0 đến 7 bằng ba lần chia đôi và quy ước biểu diễn ảnh đen trắng theo từng hàng.
+6|6|Mối quan hệ giữa bit, byte, KB, MB, GB và TB theo bảng đơn vị trong SGK.|Dung lượng của tệp, dung lượng còn trống của thiết bị và cách ước lượng số tệp có thể lưu.
+6|7|Khái niệm mạng máy tính và lợi ích của việc chia sẻ dữ liệu, thiết bị qua mạng.
+6|8|Các thành phần chính của mạng máy tính gồm thiết bị đầu cuối, thiết bị kết nối và phần mềm mạng.|Đặc điểm của kết nối có dây và kết nối không dây.
+6|10|Thông tin, dữ liệu, các bước xử lí thông tin, biểu diễn bằng bit và thành phần của mạng máy tính.
+6|11|Khái niệm Internet.|Đặc điểm và vai trò của Internet trong học tập, giao tiếp và giải trí.
+6|12|Các phương thức kết nối Internet phổ biến.|Dấu hiệu sự cố kết nối và cách kiểm tra ban đầu.
+6|13|Mối quan hệ giữa Internet và mạng thông tin toàn cầu (World Wide Web).|Khái niệm website và địa chỉ trang web.
+6|15|Công dụng của máy tìm kiếm.|Đặc điểm của từ khoá phù hợp với nhu cầu tìm kiếm.
+6|16|Quy trình tìm thông tin bằng máy tìm kiếm.|Bộ lọc kết quả theo loại nội dung và căn cứ đánh giá độ tin cậy của nguồn.
+6|17|Khái niệm thư điện tử và ưu điểm so với thư truyền thống.|Cấu trúc của địa chỉ thư điện tử.
+6|20|Quy trình đăng nhập, soạn, đính kèm tệp, gửi và đọc thư điện tử; quy tắc lịch sự khi trao đổi thư.
+6|28|Cấu trúc sơ đồ tư duy và các quy tắc định dạng đoạn văn, trang văn bản.
+6|34|Cấu trúc bảng, công cụ tìm kiếm và thay thế, quy trình tổng hợp các tệp thành một văn bản.
+6|35|Các sản phẩm Tin học lớp 6, tiêu chí tự đánh giá kết quả cả năm và định hướng học tập lớp 7.
+7|1|Quá trình trao đổi dữ liệu giữa máy tính và môi trường bên ngoài.|Thiết bị vào, thiết bị ra và dấu hiệu phân loại theo chiều truyền dữ liệu.
+7|2|Các cổng kết nối và nguyên tắc kết nối thiết bị ngoại vi với máy tính.|Sự đa dạng của thiết bị số trong đời sống.
+7|3|Vai trò của hệ điều hành trong quản lí phần cứng và cung cấp môi trường chạy phần mềm ứng dụng.
+7|4|Các nhóm phần mềm ứng dụng phổ biến.|Phần mở rộng của tệp và phần mềm thích hợp để mở từng loại tệp.
+7|5|Nguyên tắc tổ chức lưu trữ dữ liệu trên máy tính.|Thuộc tính của tệp và thông tin dung lượng ổ đĩa.
+7|6|Các thao tác nén và giải nén tệp, thư mục.|Vai trò của bản sao lưu trong phòng tránh mất dữ liệu.
+7|7|Chức năng cơ bản của mạng xã hội.|Các kênh trao đổi thông tin phổ biến trên Internet.
+7|8|Lợi ích và rủi ro khi tham gia mạng xã hội.|Nguyên tắc sử dụng mạng xã hội có trách nhiệm.
+7|10|Thiết bị vào – ra, hệ điều hành, phần mềm ứng dụng, cách quản lí dữ liệu và kênh trao đổi thông tin trên mạng.
+7|11|Quy tắc ứng xử có văn hoá trong môi trường mạng.|Biện pháp phòng tránh hành vi vi phạm đạo đức và pháp luật khi giao tiếp trên mạng.
+7|12|Các tình huống giao tiếp trên mạng và hậu quả của bắt nạt trực tuyến.|Biện pháp tự bảo vệ và kênh hỗ trợ khi bị bắt nạt trực tuyến.
+7|13|Giao diện phần mềm bảng tính Excel.|Hàng, cột, địa chỉ ô, vùng dữ liệu và thanh công thức.
+7|14|Các kiểu dữ liệu trong ô tính gồm số, văn bản và ngày tháng.|Cách định dạng hiển thị dữ liệu và lưu bảng tính.
+7|15|Nguyên tắc tính toán tự động trong bảng tính.|Cú pháp công thức số học và vai trò của dấu bằng ở đầu công thức.
+7|16|Địa chỉ ô và các phép toán cộng, trừ, nhân, chia trong công thức.|Quy tắc thay đổi địa chỉ tương đối khi sao chép công thức.
+7|17|Các hàm SUM, AVERAGE, MAX và MIN trong bảng tính.|Cú pháp của hàm và phạm vi ô tham chiếu.
+7|20|Công dụng của các hàm SUM, AVERAGE, MAX và MIN trong thống kê điểm hoặc chi tiêu gia đình.
+7|28|Các bước hoàn thiện bảng tính và cấu trúc phân cấp của bài trình chiếu.
+7|34|Công cụ định dạng trang chiếu, hiệu ứng động và nguyên tắc của thuật toán tìm kiếm tuần tự.
+7|35|Các sản phẩm Tin học lớp 7, tiêu chí tự đánh giá kết quả học tập và định hướng chương trình lớp 8.
+8|1|Các mốc phát triển của công cụ tính toán từ bàn tính, Pascaline, ý tưởng máy tính của Babbage đến máy tính điện tử và đóng góp của từng mốc.
+8|2|Đặc điểm công nghệ của năm thế hệ máy tính điện tử, vai trò của AI trong định hướng phát triển thế hệ thứ năm và tác động của máy tính tới đời sống. Điện toán đám mây và trí tuệ nhân tạo là hai khái niệm khác nhau.
+8|3|Đặc điểm của thông tin số về dạng biểu diễn, khả năng lưu trữ, sao chép và lan truyền; mối quan hệ giữa độ tin cậy, nguồn và mục đích sử dụng.
+8|4|Các căn cứ đánh giá độ tin cậy của thông tin số gồm nguồn cung cấp, khả năng kiểm chứng và dấu hiệu sai lệch (SGK tr. 12–13).
+8|5|Từ khoá tìm kiếm, tiêu chí chọn nguồn và cách ghi dữ liệu cho bài trình chiếu về năng lượng tái tạo (SGK tr. 14–15).
+8|6|Quy trình xử lí, biên tập và chia sẻ thông tin số trong bài trình chiếu; vai trò của dàn ý, hình minh hoạ và thông tin nguồn (SGK tr. 16–17).
+8|7|Các biểu hiện vi phạm đạo đức, pháp luật và văn hoá khi dùng công nghệ số; nguyên tắc tôn trọng bản quyền và quyền riêng tư (SGK tr. 18–20).
+8|8|Mô hình doanh thu trong bảng tính, công thức nhân và quy tắc thay đổi địa chỉ tương đối khi sao chép công thức (SGK tr. 21–23).
+8|10|Lược sử máy tính, đặc điểm thông tin số, đạo đức số và ứng dụng công thức bảng tính trong bài toán thực tế.
+8|11|Địa chỉ tương đối, địa chỉ tuyệt đối và ý nghĩa của dấu $ trong công thức doanh thu, chi phí; cách chuyển dữ liệu bảng từ văn bản hoặc trang chiếu vào bảng tính.
+8|12|Tiêu chí sắp xếp dữ liệu, thứ tự tăng hoặc giảm và thứ tự ưu tiên giữa các mức sắp xếp.
+8|13|Điều kiện lọc dữ liệu, kết quả lọc theo một hoặc nhiều tiêu chí và cách hiển thị lại toàn bộ bản ghi.
+8|14|Đặc điểm và công dụng của biểu đồ cột, biểu đồ đường và biểu đồ hình quạt tròn trong so sánh, theo dõi xu hướng và thể hiện cơ cấu.
+8|15|Vùng dữ liệu nguồn, tiêu đề, nhãn và chú giải của biểu đồ; mối liên hệ giữa số liệu trên biểu đồ và bảng nguồn.
+8|16|Danh sách dấu đầu dòng, danh sách đánh số và quan hệ giữa mục chính với mục con qua các cấp thụt lề.
+8|17|Các thuộc tính của hình ảnh trong văn bản gồm kích thước, vùng cắt, độ sáng, đường viền và kiểu bố trí với văn bản; công dụng của hình khối.
+8|28|Các thành phần của bài trình chiếu dùng bản mẫu và các kí hiệu mô tả thuật toán bằng sơ đồ khối.
+8|34|Thuật toán và chương trình Scratch, kiểu dữ liệu, biến, hằng, biểu thức và ứng dụng tin học trong nghề nghiệp.
+8|35|Các dự án Tin học lớp 8, tiêu chí tự đánh giá sản phẩm và định hướng học tập lớp 9.

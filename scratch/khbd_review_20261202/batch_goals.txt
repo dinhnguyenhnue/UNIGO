@@ -1,0 +1,51 @@
+6
+Phân biệt số liệu quan sát và thông tin rút ra từ số liệu.|Bảng hai cột ghi số đo và kết luận.
+Phân loại dữ liệu theo dạng biểu diễn và phân biệt dữ liệu với vật mang tin.|Ba thư mục có tệp được phân loại và lời giải thích về USB.
+Mô tả bốn hoạt động xử lí thông tin bằng một tình huống cụ thể.|Sơ đồ bốn nhãn có ví dụ tương ứng.
+Xác định chức năng của thiết bị nhập, lưu trữ, xử lí và xuất thông tin.|Bảng ghép bộ phận máy tính với nhiệm vụ.
+DONT|DONT
+DONT|DONT
+Giải thích lợi ích của việc dùng chung thiết bị qua mạng.|Sơ đồ ba máy dùng chung máy in.
+Khoanh vùng sự cố kết nối có dây từ các dấu hiệu quan sát được.|Trình tự kiểm tra có đánh dấu hai đầu đường truyền.
+Lựa chọn dịch vụ Internet thích hợp để trao đổi giữa hai lớp.|Hai lựa chọn dịch vụ kèm lí do.
+Phân biệt kết nối Wi-Fi tại máy với khả năng truy cập Internet.|Bảng hai trường hợp sự cố và hướng kiểm tra.
+Phân biệt Internet, WWW, website và trang web khi truy cập một địa chỉ.|Ảnh hoặc phiếu chỉ rõ địa chỉ, trang và liên kết.
+Điều hướng từ trang chủ tới thông báo rồi trở về trang ban đầu.|Nhật kí hai tiêu đề trang theo thứ tự truy cập.
+Điều chỉnh từ khoá để tìm đúng giờ mở cửa của một địa điểm.|Hai truy vấn và một kết quả đúng địa điểm.
+Đánh giá kết quả tìm kiếm bằng nguồn ban hành và thời điểm áp dụng.|Phiếu so sánh hai nguồn thông tin.
+Nhận biết địa chỉ thư điện tử hợp lệ về cấu trúc và lựa chọn kênh trao đổi.|Lời giải thích về tên hộp thư, tên miền và mục đích gửi.
+Soạn thư đúng người nhận, có tiêu đề và đính kèm đúng tài liệu.|Thư nháp có thể mở và kiểm tra tệp đính kèm.
+7
+Phân loại thiết bị vào và thiết bị ra theo chiều truyền dữ liệu.|Sơ đồ đường đi của âm thanh qua micro và loa.
+Xác định cổng phù hợp và cách xử lí khi đầu cắm không vừa.|Hai cặp đầu cắm – cổng và quy tắc kết nối.
+Phân biệt vai trò của hệ điều hành và phần mềm ứng dụng.|Bảng hai vai trò trong tình huống soạn lời mời.
+Chọn phần mềm theo loại tệp cần mở.|Ba cặp loại tệp – ứng dụng và một tệp đã mở để kiểm chứng.
+Tổ chức tệp để có thể truy xuất theo đường dẫn.|Cây thư mục dự án và đường dẫn đã kiểm tra.
+Phân biệt nén tệp với sao lưu để khôi phục dữ liệu.|Một bản giải nén mở được và vị trí bản sao lưu.
+Chọn kênh trao đổi phù hợp với người nhận.|Hai phương án trao đổi có xác định phạm vi người xem.
+Chia sẻ thông báo mà vẫn bảo vệ thông tin riêng của bạn.|Bản thông báo đã lược dữ liệu cá nhân.
+Góp ý trong nhóm trực tuyến bằng ngôn ngữ tôn trọng, có căn cứ.|Một phản hồi ngắn sửa lỗi phép tính.
+Lựa chọn cách bảo vệ bản thân khi bị xúc phạm trực tuyến.|Phương án lưu bằng chứng, chặn, báo cáo và nhờ hỗ trợ.
+Xác định địa chỉ ô và vùng trên trang tính.|Trang tính hai cột với ô B2 và vùng A1:B2 xác định đúng.
+Phân biệt giá trị ô với cách hiển thị khi thay đổi định dạng ngày.|Tệp theo dõi có ba kiểu dữ liệu, lưu và mở lại được.
+Giải thích ảnh hưởng của ngoặc trong công thức bảng tính.|Hai công thức và hai kết quả đã kiểm tra trên máy.
+Giải thích sự thay đổi địa chỉ tương đối khi sao chép công thức.|Hai dòng tích và phép thử thay đổi giá trị đầu vào.
+Chọn hàm theo yêu cầu tổng hợp một vùng số liệu.|Bốn công thức dùng cùng vùng dữ liệu, có kết quả đối chiếu.
+Kiểm tra phạm vi tham chiếu khi dùng hàm thống kê chi tiêu.|Bảng chi có tổng, trung bình và phép thử phát hiện ô bị bỏ sót.
+8
+Sắp xếp các mốc phát triển công cụ tính toán và giải thích một thay đổi về cơ chế.|Trục thời gian số có bốn mốc và một chú thích.
+Liên hệ công nghệ đặc trưng với các thế hệ máy tính điện tử.|Bảng đối chiếu năm thế hệ có ví dụ về AI.
+Giải thích khả năng sao chép và giới hạn thu hồi thông tin số.|Sơ đồ bản gốc, bản sao và phương án chia sẻ ảnh.
+Đánh giá độ tin cậy của một thông báo bằng nguồn và thời điểm ban hành.|Phiếu kiểm chứng có ghi dữ kiện còn thiếu.
+Điều chỉnh truy vấn và lưu nguồn trả lời đúng câu hỏi nghiên cứu.|Hai truy vấn và một thẻ nguồn về pin mặt trời.
+Tích hợp hình và nhận xét có ghi nguồn vào một trang chiếu.|Trang chiếu có thông điệp, hình minh hoạ và nguồn.
+Xác định điều kiện tái sử dụng một hình ảnh trong sản phẩm công khai.|Quyết định dùng hoặc thay ảnh, có căn cứ về quyền sử dụng.
+Mô hình hoá doanh thu bằng công thức tham chiếu tương đối.|Hai dòng doanh thu và phép thử thay số lượng.
+Sử dụng đúng địa chỉ tuyệt đối cho tỉ lệ cố định khi sao chép.|Hai công thức chi phí cùng tham chiếu một ô tỉ lệ.
+Sắp xếp bảng theo hai mức ưu tiên và giữ nguyên quan hệ dữ liệu trong hàng.|Bảng kết quả xếp theo điểm rồi theo tên.
+Kết hợp hai điều kiện lọc và khôi phục hiển thị đầy đủ.|Danh sách trước lọc, sau lọc và kết quả bỏ lọc.
+Chọn loại biểu đồ phù hợp với mục đích so sánh, theo dõi hoặc thể hiện cơ cấu.|Ba cặp câu hỏi – dạng biểu đồ có lí do.
+Tạo biểu đồ cột có nhãn đúng và đối chiếu được với dữ liệu nguồn.|Biểu đồ lượng giấy thu gom có tiêu đề và đơn vị.
+Tổ chức danh sách theo cấp chính, cấp con và chỉnh sửa đúng cấp.|Danh sách hai nhóm có mục con sau khi chèn.
+Cắt ảnh, giữ tỉ lệ và điều chỉnh quan hệ giữa ảnh và văn bản.|Hai cách bố trí cùng một ảnh đã cắt trong văn bản.
+Tạo đầu trang và số trang tự động cho tài liệu nhiều trang.|Tài liệu ba trang có tên dự án lặp lại và số trang tự tăng.

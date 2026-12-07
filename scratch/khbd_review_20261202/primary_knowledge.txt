@@ -1,0 +1,139 @@
+1
+Nội quy phòng Tin học và vị trí học tập an toàn.
+Các thiết bị tại góc máy và trình tự khởi động máy dưới sự hướng dẫn của giáo viên.
+Màn hình, thân máy, bàn phím, chuột và chức năng của từng bộ phận.
+Tư thế ngồi, khoảng cách tới màn hình và quy tắc an toàn khi dùng máy.
+Con trỏ chuột, thao tác di chuyển và nháy nút trái để chọn đối tượng.
+Thao tác kéo thả gồm nhấn giữ, di chuyển và thả nút chuột tại vị trí đích.
+Vùng phím chữ, hàng phím số và kí tự xuất hiện khi gõ.
+Chức năng của phím cách, Enter và Backspace trong văn bản ngắn.
+Thứ tự các chữ trong tên, khoảng cách giữa các từ và cách sửa một kí tự sai.
+Các thành phần của sản phẩm số đầu tiên và vị trí lưu sản phẩm.
+Các thao tác chuột, bàn phím và quy tắc sử dụng thiết bị đã học.
+Thiết bị máy tính, thao tác nhập và điều khiển chuột trong nhiệm vụ đánh giá.
+Các dạng thông tin quanh em gồm chữ, hình ảnh và âm thanh.
+Mối quan hệ giữa lệnh điều khiển và hành động của máy tính.
+Trình tự các bước của một công việc quen thuộc.
+Vị trí xuất phát, đích đến và các lệnh chỉ hướng cho nhân vật.
+Đường đi trong mê cung, chướng ngại vật và thứ tự các bước tới đích.
+Vị trí lệnh sai trong đường đi và tác dụng của việc chạy thử sau khi sửa.
+Khối lệnh trực quan, thứ tự ghép lệnh và kết quả chuyển động của nhân vật.
+Chuỗi lệnh chỉ hướng, kết quả chạy thử và cách phát hiện sai thứ tự.
+Trình tự công việc, biểu diễn đường đi và cách kiểm tra chuỗi lệnh.
+Nhân vật, bối cảnh và trình tự sự kiện trong câu chuyện số.
+Hình dáng, tên gọi và đặc điểm nhận diện của nhân vật.
+Bối cảnh của câu chuyện và mối liên hệ giữa cảnh với hành động của nhân vật.
+Hướng, vị trí và thứ tự các lệnh tạo chuyển động cho nhân vật.
+Âm thanh, lời kể và thời điểm phát trong từng cảnh.
+Cấu trúc câu chuyện số gồm nhân vật, bối cảnh và các sự kiện nối tiếp.
+Vai trò của thành viên nhóm và quy tắc góp ý khi chia sẻ sản phẩm.
+Tiêu chí kiểm tra câu chuyện số và cách lưu phiên bản hoàn chỉnh.
+Các thành phần và trình tự trình chiếu một câu chuyện số.
+Đặc điểm của robot và ví dụ về công việc robot thực hiện.
+Lệnh điều khiển và sự tương ứng giữa lệnh với chuyển động của robot.
+Đường đi, thứ tự lệnh và điều kiện hoàn thành nhiệm vụ của robot.
+Ví dụ ứng dụng trí tuệ nhân tạo trong các thiết bị quen thuộc.
+Thông tin cá nhân và quy tắc nhờ người lớn hỗ trợ khi dùng công nghệ.
+Các quy tắc an toàn và chuỗi lệnh điều khiển trong nhiệm vụ cuối năm.
+Các sản phẩm số trong năm, cách giới thiệu sản phẩm và nhận xét của bạn.
+2
+Nội quy phòng Tin học và trách nhiệm của người dùng thiết bị.
+Các công cụ tạo sản phẩm số và quy tắc làm việc tại phòng máy.
+Nháy, nháy đúp, kéo thả và vị trí của con trỏ trên màn hình.
+Các phím chữ, phím cách, dấu câu và phím xoá khi gõ câu ngắn.
+Biểu tượng ứng dụng, cửa sổ đang hoạt động và các thao tác chuyển cửa sổ.
+Khái niệm tệp và các ví dụ tệp văn bản, hình ảnh, âm thanh.
+Chức năng của thư mục và quan hệ giữa thư mục với tệp được lưu.
+Tên tệp gợi nhớ nội dung và vị trí lưu sản phẩm.
+Đường dẫn tới thư mục và cách sắp xếp các tệp theo nhóm nội dung.
+Cấu trúc thư mục sản phẩm gồm các nhóm tệp có tên rõ nghĩa.
+Tệp, thư mục, tên tệp và đường dẫn đến sản phẩm đã lưu.
+Cấu trúc thư mục và nguyên tắc lưu, mở lại sản phẩm số.
+Mối quan hệ giữa dữ liệu được ghi lại và thông tin rút ra từ dữ liệu.
+Đặc điểm của thông tin thể hiện qua chữ, hình, âm thanh và video.
+Nguồn thông tin, dữ liệu thu nhận và kết quả sau khi xử lí.
+Các bước thành phần và trình tự hoàn thành một nhiệm vụ.
+Hai cách mô tả một thuật toán đơn giản bằng lời và bằng hình.
+Thứ tự các khối lệnh và hành động tương ứng của nhân vật.
+Hành động lặp, số lần lặp và kết quả sau mỗi lượt.
+Kết quả dự kiến, kết quả chạy thử và vị trí cần sửa trong chuỗi lệnh.
+Thuật toán bằng lời hoặc hình, chuỗi lệnh và hành động lặp.
+Kịch bản câu chuyện số gồm các cảnh, nhân vật và hành động.
+Đặc điểm ngoại hình, vai trò và các trạng thái của nhân vật.
+Bối cảnh và sự thay đổi cảnh theo kịch bản.
+Các bước thay đổi vị trí hoặc hình dáng để tạo chuyển động.
+Sự kiện kích hoạt, âm thanh và phản hồi của nhân vật.
+Trình tự cảnh, chuyển động và âm thanh trong đoạn hoạt hình ngắn.
+Nhiệm vụ của từng thành viên và quy tắc ghép phần việc thành sản phẩm chung.
+Tiêu chí kiểm thử hoạt hình và cách ghi nhận lỗi trước khi sửa.
+Kịch bản, chuyển động và bằng chứng kiểm thử của sản phẩm số.
+Chức năng của cảm biến và tín hiệu robot nhận từ môi trường.
+Điểm xuất phát, đích và chuỗi lệnh điều khiển robot theo nhiệm vụ.
+Các phương án đường đi và cách đối chiếu kết quả thực hiện của robot.
+Một số ứng dụng trí tuệ nhân tạo và nhiệm vụ mà con người giao cho máy.
+Sai sót trong kết quả do AI cung cấp và cách đối chiếu với nguồn đáng tin cậy.
+Quy tắc kiểm tra dữ liệu, sử dụng công nghệ an toàn và giải quyết nhiệm vụ bằng lệnh.
+Sản phẩm dự án trong năm, minh chứng thử nghiệm và cách giới thiệu ý tưởng.
+3
+Nội quy phòng máy và quy tắc an toàn.
+Thông tin thu nhận trong đời sống và quyết định dựa trên thông tin đó.
+Ba dạng thông tin thường gặp và vai trò của mỗi dạng trong tình huống cụ thể.
+Thông tin đầu vào, hoạt động xử lí và kết quả đầu ra.
+Vai trò của con người và thiết bị trong xử lí thông tin.
+Các bộ phận cơ bản của máy tính và chức năng của từng bộ phận.
+Các dạng máy tính thông dụng và dấu hiệu nhận biết qua các bộ phận.
+Trình tự khởi động máy và thao tác chuột cơ bản.
+Thông tin, quyết định, xử lí thông tin và các bộ phận máy tính.
+Các dạng thông tin và nguyên tắc sử dụng thiết bị máy tính.
+Tư thế ngồi, an toàn điện và quy trình tắt máy.
+Các hàng phím và vị trí của hai phím có gai.
+Vị trí đặt ngón tay trên hàng phím cơ sở và quy tắc gõ phím.
+Các dạng thông tin có thể tìm thấy trên Internet.
+Thông tin phù hợp lứa tuổi và cách nhờ người lớn khi truy cập Internet.
+Tiêu chí phân nhóm và vị trí của đồ vật sau khi sắp xếp.
+Cách sắp xếp theo nhóm và đường tìm một đối tượng trong nhóm.
+Các dạng thông tin, thao tác với máy tính, bàn phím và cách sắp xếp để dễ tìm.
+Thông tin, xử lí thông tin, thiết bị và kĩ năng sử dụng máy tính đã học.
+Các cấp của sơ đồ hình cây và quan hệ giữa thư mục với tệp.
+4
+Nội quy phòng máy và quy tắc an toàn.
+Phần cứng, phần mềm và dấu hiệu phân biệt hai thành phần của máy tính.
+Mối quan hệ giữa phần cứng và phần mềm; những thao tác có thể gây hại cho thiết bị hoặc chương trình.
+Hàng phím cơ sở, vị trí ngón tay và tư thế gõ bàn phím.
+Quy tắc phân công ngón tay và lợi ích của việc gõ đúng cách.
+Các dạng thông tin trên trang web gồm chữ, hình ảnh, âm thanh và video.
+Siêu liên kết, nội dung phù hợp lứa tuổi và cách ứng xử khi gặp thông tin không phù hợp.
+Máy tìm kiếm và vai trò của từ khoá trong truy vấn.
+Phần cứng, phần mềm, bàn phím, trang web và từ khoá tìm kiếm.
+Thành phần máy tính, thao tác nhập và cách tiếp cận thông tin trên web.
+Các bước tìm thông tin và cách điều chỉnh từ khoá theo kết quả.
+Tệp, thư mục và thao tác tạo, đổi tên trong cửa sổ quản lí tệp.
+Thao tác sao chép, di chuyển, xoá và rủi ro khi chọn nhầm đối tượng.
+Quyền sử dụng phần mềm và nguyên tắc dùng phần mềm được phép.
+Trang chiếu, vùng tiêu đề và vùng nội dung của bài trình chiếu.
+Trình tự tạo, lưu và mở lại bài trình chiếu.
+Phông chữ, cỡ chữ, kiểu chữ và màu chữ trên trang chiếu.
+Các thao tác với tệp, quyền sử dụng phần mềm và cấu trúc bài trình chiếu.
+Kiến thức về máy tính, tìm thông tin, quản lí tệp và trình chiếu.
+Các yếu tố định dạng văn bản và tính dễ đọc của trang chiếu.
+5
+Nội quy phòng máy và quy tắc bảo vệ thiết bị.
+Vai trò của máy tính trong học tập, giải trí và trao đổi thông tin.
+Các ứng dụng của máy tính trong hợp tác, tạo sản phẩm và giải quyết công việc.
+Trang chủ, menu và liên kết dẫn đến thông tin cần tìm trên website.
+Ô tìm kiếm trong website, từ khoá và căn cứ lựa chọn kết quả phù hợp.
+Nhu cầu thông tin và câu hỏi cần trả lời khi giải quyết một vấn đề.
+Nguồn thông tin phù hợp và căn cứ kiểm tra kết quả trước khi quyết định.
+Quan hệ giữa thư mục cha, thư mục con và tệp trong cây thư mục.
+Đường dẫn và nguyên tắc tổ chức tệp theo mục đích sử dụng.
+Ứng dụng máy tính, tìm kiếm thông tin và cấu trúc cây thư mục.
+Vai trò của thông tin trong giải quyết vấn đề và quản lí tệp.
+Quyền của tác giả đối với nội dung thông tin.
+Điều kiện sử dụng, thông tin ghi nguồn và cách tôn trọng bản quyền.
+Thuộc tính định dạng kí tự và tác dụng của từng thuộc tính.
+Kích thước, vị trí và cách bố trí hình ảnh trong văn bản.
+Các bước soạn nội dung, định dạng chữ và chèn hình minh hoạ.
+Tiêu chí kiểm tra văn bản hoàn chỉnh và vị trí lưu sản phẩm.
+Giao diện phần mềm đồ hoạ, vùng vẽ và các công cụ cơ bản.
+Bản quyền, định dạng văn bản, bố trí hình và công cụ đồ hoạ.
+Các ứng dụng máy tính, tìm thông tin, tổ chức tệp và tạo sản phẩm số.

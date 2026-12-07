@@ -1,0 +1,76 @@
+1
+Khi thấy dây nguồn bị hở, em làm gì?|Dừng thao tác, giữ khoảng cách và báo giáo viên.
+Muốn máy hiển thị tên em, em dùng bộ phận nào để nhập và bộ phận nào để xem?|Bàn phím để nhập, màn hình để xem.
+Chỉ thiết bị giúp em đưa mũi tên tới một hình trên màn hình.|Chuột điều khiển con trỏ; màn hình hiển thị vị trí con trỏ.
+Chọn giữa hai tư thế cúi sát màn hình và ngồi thẳng lưng. Giải thích lựa chọn.|Ngồi thẳng, mắt cách màn hình một khoảng thoải mái, chân có điểm tựa.
+Đưa con trỏ vào hình tròn và chọn hình mà không kéo nó.|Con trỏ nằm trên hình rồi mới nháy nút trái một lần.
+Đưa quả bóng vào rổ bằng chuột. Khi nào em thả nút?|Nhấn giữ trên quả bóng, di chuyển tới rổ rồi thả.
+Gõ A và số 3 theo mẫu. Chỉ các phím em dùng.|Tìm phím A ở vùng chữ và phím 3 ở hàng số; đối chiếu hai kí tự với mẫu.
+Trong cụm “ba me”, phím nào tạo khoảng giữa hai từ? Nếu gõ thừa e em làm gì?|Phím cách tạo khoảng trắng; Backspace xoá kí tự ngay trước con trỏ.
+Gõ tên “An” rồi bổ sung từ “Lan” cách tên đầu một khoảng trắng.|Kết quả là “An Lan”, hai tên ngăn cách bằng một dấu cách.
+Tạo một hình có tên của em rồi mở lại sản phẩm theo hướng dẫn.|Sản phẩm mở lại được, có hình và tên do học sinh nhập.
+Chọn một hình, di chuyển hình vào khung rồi gõ tên bên cạnh.|Ba kết quả quan sát được là chọn đúng hình, kéo tới khung và nhập đúng tên.
+Chỉ thiết bị GV yêu cầu rồi thực hiện một thao tác chọn và một thao tác nhập.|Học sinh nhận đúng thiết bị, chọn đúng đối tượng và nhập được kí tự yêu cầu.
+Chuông báo vào lớp, đèn tín hiệu và chữ trên biển tên đem tới thông tin theo dạng nào?|Lần lượt là âm thanh, hình ảnh hoặc màu sắc, và chữ.
+Ghép hai thẻ “tiến một bước” rồi chạy thử. Nhân vật đi bao nhiêu bước?|Hai bước nếu mỗi lệnh được thực hiện một lần.
+Xếp các thẻ lấy bàn chải, cho kem, chải răng theo thứ tự.|Lấy bàn chải trước, cho kem rồi mới chải.
+Từ ô đầu, đích ở bên phải hai ô. Hãy đặt hai thẻ mũi tên.|Hai mũi tên sang phải, mỗi thẻ tương ứng một ô.
+Từ ô đầu, đi phải một ô rồi lên một ô để tránh tường. Đặt thẻ và thử bằng quân cờ.|Thẻ phải đứng trước thẻ lên; quân cờ tới đích mà không chạm tường.
+Đích bên trái một ô nhưng nhân vật lại đi sang phải. Em sửa thẻ nào?|Thay lệnh sang phải bằng sang trái và chạy lại từ vị trí ban đầu.
+Nhân vật cần tiến một bước rồi phát âm thanh. Hai khối nào đứng trước và sau?|Khối di chuyển đặt trước khối phát âm thanh; đối chiếu thứ tự khi chạy.
+Dùng quân cờ kiểm tra dãy phải, phải, lên. Nếu bỏ thẻ cuối, quân cờ dừng ở đâu?|Dừng ở ô cách điểm đầu hai ô về bên phải, chưa tiến lên hàng trên.
+Chọn chuỗi lệnh giúp nhân vật sang phải hai ô rồi dừng.|Hai lệnh sang phải; khi hết lệnh nhân vật dừng tại ô đích.
+Xếp ba thẻ cảnh giới thiệu bạn nhỏ, bạn tìm thấy chú mèo, hai bạn về nhà.|Trình tự giới thiệu – sự việc – kết thúc tạo thành một câu chuyện.
+Thiết kế hai nhân vật và nêu một dấu hiệu để bạn nhận ra từng nhân vật.|Hai nhân vật có đặc điểm phân biệt như hình dáng hoặc trang phục.
+Cảnh nào phù hợp với câu “Bạn An mượn sách” và vì sao?|Thư viện là một lựa chọn phù hợp vì có sách và nơi mượn sách.
+Cho nhân vật bắt đầu bên trái và đi dần sang phải. Chỉ vị trí đầu và cuối.|Vị trí cuối ở bên phải vị trí đầu; lần chạy lại cho cùng kết quả khi đặt lại điểm đầu.
+Cho tiếng chuông xuất hiện trước lời “Đến giờ rồi!”. Em kiểm tra bằng cách nào?|Chạy cảnh từ đầu; nghe tiếng chuông trước rồi mới tới lời kể.
+Tạo hai cảnh có cùng nhân vật, cảnh sau tiếp nối một hành động của cảnh trước.|Sản phẩm có hai cảnh theo thứ tự, người xem kể lại được hành động nối tiếp.
+Một bạn phụ trách nhân vật, một bạn làm bối cảnh. Hai bạn cần thống nhất điều gì?|Thống nhất nội dung cảnh và vị trí nhân vật trước khi ghép.
+Chạy lại câu chuyện và đánh dấu cảnh thiếu lời kể. Em sửa và kiểm tra ở đâu?|Bổ sung lời đúng cảnh, chạy lại đoạn đó rồi xem lại toàn bộ câu chuyện.
+Chỉ một cảnh có âm thanh và giải thích thời điểm âm thanh được phát.|Học sinh chỉ đúng cảnh, phát lại được và nêu dấu hiệu bắt đầu âm thanh.
+Robot hút bụi thực hiện công việc gì? Nêu một điểm khác với chiếc chổi thường.|Robot di chuyển và làm sạch theo điều khiển hoặc chương trình; chổi thường do người cầm.
+Trên lưới, robot cần tiến hai ô theo hướng đang nhìn. Chọn lệnh phù hợp.|Hai lệnh tiến một ô; kiểm tra vị trí sau mỗi lệnh.
+Đặt một vật cản trên đường cũ và vẽ đường mới tới đích.|Đường mới tránh ô có vật cản và tới đúng đích khi thử bằng quân cờ.
+Máy nhận ra câu nói và thực hiện yêu cầu. Em đã cung cấp dữ liệu gì?|Âm thanh giọng nói là dữ liệu đầu vào; máy có thể nghe nhầm.
+Màn hình lạ yêu cầu nhập địa chỉ nhà. Em xử lí ra sao?|Dừng lại, không nhập địa chỉ và báo người lớn tin cậy.
+Chọn cách điều khiển robot tới đích an toàn và chỉ một dữ liệu cá nhân cần giữ kín.|Chạy thử đường đi không va chạm; ví dụ dữ liệu cần giữ kín là địa chỉ nhà.
+Giới thiệu một sản phẩm trong năm và cho bạn thử một thao tác.|Học sinh nêu mục đích, cho bạn thử đúng thao tác và ghi nhận một góp ý.
+2
+Một bạn định rút dây nguồn thay vì đóng ứng dụng. Em khuyên bạn thế nào?|Lưu bài, đóng ứng dụng và tắt theo hướng dẫn của giáo viên.
+Chọn công cụ để vẽ một hình và nhập tên sản phẩm. Làm sao biết đã hoàn thành?|Mở được sản phẩm có hình và tên theo yêu cầu.
+Chọn biểu tượng, mở nó rồi kéo một đối tượng vào khung.|Nháy để chọn, nháy đúp khi cần mở, giữ nút khi kéo và thả tại đích.
+Gõ “Em hoc Tin.”, xoá kí tự sai nếu có.|Câu có khoảng cách giữa các từ và dấu chấm cuối câu.
+Mở hai ứng dụng, chuyển về ứng dụng đầu mà vẫn giữ ứng dụng sau.|Cả hai cửa sổ còn mở, cửa sổ đầu được chọn để làm việc.
+Trong ba mục là tệp ảnh, tệp âm thanh và thư mục, mục nào chứa được cả hai tệp?|Thư mục có thể chứa hai tệp; mỗi tệp lưu một nội dung.
+Tạo thư mục Anh trong thư mục Lop2. Chỉ đâu là thư mục cha.|Lop2 là thư mục cha của Anh.
+Lưu tranh vườn cây vào thư mục Tranh. Chọn tên nào để tìm lại dễ hơn?|Ví dụ Vuon_cay.png cho biết nội dung; kiểm tra tên và vị trí sau khi lưu.
+Chuyển hai tệp ảnh vào thư mục Anh và mở lại một ảnh.|Hai tệp nằm trong Anh và tệp được chọn hiển thị đúng hình.
+Tạo thư mục Du_an có hai nhóm Hinh và Am_thanh.|Cây thư mục có hai thư mục con, tệp được xếp đúng nhóm.
+Cho đường dẫn Du_an/Hinh/Meo.png. Hãy chỉ tệp và thư mục chứa trực tiếp.|Meo.png là tệp, Hinh là thư mục chứa trực tiếp.
+Tạo thư mục theo đề, lưu tệp có tên phân biệt rồi tìm lại.|Kiểm tra độc lập tên tệp, vị trí và khả năng mở lại sản phẩm.
+Bảng ghi 8 giờ và 10 giờ. Nếu 8 giờ là giờ bắt đầu học thì con số giúp em biết gì?|Số liệu là dữ liệu; gắn số 8 với lịch cho biết lúc bắt đầu học.
+Một video có lời kể và hình chuyển động. Nó chứa những dạng dữ liệu nào?|Có âm thanh và hình ảnh chuyển động, có thể có chữ.
+Khi xem thời tiết rồi chọn mang ô, đâu là dữ liệu đầu vào và quyết định?|Dự báo là thông tin tiếp nhận, mang ô là quyết định sau xử lí.
+Chia nhiệm vụ lưu tranh thành các bước và chọn vị trí đặt tên tệp.|Chọn lệnh lưu, chọn thư mục, nhập tên rồi xác nhận.
+Mô tả đường đi sang phải hai ô bằng lời và bằng hình.|Câu “đi sang phải hai ô” tương ứng hai thẻ mũi tên phải.
+Nhân vật cần tiến rồi chào. Đổi thứ tự hai lệnh thì điều gì thay đổi?|Nhân vật chào trước rồi mới tiến; cùng hai lệnh nhưng kết quả theo thời gian khác.
+Đổi ba lệnh vỗ tay giống nhau thành một cụm lặp.|Lặp ba lần hành động vỗ tay cho ba tiếng vỗ.
+Dự đoán đích trước khi chạy và chỉ ra bước đầu tiên khác dự kiến.|So sánh theo từng bước, sửa lệnh sai đầu tiên rồi thử lại.
+Vẽ đường đi theo hai bước tiến, một bước rẽ trên lưới có mũi chỉ hướng.|Bài làm thể hiện đúng hướng xuất phát và đúng thứ tự hai lần tiến trước khi rẽ.
+Lập kịch bản hai cảnh có nhân vật gặp một vấn đề rồi giải quyết.|Hai cảnh có quan hệ nguyên nhân – kết quả và cùng nhân vật chính.
+Tạo hai trạng thái cho một nhân vật, một đứng yên và một chuyển động.|Đổi trạng thái vẫn nhận ra cùng nhân vật qua các đặc điểm chung.
+Chọn bối cảnh mở đầu và kết thúc cho chuyến thăm thư viện.|Ví dụ sân trường rồi thư viện, sự chuyển cảnh khớp lời kể.
+Đặt ba vị trí liên tiếp cho quả bóng và chạy thử.|Quả bóng dịch chuyển theo thứ tự vị trí, không nhảy ngược ngoài dự kiến.
+Khi nháy vào nhân vật thì phát tiếng chào. Nêu sự kiện và phản hồi.|Nháy vào nhân vật là sự kiện, tiếng chào là phản hồi.
+Tạo hoạt hình hai cảnh, mỗi cảnh có ít nhất một hành động.|Khi chạy, hai cảnh đúng thứ tự và hành động xuất hiện ở đúng cảnh.
+Ghép phần hình của một bạn với phần âm thanh của bạn khác.|Sản phẩm ghép có cảnh và âm thanh tương ứng; nhóm xác nhận tên tệp chung.
+Nếu tiếng chào xuất hiện trước nhân vật, em điều chỉnh gì?|Chỉnh thời điểm bắt đầu âm thanh hoặc thứ tự lệnh rồi chạy lại.
+Giới thiệu sản phẩm và chỉ một lỗi đã sửa bằng kết quả chạy thử.|Hai trạng thái trước và sau sửa cho thấy lỗi cụ thể đã được khắc phục.
+Robot dừng khi gặp vật cản. Cảm biến đã cung cấp tín hiệu gì?|Tín hiệu phát hiện vật cản giúp bộ điều khiển quyết định dừng.
+Lập lệnh để robot tới hai điểm đánh dấu theo thứ tự.|Robot tới điểm thứ nhất trước, điểm thứ hai sau; kiểm tra bằng chạy thử.
+So sánh hai đường đi đều tới đích nhưng một đường qua ô cấm.|Chọn đường tránh ô cấm và kiểm tra được từng bước.
+Nêu ví dụ máy dùng AI nhận dạng hình ảnh. Máy cần nhận gì trước khi trả kết quả?|Ảnh là đầu vào; nhãn dự đoán là kết quả có thể đúng hoặc sai.
+Máy gọi nhầm ảnh mèo là chó. Em cần làm gì trước khi tin kết quả?|Đối chiếu đặc điểm ảnh và nguồn đáng tin cậy hoặc nhờ người lớn kiểm tra.
+Một ứng dụng yêu cầu ảnh riêng để trả lời câu hỏi đơn giản. Em có nên gửi ngay không?|Dừng lại, xem xét tính cần thiết và hỏi người lớn trước khi cung cấp.
+Cho bạn thử sản phẩm rồi ghi một điểm bạn làm được và một điểm cần sửa.|Phiếu thử có thao tác, kết quả quan sát và một đề xuất chỉnh sửa cụ thể.

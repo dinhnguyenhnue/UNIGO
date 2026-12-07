@@ -1,0 +1,2040 @@
+[
+ {
+  "lop": 6,
+  "ppct": 0,
+  "docx": "KHBD_Tin_học/Lớp_6/Tuần_01/KHBD_Tin_hoc_Lớp_6_Tiet00_Dinh_huong_mon_hoc.docx",
+  "spec": "",
+  "so_hinh": 2,
+  "kien_thuc": [
+   "Cấu trúc chương trình môn Tin học năm học 2026 – 2027, các chủ đề trọng tâm và 4 mốc đánh giá định kỳ.",
+   "Nội quy phòng thực hành Tin học, quy tắc an toàn điện và bảo quản thiết bị số tại trường UNIGO."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "adc0e65673f2a8b32f0f18f12b300a67b622b1adc578a363e25b0301de718023"
+ },
+ {
+  "lop": 6,
+  "ppct": 1,
+  "docx": "KHBD_Tin_học/Lớp_6/Tuần_02/KHBD_Tin_hoc_Lớp_6_Tiet01_Bai_1_Thong_tin_va_du_lieu_Tiet_1.docx",
+  "spec": "scripts\\khbd\\specs\\lop6\\L6_B01_T1.json",
+  "so_hinh": 2,
+  "kien_thuc": [
+   "Sự khác nhau giữa thông tin và dữ liệu.",
+   "Ví dụ minh họa vai trò của thông tin trong đời sống."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "5afcb135d83152a09e5474af1cd4e085eec270731cd2702697015dee8aa11970"
+ },
+ {
+  "lop": 6,
+  "ppct": 2,
+  "docx": "KHBD_Tin_học/Lớp_6/Tuần_02/KHBD_Tin_hoc_Lớp_6_Tiet02_Bai_1_Thong_tin_va_du_lieu_Tiet_2.docx",
+  "spec": "scripts\\khbd\\specs\\lop6\\L6_B01_T2.json",
+  "so_hinh": 1,
+  "kien_thuc": [
+   "Các dạng dữ liệu cơ bản.",
+   "Mối quan hệ giữa dữ liệu, thông tin và vật mang tin.",
+   "Vai trò của vật mang tin trong lưu trữ và truyền dữ liệu."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "c7cef6b68e2a3fe9b001a2e350dfbeff65a26b92e2ff76cc62c26cba99f58522"
+ },
+ {
+  "lop": 6,
+  "ppct": 3,
+  "docx": "KHBD_Tin_học/Lớp_6/Tuần_04/KHBD_Tin_hoc_Lớp_6_Tiet03_Bai_2_Xu_li_thong_tin_Tiet_1.docx",
+  "spec": "scripts\\khbd\\specs\\lop6\\L6_B02_T1.json",
+  "so_hinh": 2,
+  "kien_thuc": [
+   "Các bước cơ bản trong quá trình xử lí thông tin: thu nhận, lưu trữ, xử lí và truyền đạt thông tin."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "1cb14e18a8118ca94ad54efee49f1017d2985dfcd5f1b1fb476a129b191ed60c"
+ },
+ {
+  "lop": 6,
+  "ppct": 4,
+  "docx": "KHBD_Tin_học/Lớp_6/Tuần_04/KHBD_Tin_hoc_Lớp_6_Tiet04_Bai_2_Xu_li_thong_tin_Tiet_2.docx",
+  "spec": "scripts\\khbd\\specs\\lop6\\L6_B02_T2.json",
+  "so_hinh": 2,
+  "kien_thuc": [
+   "Các hoạt động thu nhận, lưu trữ, xử lí và truyền thông tin trong thực tiễn.",
+   "Nguyên lí hoạt động cơ bản của máy tính số."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "5ec07030db8b065e8488446e91804f011374a438d85dfbad343f53c4718ea245"
+ },
+ {
+  "lop": 6,
+  "ppct": 5,
+  "docx": "KHBD_Tin_học/Lớp_6/Tuần_06/KHBD_Tin_hoc_Lớp_6_Tiet05_Bai_3_Thong_tin_trong_may_tinh_Tiet_1.docx",
+  "spec": "scripts\\khbd\\specs\\lop6\\L6_B03_T1.json",
+  "so_hinh": 1,
+  "kien_thuc": [
+   "Hai kí hiệu 0 và 1 trong biểu diễn thông tin. Bit là đơn vị nhỏ nhất trong lưu trữ thông tin.",
+   "Quy tắc mã hoá các số từ 0 đến 7 bằng ba lần chia đôi và quy ước biểu diễn ảnh đen trắng theo từng hàng."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "1648edbd8c674649cc3026eb3c27cdbffa87ff57da9a1380e2318bc56c6b52b3"
+ },
+ {
+  "lop": 6,
+  "ppct": 6,
+  "docx": "KHBD_Tin_học/Lớp_6/Tuần_06/KHBD_Tin_hoc_Lớp_6_Tiet06_Bai_3_Thong_tin_trong_may_tinh_Tiet_2.docx",
+  "spec": "scripts\\khbd\\specs\\lop6\\L6_B03_T2.json",
+  "so_hinh": 2,
+  "kien_thuc": [
+   "Mối quan hệ giữa bit, byte, KB, MB, GB và TB theo bảng đơn vị trong SGK.",
+   "Dung lượng của tệp, dung lượng còn trống của thiết bị và cách ước lượng số tệp có thể lưu."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "0174855be294a0ec1421e894310cf5af653ccdf0c0b994c67726e6f656f8f90b"
+ },
+ {
+  "lop": 6,
+  "ppct": 7,
+  "docx": "KHBD_Tin_học/Lớp_6/Tuần_08/KHBD_Tin_hoc_Lớp_6_Tiet07_Bai_4_Mang_may_tinh_Tiet_1.docx",
+  "spec": "scripts\\khbd\\specs\\lop6\\L6_B04_T1.json",
+  "so_hinh": 2,
+  "kien_thuc": [
+   "Khái niệm mạng máy tính và lợi ích của việc chia sẻ dữ liệu, thiết bị qua mạng."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "07773e4e5dfc67f4347b6bd3fa2d28a0e4407236162d18fa2d7a725c6bab8862"
+ },
+ {
+  "lop": 6,
+  "ppct": 8,
+  "docx": "KHBD_Tin_học/Lớp_6/Tuần_08/KHBD_Tin_hoc_Lớp_6_Tiet08_Bai_4_Mang_may_tinh_Tiet_2.docx",
+  "spec": "scripts\\khbd\\specs\\lop6\\L6_B04_T2.json",
+  "so_hinh": 2,
+  "kien_thuc": [
+   "Các thành phần chính của mạng máy tính gồm thiết bị đầu cuối, thiết bị kết nối và phần mềm mạng.",
+   "Đặc điểm của kết nối có dây và kết nối không dây."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "bfcd949bd740dd069a8515eea37c7a423f12525a09f6a769f600abefbb35d7c3"
+ },
+ {
+  "lop": 6,
+  "ppct": 9,
+  "docx": "KHBD_Tin_học/Lớp_6/Tuần_10/KHBD_Tin_hoc_Lớp_6_Tiet09_On_tap_anh_gia_inh_ky_1.docx",
+  "spec": "scripts\\khbd\\specs\\lop6\\L6_OT1.json",
+  "so_hinh": 1,
+  "kien_thuc": [
+   "Các kiến thức trọng tâm về thông tin, dữ liệu, biểu diễn thông tin dạng bit và các thành phần của mạng máy tính."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L6_DG1.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L6_DG3.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L6_DG4.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L6_OT2.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L6_TK.json"
+  ],
+  "sha256": "77f3d86350d7ec2ac726562843cac0ba2856d7d6f597ad205d3752b740d7b707"
+ },
+ {
+  "lop": 6,
+  "ppct": 10,
+  "docx": "KHBD_Tin_học/Lớp_6/Tuần_10/KHBD_Tin_hoc_Lớp_6_Tiet10_anh_gia_inh_ky_1.docx",
+  "spec": "scripts\\khbd\\specs\\lop6\\L6_DG1.json",
+  "so_hinh": 0,
+  "kien_thuc": [
+   "Thông tin, dữ liệu, các bước xử lí thông tin, biểu diễn bằng bit và thành phần của mạng máy tính."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền",
+   "HĐ2: thiếu Chốt kiến thức"
+  ],
+  "canh_bao": [
+   "chưa có phân hoá Mức cơ bản / Mức nâng cao",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L6_DG3.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L6_DG4.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L6_OT1.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L6_OT2.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L6_TK.json"
+  ],
+  "sha256": "3de2dc1cd16b42849fca110cf2a57a61875365e18359a7d7c6c83329c19ad186"
+ },
+ {
+  "lop": 6,
+  "ppct": 11,
+  "docx": "KHBD_Tin_học/Lớp_6/Tuần_14/KHBD_Tin_hoc_Lớp_6_Tiet11_Bai_5_Internet_Tiet_1.docx",
+  "spec": "scripts\\khbd\\specs\\lop6\\L6_B05_T1.json",
+  "so_hinh": 2,
+  "kien_thuc": [
+   "Khái niệm Internet.",
+   "Đặc điểm và vai trò của Internet trong học tập, giao tiếp và giải trí."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "cbdd249079240b1c57160e8caef95288ae18d6b04af50eeab3f164295bb94876"
+ },
+ {
+  "lop": 6,
+  "ppct": 12,
+  "docx": "KHBD_Tin_học/Lớp_6/Tuần_14/KHBD_Tin_hoc_Lớp_6_Tiet12_Bai_5_Internet_Tiet_2.docx",
+  "spec": "scripts\\khbd\\specs\\lop6\\L6_B05_T2.json",
+  "so_hinh": 2,
+  "kien_thuc": [
+   "Các phương thức kết nối Internet phổ biến.",
+   "Dấu hiệu sự cố kết nối và cách kiểm tra ban đầu."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "aded5af5bc4d057c0eb390a13d89886740fec14c0a32e8c41d2736bdae97ab53"
+ },
+ {
+  "lop": 6,
+  "ppct": 13,
+  "docx": "KHBD_Tin_học/Lớp_6/Tuần_14/KHBD_Tin_hoc_Lớp_6_Tiet13_Bai_6_Mang_thong_tin_toan_cau_Tiet_1.docx",
+  "spec": "scripts\\khbd\\specs\\lop6\\L6_B06_T1.json",
+  "so_hinh": 2,
+  "kien_thuc": [
+   "Mối quan hệ giữa Internet và mạng thông tin toàn cầu (World Wide Web).",
+   "Khái niệm website và địa chỉ trang web."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [
+   "NLS {('1.1', 2)} lặp với tiết cùng bài L6_B06_T2.json"
+  ],
+  "sha256": "a76f26541d27d26a043fa240575d188cbca202ed34a68dd1b9749c87a5c0b88e"
+ },
+ {
+  "lop": 6,
+  "ppct": 14,
+  "docx": "KHBD_Tin_học/Lớp_6/Tuần_16/KHBD_Tin_hoc_Lớp_6_Tiet14_Bai_6_Mang_thong_tin_toan_cau_Tiet_2.docx",
+  "spec": "scripts\\khbd\\specs\\lop6\\L6_B06_T2.json",
+  "so_hinh": 2,
+  "kien_thuc": [
+   "Các thành phần trên trang web: siêu liên kết, trang chủ.",
+   "Thao tác duyệt web an toàn và hiệu quả."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [
+   "NLS {('1.1', 2)} lặp với tiết cùng bài L6_B06_T1.json"
+  ],
+  "sha256": "8fa2dc51ca330d1fb956ed07eb7d5516be6d5f49da0541e81486d53c75b850b0"
+ },
+ {
+  "lop": 6,
+  "ppct": 15,
+  "docx": "KHBD_Tin_học/Lớp_6/Tuần_16/KHBD_Tin_hoc_Lớp_6_Tiet15_Bai_7_Tim_kiem_thong_tin_tren_Internet_Tiet_1.docx",
+  "spec": "scripts\\khbd\\specs\\lop6\\L6_B07_T1.json",
+  "so_hinh": 2,
+  "kien_thuc": [
+   "Công dụng của máy tìm kiếm.",
+   "Đặc điểm của từ khoá phù hợp với nhu cầu tìm kiếm."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "5eff6e19672b2111528974717930daaa7e5dc0652275b308a0c1d49dbfef8778"
+ },
+ {
+  "lop": 6,
+  "ppct": 16,
+  "docx": "KHBD_Tin_học/Lớp_6/Tuần_16/KHBD_Tin_hoc_Lớp_6_Tiet16_Bai_7_Tim_kiem_thong_tin_tren_Internet_Tiet_2.docx",
+  "spec": "scripts\\khbd\\specs\\lop6\\L6_B07_T2.json",
+  "so_hinh": 2,
+  "kien_thuc": [
+   "Quy trình tìm thông tin bằng máy tìm kiếm.",
+   "Bộ lọc kết quả theo loại nội dung và căn cứ đánh giá độ tin cậy của nguồn."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "c6e6044f1365ee91cd175a2bfddd84db43af991e78ade71c659f9313056f9143"
+ },
+ {
+  "lop": 6,
+  "ppct": 17,
+  "docx": "KHBD_Tin_học/Lớp_6/Tuần_18/KHBD_Tin_hoc_Lớp_6_Tiet17_Bai_8_Thu_ien_tu_Tiet_1.docx",
+  "spec": "scripts\\khbd\\specs\\lop6\\L6_B08_T1.json",
+  "so_hinh": 2,
+  "kien_thuc": [
+   "Khái niệm thư điện tử và ưu điểm so với thư truyền thống.",
+   "Cấu trúc của địa chỉ thư điện tử."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "43da12abbd4d7ce36ea6d05b16a2ebd2b9cdaf668f09b67f4829bb32df760ec1"
+ },
+ {
+  "lop": 6,
+  "ppct": 18,
+  "docx": "KHBD_Tin_học/Lớp_6/Tuần_18/KHBD_Tin_hoc_Lớp_6_Tiet18_On_tap_anh_gia_inh_ky_2.docx",
+  "spec": "scripts\\khbd\\specs\\lop6\\L6_OT2.json",
+  "so_hinh": 1,
+  "kien_thuc": [
+   "Các kiến thức trọng tâm về mạng Internet, World Wide Web, kỹ thuật tìm kiếm thông tin và dịch vụ thư điện tử."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L6_DG1.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L6_DG3.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L6_DG4.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L6_OT1.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L6_TK.json"
+  ],
+  "sha256": "b4720ffa6a307913504985499b2b5eb36e9b240d286fbd80889b60a541a807a2"
+ },
+ {
+  "lop": 6,
+  "ppct": 19,
+  "docx": "KHBD_Tin_học/Lớp_6/Tuần_20/KHBD_Tin_hoc_Lớp_6_Tiet19_anh_gia_inh_ky_2.docx",
+  "spec": "",
+  "so_hinh": 3,
+  "kien_thuc": [
+   "Hệ thống kiến thức trọng tâm của Bài 1. Thông tin và dữ liệu.",
+   "Hệ thống kiến thức trọng tâm của Bài 2. Xử lí thông tin.",
+   "Hệ thống kiến thức trọng tâm của Bài 3. Thông tin trong máy tính.",
+   "Hệ thống kiến thức trọng tâm của Bài 4. Mạng máy tính.",
+   "Hệ thống kiến thức trọng tâm của Bài 5. Internet.",
+   "Hệ thống kiến thức trọng tâm của Bài 6. Mạng thông tin toàn cầu.",
+   "Hệ thống kiến thức trọng tâm của Bài 7. Tìm kiếm thông tin trên Internet.",
+   "Hệ thống kiến thức trọng tâm của Bài 8. Thư điện tử."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "86b7d7e08c6c71bed23b3d3b5a2002e7a8640dd8fd8da09234bf5dd4b893331f"
+ },
+ {
+  "lop": 6,
+  "ppct": 20,
+  "docx": "KHBD_Tin_học/Lớp_6/Tuần_20/KHBD_Tin_hoc_Lớp_6_Tiet20_Bai_8_Thu_ien_tu_Tiet_2.docx",
+  "spec": "scripts\\khbd\\specs\\lop6\\L6_B08_T2.json",
+  "so_hinh": 2,
+  "kien_thuc": [
+   "Quy trình đăng nhập, soạn, đính kèm tệp, gửi và đọc thư điện tử; quy tắc lịch sự khi trao đổi thư."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "7acfe45c0b94e2f169ce46c223cd236a201f66c8ec5094c80e39644892a819ae"
+ },
+ {
+  "lop": 6,
+  "ppct": 21,
+  "docx": "KHBD_Tin_học/Lớp_6/Tuần_22/KHBD_Tin_hoc_Lớp_6_Tiet21_Bai_9_An_toan_thong_tin_tren_Internet_Tiet_1.docx",
+  "spec": "scripts\\khbd\\specs\\lop6\\L6_B09_T1.json",
+  "so_hinh": 4,
+  "kien_thuc": [
+   "Năm nhóm tác hại, nguy cơ khi dùng Internet: thông tin cá nhân bị lộ hoặc bị đánh cắp; máy tính nhiễm virus, mã độc; bị lừa đảo, dụ dỗ, đe doạ, bắt nạt trên mạng; tiếp nhận thông tin không chính xác; nghiện Internet, nghiện trò chơi trên mạng.",
+   "Nguyên nhân sự cố trong tình huống của bạn Minh: tải, cài phần mềm trò chơi không rõ nguồn gốc và bỏ qua cảnh báo của phần mềm chống virus.",
+   "Năm quy tắc an toàn khi sử dụng Internet: Giữ an toàn – Không gặp gỡ – Đừng chấp nhận – Kiểm tra độ tin cậy – Hãy nói ra.",
+   "Việc nên làm và không nên làm khi dùng dịch vụ trên Internet (thư của người lạ, phần mềm miễn phí không kiểm duyệt, trang web tìm tư liệu học tập)."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "91c6ff7aebcc92120914e9ace403a8e6a919f9e1e06872700ff2c2c93e95ef2b"
+ },
+ {
+  "lop": 6,
+  "ppct": 22,
+  "docx": "KHBD_Tin_học/Lớp_6/Tuần_22/KHBD_Tin_hoc_Lớp_6_Tiet22_Bai_9_An_toan_thong_tin_tren_Internet_Tiet_2.docx",
+  "spec": "scripts\\khbd\\specs\\lop6\\L6_B09_T2.json",
+  "so_hinh": 1,
+  "kien_thuc": [
+   "Tầm quan trọng của sự an toàn và hợp pháp của thông tin cá nhân, tập thể; thông tin cá nhân, tập thể được pháp luật bảo vệ.",
+   "Biện pháp bảo vệ thông tin và tài khoản cá nhân: đăng xuất sau khi dùng, mật khẩu mạnh (đủ dài, có chữ hoa, chữ thường, chữ số, kí tự đặc biệt), che khi nhập mật khẩu, phần mềm diệt virus, hạn chế mạng công cộng, không mở liên kết và tệp đính kèm lạ.",
+   "Dấu hiệu của thông điệp lừa đảo hoặc mang nội dung xấu: thư, tin nhắn giả mạo, lời mời kết bạn, mời vào câu lạc bộ lạ nhằm lấy thông tin cá nhân, tài khoản, mật khẩu.",
+   "Nguyên tắc chia sẻ thông tin an toàn, hợp pháp: chỉ chia sẻ với người biết rõ ngoài đời thực khi cần thiết, xác minh lại bằng điện thoại hoặc gặp trực tiếp, không lan truyền tin chưa kiểm chứng, tin giả."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "f852e8e06bcf00c0dcf8c3f27b36cb8a45348c9efaa93e22b60e244b76c30a77"
+ },
+ {
+  "lop": 6,
+  "ppct": 23,
+  "docx": "KHBD_Tin_học/Lớp_6/Tuần_24/KHBD_Tin_hoc_Lớp_6_Tiet23_Bai_10_So_do_tu_duy_Tiet_1.docx",
+  "spec": "scripts\\khbd\\specs\\lop6\\L6_B10_T1.json",
+  "so_hinh": 3,
+  "kien_thuc": [
+   "Sơ đồ tư duy: cách trình bày thông tin trực quan bằng từ khoá, hình ảnh và đường nối; người sáng tạo là Tony Buzan.",
+   "Các thành phần của sơ đồ tư duy: chủ đề chính, chủ đề nhánh, ý chi tiết (nhánh con) và đường nối giữa chúng.",
+   "Lợi ích của sơ đồ tư duy: thấy bức tranh tổng thể, dễ ghi nhớ, thúc đẩy tư duy, tăng khả năng sáng tạo, tiết kiệm thời gian.",
+   "Các bước tạo sơ đồ tư duy: viết chủ đề chính ở giữa → vẽ chủ đề nhánh → phát triển ý chi tiết bằng từ khoá, hình ảnh → mở rộng thêm nhánh con; nên dùng màu sắc.",
+   "Ưu điểm và hạn chế của sơ đồ tư duy vẽ thủ công trên giấy."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "984ce3ec986a6ad2775fd772f36ba225d00d52b9e88f3ee9c98b3a41e2685a88"
+ },
+ {
+  "lop": 6,
+  "ppct": 24,
+  "docx": "KHBD_Tin_học/Lớp_6/Tuần_24/KHBD_Tin_hoc_Lớp_6_Tiet24_Bai_10_So_do_tu_duy_Tiet_2.docx",
+  "spec": "scripts\\khbd\\specs\\lop6\\L6_B10_T2.json",
+  "so_hinh": 4,
+  "kien_thuc": [
+   "Một số phần mềm tạo sơ đồ tư duy: MindMaple Lite, FreeMind, iMindMap, Mind Manager,...",
+   "Cách tạo sơ đồ mới trong MindMaple Lite: File → New → chọn một mẫu → Create; nhập tên chủ đề chính vào khung Central Topic.",
+   "Cách tạo chủ đề nhánh bằng lệnh Insert/Subtopic; muốn tạo nhánh cho chủ đề nào thì chọn chủ đề đó trước.",
+   "Cách lưu sơ đồ bằng File/Save thành tệp có phần mở rộng .emm (SoLuuNiem.emm).",
+   "Ưu điểm của sơ đồ tư duy tạo bằng phần mềm: tạo nhanh, dễ sửa chữa và điều chỉnh, dễ chia sẻ, trao đổi, in ra giấy."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "7c810cd0afb7b687e44d02d0c21536223702823f2a52f60b01f93b22f5450d19"
+ },
+ {
+  "lop": 6,
+  "ppct": 25,
+  "docx": "KHBD_Tin_học/Lớp_6/Tuần_26/KHBD_Tin_hoc_Lớp_6_Tiet25_Bai_11_Dinh_dang_van_ban_Tiet_1.docx",
+  "spec": "scripts\\khbd\\specs\\lop6\\L6_B11_T1.json",
+  "so_hinh": 4,
+  "kien_thuc": [
+   "Chức năng cơ bản của phần mềm soạn thảo văn bản: tạo và định dạng văn bản; biên tập, chỉnh sửa; lưu trữ; in. Chức năng nâng cao: theo dõi thay đổi, lưu trữ đám mây, cộng tác trên cùng tài liệu.",
+   "Đoạn văn bản và dấu ngắt đoạn (xuất hiện khi nhấn Enter); lệnh định dạng đoạn ở nhóm Paragraph của thẻ Home: căn thẳng lề trái, căn giữa, căn thẳng lề phải, căn thẳng hai lề, tăng/giảm mức thụt lề trái, khoảng cách giữa các dòng, giữa các đoạn.",
+   "Cách định dạng trang ở nhóm Page Setup của thẻ Page Layout: hướng trang (Portrait – trang đứng, Landscape – trang ngang), lề trang (Left, Right, Top, Bottom), khổ giấy (Size, phổ biến là A4).",
+   "Cách in văn bản bằng File → Print: chọn máy in, nhập trang cần in, xem trước khi in."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "eef70d7491d78171c6537eb01b6510ce1130bd2b19d8c8948fc76df70309665f"
+ },
+ {
+  "lop": 6,
+  "ppct": 26,
+  "docx": "KHBD_Tin_học/Lớp_6/Tuần_26/KHBD_Tin_hoc_Lớp_6_Tiet26_Bai_11_Dinh_dang_van_ban_Tiet_2.docx",
+  "spec": "scripts\\khbd\\specs\\lop6\\L6_B11_T2.json",
+  "so_hinh": 4,
+  "kien_thuc": [
+   "Quy trình thực hành trình bày một trang bài viết: nhập nội dung, chèn ảnh (Insert/Picture) → căn lề các đoạn → chọn hướng trang, lề trang → xem trang in để điều chỉnh → lưu tệp.",
+   "Cách căn giữa cho tiêu đề, hình ảnh, dòng giới thiệu và căn thẳng hai lề cho các đoạn nội dung của bài viết cảm nghĩ.",
+   "Thao tác Page Layout → Page Setup → Orientation → Portrait và Page Layout → Page Setup → Margins → Normal.",
+   "Cách lưu văn bản bằng File/Save với tên CamNghiVeBan.docx; bố cục hợp lí của một lá đơn (tiêu đề căn giữa, nội dung căn thẳng hai lề, phần kí tên căn phải)."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "dfa5a13504b7f2a1a53c642c37176423c7138ccbd54702a223f46ed684bd8392"
+ },
+ {
+  "lop": 6,
+  "ppct": 27,
+  "docx": "KHBD_Tin_học/Lớp_6/Tuần_28/KHBD_Tin_hoc_Lớp_6_Tiet27_On_tap_Danh_gia_dinh_ky_3.docx",
+  "spec": "scripts\\khbd\\specs\\lop6\\L6_OT3.json",
+  "so_hinh": 0,
+  "kien_thuc": [
+   "Hệ thống kiến thức Bài 9: năm nhóm tác hại, nguy cơ khi dùng Internet; năm quy tắc an toàn; biện pháp bảo vệ thông tin, tài khoản; dấu hiệu thông điệp lừa đảo.",
+   "Hệ thống kiến thức Bài 10: khái niệm, thành phần, lợi ích của sơ đồ tư duy; các bước tạo sơ đồ; tạo sơ đồ bằng MindMaple Lite (New, Insert/Subtopic, Save).",
+   "Hệ thống kiến thức Bài 11: chức năng của phần mềm soạn thảo; định dạng đoạn (Home → Paragraph), định dạng trang (Page Layout → Page Setup), in (File → Print).",
+   "Dạng câu hỏi trắc nghiệm và bài thực hành trên máy của Đánh giá định kỳ 3."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "aad2e24dd551d85cfe98a6facf7a0888aef0e48a299ababfddf778ba99b47ccd"
+ },
+ {
+  "lop": 6,
+  "ppct": 28,
+  "docx": "KHBD_Tin_học/Lớp_6/Tuần_28/KHBD_Tin_hoc_Lớp_6_Tiet28_anh_gia_inh_ky_3.docx",
+  "spec": "scripts\\khbd\\specs\\lop6\\L6_DG3.json",
+  "so_hinh": 0,
+  "kien_thuc": [
+   "Cấu trúc sơ đồ tư duy và các quy tắc định dạng đoạn văn, trang văn bản."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền",
+   "HĐ2: thiếu Chốt kiến thức"
+  ],
+  "canh_bao": [
+   "chưa có phân hoá Mức cơ bản / Mức nâng cao",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L6_DG1.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L6_DG4.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L6_OT1.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L6_OT2.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L6_TK.json"
+  ],
+  "sha256": "981be65a25bb4e9988a4b623c122c8974063dacc68bdb88a1c777ee4276d2c8f"
+ },
+ {
+  "lop": 6,
+  "ppct": 29,
+  "docx": "KHBD_Tin_học/Lớp_6/Tuần_30/KHBD_Tin_hoc_Lớp_6_Tiet29_Bai_12_Trinh_bay_thong_tin_o_dang_bang_Tiet_1.docx",
+  "spec": "scripts\\khbd\\specs\\lop6\\L6_B12_T1.json",
+  "so_hinh": 6,
+  "kien_thuc": [
+   "Ưu điểm của trình bày thông tin ở dạng bảng: cô đọng; dễ tìm kiếm, so sánh, tổng hợp; thường dùng ghi dữ liệu thống kê, điều tra, khảo sát.",
+   "Cấu trúc bảng: hàng, cột, ô; hàng tiêu đề.",
+   "Cách tạo bảng bằng Insert → Table, kéo chuột chọn số cột, số hàng (tối đa 10 cột, 8 hàng); bảng lớn hơn dùng Insert → Table → Insert Table, nhập Number of columns, Number of rows.",
+   "Cách nhập dữ liệu vào ô (văn bản, hình ảnh), di chuyển con trỏ bằng phím mũi tên hoặc chuột, căn lề dữ liệu trong ô như căn lề văn bản."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "2ff21145e9c204eb40717baf39364fb11afa5e02d6272da9cbd158f48b48e346"
+ },
+ {
+  "lop": 6,
+  "ppct": 30,
+  "docx": "KHBD_Tin_học/Lớp_6/Tuần_30/KHBD_Tin_hoc_Lớp_6_Tiet30_Bai_12_Trinh_bay_thong_tin_o_dang_bang_Tiet_2.docx",
+  "spec": "scripts\\khbd\\specs\\lop6\\L6_B12_T2.json",
+  "so_hinh": 6,
+  "kien_thuc": [
+   "Nhóm thẻ Table Tools, thẻ Layout và các nhóm lệnh chỉnh sửa bảng: Delete (xoá bảng, hàng, cột), Rows & Columns (chèn hàng, cột), Merge (gộp, tách ô, tách bảng), Cell Size (kích thước ô), Alignment (căn lề, hướng chữ trong ô).",
+   "Cách gộp ô bằng Merge Cells; thay đổi độ rộng cột, độ cao hàng bằng kéo thả đường biên khi con trỏ thành mũi tên hai chiều.",
+   "Quy trình tạo bảng danh sách thành viên lớp: xác định số cột, hàng → tạo bảng → gộp ô → nhập ảnh, họ tên, ngày sinh → chèn thêm hàng, cột khi cần.",
+   "Cách chèn cột (Insert Left, Insert Right) và chèn hàng (Insert Above, Insert Below) để bổ sung số liệu vào bảng đã có."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "a5d7544d8f7e78b51be22282dc64313fbe5847e67f2b524d8421d3f12576557d"
+ },
+ {
+  "lop": 6,
+  "ppct": 31,
+  "docx": "KHBD_Tin_học/Lớp_6/Tuần_32/KHBD_Tin_hoc_Lớp_6_Tiet31_Bai_13_Thuc_hanh_Tim_kiem_va_thay_the.docx",
+  "spec": "scripts\\khbd\\specs\\lop6\\L6_B13_T1.json",
+  "so_hinh": 3,
+  "kien_thuc": [
+   "Nhu cầu và tác dụng của công cụ Tìm kiếm và Thay thế: tìm, thay từ hoặc cụm từ nhanh, chính xác, không bỏ sót, nhất là với văn bản dài.",
+   "Công cụ tìm kiếm: Home → nhóm Editing → Find, gõ từ cần tìm vào ngăn Navigation rồi nhấn Enter; các kết quả được đánh dấu và liệt kê để chuyển đến từng vị trí.",
+   "Công cụ thay thế: Editing → Replace, hộp thoại Find and Replace với ô Find what, Replace with; nút Replace (thay lần lượt từng chỗ) và Replace All (thay tất cả).",
+   "Cách lưu tệp sau khi sửa với tên mới (kemsuachua-xoai.docx) để giữ nguyên bản gốc (kemsuachua-duahau.docx)."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "441db929718399cddc3adf8a85eb4883e7983da57ffff90969f971aa82e5b6e6"
+ },
+ {
+  "lop": 6,
+  "ppct": 32,
+  "docx": "KHBD_Tin_học/Lớp_6/Tuần_32/KHBD_Tin_hoc_Lớp_6_Tiet32_Bai_14_Thuc_hanh_tong_hop.docx",
+  "spec": "scripts\\khbd\\specs\\lop6\\L6_B14_T1.json",
+  "so_hinh": 3,
+  "kien_thuc": [
+   "Cách tập hợp nội dung nhiều tệp vào một tệp Soluuniem.docx: Insert → nhóm Text → Object → Text from File...",
+   "Cách tạo trang bìa: Insert → nhóm Pages → Cover Page → chọn một mẫu → sửa nội dung và thay hình trang bìa.",
+   "Cách bổ sung, hoàn thiện nội dung theo sơ đồ tư duy Bài 10, phối hợp các kĩ năng: định dạng chữ, căn lề đoạn, hướng trang, lề trang, chèn ảnh, chèn bảng, tìm kiếm và thay thế.",
+   "Cách xem lại, chia sẻ, góp ý để hoàn thiện sản phẩm chung của lớp."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "722c51ca45832ae7534da18a05fd8e2a6cb0de3a9f3444c94889ee13ffa4a9c2"
+ },
+ {
+  "lop": 6,
+  "ppct": 33,
+  "docx": "KHBD_Tin_học/Lớp_6/Tuần_34/KHBD_Tin_hoc_Lớp_6_Tiet33_On_tap_Danh_gia_dinh_ky_4.docx",
+  "spec": "scripts\\khbd\\specs\\lop6\\L6_OT4.json",
+  "so_hinh": 0,
+  "kien_thuc": [
+   "Bảng trong phần mềm soạn thảo: ưu điểm; tạo bảng (Insert → Table, Insert Table); chỉnh sửa bảng ở thẻ Layout (Delete, Rows & Columns, Merge, Cell Size, Alignment).",
+   "Công cụ Tìm kiếm (Find) và Thay thế (Replace, Replace All) trong nhóm Editing của thẻ Home.",
+   "Quy trình tổng hợp sản phẩm: ghép tệp bằng Text from File, tạo trang bìa bằng Cover Page, phối hợp định dạng văn bản để hoàn thiện sản phẩm.",
+   "Dạng câu hỏi trắc nghiệm và bài thực hành trên máy của Đánh giá định kỳ 4."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "5c41f3fafc08a43e64c5068d50029405da1213728b4a155c9b9131e318347d5a"
+ },
+ {
+  "lop": 6,
+  "ppct": 34,
+  "docx": "KHBD_Tin_học/Lớp_6/Tuần_34/KHBD_Tin_hoc_Lớp_6_Tiet34_anh_gia_inh_ky_4.docx",
+  "spec": "scripts\\khbd\\specs\\lop6\\L6_DG4.json",
+  "so_hinh": 0,
+  "kien_thuc": [
+   "Cấu trúc bảng, công cụ tìm kiếm và thay thế, quy trình tổng hợp các tệp thành một văn bản."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền",
+   "HĐ2: thiếu Chốt kiến thức"
+  ],
+  "canh_bao": [
+   "chưa có phân hoá Mức cơ bản / Mức nâng cao",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L6_DG1.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L6_DG3.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L6_OT1.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L6_OT2.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L6_TK.json"
+  ],
+  "sha256": "f5385a08025f36601306cf67d7d993ef4238207dc3088afe0966ad3f3ff5a8f6"
+ },
+ {
+  "lop": 6,
+  "ppct": 35,
+  "docx": "KHBD_Tin_học/Lớp_6/Tuần_35/KHBD_Tin_hoc_Lớp_6_Tiet35_Tong_ket_nam_hoc.docx",
+  "spec": "scripts\\khbd\\specs\\lop6\\L6_TK.json",
+  "so_hinh": 1,
+  "kien_thuc": [
+   "Các sản phẩm Tin học lớp 6, tiêu chí tự đánh giá kết quả cả năm và định hướng học tập lớp 7."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L6_DG1.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L6_DG3.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L6_DG4.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L6_OT1.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L6_OT2.json"
+  ],
+  "sha256": "36239ed7f35d460ee2b998f390935177c42ca1ab06844e418e31389ef107496c"
+ },
+ {
+  "lop": 7,
+  "ppct": 0,
+  "docx": "KHBD_Tin_học/Lớp_7/Tuần_01/KHBD_Tin_hoc_Lớp_7_Tiet00_Dinh_huong_mon_hoc.docx",
+  "spec": "",
+  "so_hinh": 2,
+  "kien_thuc": [
+   "Cấu trúc chương trình môn Tin học năm học 2026 – 2027, các chủ đề trọng tâm và 4 mốc đánh giá định kỳ.",
+   "Nội quy phòng thực hành Tin học, quy tắc an toàn điện và bảo quản thiết bị số tại trường UNIGO."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "3505ba9c0d2f2983d8c3f586c77f015d4b817bcfa40997d1dfb0bc8e00744391"
+ },
+ {
+  "lop": 7,
+  "ppct": 1,
+  "docx": "KHBD_Tin_học/Lớp_7/Tuần_02/KHBD_Tin_hoc_Lớp_7_Tiet01_Bai_1_Thiet_bi_vao_-_ra_Tiet_1.docx",
+  "spec": "scripts\\khbd\\specs\\lop7\\L7_B01_T1.json",
+  "so_hinh": 2,
+  "kien_thuc": [
+   "Quá trình trao đổi dữ liệu giữa máy tính và môi trường bên ngoài.",
+   "Thiết bị vào, thiết bị ra và dấu hiệu phân loại theo chiều truyền dữ liệu."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "03126c596c3600beff971cd62921a03121765e85175469c76545b1a7ec033eac"
+ },
+ {
+  "lop": 7,
+  "ppct": 2,
+  "docx": "KHBD_Tin_học/Lớp_7/Tuần_02/KHBD_Tin_hoc_Lớp_7_Tiet02_Bai_1_Thiet_bi_vao_-_ra_Tiet_2.docx",
+  "spec": "scripts\\khbd\\specs\\lop7\\L7_B01_T2.json",
+  "so_hinh": 2,
+  "kien_thuc": [
+   "Các cổng kết nối và nguyên tắc kết nối thiết bị ngoại vi với máy tính.",
+   "Sự đa dạng của thiết bị số trong đời sống."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "32a5dec2a1ee679b184b9c02bdd0c9d5f961d9a3fc77aa34f78ec88b7d244017"
+ },
+ {
+  "lop": 7,
+  "ppct": 3,
+  "docx": "KHBD_Tin_học/Lớp_7/Tuần_04/KHBD_Tin_hoc_Lớp_7_Tiet03_Bai_2_Phan_mem_may_tinh_Tiet_1.docx",
+  "spec": "scripts\\khbd\\specs\\lop7\\L7_B02_T1.json",
+  "so_hinh": 2,
+  "kien_thuc": [
+   "Vai trò của hệ điều hành trong quản lí phần cứng và cung cấp môi trường chạy phần mềm ứng dụng."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [
+   "NLS {('5.2', 1)} lặp với tiết cùng bài L7_B02_T2.json"
+  ],
+  "sha256": "60fe3d12faec322edb9f56b22f4e0c99fe11b147da5bb75e778eb5d5043f6cdb"
+ },
+ {
+  "lop": 7,
+  "ppct": 4,
+  "docx": "KHBD_Tin_học/Lớp_7/Tuần_04/KHBD_Tin_hoc_Lớp_7_Tiet04_Bai_2_Phan_mem_may_tinh_Tiet_2.docx",
+  "spec": "scripts\\khbd\\specs\\lop7\\L7_B02_T2.json",
+  "so_hinh": 1,
+  "kien_thuc": [
+   "Các nhóm phần mềm ứng dụng phổ biến.",
+   "Phần mở rộng của tệp và phần mềm thích hợp để mở từng loại tệp."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [
+   "NLS {('5.2', 1)} lặp với tiết cùng bài L7_B02_T1.json"
+  ],
+  "sha256": "a5bb73aea1001698deda258eb0a2701989a3f1b4cb5c581e2a5d35546be7a0e5"
+ },
+ {
+  "lop": 7,
+  "ppct": 5,
+  "docx": "KHBD_Tin_học/Lớp_7/Tuần_06/KHBD_Tin_hoc_Lớp_7_Tiet05_Bai_3_Quan_ly_du_lieu_trong_may_tinh_Tiet_1.docx",
+  "spec": "scripts\\khbd\\specs\\lop7\\L7_B03_T1.json",
+  "so_hinh": 2,
+  "kien_thuc": [
+   "Nguyên tắc tổ chức lưu trữ dữ liệu trên máy tính.",
+   "Thuộc tính của tệp và thông tin dung lượng ổ đĩa."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "e0e37a9c541cf3825ac1186962766698b92258d6d49154e8141692ed36a88388"
+ },
+ {
+  "lop": 7,
+  "ppct": 6,
+  "docx": "KHBD_Tin_học/Lớp_7/Tuần_06/KHBD_Tin_hoc_Lớp_7_Tiet06_Bai_3_Quan_ly_du_lieu_trong_may_tinh_Tiet_2.docx",
+  "spec": "scripts\\khbd\\specs\\lop7\\L7_B03_T2.json",
+  "so_hinh": 2,
+  "kien_thuc": [
+   "Các thao tác nén và giải nén tệp, thư mục.",
+   "Vai trò của bản sao lưu trong phòng tránh mất dữ liệu."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "c1ae77853e5a7e75942eab436a42ced7ab2b53be9a67bd9696f448f6a303fa4d"
+ },
+ {
+  "lop": 7,
+  "ppct": 7,
+  "docx": "KHBD_Tin_học/Lớp_7/Tuần_08/KHBD_Tin_hoc_Lớp_7_Tiet07_Bai_4_Mang_xa_hoi_va_mot_so_kenh_trao_oi_thong_tin_tren_Internet_Tiet_1.docx",
+  "spec": "scripts\\khbd\\specs\\lop7\\L7_B04_T1.json",
+  "so_hinh": 2,
+  "kien_thuc": [
+   "Chức năng cơ bản của mạng xã hội.",
+   "Các kênh trao đổi thông tin phổ biến trên Internet."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "f636847c94722d0d7d362b29ad7caa0f1ed0cb92184665a587a24f0222e8b449"
+ },
+ {
+  "lop": 7,
+  "ppct": 8,
+  "docx": "KHBD_Tin_học/Lớp_7/Tuần_08/KHBD_Tin_hoc_Lớp_7_Tiet08_Bai_4_Mang_xa_hoi_va_mot_so_kenh_trao_oi_thong_tin_tren_Internet_Tiet_2.docx",
+  "spec": "scripts\\khbd\\specs\\lop7\\L7_B04_T2.json",
+  "so_hinh": 2,
+  "kien_thuc": [
+   "Lợi ích và rủi ro khi tham gia mạng xã hội.",
+   "Nguyên tắc sử dụng mạng xã hội có trách nhiệm."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "dbbb8fcd6e32b0283443485bbdfc1497db1ab7ca03c633f336c528f49fc56ac0"
+ },
+ {
+  "lop": 7,
+  "ppct": 9,
+  "docx": "KHBD_Tin_học/Lớp_7/Tuần_10/KHBD_Tin_hoc_Lớp_7_Tiet09_On_tap_anh_gia_inh_ky_1.docx",
+  "spec": "scripts\\khbd\\specs\\lop7\\L7_OT1.json",
+  "so_hinh": 1,
+  "kien_thuc": [
+   "Các kiến thức trọng tâm về thiết bị vào-ra, hệ điều hành, phần mềm ứng dụng, quản lý dữ liệu và mạng xã hội."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L7_DG1.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L7_DG3.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L7_DG4.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L7_OT2.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L7_TK.json"
+  ],
+  "sha256": "d5f39f3cb6ba102e2b8f04ea2c3ac8f9e6791b5570bd0eaf1dc1e5f6bee2e215"
+ },
+ {
+  "lop": 7,
+  "ppct": 10,
+  "docx": "KHBD_Tin_học/Lớp_7/Tuần_10/KHBD_Tin_hoc_Lớp_7_Tiet10_anh_gia_inh_ky_1.docx",
+  "spec": "scripts\\khbd\\specs\\lop7\\L7_DG1.json",
+  "so_hinh": 0,
+  "kien_thuc": [
+   "Thiết bị vào – ra, hệ điều hành, phần mềm ứng dụng, cách quản lí dữ liệu và kênh trao đổi thông tin trên mạng."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền",
+   "HĐ2: thiếu Chốt kiến thức"
+  ],
+  "canh_bao": [
+   "chưa có phân hoá Mức cơ bản / Mức nâng cao",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L7_DG3.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L7_DG4.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L7_OT1.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L7_OT2.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L7_TK.json"
+  ],
+  "sha256": "d53ed77e86d451c065daeba927be48164cc5a9f16eb88eb50d8c69fb15c1e6c7"
+ },
+ {
+  "lop": 7,
+  "ppct": 11,
+  "docx": "KHBD_Tin_học/Lớp_7/Tuần_12/KHBD_Tin_hoc_Lớp_7_Tiet11_Bai_5_Ung_xu_tren_mang_Tiet_1.docx",
+  "spec": "scripts\\khbd\\specs\\lop7\\L7_B05_T1.json",
+  "so_hinh": 2,
+  "kien_thuc": [
+   "Quy tắc ứng xử có văn hoá trong môi trường mạng.",
+   "Biện pháp phòng tránh hành vi vi phạm đạo đức và pháp luật khi giao tiếp trên mạng."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "7b26196c193cfa61da97ff1f01c976429436f08f0c45c3a7ff8bd0da08d7bbec"
+ },
+ {
+  "lop": 7,
+  "ppct": 12,
+  "docx": "KHBD_Tin_học/Lớp_7/Tuần_12/KHBD_Tin_hoc_Lớp_7_Tiet12_Bai_5_Ung_xu_tren_mang_Tiet_2.docx",
+  "spec": "scripts\\khbd\\specs\\lop7\\L7_B05_T2.json",
+  "so_hinh": 2,
+  "kien_thuc": [
+   "Các tình huống giao tiếp trên mạng và hậu quả của bắt nạt trực tuyến.",
+   "Biện pháp tự bảo vệ và kênh hỗ trợ khi bị bắt nạt trực tuyến."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "661ee4eb2a9197bc2c2a5299a6f0212c7acae775c96d9790ad81863e0411a828"
+ },
+ {
+  "lop": 7,
+  "ppct": 13,
+  "docx": "KHBD_Tin_học/Lớp_7/Tuần_14/KHBD_Tin_hoc_Lớp_7_Tiet13_Bai_6_Lam_quen_voi_phan_mem_bang_tinh_Tiet_1.docx",
+  "spec": "scripts\\khbd\\specs\\lop7\\L7_B06_T1.json",
+  "so_hinh": 2,
+  "kien_thuc": [
+   "Giao diện phần mềm bảng tính Excel.",
+   "Hàng, cột, địa chỉ ô, vùng dữ liệu và thanh công thức."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "63b5228cb7aa0253dc91001c34cde848dd240dbe67fd7010706f5232d0912f42"
+ },
+ {
+  "lop": 7,
+  "ppct": 14,
+  "docx": "KHBD_Tin_học/Lớp_7/Tuần_14/KHBD_Tin_hoc_Lớp_7_Tiet14_Bai_6_Lam_quen_voi_phan_mem_bang_tinh_Tiet_2.docx",
+  "spec": "scripts\\khbd\\specs\\lop7\\L7_B06_T2.json",
+  "so_hinh": 2,
+  "kien_thuc": [
+   "Các kiểu dữ liệu trong ô tính gồm số, văn bản và ngày tháng.",
+   "Cách định dạng hiển thị dữ liệu và lưu bảng tính."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "295b86b9d12b2c64b6d1acdb75f270693c859b00ed1d183a978aa7957bcb81ed"
+ },
+ {
+  "lop": 7,
+  "ppct": 15,
+  "docx": "KHBD_Tin_học/Lớp_7/Tuần_16/KHBD_Tin_hoc_Lớp_7_Tiet15_Bai_7_Tinh_toan_tu_ong_tren_bang_tinh_Tiet_1.docx",
+  "spec": "scripts\\khbd\\specs\\lop7\\L7_B07_T1.json",
+  "so_hinh": 2,
+  "kien_thuc": [
+   "Nguyên tắc tính toán tự động trong bảng tính.",
+   "Cú pháp công thức số học và vai trò của dấu bằng ở đầu công thức."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "d63bd0dabf25a054a83831bee1f99aae8cf0ca85e1a3bf4c5f7241c774af10ce"
+ },
+ {
+  "lop": 7,
+  "ppct": 16,
+  "docx": "KHBD_Tin_học/Lớp_7/Tuần_16/KHBD_Tin_hoc_Lớp_7_Tiet16_Bai_7_Tinh_toan_tu_ong_tren_bang_tinh_Tiet_2.docx",
+  "spec": "scripts\\khbd\\specs\\lop7\\L7_B07_T2.json",
+  "so_hinh": 2,
+  "kien_thuc": [
+   "Địa chỉ ô và các phép toán cộng, trừ, nhân, chia trong công thức.",
+   "Quy tắc thay đổi địa chỉ tương đối khi sao chép công thức."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "204a5f30db23c3df3473fa1d052253210592747dd8afcb5fb0437635df268711"
+ },
+ {
+  "lop": 7,
+  "ppct": 17,
+  "docx": "KHBD_Tin_học/Lớp_7/Tuần_18/KHBD_Tin_hoc_Lớp_7_Tiet17_Bai_8_Cong_cu_ho_tro_tinh_toan_Tiet_1.docx",
+  "spec": "scripts\\khbd\\specs\\lop7\\L7_B08_T1.json",
+  "so_hinh": 2,
+  "kien_thuc": [
+   "Các hàm SUM, AVERAGE, MAX và MIN trong bảng tính.",
+   "Cú pháp của hàm và phạm vi ô tham chiếu."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "2fbc64ec1ff0711efa42b0359e3a13488cb5f4399c1fa88d4cd241b547ec619f"
+ },
+ {
+  "lop": 7,
+  "ppct": 18,
+  "docx": "KHBD_Tin_học/Lớp_7/Tuần_18/KHBD_Tin_hoc_Lớp_7_Tiet18_On_tap_anh_gia_inh_ky_2.docx",
+  "spec": "scripts\\khbd\\specs\\lop7\\L7_OT2.json",
+  "so_hinh": 1,
+  "kien_thuc": [
+   "Các kiến thức trọng tâm về văn hóa ứng xử trên mạng, cấu trúc bảng tính Excel và cách sử dụng công thức, hàm cơ bản."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L7_DG1.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L7_DG3.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L7_DG4.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L7_OT1.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L7_TK.json"
+  ],
+  "sha256": "04485311c698975418238510601d723b3b7c1e14f748fae52783ac72bcc60297"
+ },
+ {
+  "lop": 7,
+  "ppct": 19,
+  "docx": "KHBD_Tin_học/Lớp_7/Tuần_20/KHBD_Tin_hoc_Lớp_7_Tiet19_anh_gia_inh_ky_2.docx",
+  "spec": "",
+  "so_hinh": 2,
+  "kien_thuc": [
+   "Hệ thống kiến thức trọng tâm của Bài 1. Thiết bị vào – ra.",
+   "Hệ thống kiến thức trọng tâm của Bài 2. Phần mềm máy tính.",
+   "Hệ thống kiến thức trọng tâm của Bài 3. Quản lí dữ liệu trong máy tính.",
+   "Hệ thống kiến thức trọng tâm của Bài 4. Mạng xã hội và một số kênh trao đổi thông tin trên Internet.",
+   "Hệ thống kiến thức trọng tâm của Bài 5. Ứng xử trên mạng.",
+   "Hệ thống kiến thức trọng tâm của Bài 6. Làm quen với phần mềm bảng tính.",
+   "Hệ thống kiến thức trọng tâm của Bài 7. Tính toán tự động trên bảng tính.",
+   "Hệ thống kiến thức trọng tâm của Bài 8. Công cụ hỗ trợ tính toán (Tiết 1)."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "0b7ac6a96b56315d08662ec5747e7613ea164317c1c0ecf5476a1bd1df8f24e3"
+ },
+ {
+  "lop": 7,
+  "ppct": 20,
+  "docx": "KHBD_Tin_học/Lớp_7/Tuần_20/KHBD_Tin_hoc_Lớp_7_Tiet20_Bai_8_Cong_cu_ho_tro_tinh_toan_Tiet_2.docx",
+  "spec": "scripts\\khbd\\specs\\lop7\\L7_B08_T2.json",
+  "so_hinh": 2,
+  "kien_thuc": [
+   "Công dụng của các hàm SUM, AVERAGE, MAX và MIN trong thống kê điểm hoặc chi tiêu gia đình."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "0699390bee4223fbfcca9e9199e6ecb491b6d7a157d7f67d28e90baedfe8da02"
+ },
+ {
+  "lop": 7,
+  "ppct": 21,
+  "docx": "KHBD_Tin_học/Lớp_7/Tuần_22/KHBD_Tin_hoc_Lớp_7_Tiet21_Bai_9_Trinh_bay_bang_tinh_Tiet_1.docx",
+  "spec": "scripts\\khbd\\specs\\lop7\\L7_B09_T1.json",
+  "so_hinh": 8,
+  "kien_thuc": [
+   "Cửa sổ Format Cells (Home → nhóm Number) và các tham số định dạng dữ liệu số: số chữ số thập phân, dấu phân cách hàng nghìn, hàng triệu.",
+   "Kiểu định dạng phần trăm (Percentage) cho dữ liệu là tỉ lệ giữa hai giá trị.",
+   "Kiểu hiển thị ngày tháng của Việt Nam (d/m/yyyy) và phép cộng, trừ với dữ liệu ngày tháng.",
+   "Các lệnh chèn, xoá, ẩn, hiện hàng và cột (Insert, Delete, Hide, Unhide).",
+   "Lệnh gộp ô Merge & Center, địa chỉ của ô sau khi gộp và nguy cơ mất dữ liệu khi gộp.",
+   "Sự khác nhau giữa giá trị lưu trong ô và cách hiển thị giá trị đó."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "eba6616f1442f0b55064a2d14195f25824e715846ca72677d8eab7b673a8afef"
+ },
+ {
+  "lop": 7,
+  "ppct": 22,
+  "docx": "KHBD_Tin_học/Lớp_7/Tuần_22/KHBD_Tin_hoc_Lớp_7_Tiet22_Bai_9_Trinh_bay_bang_tinh_Tiet_2.docx",
+  "spec": "scripts\\khbd\\specs\\lop7\\L7_B09_T2.json",
+  "so_hinh": 2,
+  "kien_thuc": [
+   "Tính chất của các hàm SUM, AVERAGE, COUNT, MIN, MAX: chỉ tính trên các ô chứa dữ liệu số, bỏ qua ô chứa văn bản và ô trống.",
+   "Ý nghĩa của tính chất trên với bảng theo dõi tiến độ có các ô “Không”, “Đang làm”, “???”.",
+   "Quy trình hoàn thiện trang tính dự án: tạo trang tính mới, sao chép dữ liệu giữa các trang tính, chèn cột, lập công thức Chi phí = Đơn giá × Tổng số cây, định dạng và lưu.",
+   "Cách sao chép công thức từ trang tính này sang trang tính khác."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [
+   "HĐ1: chưa ghi trang SGK"
+  ],
+  "sha256": "eccf0cfc7522989aa21c9be4eb4990cb3e207397c9e72a891326b2d2aee64908"
+ },
+ {
+  "lop": 7,
+  "ppct": 23,
+  "docx": "KHBD_Tin_học/Lớp_7/Tuần_24/KHBD_Tin_hoc_Lớp_7_Tiet23_Bai_10_Hoan_thien_bang_tinh_Tiet_1.docx",
+  "spec": "scripts\\khbd\\specs\\lop7\\L7_B10_T1.json",
+  "so_hinh": 5,
+  "kien_thuc": [
+   "Các thao tác với trang tính: tạo mới, xoá, chèn, đổi tên, thay đổi thứ tự và sao chép trang tính (lệnh Move or Copy, tuỳ chọn Create a copy).",
+   "Đường lưới trên màn hình và lí do bảng in ra không có đường kẻ.",
+   "Cách kẻ đường viền ô và khung bao vùng dữ liệu bằng trang Border của cửa sổ Format Cells (Style, Color, Presets None – Outline – Inside).",
+   "Các bước in dữ liệu bảng tính bằng lệnh File/Print và các thông số in: số bản, máy in, vùng in, số trang, hướng giấy, khổ giấy."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "986a22c6e7031d229a1b6be16a27c3899cccf576a3424dccd80490557e56830b"
+ },
+ {
+  "lop": 7,
+  "ppct": 24,
+  "docx": "KHBD_Tin_học/Lớp_7/Tuần_24/KHBD_Tin_hoc_Lớp_7_Tiet24_Bai_10_Hoan_thien_bang_tinh_Tiet_2.docx",
+  "spec": "scripts\\khbd\\specs\\lop7\\L7_B10_T2.json",
+  "so_hinh": 1,
+  "kien_thuc": [
+   "Quy trình hoàn thiện trang tính dự án Trường học xanh: tạo trang tính 6. Hoàn thiện, sao chép dữ liệu từ trang tính 5. Tổng kết, sửa tiêu đề.",
+   "Cách định dạng cột Trung bình (2 chữ số thập phân) và cột Chi phí (0 chữ số thập phân, phân tách hàng nghìn, hàng triệu).",
+   "Cách gộp ô theo nhóm loại cây, căn giữa theo cả chiều dọc và chiều ngang, tô màu nền theo nhóm.",
+   "Cách kẻ đường viền, khung cho vùng A3:N25 và in bảng dữ liệu rút gọn bằng cách ẩn các cột lớp."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "ab0bada4e6696effbbd815f1d12c478b29fcefaebca70ab934bf4c8e41a1c859"
+ },
+ {
+  "lop": 7,
+  "ppct": 25,
+  "docx": "KHBD_Tin_học/Lớp_7/Tuần_26/KHBD_Tin_hoc_Lớp_7_Tiet25_Bai_11_Tao_bai_trinh_chieu_Tiet_1.docx",
+  "spec": "scripts\\khbd\\specs\\lop7\\L7_B11_T1.json",
+  "so_hinh": 2,
+  "kien_thuc": [
+   "Hai chức năng cơ bản của phần mềm trình chiếu: tạo bài trình chiếu (lưu thành tệp, gồm các trang chiếu đánh số) và trình chiếu lên màn hình, máy chiếu.",
+   "Hiệu ứng động, hiệu ứng chuyển trang và các lĩnh vực thường dùng bài trình chiếu.",
+   "Trang tiêu đề (Title Slide), trang nội dung với tiêu đề trang (Title and Content) và mẫu bố trí nội dung trang chiếu (layout).",
+   "Cấu trúc phân cấp (danh sách kí hiệu đầu dòng nhiều cấp) và tác dụng làm bố cục mạch lạc, dễ hiểu."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "016ac27c210a350070963e634025b4562dba71d254313651fae0d7ca1d53d1c5"
+ },
+ {
+  "lop": 7,
+  "ppct": 26,
+  "docx": "KHBD_Tin_học/Lớp_7/Tuần_26/KHBD_Tin_hoc_Lớp_7_Tiet26_Bai_11_Tao_bai_trinh_chieu_Tiet_2.docx",
+  "spec": "scripts\\khbd\\specs\\lop7\\L7_B11_T2.json",
+  "so_hinh": 5,
+  "kien_thuc": [
+   "Các bước tạo bài trình chiếu trong PowerPoint: nhập tiêu đề, phụ đề ở trang tiêu đề; New Slide, Layout Title and Content, nhập tiêu đề trang và nội dung.",
+   "Lệnh Increase List Level (phím Tab) và Decrease List Level (Shift + Tab) để tăng, giảm bậc phân cấp; sự thay đổi lề và cỡ chữ khi đổi bậc.",
+   "Hộp thoại Bullets and Numbering: đổi kí hiệu đầu dòng (Bulleted), đánh số thứ tự (Numbered), đổi màu kí hiệu (Color).",
+   "Cách lưu bài trình chiếu với tên Truonghocxanh.pptx."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "67f0ac2d09fcf3ebdf3a4783527678166b206933406659e8b3295babdcabcd11"
+ },
+ {
+  "lop": 7,
+  "ppct": 27,
+  "docx": "KHBD_Tin_học/Lớp_7/Tuần_28/KHBD_Tin_hoc_Lớp_7_Tiet27_On_tap_Danh_gia_dinh_ky_3.docx",
+  "spec": "scripts\\khbd\\specs\\lop7\\L7_OT3.json",
+  "so_hinh": 0,
+  "kien_thuc": [
+   "Bài 9: định dạng dữ liệu số (số chữ số thập phân, phân cách hàng nghìn, phần trăm, ngày tháng kiểu Việt Nam); chèn, xoá, ẩn, hiện hàng, cột; gộp ô; tính chất bỏ qua ô văn bản, ô trống của các hàm SUM, AVERAGE, COUNT, MAX, MIN.",
+   "Bài 10: thao tác với trang tính; kẻ đường viền, khung; các bước và thông số in bảng tính.",
+   "Bài 11: chức năng cơ bản của phần mềm trình chiếu; trang tiêu đề, tiêu đề trang, mẫu bố trí; tạo cấu trúc phân cấp bằng Tab, Shift + Tab.",
+   "Dạng câu hỏi trắc nghiệm và bài thực hành trên máy của Đánh giá định kỳ 3."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "013f72627d5171a9cea2a3b2fda853d5d61614fc2b9e392b4373186889d8073b"
+ },
+ {
+  "lop": 7,
+  "ppct": 28,
+  "docx": "KHBD_Tin_học/Lớp_7/Tuần_28/KHBD_Tin_hoc_Lớp_7_Tiet28_anh_gia_inh_ky_3.docx",
+  "spec": "scripts\\khbd\\specs\\lop7\\L7_DG3.json",
+  "so_hinh": 0,
+  "kien_thuc": [
+   "Các bước hoàn thiện bảng tính và cấu trúc phân cấp của bài trình chiếu."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền",
+   "HĐ2: thiếu Chốt kiến thức"
+  ],
+  "canh_bao": [
+   "chưa có phân hoá Mức cơ bản / Mức nâng cao",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L7_DG1.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L7_DG4.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L7_OT1.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L7_OT2.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L7_TK.json"
+  ],
+  "sha256": "58cb8b8d680de42573ef2aa08391add5280313d3debff5fa2747f426f7064ca2"
+ },
+ {
+  "lop": 7,
+  "ppct": 29,
+  "docx": "KHBD_Tin_học/Lớp_7/Tuần_30/KHBD_Tin_hoc_Lớp_7_Tiet29_Bai_12_Dinh_dang_doi_tuong_tren_trang_chieu_Tiet_1.docx",
+  "spec": "scripts\\khbd\\specs\\lop7\\L7_B12_T1.json",
+  "so_hinh": 5,
+  "kien_thuc": [
+   "Công cụ định dạng văn bản trên thẻ Home của phần mềm trình chiếu (phông, cỡ, kiểu, màu chữ; căn lề, giãn dòng), tương tự phần mềm soạn thảo.",
+   "Những lưu ý khi định dạng văn bản trên trang chiếu: phông dễ đọc, cỡ chữ tiêu đề 40–50 và nội dung từ 18 trở lên, màu chữ tương phản nền, khoảng 5–7 dòng mỗi trang, mỗi trang một ý chính.",
+   "Các bước sao chép dữ liệu từ tệp văn bản Truonghocxanh.docx sang tệp trình chiếu bằng Copy (Ctrl + C) và Paste (Ctrl + V).",
+   "Cách biên tập nội dung sau khi sao chép: chọn lọc từ ngữ, tách ý thành các dòng có kí hiệu đầu dòng, làm nổi bật ý chính."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "b7b03fd3d64ad10e8ee4f6dd3b59400b114fcacfb1eb2a1ea9d012f85af376cf"
+ },
+ {
+  "lop": 7,
+  "ppct": 30,
+  "docx": "KHBD_Tin_học/Lớp_7/Tuần_30/KHBD_Tin_hoc_Lớp_7_Tiet30_Bai_12_Dinh_dang_doi_tuong_tren_trang_chieu_Tiet_2.docx",
+  "spec": "scripts\\khbd\\specs\\lop7\\L7_B12_T2.json",
+  "so_hinh": 4,
+  "kien_thuc": [
+   "Vai trò của hình ảnh minh hoạ và hai căn cứ chọn ảnh: phù hợp với nội dung, có tính thẩm mĩ; kích thước, vị trí ảnh hợp lí.",
+   "Mẫu định dạng (theme) trong nhóm Themes của thẻ Design; nút More của Themes và Variants; áp dụng cho trang được chọn hoặc cả bài.",
+   "Cách chèn hình ảnh bằng Insert/Pictures hoặc Copy – Paste; lưu ý chọn lọc ảnh và bản quyền hình ảnh.",
+   "Cách định dạng hình ảnh: thay đổi lớp (Send Backward, Bring Forward), vị trí, kích thước giữ tỉ lệ, đường viền (Picture Border)."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "fa7c6d1952dfb9456b8a1c7e43e52377195f68f2641dca9284e39b58b96a7d47"
+ },
+ {
+  "lop": 7,
+  "ppct": 31,
+  "docx": "KHBD_Tin_học/Lớp_7/Tuần_32/KHBD_Tin_hoc_Lớp_7_Tiet31_Bai_13_Thuc_hanh_tong_hop_Hoan_thien_bai_trinh_chieu.docx",
+  "spec": "scripts\\khbd\\specs\\lop7\\L7_B13_T1.json",
+  "so_hinh": 2,
+  "kien_thuc": [
+   "Khái niệm hiệu ứng động: cách thức và thời điểm xuất hiện của trang chiếu và các đối tượng trên trang khi trình chiếu.",
+   "Hai loại hiệu ứng động: hiệu ứng cho đối tượng (thẻ Animations) và hiệu ứng chuyển trang chiếu (thẻ Transitions).",
+   "Các tuỳ chọn của hiệu ứng: Effect Options, Start (On Click, With Previous, After Previous), Duration, Delay, Reorder Animation, Preview; Sound, Apply To All.",
+   "Nguyên tắc dùng hiệu ứng hợp lí và các việc cần làm để hoàn thiện bài trình chiếu (rà soát bố cục, sắp xếp đối tượng, lưu tệp)."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "fe9c668720be08dcbc1c60f6b4895d5e69b7209d1ef464fe6b52de5005fd770b"
+ },
+ {
+  "lop": 7,
+  "ppct": 32,
+  "docx": "KHBD_Tin_học/Lớp_7/Tuần_32/KHBD_Tin_hoc_Lớp_7_Tiet32_Bai_14_Thuat_toan_tim_kiem_tuan_tu.docx",
+  "spec": "scripts\\khbd\\specs\\lop7\\L7_B14_T1.json",
+  "so_hinh": 4,
+  "kien_thuc": [
+   "Bài toán tìm kiếm: đầu vào (danh sách, giá trị cần tìm), đầu ra (vị trí hoặc thông tin của phần tử tìm được, hoặc thông báo không tìm thấy).",
+   "Thuật toán tìm kiếm tuần tự: xét lần lượt từ đầu đến cuối danh sách, chừng nào chưa tìm thấy và chưa hết danh sách thì còn tìm tiếp (cấu trúc lặp).",
+   "Hai điều kiện dừng vòng lặp: phần tử đang xét bằng giá trị cần tìm; đã hết danh sách.",
+   "Cách biểu diễn thuật toán bằng sơ đồ khối (Hình 14.1) và bằng ngôn ngữ tự nhiên (5 bước); mô phỏng bằng bảng các lần lặp."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "04053888c59d1884a32553e2dbc4070bb3db8001318331bad714435947b29035"
+ },
+ {
+  "lop": 7,
+  "ppct": 33,
+  "docx": "KHBD_Tin_học/Lớp_7/Tuần_34/KHBD_Tin_hoc_Lớp_7_Tiet33_On_tap_Danh_gia_dinh_ky_4.docx",
+  "spec": "scripts\\khbd\\specs\\lop7\\L7_OT4.json",
+  "so_hinh": 0,
+  "kien_thuc": [
+   "Bài 12: sao chép dữ liệu từ tệp văn bản sang trang chiếu; lưu ý định dạng văn bản (phông, cỡ, màu, số dòng); mẫu định dạng; chèn và định dạng hình ảnh (đổi lớp, kích thước, viền); bản quyền hình ảnh.",
+   "Bài 13: hiệu ứng cho đối tượng (Animations), hiệu ứng chuyển trang (Transitions), các tuỳ chọn Start, Duration, Apply To All; nguyên tắc dùng hiệu ứng hợp lí.",
+   "Bài 14: bài toán tìm kiếm, thuật toán tìm kiếm tuần tự, hai điều kiện dừng, sơ đồ khối và mô phỏng bằng bảng các lần lặp.",
+   "Dạng câu hỏi trắc nghiệm, bài mô phỏng thuật toán trên giấy và bài thực hành trình chiếu của Đánh giá định kỳ 4."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "960e103b04c8779b647289f3cb446a3307ced8093f15284a01259bcfb5b49a62"
+ },
+ {
+  "lop": 7,
+  "ppct": 34,
+  "docx": "KHBD_Tin_học/Lớp_7/Tuần_34/KHBD_Tin_hoc_Lớp_7_Tiet34_anh_gia_inh_ky_4.docx",
+  "spec": "scripts\\khbd\\specs\\lop7\\L7_DG4.json",
+  "so_hinh": 0,
+  "kien_thuc": [
+   "Công cụ định dạng trang chiếu, hiệu ứng động và nguyên tắc của thuật toán tìm kiếm tuần tự."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền",
+   "HĐ2: thiếu Chốt kiến thức"
+  ],
+  "canh_bao": [
+   "chưa có phân hoá Mức cơ bản / Mức nâng cao",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L7_DG1.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L7_DG3.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L7_OT1.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L7_OT2.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L7_TK.json"
+  ],
+  "sha256": "448c1cbad9008b4585d1f57bd94666189e97b6e7adfca224d46d6dc0f35c6ea2"
+ },
+ {
+  "lop": 7,
+  "ppct": 35,
+  "docx": "KHBD_Tin_học/Lớp_7/Tuần_35/KHBD_Tin_hoc_Lớp_7_Tiet35_Tong_ket_nam_hoc.docx",
+  "spec": "scripts\\khbd\\specs\\lop7\\L7_TK.json",
+  "so_hinh": 1,
+  "kien_thuc": [
+   "Các sản phẩm Tin học lớp 7, tiêu chí tự đánh giá kết quả học tập và định hướng chương trình lớp 8."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L7_DG1.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L7_DG3.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L7_DG4.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L7_OT1.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L7_OT2.json"
+  ],
+  "sha256": "5374360ad84ae1867378cd773e2cae1a409e4d70f54b4d9fbd901582f7fdf91e"
+ },
+ {
+  "lop": 8,
+  "ppct": 0,
+  "docx": "KHBD_Tin_học/Lớp_8/Tuần_01/KHBD_Tin_hoc_Lớp_8_Tiet00_Dinh_huong_mon_hoc.docx",
+  "spec": "",
+  "so_hinh": 2,
+  "kien_thuc": [
+   "Cấu trúc chương trình môn Tin học năm học 2026 – 2027, các chủ đề trọng tâm và 4 mốc đánh giá định kỳ.",
+   "Nội quy phòng thực hành Tin học, quy tắc an toàn điện và bảo quản thiết bị số tại trường UNIGO."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "4d4618d149a95c7e6da1f2a7216550a902ebf590c61950a142ef68133c98e2a9"
+ },
+ {
+  "lop": 8,
+  "ppct": 1,
+  "docx": "KHBD_Tin_học/Lớp_8/Tuần_02/KHBD_Tin_hoc_Lớp_8_Tiet01_Bai_1_Luoc_su_cong_cu_tinh_toan_Tiet_1.docx",
+  "spec": "scripts\\khbd\\specs\\lop8\\L8_B01_T1.json",
+  "so_hinh": 2,
+  "kien_thuc": [
+   "Các mốc phát triển của công cụ tính toán từ bàn tính, Pascaline, ý tưởng máy tính của Babbage đến máy tính điện tử và đóng góp của từng mốc."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "469a579cde89b76586345c1ff5d0bb0f7e282f8b17fb69d3e7fa9214737ef48f"
+ },
+ {
+  "lop": 8,
+  "ppct": 2,
+  "docx": "KHBD_Tin_học/Lớp_8/Tuần_02/KHBD_Tin_hoc_Lớp_8_Tiet02_Bai_1_Luoc_su_cong_cu_tinh_toan_Tiet_2.docx",
+  "spec": "scripts\\khbd\\specs\\lop8\\L8_B01_T2.json",
+  "so_hinh": 2,
+  "kien_thuc": [
+   "Đặc điểm công nghệ của năm thế hệ máy tính điện tử, vai trò của AI trong định hướng phát triển thế hệ thứ năm và tác động của máy tính tới đời sống. Điện toán đám mây và trí tuệ nhân tạo là hai khái niệm khác nhau."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "20d919aa1453af2b3846cacd4eb9a0debeaf7f0f411d5985767fcf97e833f82b"
+ },
+ {
+  "lop": 8,
+  "ppct": 3,
+  "docx": "KHBD_Tin_học/Lớp_8/Tuần_04/KHBD_Tin_hoc_Lớp_8_Tiet03_Bai_2_Thong_tin_trong_moi_truong_so_Tiet_1.docx",
+  "spec": "scripts\\khbd\\specs\\lop8\\L8_B02_T1.json",
+  "so_hinh": 2,
+  "kien_thuc": [
+   "Đặc điểm của thông tin số về dạng biểu diễn, khả năng lưu trữ, sao chép và lan truyền; mối quan hệ giữa độ tin cậy, nguồn và mục đích sử dụng."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "902955eae776beec67c98acd3a9b05534f9a24f9e96d0b99d025b70e99c12b2c"
+ },
+ {
+  "lop": 8,
+  "ppct": 4,
+  "docx": "KHBD_Tin_học/Lớp_8/Tuần_04/KHBD_Tin_hoc_Lớp_8_Tiet04_Bai_2_Thong_tin_trong_moi_truong_so_Tiet_2.docx",
+  "spec": "scripts\\khbd\\specs\\lop8\\L8_B02_T2.json",
+  "so_hinh": 1,
+  "kien_thuc": [
+   "Các căn cứ đánh giá độ tin cậy của thông tin số gồm nguồn cung cấp, khả năng kiểm chứng và dấu hiệu sai lệch (SGK tr. 12–13)."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "f704077c8ed57687daedc8fd7c337f155c22448102a177eea5d9185b189e2e12"
+ },
+ {
+  "lop": 8,
+  "ppct": 5,
+  "docx": "KHBD_Tin_học/Lớp_8/Tuần_06/KHBD_Tin_hoc_Lớp_8_Tiet05_Bai_3_Thuc_hanh_khai_thac_thong_tin_so_Tiet_1.docx",
+  "spec": "scripts\\khbd\\specs\\lop8\\L8_B03_T1.json",
+  "so_hinh": 1,
+  "kien_thuc": [
+   "Từ khoá tìm kiếm, tiêu chí chọn nguồn và cách ghi dữ liệu cho bài trình chiếu về năng lượng tái tạo (SGK tr. 14–15)."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "ef022e72d70398391f62b5e82258c2e008121bf59494e8e5ddd76beca748f9d6"
+ },
+ {
+  "lop": 8,
+  "ppct": 6,
+  "docx": "KHBD_Tin_học/Lớp_8/Tuần_06/KHBD_Tin_hoc_Lớp_8_Tiet06_Bai_3_Thuc_hanh_khai_thac_thong_tin_so_Tiet_2.docx",
+  "spec": "scripts\\khbd\\specs\\lop8\\L8_B03_T2.json",
+  "so_hinh": 1,
+  "kien_thuc": [
+   "Quy trình xử lí, biên tập và chia sẻ thông tin số trong bài trình chiếu; vai trò của dàn ý, hình minh hoạ và thông tin nguồn (SGK tr. 16–17)."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "2529788d47c86d966d09c1e5bb31c18b333498160ce3899dbfc8b8b47dc7a91a"
+ },
+ {
+  "lop": 8,
+  "ppct": 7,
+  "docx": "KHBD_Tin_học/Lớp_8/Tuần_08/KHBD_Tin_hoc_Lớp_8_Tiet07_Bai_4_ao_uc_va_van_hoa_trong_su_dung_cong_nghe_so.docx",
+  "spec": "scripts\\khbd\\specs\\lop8\\L8_B04_T1.json",
+  "so_hinh": 1,
+  "kien_thuc": [
+   "Các biểu hiện vi phạm đạo đức, pháp luật và văn hoá khi dùng công nghệ số; nguyên tắc tôn trọng bản quyền và quyền riêng tư (SGK tr. 18–20)."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "619a47bfe7ce8297e0562e415b3d0dd67b76a601abd0822f9cea3686e99fa9a8"
+ },
+ {
+  "lop": 8,
+  "ppct": 8,
+  "docx": "KHBD_Tin_học/Lớp_8/Tuần_08/KHBD_Tin_hoc_Lớp_8_Tiet08_Bai_5_Su_dung_bang_tinh_giai_quyet_bai_toan_thuc_te_Tiet_1.docx",
+  "spec": "scripts\\khbd\\specs\\lop8\\L8_B05_T1.json",
+  "so_hinh": 1,
+  "kien_thuc": [
+   "Mô hình doanh thu trong bảng tính, công thức nhân và quy tắc thay đổi địa chỉ tương đối khi sao chép công thức (SGK tr. 21–23)."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "c3b96adb9cdbe9a5878ecd95922ffa764c1c5ed252f65a0c3ada72827bf216c1"
+ },
+ {
+  "lop": 8,
+  "ppct": 9,
+  "docx": "KHBD_Tin_học/Lớp_8/Tuần_10/KHBD_Tin_hoc_Lớp_8_Tiet09_On_tap_anh_gia_inh_ky_1.docx",
+  "spec": "scripts\\khbd\\specs\\lop8\\L8_OT1.json",
+  "so_hinh": 1,
+  "kien_thuc": [
+   "Các kiến thức trọng tâm về lịch sử máy tính, khai thác thông tin số, đạo đức số và ứng dụng bảng tính giải quyết bài toán."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L8_DG1.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L8_DG3.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L8_DG4.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L8_OT2.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L8_TK.json"
+  ],
+  "sha256": "334e2b024e52773e9388ef98803e12d50a3f63d695b1865f0c5dda9589b6bf59"
+ },
+ {
+  "lop": 8,
+  "ppct": 10,
+  "docx": "KHBD_Tin_học/Lớp_8/Tuần_10/KHBD_Tin_hoc_Lớp_8_Tiet10_anh_gia_inh_ky_1.docx",
+  "spec": "scripts\\khbd\\specs\\lop8\\L8_DG1.json",
+  "so_hinh": 0,
+  "kien_thuc": [
+   "Lược sử máy tính, đặc điểm thông tin số, đạo đức số và ứng dụng công thức bảng tính trong bài toán thực tế."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền",
+   "HĐ2: thiếu Chốt kiến thức"
+  ],
+  "canh_bao": [
+   "chưa có phân hoá Mức cơ bản / Mức nâng cao",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L8_DG3.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L8_DG4.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L8_OT1.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L8_OT2.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L8_TK.json"
+  ],
+  "sha256": "605c8644d8c6d752bea8eb060f8451eb441d375f96d775ffe757c390dac94a87"
+ },
+ {
+  "lop": 8,
+  "ppct": 11,
+  "docx": "KHBD_Tin_học/Lớp_8/Tuần_14/KHBD_Tin_hoc_Lớp_8_Tiet11_Bai_5_Su_dung_bang_tinh_giai_quyet_bai_toan_thuc_te_Tiet_2.docx",
+  "spec": "scripts\\khbd\\specs\\lop8\\L8_B05_T2.json",
+  "so_hinh": 1,
+  "kien_thuc": [
+   "Địa chỉ tương đối, địa chỉ tuyệt đối và ý nghĩa của dấu $ trong công thức doanh thu, chi phí; cách chuyển dữ liệu bảng từ văn bản hoặc trang chiếu vào bảng tính."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "d3db708ef3ec21c6088ad8ff0048975601fb9a89f0a596774b0604da8c91f945"
+ },
+ {
+  "lop": 8,
+  "ppct": 12,
+  "docx": "KHBD_Tin_học/Lớp_8/Tuần_14/KHBD_Tin_hoc_Lớp_8_Tiet12_Bai_6_Sap_xep_va_loc_du_lieu_Tiet_1.docx",
+  "spec": "scripts\\khbd\\specs\\lop8\\L8_B06_T1.json",
+  "so_hinh": 1,
+  "kien_thuc": [
+   "Tiêu chí sắp xếp dữ liệu, thứ tự tăng hoặc giảm và thứ tự ưu tiên giữa các mức sắp xếp."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "ca546b8f27c89a2fd2fa8fec4258170ed0e23e37ea7cd1362f3fded598c8dee2"
+ },
+ {
+  "lop": 8,
+  "ppct": 13,
+  "docx": "KHBD_Tin_học/Lớp_8/Tuần_14/KHBD_Tin_hoc_Lớp_8_Tiet13_Bai_6_Sap_xep_va_loc_du_lieu_Tiet_2.docx",
+  "spec": "scripts\\khbd\\specs\\lop8\\L8_B06_T2.json",
+  "so_hinh": 1,
+  "kien_thuc": [
+   "Điều kiện lọc dữ liệu, kết quả lọc theo một hoặc nhiều tiêu chí và cách hiển thị lại toàn bộ bản ghi."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "89ed6cb19511b2d55d19023b94c31aa93f5d0dd25e7919e6cd81ec1a2a432cb2"
+ },
+ {
+  "lop": 8,
+  "ppct": 14,
+  "docx": "KHBD_Tin_học/Lớp_8/Tuần_16/KHBD_Tin_hoc_Lớp_8_Tiet14_Bai_7_Trinh_bay_du_lieu_bang_bieu_o_Tiet_1.docx",
+  "spec": "scripts\\khbd\\specs\\lop8\\L8_B07_T1.json",
+  "so_hinh": 1,
+  "kien_thuc": [
+   "Đặc điểm và công dụng của biểu đồ cột, biểu đồ đường và biểu đồ hình quạt tròn trong so sánh, theo dõi xu hướng và thể hiện cơ cấu."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "d18f0f4c0b09c2bb1e5844f7d3d462d58b528f3c795115825ff0004da8c21241"
+ },
+ {
+  "lop": 8,
+  "ppct": 15,
+  "docx": "KHBD_Tin_học/Lớp_8/Tuần_16/KHBD_Tin_hoc_Lớp_8_Tiet15_Bai_7_Trinh_bay_du_lieu_bang_bieu_o_Tiet_2.docx",
+  "spec": "scripts\\khbd\\specs\\lop8\\L8_B07_T2.json",
+  "so_hinh": 1,
+  "kien_thuc": [
+   "Vùng dữ liệu nguồn, tiêu đề, nhãn và chú giải của biểu đồ; mối liên hệ giữa số liệu trên biểu đồ và bảng nguồn."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "aa817109e56e3dc1c0c43fc5a28b5566e9ccae96319e9fdf971edfcdedd97830"
+ },
+ {
+  "lop": 8,
+  "ppct": 16,
+  "docx": "KHBD_Tin_học/Lớp_8/Tuần_16/KHBD_Tin_hoc_Lớp_8_Tiet16_Bai_8a_Lam_viec_voi_danh_sach_dang_liet_ke_va_hinh_anh_trong_van_ban_Tiet_1.docx",
+  "spec": "scripts\\khbd\\specs\\lop8\\L8_B08a_T1.json",
+  "so_hinh": 1,
+  "kien_thuc": [
+   "Danh sách dấu đầu dòng, danh sách đánh số và quan hệ giữa mục chính với mục con qua các cấp thụt lề."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "1dbe401564cde221c66590ce32aa01a6a5b9d4cf1c596aaf212629f6272c714a"
+ },
+ {
+  "lop": 8,
+  "ppct": 17,
+  "docx": "KHBD_Tin_học/Lớp_8/Tuần_18/KHBD_Tin_hoc_Lớp_8_Tiet17_Bai_8a_Lam_viec_voi_danh_sach_dang_liet_ke_va_hinh_anh_trong_van_ban_Tiet_2.docx",
+  "spec": "scripts\\khbd\\specs\\lop8\\L8_B08a_T2.json",
+  "so_hinh": 1,
+  "kien_thuc": [
+   "Các thuộc tính của hình ảnh trong văn bản gồm kích thước, vùng cắt, độ sáng, đường viền và kiểu bố trí với văn bản; công dụng của hình khối."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "38026b00710d74deee08023f7556e66d76194c0b4c89586a8f5e82ec2e8d0cf4"
+ },
+ {
+  "lop": 8,
+  "ppct": 18,
+  "docx": "KHBD_Tin_học/Lớp_8/Tuần_18/KHBD_Tin_hoc_Lớp_8_Tiet18_On_tap_anh_gia_inh_ky_2.docx",
+  "spec": "scripts\\khbd\\specs\\lop8\\L8_OT2.json",
+  "so_hinh": 1,
+  "kien_thuc": [
+   "Các kiến thức trọng tâm về sắp xếp lọc dữ liệu, biểu đồ thống kê, định dạng danh sách và xử lý hình ảnh văn bản."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L8_DG1.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L8_DG3.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L8_DG4.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L8_OT1.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L8_TK.json"
+  ],
+  "sha256": "af6e973ff9315bb3a90d0edcf8f0c179ead59e9dd86487449dacf9e8ee5767dd"
+ },
+ {
+  "lop": 8,
+  "ppct": 19,
+  "docx": "KHBD_Tin_học/Lớp_8/Tuần_20/KHBD_Tin_hoc_Lớp_8_Tiet19_anh_gia_inh_ky_2.docx",
+  "spec": "",
+  "so_hinh": 2,
+  "kien_thuc": [
+   "Hệ thống kiến thức trọng tâm của Bài 1. Lược sử công cụ tính toán.",
+   "Hệ thống kiến thức trọng tâm của Bài 2. Thông tin trong môi trường số.",
+   "Hệ thống kiến thức trọng tâm của Bài 3. Thực hành khai thác thông tin số.",
+   "Hệ thống kiến thức trọng tâm của Bài 4. Đạo đức và văn hóa trong sử dụng công nghệ kĩ thuật số.",
+   "Hệ thống kiến thức trọng tâm của Bài 5. Sử dụng bảng tính giải quyết bài toán thực tế.",
+   "Hệ thống kiến thức trọng tâm của Bài 6. Sắp xếp và lọc dữ liệu.",
+   "Hệ thống kiến thức trọng tâm của Bài 7. Trình bày dữ liệu bằng biểu đồ.",
+   "Hệ thống kiến thức trọng tâm của Bài 8a. Làm việc với danh sách dạng liệt kê và hình ảnh trong văn bản."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "b205e928f853d7fa29410f84fe3beb49b6146d3f2b26b90dc16960b71643fbc5"
+ },
+ {
+  "lop": 8,
+  "ppct": 20,
+  "docx": "KHBD_Tin_học/Lớp_8/Tuần_20/KHBD_Tin_hoc_Lớp_8_Tiet20_Bai_9a_Tao_au_trang_chan_trang_cho_van_ban_Tiet_1.docx",
+  "spec": "scripts\\khbd\\specs\\lop8\\L8_B09a_T1.json",
+  "so_hinh": 1,
+  "kien_thuc": [
+   "Header và Footer là vùng riêng ở lề trên và lề dưới, thường chứa thông tin ngắn gọn và tự động xuất hiện trên các trang; số trang được đánh tự động và có thể đặt ở đầu hoặc chân trang, trái/giữa/phải."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [
+   "NLS {('3.1', 0)} lặp với tiết cùng bài L8_B09a_T2.json"
+  ],
+  "sha256": "77b9e96b54b2458f208f0b5771c2266ba88a080c941c68a9452014ad642109b8"
+ },
+ {
+  "lop": 8,
+  "ppct": 21,
+  "docx": "KHBD_Tin_học/Lớp_8/Tuần_22/KHBD_Tin_hoc_Lớp_8_Tiet21_Bai_9a_Tao_dau_trang_chan_trang_cho_van_ban_Tiet_2.docx",
+  "spec": "scripts\\khbd\\specs\\lop8\\L8_B09a_T2.json",
+  "so_hinh": 3,
+  "kien_thuc": [
+   "Nhóm lệnh Header & Footer trên dải lệnh Insert gồm ba lệnh Header, Footer, Page Number (Hình 9a.6).",
+   "Cách đánh số trang ở giữa phía dưới trang (Page Number → Bottom of Page → Plain Number 2) và cách đặt lại số trang sang bên trái chân trang.",
+   "Mẫu đầu trang, chân trang Blank, ô [Type here] và định dạng chữ trong vùng đầu trang, chân trang (căn phải, in nghiêng, đổi màu).",
+   "Lệnh Close Header and Footer để trở về vùng nội dung chính của văn bản.",
+   "Hình đồ hoạ (đường thẳng) trong đầu trang, chân trang làm tài liệu dự án gọn, đẹp (Hình 9a.7)."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [
+   "NLS {('3.1', 0)} lặp với tiết cùng bài L8_B09a_T1.json"
+  ],
+  "sha256": "a38de197ddf44cdb72f6b7d538495217e975326411bdc00d0ef8994516251191"
+ },
+ {
+  "lop": 8,
+  "ppct": 22,
+  "docx": "KHBD_Tin_học/Lớp_8/Tuần_22/KHBD_Tin_hoc_Lớp_8_Tiet22_Bai_10a_Dinh_dang_nang_cao_cho_trang_chieu_Tiet_1.docx",
+  "spec": "scripts\\khbd\\specs\\lop8\\L8_B10a_T1.json",
+  "so_hinh": 1,
+  "kien_thuc": [
+   "Đặc điểm của văn bản trên trang chiếu: ngắn gọn, chỉ nêu ý chính, không cần câu đầy đủ thành phần.",
+   "Cảm giác do màu sắc mang lại: màu nóng (đỏ, da cam, vàng), màu lạnh (xanh, tím), màu trung tính (trắng, đen, be).",
+   "Gam màu chủ đạo phù hợp với chủ đề: lễ hội, giải trí – màu nóng; giáo dục, học tập – màu trung tính; nghệ thuật, tri ân – màu lạnh.",
+   "Nguyên tắc phối màu: kết hợp màu cùng nhóm, không dùng quá nhiều màu trên một trang, màu chữ tương phản cao với màu nền.",
+   "Số trang, đầu trang, chân trang của bài trình chiếu và những thông tin thường đặt ở đó."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "56f2f29d9d1241e013af460104e83a39ae8974c5cf81ef05dad42c4880130f4e"
+ },
+ {
+  "lop": 8,
+  "ppct": 23,
+  "docx": "KHBD_Tin_học/Lớp_8/Tuần_24/KHBD_Tin_hoc_Lớp_8_Tiet23_Bai_10a_Dinh_dang_nang_cao_cho_trang_chieu_Tiet_2.docx",
+  "spec": "scripts\\khbd\\specs\\lop8\\L8_B10a_T2.json",
+  "so_hinh": 4,
+  "kien_thuc": [
+   "Mẫu bố cục Title Slide cho trang tiêu đề và Title and Content cho các trang nội dung.",
+   "Cách định dạng thống nhất cho bài trình chiếu bốn trang: phông Arial, cỡ 60 – 54 – 32, màu chữ, căn lề, danh sách dấu đầu dòng.",
+   "Lệnh Header & Footer hoặc Slide Number trong nhóm Text của dải lệnh Insert (Hình 10a.4).",
+   "Các tuỳ chọn của cửa sổ Header and Footer: Date and time (Update automatically/Fixed), Slide number, Footer, Don't show on title slide, Apply và Apply to All.",
+   "Đầu trang chỉ thêm được ở chế độ Notes and Handouts khi in tài liệu phát cho người nghe."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "06892965ef45253c142d9afb136498398c564f8125dd9b1678e245804ad148c1"
+ },
+ {
+  "lop": 8,
+  "ppct": 24,
+  "docx": "KHBD_Tin_học/Lớp_8/Tuần_24/KHBD_Tin_hoc_Lớp_8_Tiet24_Bai_11a_Su_dung_ban_mau_cho_bai_trinh_chieu_Tiet_1.docx",
+  "spec": "scripts\\khbd\\specs\\lop8\\L8_B11a_T1.json",
+  "so_hinh": 4,
+  "kien_thuc": [
+   "Mẫu định dạng (Theme): tập hợp màu sắc, phông chữ, hiệu ứng hình ảnh được xác định trước.",
+   "Bản mẫu (Template): bản thiết kế một hoặc một nhóm trang chiếu, lưu dưới dạng tệp .potx, gồm bố cục, màu sắc, phông chữ, hiệu ứng, kiểu nền và cả nội dung gợi ý.",
+   "Bản mẫu theo mục đích, chủ đề cụ thể (ví dụ bản mẫu chủ đề du lịch – Hình 11a.2); khả năng chỉnh sửa, chia sẻ, tái sử dụng bản mẫu.",
+   "Cách chọn bản mẫu có sẵn: File → New → nhóm gợi ý Education → Lab Safety (Hình 11a.3).",
+   "Cấu trúc nội dung gợi ý của bản mẫu An toàn phòng thực hành (Hình 11a.4)."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "446b8a78a35c32a0e27310936d6fbb8e6c3c36e1a03abb96fcf7c3971384890a"
+ },
+ {
+  "lop": 8,
+  "ppct": 25,
+  "docx": "KHBD_Tin_học/Lớp_8/Tuần_26/KHBD_Tin_hoc_Lớp_8_Tiet25_Bai_11a_Su_dung_ban_mau_cho_bai_trinh_chieu_Tiet_2.docx",
+  "spec": "scripts\\khbd\\specs\\lop8\\L8_B11a_T2.json",
+  "so_hinh": 2,
+  "kien_thuc": [
+   "Cách chỉnh sửa bản mẫu cho phù hợp nội dung: đổi phông chữ, cỡ chữ, màu nền, thêm hoặc bớt trang chiếu (Hình 11a.5).",
+   "Đường dẫn (liên kết) từ một hình ảnh trên trang chiếu đến tệp video: Insert → Links → Link → cửa sổ Insert Hyperlink (Hình 11a.6).",
+   "Liên kết chỉ lưu đường dẫn đến tệp; tệp video phải đi kèm bài trình chiếu khi chép sang máy khác.",
+   "Cách lưu bài trình chiếu (.pptx) và lưu thành bản mẫu riêng (.potx) để tái sử dụng, chia sẻ."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "bc3417db7d5d60841a20cabaa13a6986ee9ff00a924abaea6ba9876698975914"
+ },
+ {
+  "lop": 8,
+  "ppct": 26,
+  "docx": "KHBD_Tin_học/Lớp_8/Tuần_26/KHBD_Tin_hoc_Lớp_8_Tiet26_Bai_12_Tu_thuat_toan_den_chuong_trinh_Tiet_1.docx",
+  "spec": "scripts\\khbd\\specs\\lop8\\L8_B12_T1.json",
+  "so_hinh": 3,
+  "kien_thuc": [
+   "Kịch bản nhân vật di chuyển theo đường đi là tam giác đều: lặp 3 lần hai hành động di chuyển 60 bước và quay trái 120 độ.",
+   "Góc quay của nhân vật ở mỗi đỉnh tam giác đều (120 độ) và mối liên hệ với góc trong 60 độ.",
+   "Thuật toán dùng cấu trúc tuần tự và cấu trúc lặp, mô tả bằng sơ đồ khối (Hình 12.3a).",
+   "Sự tương ứng giữa từng bước trong sơ đồ khối và từng lệnh Scratch (Hình 12.3b).",
+   "Chương trình là dãy các lệnh điều khiển máy tính thực hiện một thuật toán."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "e56f4c14e176eb222db1fdba4fa8ec7fff5c060ebeb0b796e18f61bb77f707f4"
+ },
+ {
+  "lop": 8,
+  "ppct": 27,
+  "docx": "KHBD_Tin_học/Lớp_8/Tuần_28/KHBD_Tin_hoc_Lớp_8_Tiet27_On_tap_Danh_gia_dinh_ky_3.docx",
+  "spec": "scripts\\khbd\\specs\\lop8\\L8_OT3.json",
+  "so_hinh": 0,
+  "kien_thuc": [
+   "Đầu trang, chân trang, số trang trong văn bản: vị trí, tác dụng, nhóm lệnh Insert → Header & Footer (Bài 9a).",
+   "Văn bản và màu sắc trên trang chiếu; số trang, chân trang trên trang chiếu qua cửa sổ Header and Footer (Bài 10a).",
+   "Bản mẫu và mẫu định dạng; chỉnh sửa bản mẫu; đường dẫn đến video, tài liệu khác; tệp .potx (Bài 11a).",
+   "Thuật toán điều khiển nhân vật đi theo tam giác đều, sơ đồ khối và chương trình Scratch tương ứng (Bài 12, tiết 1)."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "1c8fc6053e424cb4e543640179ea10423d7ecc430bb59bc17e2463d425c1e276"
+ },
+ {
+  "lop": 8,
+  "ppct": 28,
+  "docx": "KHBD_Tin_học/Lớp_8/Tuần_28/KHBD_Tin_hoc_Lớp_8_Tiet28_anh_gia_inh_ky_3.docx",
+  "spec": "scripts\\khbd\\specs\\lop8\\L8_DG3.json",
+  "so_hinh": 0,
+  "kien_thuc": [
+   "Các thành phần của bài trình chiếu dùng bản mẫu và các kí hiệu mô tả thuật toán bằng sơ đồ khối."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền",
+   "HĐ2: thiếu Chốt kiến thức"
+  ],
+  "canh_bao": [
+   "chưa có phân hoá Mức cơ bản / Mức nâng cao",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L8_DG1.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L8_DG4.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L8_OT1.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L8_OT2.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L8_TK.json"
+  ],
+  "sha256": "c3519c57c241976d0ad337bba8617b7626f4877d2ea1e07b9ffcd850e60dd053"
+ },
+ {
+  "lop": 8,
+  "ppct": 29,
+  "docx": "KHBD_Tin_học/Lớp_8/Tuần_30/KHBD_Tin_hoc_Lớp_8_Tiet29_Bai_12_Tu_thuat_toan_den_chuong_trinh_Tiet_2.docx",
+  "spec": "scripts\\khbd\\specs\\lop8\\L8_B12_T2.json",
+  "so_hinh": 3,
+  "kien_thuc": [
+   "Nhóm lệnh Bút vẽ trong Scratch: xoá tất cả, đặt bút, chọn bút màu, nhấc bút.",
+   "Lệnh đợi 1 giây trong nhóm Điều khiển và vị trí của nó trong vòng lặp.",
+   "Chương trình vẽ hình tam giác đều (Hình 12.4) và tệp VeHinh.sb3.",
+   "Sơ đồ khối của thuật toán điều khiển nhân vật đi theo hình vuông.",
+   "Cấu trúc lặp có điều kiện trong kịch bản xe ô tô dừng khi cách hòn đá nhỏ hơn 120 bước (Hình 12.5, 12.6)."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "61c6315d979dc88928c9c36ed9438de1be4e17cd970aafce1c2a9af0c2015264"
+ },
+ {
+  "lop": 8,
+  "ppct": 30,
+  "docx": "KHBD_Tin_học/Lớp_8/Tuần_30/KHBD_Tin_hoc_Lớp_8_Tiet30_Bai_13_Bieu_dien_du_lieu_Tiet_1.docx",
+  "spec": "scripts\\khbd\\specs\\lop8\\L8_B13_T1.json",
+  "so_hinh": 5,
+  "kien_thuc": [
+   "Kiểu dữ liệu: tập hợp các giá trị và các phép toán trên những giá trị đó.",
+   "Ba kiểu dữ liệu phổ biến trong Scratch: kiểu số (số nguyên, số thập phân), kiểu xâu kí tự, kiểu lôgic (true, false) – Bảng 13.1.",
+   "Phép toán trên kiểu số: cộng, trừ, nhân, chia, chia lấy dư, làm tròn số.",
+   "Phép toán trên xâu kí tự: kết hợp (join) nối các xâu thành xâu mới.",
+   "Phép so sánh (=, <, >) và phép toán lôgic và, hoặc, không phải cho kết quả kiểu lôgic – Bảng 13.2."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "15d4c2aa304fba92cf7f2c40b0462fee362f73e9756c538214cd79035249036a"
+ },
+ {
+  "lop": 8,
+  "ppct": 31,
+  "docx": "KHBD_Tin_học/Lớp_8/Tuần_32/KHBD_Tin_hoc_Lớp_8_Tiet31_Bai_13_Bieu_dien_du_lieu_Tiet_2.docx",
+  "spec": "scripts\\khbd\\specs\\lop8\\L8_B13_T2.json",
+  "so_hinh": 2,
+  "kien_thuc": [
+   "Biến: dùng để lưu trữ giá trị có thể thay đổi khi thực hiện chương trình, nhận biết qua tên và thuộc một kiểu dữ liệu.",
+   "Hằng: giá trị không đổi trong quá trình thực hiện chương trình (hằng số, hằng xâu kí tự, hằng lôgic).",
+   "Biểu thức: kết hợp của biến, hằng, dấu ngoặc, phép toán và hàm, trả lại giá trị thuộc một kiểu dữ liệu.",
+   "Chương trình DuongDi.sb3 điều khiển nhân vật đi theo đa giác đều có số cạnh n nhập từ bàn phím, dùng biến n, số bước, góc quay và biểu thức 900/n, 360/n (Hình 13.4)."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "958b7d78b1af09b1839fce497c29a112c2b22d6b5810c4b9525fc04a40d09bde"
+ },
+ {
+  "lop": 8,
+  "ppct": 32,
+  "docx": "KHBD_Tin_học/Lớp_8/Tuần_32/KHBD_Tin_hoc_Lớp_8_Tiet32_Bai_16_Tin_hoc_voi_nghe_nghiep.docx",
+  "spec": "scripts\\khbd\\specs\\lop8\\L8_B16.json",
+  "so_hinh": 3,
+  "kien_thuc": [
+   "Bốn cách tin học làm tăng hiệu quả công việc: tăng tốc độ xử lí; liên lạc, trao đổi thông tin dễ dàng; hỗ trợ làm việc nhóm, mở rộng phạm vi làm việc; nâng cao tay nghề, bổ sung kiến thức.",
+   "Ví dụ ứng dụng tin học trong các nghề bác sĩ, nhà báo, quản lí du lịch, nhân viên văn phòng, kiến trúc sư, kĩ sư nông nghiệp (Hình 16.1).",
+   "Nghề thuộc lĩnh vực tin học (phát triển phần mềm, lập trình ứng dụng điện thoại, quản trị mạng, thiết kế website) và nghề liên quan đến ứng dụng tin học (bán hàng online, streamer, vlogger).",
+   "Bình đẳng giới trong sử dụng máy tính và ứng dụng tin học; Ngày Quốc tế trẻ em gái với công nghệ thông tin, chiến dịch DigiGirlZ, nhà lập trình Ada Lovelace."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "c8e5f321a70fc94c838f50fce202d7e4de668d39944e2afb5f253e74315551a0"
+ },
+ {
+  "lop": 8,
+  "ppct": 33,
+  "docx": "KHBD_Tin_học/Lớp_8/Tuần_34/KHBD_Tin_hoc_Lớp_8_Tiet33_On_tap_Danh_gia_dinh_ky_4.docx",
+  "spec": "scripts\\khbd\\specs\\lop8\\L8_OT4.json",
+  "so_hinh": 0,
+  "kien_thuc": [
+   "Thuật toán, sơ đồ khối và chương trình Scratch; nhóm lệnh Bút vẽ; cấu trúc lặp có điều kiện (Bài 12).",
+   "Kiểu dữ liệu số, xâu kí tự, lôgic và các phép toán; hằng, biến, biểu thức; chương trình dùng biến nhập từ bàn phím (Bài 13).",
+   "Ứng dụng tin học làm tăng hiệu quả công việc; nghề thuộc lĩnh vực tin học và liên quan; bình đẳng giới trong tin học (Bài 16)."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [],
+  "sha256": "bee17cd1eb1cab6eef4f99dbcf0267daee30408a8fabfa26c24e7f4d55d6a310"
+ },
+ {
+  "lop": 8,
+  "ppct": 34,
+  "docx": "KHBD_Tin_học/Lớp_8/Tuần_34/KHBD_Tin_hoc_Lớp_8_Tiet34_anh_gia_inh_ky_4.docx",
+  "spec": "scripts\\khbd\\specs\\lop8\\L8_DG4.json",
+  "so_hinh": 0,
+  "kien_thuc": [
+   "Thuật toán và chương trình Scratch, kiểu dữ liệu, biến, hằng, biểu thức và ứng dụng tin học trong nghề nghiệp."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền",
+   "HĐ2: thiếu Chốt kiến thức"
+  ],
+  "canh_bao": [
+   "chưa có phân hoá Mức cơ bản / Mức nâng cao",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L8_DG1.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L8_DG3.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L8_OT1.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L8_OT2.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L8_TK.json"
+  ],
+  "sha256": "af7b8bff3045c3fa5aae5cdd7310988578f9224ae681a757da73cf6316cbd460"
+ },
+ {
+  "lop": 8,
+  "ppct": 35,
+  "docx": "KHBD_Tin_học/Lớp_8/Tuần_35/KHBD_Tin_hoc_Lớp_8_Tiet35_Tong_ket_nam_hoc.docx",
+  "spec": "scripts\\khbd\\specs\\lop8\\L8_TK.json",
+  "so_hinh": 1,
+  "kien_thuc": [
+   "Các dự án Tin học lớp 8, tiêu chí tự đánh giá sản phẩm và định hướng học tập lớp 9."
+  ],
+  "kiem_tra": [],
+  "check_khbd": [
+   "bảng chữ ký phải không viền"
+  ],
+  "canh_bao": [
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L8_DG1.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L8_DG3.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L8_DG4.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L8_OT1.json",
+   "NLS {('5.4', 0)} lặp với tiết cùng bài L8_OT2.json"
+  ],
+  "sha256": "e26b0996d376fba545a17db91e48bce7940f2ceeb4e7f8d5f9ecfff0b98b4cad"
+ }
+]

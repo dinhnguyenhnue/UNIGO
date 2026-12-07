@@ -1,0 +1,51 @@
+6
+Nếu bảng thiếu giờ đo, có thể khẳng định giữa trưa nóng hơn sáng không?|Chưa đủ căn cứ gắn mỗi số với một thời điểm; cần bổ sung nhãn giờ.
+Một video có cả lời nói và hình chuyển động. Có thể xếp nó chỉ vào nhóm âm thanh không?|Video phối hợp nhiều dạng dữ liệu; có thể thêm thư mục video hoặc ghi hai đặc điểm.
+Thủ môn nhìn bảng điểm rồi ra hiệu đổi chiến thuật. Phần nào của tình huống thể hiện xử lí?|Việc cân nhắc tỉ số để chọn chiến thuật là xử lí; động tác ra hiệu là truyền đạt.
+Nếu tắt màn hình sau khi lưu tệp, tệp còn không? Vì sao?|Tệp vẫn trên thiết bị lưu trữ. Màn hình chỉ hiển thị kết quả.
+x|x
+x|x
+Nếu máy tính đang chia sẻ máy in bị tắt, các máy khác còn in qua máy đó được không?|Không thể in qua máy chia sẻ đã tắt; máy in mạng độc lập là một cấu hình khác.
+Máy dùng Wi-Fi bị mất mạng, còn máy dùng cáp vẫn truy cập được. Em kiểm tra bộ phận nào trước?|Kiểm tra trạng thái Wi-Fi, mạng đã chọn và điểm truy cập trước; máy dùng cáp còn hoạt động là căn cứ khoanh vùng.
+Nhiệm vụ nào vẫn thực hiện được khi mất Internet: đọc tệp đã lưu hay gọi video qua mạng?|Tệp đã lưu đọc được trên máy. Gọi video qua Internet cần khôi phục kết nối.
+Chỉ một trang không mở, hai trang khác vẫn hoạt động. Có thể kết luận đường Internet đã đứt không?|Chưa thể. Kiểm tra lại địa chỉ và trạng thái của riêng trang đó.
+Gửi thư điện tử có đồng nghĩa với xem một trang web không?|Đây là hai dịch vụ khác nhau. Có thể truy cập hộp thư qua giao diện web.
+Liên kết mở một thẻ mới. Muốn về đúng thông báo cũ em làm gì?|Chuyển về thẻ trước hoặc đóng thẻ vừa mở; lịch sử của hai thẻ có thể khác nhau.
+Nếu kết quả thuộc bảo tàng cùng tên ở tỉnh khác, em sửa truy vấn thế nào?|Thêm địa phương, tên đầy đủ hoặc địa chỉ để thu hẹp kết quả.
+Hai nguồn ghi hai khung giờ khác nhau. Em cần kiểm tra chi tiết nào trước khi chọn?|Đối chiếu ngày hiệu lực, ngày trong tuần và thông báo mới nhất của đơn vị quản lí.
+Một thư gửi sai tên hộp nhưng đúng tên miền có chắc đến đúng bạn không?|Không. Cả tên hộp thư và tên miền phải chính xác; kiểm tra địa chỉ trước khi gửi.
+Nếu đính nhầm bản cũ, em sửa thư nháp thế nào?|Gỡ tệp sai, đính kèm bản đúng, kiểm tra lại tên và nội dung tệp trước khi gửi.
+7
+Màn hình cảm ứng chỉ thuộc nhóm thiết bị ra có đúng không?|Màn hình hiển thị là thiết bị ra, phần cảm ứng nhận thao tác là thiết bị vào.
+Nếu đã cắm đúng cáp mà màn hình chưa có hình, em kiểm tra gì trước?|Kiểm tra nguồn, đầu cáp và nguồn tín hiệu được chọn trên màn hình.
+Gỡ ứng dụng soạn thảo có đồng nghĩa với mất hệ điều hành không?|Không. Hệ điều hành vẫn quản lí máy và có thể chạy các ứng dụng khác.
+Đổi tên anh.png thành anh.mp3 có tạo được bản nhạc không?|Không. Đổi tên không chuyển đổi kiểu nội dung được mã hoá trong tệp.
+Nếu hai nhóm cùng đặt tên bao_cao.docx, làm sao giữ được cả hai tệp?|Dùng hai thư mục nhóm hoặc tên tệp khác nhau; kiểm tra đường dẫn trước khi thay thế.
+Nếu ổ lưu cả bản gốc và bản nén bị hỏng, phương án nào giúp khôi phục?|Dùng bản sao đã kiểm tra ở thiết bị hoặc nơi lưu độc lập.
+Cả lớp cần tra lại lịch đã đổi vào hôm sau. Kênh nào giữ được nội dung để tra cứu?|Thông báo viết trong nhóm lớp hoặc thư gửi danh sách lớp có thể tra lại nếu quyền truy cập phù hợp.
+Ảnh tập thể có một bạn chưa đồng ý công bố. Nhóm có thể làm gì?|Xin ý kiến, chọn ảnh thay thế hoặc xử lí để bạn không còn nhận diện được trước khi đăng.
+Nếu hai bạn chưa thống nhất đáp án, viết thêm một câu giúp tiếp tục trao đổi.|Ví dụ: “Bạn thử ghi từng bước tính để chúng mình đối chiếu nhé.”
+Một bạn nhờ em đăng công khai ảnh chụp tin nhắn xúc phạm để bênh bạn. Em phản hồi thế nào?|Giữ bằng chứng và chuyển riêng cho người hỗ trợ phù hợp, tránh phát tán lại nội dung gây hại.
+Nếu thêm cột Địa điểm ở C, vùng nào chứa tiêu đề và dòng nhóm đầu tiên?|Vùng A1:C2 gồm sáu ô.
+Ngày hiển thị thành dãy dấu # khi cột quá hẹp. Em thử gì trước khi nhập lại dữ liệu?|Kéo rộng cột và kiểm tra lại giá trị trong ô hoặc trên thanh công thức.
+Muốn trung bình cộng của 6 và 10, em nhập =6+10/2 hay =(6+10)/2?|Công thức thứ hai cho 8; công thức thứ nhất cho 11.
+Nếu công thức là =3*5 thay cho =B2*C2, thay B2 có làm kết quả đổi không?|Không. Công thức chứa hằng số nên không phụ thuộc B2.
+Thêm số 10 vào B5. Trung bình của cả bốn số bằng bao nhiêu?|AVERAGE(B2:B5) cho 7 vì tổng bằng 28 và có bốn giá trị.
+Nếu có thêm khoản 50 ở dòng kế tiếp, tổng và trung bình mới là bao nhiêu?|Tổng 140, trung bình 35 nghìn đồng; phạm vi hàm phải gồm đủ bốn ô.
+8
+Tại sao trục thời gian chỉ ghi tên máy mà thiếu chú thích thì chưa thể hiện rõ tiến bộ?|Cần chỉ ra thay đổi về cách tính, chẳng hạn từ thao tác bằng tay sang cơ giới hoá.
+Một ứng dụng chỉ lưu ảnh trực tuyến. Thông tin này đủ để kết luận nó dùng AI không?|Chưa đủ. Lưu trữ từ xa là chức năng đám mây; cần thêm bằng chứng về chức năng AI.
+Nếu ảnh được tải xuống trước khi khoá liên kết chia sẻ thì bản tải xuống ra sao?|Bản đã tải xuống có thể vẫn tồn tại dù đường dẫn chia sẻ bị khoá.
+Nếu bản có tên đơn vị ban hành nhưng nằm trên một tài khoản lạ, em xác minh bằng kênh nào?|Tìm văn bản trên kênh chính thức hoặc xác nhận trực tiếp với đơn vị ban hành.
+Nguồn tìm thấy mô tả giá bán chứ không giải thích nguyên lí. Có nên dùng làm căn cứ cho câu hỏi ban đầu?|Không phù hợp; cần đổi truy vấn và tìm nguồn giải thích quá trình chuyển đổi năng lượng.
+Nếu bỏ chú thích ảnh, bạn xem có biết mũi tên trong sơ đồ biểu thị gì không?|Kiểm tra bằng cách nhờ bạn đọc thử, bổ sung nhãn mô tả dòng năng lượng và nguồn hình.
+Nếu tác giả cho phép dùng với điều kiện ghi công, sản phẩm cần thêm gì?|Ghi tên tác giả, nguồn và thông tin giấy phép theo đúng điều kiện được nêu.
+Nếu số lượng bằng 0 nhưng đơn giá vẫn là 15 thì doanh thu của dòng đó bằng bao nhiêu?|Bằng 0. Dùng tình huống này để thử công thức và kiểm tra ô tham chiếu.
+Nếu địa chỉ F1 cũng dịch xuống F2 khi sao chép thì điều gì xảy ra?|Công thức lấy nhầm tỉ lệ, có thể cho kết quả sai hoặc bằng 0 nếu ô trống.
+Nếu đổi tiêu chí chính sang tên tăng dần thì thứ tự mới là gì?|An–8, Bình–9, Chi–8; tiêu chí chính quyết định cách nhóm các dòng.
+Đổi điều kiện điểm từ ít nhất 8 thành ít nhất 7 nhưng giữ nhóm A. Ai xuất hiện?|An và Chi. Bình vẫn bị loại vì thuộc nhóm B.
+Có nên dùng biểu đồ hình quạt để so lượng giấy của ba tháng có các tổng độc lập không?|Nếu mục tiêu là so sánh lượng từng tháng, dùng cột; nếu theo dõi diễn biến theo thời gian, dùng đường.
+Nếu nhập sai giá trị của lớp B thành 8, chi tiết nào trên biểu đồ giúp phát hiện?|Cột B sẽ thấp hơn A và C; so lại với giá trị 18 kg trong bảng gốc.
+Muốn đưa SGK lên thành mục chính, em cần đổi thuộc tính nào?|Giảm mức thụt lề hoặc nâng cấp danh sách; kiểm tra kí hiệu và quan hệ các mục sau khi đổi.
+Nếu gương mặt trong ảnh bị kéo dài, em kiểm tra thiết lập nào?|Khôi phục tỉ lệ gốc và bật khoá tỉ lệ khi đổi kích thước.
+Nếu chèn thêm một trang vào đầu tài liệu, em kiểm tra số trang ở đâu?|Đối chiếu các trang sau vị trí chèn: số phải tự cập nhật liên tiếp theo thiết lập.

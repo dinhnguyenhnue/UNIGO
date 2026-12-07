@@ -1,0 +1,1468 @@
+[
+ {
+  "grade": 6,
+  "ppct": 0,
+  "file": "KHBD_Tin_học\\Lớp_6\\Tuần_01\\KHBD_Tin_hoc_Lớp_6_Tiet00_Dinh_huong_mon_hoc.docx",
+  "knowledge": [
+   "Cấu trúc chương trình môn Tin học năm học 2026 – 2027, các chủ đề trọng tâm và 4 mốc đánh giá định kỳ.",
+   "Nội quy phòng thực hành Tin học, quy tắc an toàn điện và bảo quản thiết bị số tại trường UNIGO."
+  ],
+  "edited": false,
+  "exercise": false,
+  "figures": 2,
+  "sha256": "adc0e65673f2a8b32f0f18f12b300a67b622b1adc578a363e25b0301de718023"
+ },
+ {
+  "grade": 6,
+  "ppct": 1,
+  "file": "KHBD_Tin_học\\Lớp_6\\Tuần_02\\KHBD_Tin_hoc_Lớp_6_Tiet01_Bai_1_Thong_tin_va_du_lieu_Tiet_1.docx",
+  "knowledge": [
+   "Sự khác nhau giữa thông tin và dữ liệu.",
+   "Ví dụ minh họa vai trò của thông tin trong đời sống."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 2,
+  "sha256": "9f3dfa65faff6b9c1fcf6450c3e6e7c10299e9532b1ec8b80fb2c056b5a83c35"
+ },
+ {
+  "grade": 6,
+  "ppct": 2,
+  "file": "KHBD_Tin_học\\Lớp_6\\Tuần_02\\KHBD_Tin_hoc_Lớp_6_Tiet02_Bai_1_Thong_tin_va_du_lieu_Tiet_2.docx",
+  "knowledge": [
+   "Các dạng dữ liệu cơ bản.",
+   "Mối quan hệ giữa dữ liệu, thông tin và vật mang tin.",
+   "Vai trò của vật mang tin trong lưu trữ và truyền dữ liệu."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 2,
+  "sha256": "b96a503789923c66198d2e39e899df1e222733d714f28a06b478ea28e8cd03e1"
+ },
+ {
+  "grade": 6,
+  "ppct": 3,
+  "file": "KHBD_Tin_học\\Lớp_6\\Tuần_04\\KHBD_Tin_hoc_Lớp_6_Tiet03_Bai_2_Xu_li_thong_tin_Tiet_1.docx",
+  "knowledge": [
+   "Các bước cơ bản trong quá trình xử lí thông tin: thu nhận, lưu trữ, xử lí và truyền đạt thông tin."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 2,
+  "sha256": "0d526302ae477c6252a393bf96f5eba78337e69a173ad30405a38b620c552d4a"
+ },
+ {
+  "grade": 6,
+  "ppct": 4,
+  "file": "KHBD_Tin_học\\Lớp_6\\Tuần_04\\KHBD_Tin_hoc_Lớp_6_Tiet04_Bai_2_Xu_li_thong_tin_Tiet_2.docx",
+  "knowledge": [
+   "Các hoạt động thu nhận, lưu trữ, xử lí và truyền thông tin trong thực tiễn.",
+   "Nguyên lí hoạt động cơ bản của máy tính số."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 2,
+  "sha256": "c46e96320663e043894ead6dd891c3dc22e002a9e03ff06a5fdcfe1ce5cfd511"
+ },
+ {
+  "grade": 6,
+  "ppct": 5,
+  "file": "KHBD_Tin_học\\Lớp_6\\Tuần_06\\KHBD_Tin_hoc_Lớp_6_Tiet05_Bai_3_Thong_tin_trong_may_tinh_Tiet_1.docx",
+  "knowledge": [
+   "Hai kí hiệu 0 và 1 trong biểu diễn thông tin. Bit là đơn vị nhỏ nhất trong lưu trữ thông tin.",
+   "Quy tắc mã hoá các số từ 0 đến 7 bằng ba lần chia đôi và quy ước biểu diễn ảnh đen trắng theo từng hàng."
+  ],
+  "edited": true,
+  "exercise": false,
+  "figures": 1,
+  "sha256": "1648edbd8c674649cc3026eb3c27cdbffa87ff57da9a1380e2318bc56c6b52b3"
+ },
+ {
+  "grade": 6,
+  "ppct": 6,
+  "file": "KHBD_Tin_học\\Lớp_6\\Tuần_06\\KHBD_Tin_hoc_Lớp_6_Tiet06_Bai_3_Thong_tin_trong_may_tinh_Tiet_2.docx",
+  "knowledge": [
+   "Mối quan hệ giữa bit, byte, KB, MB, GB và TB theo bảng đơn vị trong SGK.",
+   "Dung lượng của tệp, dung lượng còn trống của thiết bị và cách ước lượng số tệp có thể lưu."
+  ],
+  "edited": true,
+  "exercise": false,
+  "figures": 2,
+  "sha256": "0174855be294a0ec1421e894310cf5af653ccdf0c0b994c67726e6f656f8f90b"
+ },
+ {
+  "grade": 6,
+  "ppct": 7,
+  "file": "KHBD_Tin_học\\Lớp_6\\Tuần_08\\KHBD_Tin_hoc_Lớp_6_Tiet07_Bai_4_Mang_may_tinh_Tiet_1.docx",
+  "knowledge": [
+   "Khái niệm mạng máy tính và lợi ích của việc chia sẻ dữ liệu, thiết bị qua mạng."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 2,
+  "sha256": "cf499f427612c79cda9ff5ee91d3d0c6c8aa4aed6d8ee6eb0abc0edd1cc5bcd0"
+ },
+ {
+  "grade": 6,
+  "ppct": 8,
+  "file": "KHBD_Tin_học\\Lớp_6\\Tuần_08\\KHBD_Tin_hoc_Lớp_6_Tiet08_Bai_4_Mang_may_tinh_Tiet_2.docx",
+  "knowledge": [
+   "Các thành phần chính của mạng máy tính gồm thiết bị đầu cuối, thiết bị kết nối và phần mềm mạng.",
+   "Đặc điểm của kết nối có dây và kết nối không dây."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 2,
+  "sha256": "d69f37dcfa59807e2bef0f681db70044e5936b0332b60e88e824cef397344bda"
+ },
+ {
+  "grade": 6,
+  "ppct": 9,
+  "file": "KHBD_Tin_học\\Lớp_6\\Tuần_10\\KHBD_Tin_hoc_Lớp_6_Tiet09_On_tap_anh_gia_inh_ky_1.docx",
+  "knowledge": [
+   "Các kiến thức trọng tâm về thông tin, dữ liệu, biểu diễn thông tin dạng bit và các thành phần của mạng máy tính."
+  ],
+  "edited": true,
+  "exercise": false,
+  "figures": 2,
+  "sha256": "333ced3dae7255a8368e81c1e623a5d43d2cba6cc52d8cb6a2c734535b17495b"
+ },
+ {
+  "grade": 6,
+  "ppct": 10,
+  "file": "KHBD_Tin_học\\Lớp_6\\Tuần_10\\KHBD_Tin_hoc_Lớp_6_Tiet10_anh_gia_inh_ky_1.docx",
+  "knowledge": [
+   "Thông tin, dữ liệu, các bước xử lí thông tin, biểu diễn bằng bit và thành phần của mạng máy tính."
+  ],
+  "edited": true,
+  "exercise": false,
+  "figures": 2,
+  "sha256": "1fb745e75b8277a2e6d9f505c48eb01d89994dfae44cb6d75161ff966dc62e08"
+ },
+ {
+  "grade": 6,
+  "ppct": 11,
+  "file": "KHBD_Tin_học\\Lớp_6\\Tuần_14\\KHBD_Tin_hoc_Lớp_6_Tiet11_Bai_5_Internet_Tiet_1.docx",
+  "knowledge": [
+   "Khái niệm Internet.",
+   "Đặc điểm và vai trò của Internet trong học tập, giao tiếp và giải trí."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 2,
+  "sha256": "b5add12705f69ad166d0f43dc34926352472d82bc636656b6dcdf24dec61fd1f"
+ },
+ {
+  "grade": 6,
+  "ppct": 12,
+  "file": "KHBD_Tin_học\\Lớp_6\\Tuần_14\\KHBD_Tin_hoc_Lớp_6_Tiet12_Bai_5_Internet_Tiet_2.docx",
+  "knowledge": [
+   "Các phương thức kết nối Internet phổ biến.",
+   "Dấu hiệu sự cố kết nối và cách kiểm tra ban đầu."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 2,
+  "sha256": "f7e24c081338d131948ab0be4104412c253118b1aa6d870fe5de17a78bef52ae"
+ },
+ {
+  "grade": 6,
+  "ppct": 13,
+  "file": "KHBD_Tin_học\\Lớp_6\\Tuần_14\\KHBD_Tin_hoc_Lớp_6_Tiet13_Bai_6_Mang_thong_tin_toan_cau_Tiet_1.docx",
+  "knowledge": [
+   "Mối quan hệ giữa Internet và mạng thông tin toàn cầu (World Wide Web).",
+   "Khái niệm website và địa chỉ trang web."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 2,
+  "sha256": "46b7acc56b046c28e28d5d114e5d0417c7bc22aa75562d31e32373275986e68a"
+ },
+ {
+  "grade": 6,
+  "ppct": 14,
+  "file": "KHBD_Tin_học\\Lớp_6\\Tuần_16\\KHBD_Tin_hoc_Lớp_6_Tiet14_Bai_6_Mang_thong_tin_toan_cau_Tiet_2.docx",
+  "knowledge": [
+   "Các thành phần trên trang web: siêu liên kết, trang chủ.",
+   "Thao tác duyệt web an toàn và hiệu quả."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 2,
+  "sha256": "b9d8893144b9b9185e0dd0a91937ca24fa03d84a1c91d5ee9220701fa03993ed"
+ },
+ {
+  "grade": 6,
+  "ppct": 15,
+  "file": "KHBD_Tin_học\\Lớp_6\\Tuần_16\\KHBD_Tin_hoc_Lớp_6_Tiet15_Bai_7_Tim_kiem_thong_tin_tren_Internet_Tiet_1.docx",
+  "knowledge": [
+   "Công dụng của máy tìm kiếm.",
+   "Đặc điểm của từ khoá phù hợp với nhu cầu tìm kiếm."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 2,
+  "sha256": "427d6be16a00eb51996db78eaa82a89fe42db5f14a6b540b312e3f79eb2d05cc"
+ },
+ {
+  "grade": 6,
+  "ppct": 16,
+  "file": "KHBD_Tin_học\\Lớp_6\\Tuần_16\\KHBD_Tin_hoc_Lớp_6_Tiet16_Bai_7_Tim_kiem_thong_tin_tren_Internet_Tiet_2.docx",
+  "knowledge": [
+   "Quy trình tìm thông tin bằng máy tìm kiếm.",
+   "Bộ lọc kết quả theo loại nội dung và căn cứ đánh giá độ tin cậy của nguồn."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 2,
+  "sha256": "fadef1807855445ea6d5b195ab38783462045a579cd996dfae6190d63ba59012"
+ },
+ {
+  "grade": 6,
+  "ppct": 17,
+  "file": "KHBD_Tin_học\\Lớp_6\\Tuần_18\\KHBD_Tin_hoc_Lớp_6_Tiet17_Bai_8_Thu_ien_tu_Tiet_1.docx",
+  "knowledge": [
+   "Khái niệm thư điện tử và ưu điểm so với thư truyền thống.",
+   "Cấu trúc của địa chỉ thư điện tử."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 2,
+  "sha256": "8ac09c7c0a7fc9df2d4fcdcc67c03835aa59b0fa2d36b9f4de44520cbae9798c"
+ },
+ {
+  "grade": 6,
+  "ppct": 18,
+  "file": "KHBD_Tin_học\\Lớp_6\\Tuần_18\\KHBD_Tin_hoc_Lớp_6_Tiet18_On_tap_anh_gia_inh_ky_2.docx",
+  "knowledge": [
+   "Các kiến thức trọng tâm về mạng Internet, World Wide Web, kỹ thuật tìm kiếm thông tin và dịch vụ thư điện tử."
+  ],
+  "edited": true,
+  "exercise": false,
+  "figures": 2,
+  "sha256": "9317372f48661b846d92ec4b959b435dd5c2f8eb1c5b16b8b4467026984d386d"
+ },
+ {
+  "grade": 6,
+  "ppct": 19,
+  "file": "KHBD_Tin_học\\Lớp_6\\Tuần_20\\KHBD_Tin_hoc_Lớp_6_Tiet19_anh_gia_inh_ky_2.docx",
+  "knowledge": [
+   "Hệ thống kiến thức trọng tâm của Bài 1. Thông tin và dữ liệu.",
+   "Hệ thống kiến thức trọng tâm của Bài 2. Xử lí thông tin.",
+   "Hệ thống kiến thức trọng tâm của Bài 3. Thông tin trong máy tính.",
+   "Hệ thống kiến thức trọng tâm của Bài 4. Mạng máy tính.",
+   "Hệ thống kiến thức trọng tâm của Bài 5. Internet.",
+   "Hệ thống kiến thức trọng tâm của Bài 6. Mạng thông tin toàn cầu.",
+   "Hệ thống kiến thức trọng tâm của Bài 7. Tìm kiếm thông tin trên Internet.",
+   "Hệ thống kiến thức trọng tâm của Bài 8. Thư điện tử."
+  ],
+  "edited": false,
+  "exercise": false,
+  "figures": 3,
+  "sha256": "86b7d7e08c6c71bed23b3d3b5a2002e7a8640dd8fd8da09234bf5dd4b893331f"
+ },
+ {
+  "grade": 6,
+  "ppct": 20,
+  "file": "KHBD_Tin_học\\Lớp_6\\Tuần_20\\KHBD_Tin_hoc_Lớp_6_Tiet20_Bai_8_Thu_ien_tu_Tiet_2.docx",
+  "knowledge": [
+   "Quy trình đăng nhập, soạn, đính kèm tệp, gửi và đọc thư điện tử; quy tắc lịch sự khi trao đổi thư."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 2,
+  "sha256": "f61bfa0f01a5bb31dcd2f4e2b65cb61c70cb50217eed823cf0bb0e1eb351200d"
+ },
+ {
+  "grade": 6,
+  "ppct": 21,
+  "file": "KHBD_Tin_học\\Lớp_6\\Tuần_22\\KHBD_Tin_hoc_Lớp_6_Tiet21_Bai_9_An_toan_thong_tin_tren_Internet_Tiet_1.docx",
+  "knowledge": [
+   "Năm nhóm tác hại, nguy cơ khi dùng Internet: thông tin cá nhân bị lộ hoặc bị đánh cắp; máy tính nhiễm virus, mã độc; bị lừa đảo, dụ dỗ, đe doạ, bắt nạt trên mạng; tiếp nhận thông tin không chính xác; nghiện Internet, nghiện trò chơi trên mạng.",
+   "Nguyên nhân sự cố trong tình huống của bạn Minh: tải, cài phần mềm trò chơi không rõ nguồn gốc và bỏ qua cảnh báo của phần mềm chống virus.",
+   "Năm quy tắc an toàn khi sử dụng Internet: Giữ an toàn – Không gặp gỡ – Đừng chấp nhận – Kiểm tra độ tin cậy – Hãy nói ra.",
+   "Việc nên làm và không nên làm khi dùng dịch vụ trên Internet (thư của người lạ, phần mềm miễn phí không kiểm duyệt, trang web tìm tư liệu học tập)."
+  ],
+  "edited": false,
+  "exercise": false,
+  "figures": 4,
+  "sha256": "91c6ff7aebcc92120914e9ace403a8e6a919f9e1e06872700ff2c2c93e95ef2b"
+ },
+ {
+  "grade": 6,
+  "ppct": 22,
+  "file": "KHBD_Tin_học\\Lớp_6\\Tuần_22\\KHBD_Tin_hoc_Lớp_6_Tiet22_Bai_9_An_toan_thong_tin_tren_Internet_Tiet_2.docx",
+  "knowledge": [
+   "Tầm quan trọng của sự an toàn và hợp pháp của thông tin cá nhân, tập thể; thông tin cá nhân, tập thể được pháp luật bảo vệ.",
+   "Biện pháp bảo vệ thông tin và tài khoản cá nhân: đăng xuất sau khi dùng, mật khẩu mạnh (đủ dài, có chữ hoa, chữ thường, chữ số, kí tự đặc biệt), che khi nhập mật khẩu, phần mềm diệt virus, hạn chế mạng công cộng, không mở liên kết và tệp đính kèm lạ.",
+   "Dấu hiệu của thông điệp lừa đảo hoặc mang nội dung xấu: thư, tin nhắn giả mạo, lời mời kết bạn, mời vào câu lạc bộ lạ nhằm lấy thông tin cá nhân, tài khoản, mật khẩu.",
+   "Nguyên tắc chia sẻ thông tin an toàn, hợp pháp: chỉ chia sẻ với người biết rõ ngoài đời thực khi cần thiết, xác minh lại bằng điện thoại hoặc gặp trực tiếp, không lan truyền tin chưa kiểm chứng, tin giả."
+  ],
+  "edited": false,
+  "exercise": false,
+  "figures": 1,
+  "sha256": "f852e8e06bcf00c0dcf8c3f27b36cb8a45348c9efaa93e22b60e244b76c30a77"
+ },
+ {
+  "grade": 6,
+  "ppct": 23,
+  "file": "KHBD_Tin_học\\Lớp_6\\Tuần_24\\KHBD_Tin_hoc_Lớp_6_Tiet23_Bai_10_So_do_tu_duy_Tiet_1.docx",
+  "knowledge": [
+   "Sơ đồ tư duy: cách trình bày thông tin trực quan bằng từ khoá, hình ảnh và đường nối; người sáng tạo là Tony Buzan.",
+   "Các thành phần của sơ đồ tư duy: chủ đề chính, chủ đề nhánh, ý chi tiết (nhánh con) và đường nối giữa chúng.",
+   "Lợi ích của sơ đồ tư duy: thấy bức tranh tổng thể, dễ ghi nhớ, thúc đẩy tư duy, tăng khả năng sáng tạo, tiết kiệm thời gian.",
+   "Các bước tạo sơ đồ tư duy: viết chủ đề chính ở giữa → vẽ chủ đề nhánh → phát triển ý chi tiết bằng từ khoá, hình ảnh → mở rộng thêm nhánh con; nên dùng màu sắc.",
+   "Ưu điểm và hạn chế của sơ đồ tư duy vẽ thủ công trên giấy."
+  ],
+  "edited": false,
+  "exercise": false,
+  "figures": 3,
+  "sha256": "984ce3ec986a6ad2775fd772f36ba225d00d52b9e88f3ee9c98b3a41e2685a88"
+ },
+ {
+  "grade": 6,
+  "ppct": 24,
+  "file": "KHBD_Tin_học\\Lớp_6\\Tuần_24\\KHBD_Tin_hoc_Lớp_6_Tiet24_Bai_10_So_do_tu_duy_Tiet_2.docx",
+  "knowledge": [
+   "Một số phần mềm tạo sơ đồ tư duy: MindMaple Lite, FreeMind, iMindMap, Mind Manager,...",
+   "Cách tạo sơ đồ mới trong MindMaple Lite: File → New → chọn một mẫu → Create; nhập tên chủ đề chính vào khung Central Topic.",
+   "Cách tạo chủ đề nhánh bằng lệnh Insert/Subtopic; muốn tạo nhánh cho chủ đề nào thì chọn chủ đề đó trước.",
+   "Cách lưu sơ đồ bằng File/Save thành tệp có phần mở rộng .emm (SoLuuNiem.emm).",
+   "Ưu điểm của sơ đồ tư duy tạo bằng phần mềm: tạo nhanh, dễ sửa chữa và điều chỉnh, dễ chia sẻ, trao đổi, in ra giấy."
+  ],
+  "edited": true,
+  "exercise": false,
+  "figures": 4,
+  "sha256": "7c810cd0afb7b687e44d02d0c21536223702823f2a52f60b01f93b22f5450d19"
+ },
+ {
+  "grade": 6,
+  "ppct": 25,
+  "file": "KHBD_Tin_học\\Lớp_6\\Tuần_26\\KHBD_Tin_hoc_Lớp_6_Tiet25_Bai_11_Dinh_dang_van_ban_Tiet_1.docx",
+  "knowledge": [
+   "Chức năng cơ bản của phần mềm soạn thảo văn bản: tạo và định dạng văn bản; biên tập, chỉnh sửa; lưu trữ; in. Chức năng nâng cao: theo dõi thay đổi, lưu trữ đám mây, cộng tác trên cùng tài liệu.",
+   "Đoạn văn bản và dấu ngắt đoạn (xuất hiện khi nhấn Enter); lệnh định dạng đoạn ở nhóm Paragraph của thẻ Home: căn thẳng lề trái, căn giữa, căn thẳng lề phải, căn thẳng hai lề, tăng/giảm mức thụt lề trái, khoảng cách giữa các dòng, giữa các đoạn.",
+   "Cách định dạng trang ở nhóm Page Setup của thẻ Page Layout: hướng trang (Portrait – trang đứng, Landscape – trang ngang), lề trang (Left, Right, Top, Bottom), khổ giấy (Size, phổ biến là A4).",
+   "Cách in văn bản bằng File → Print: chọn máy in, nhập trang cần in, xem trước khi in."
+  ],
+  "edited": true,
+  "exercise": false,
+  "figures": 4,
+  "sha256": "eef70d7491d78171c6537eb01b6510ce1130bd2b19d8c8948fc76df70309665f"
+ },
+ {
+  "grade": 6,
+  "ppct": 26,
+  "file": "KHBD_Tin_học\\Lớp_6\\Tuần_26\\KHBD_Tin_hoc_Lớp_6_Tiet26_Bai_11_Dinh_dang_van_ban_Tiet_2.docx",
+  "knowledge": [
+   "Quy trình thực hành trình bày một trang bài viết: nhập nội dung, chèn ảnh (Insert/Picture) → căn lề các đoạn → chọn hướng trang, lề trang → xem trang in để điều chỉnh → lưu tệp.",
+   "Cách căn giữa cho tiêu đề, hình ảnh, dòng giới thiệu và căn thẳng hai lề cho các đoạn nội dung của bài viết cảm nghĩ.",
+   "Thao tác Page Layout → Page Setup → Orientation → Portrait và Page Layout → Page Setup → Margins → Normal.",
+   "Cách lưu văn bản bằng File/Save với tên CamNghiVeBan.docx; bố cục hợp lí của một lá đơn (tiêu đề căn giữa, nội dung căn thẳng hai lề, phần kí tên căn phải)."
+  ],
+  "edited": true,
+  "exercise": false,
+  "figures": 4,
+  "sha256": "dfa5a13504b7f2a1a53c642c37176423c7138ccbd54702a223f46ed684bd8392"
+ },
+ {
+  "grade": 6,
+  "ppct": 27,
+  "file": "KHBD_Tin_học\\Lớp_6\\Tuần_28\\KHBD_Tin_hoc_Lớp_6_Tiet27_On_tap_Danh_gia_dinh_ky_3.docx",
+  "knowledge": [
+   "Hệ thống kiến thức Bài 9: năm nhóm tác hại, nguy cơ khi dùng Internet; năm quy tắc an toàn; biện pháp bảo vệ thông tin, tài khoản; dấu hiệu thông điệp lừa đảo.",
+   "Hệ thống kiến thức Bài 10: khái niệm, thành phần, lợi ích của sơ đồ tư duy; các bước tạo sơ đồ; tạo sơ đồ bằng MindMaple Lite (New, Insert/Subtopic, Save).",
+   "Hệ thống kiến thức Bài 11: chức năng của phần mềm soạn thảo; định dạng đoạn (Home → Paragraph), định dạng trang (Page Layout → Page Setup), in (File → Print).",
+   "Dạng câu hỏi trắc nghiệm và bài thực hành trên máy của Đánh giá định kỳ 3."
+  ],
+  "edited": false,
+  "exercise": false,
+  "figures": 0,
+  "sha256": "aad2e24dd551d85cfe98a6facf7a0888aef0e48a299ababfddf778ba99b47ccd"
+ },
+ {
+  "grade": 6,
+  "ppct": 28,
+  "file": "KHBD_Tin_học\\Lớp_6\\Tuần_28\\KHBD_Tin_hoc_Lớp_6_Tiet28_anh_gia_inh_ky_3.docx",
+  "knowledge": [
+   "Cấu trúc sơ đồ tư duy và các quy tắc định dạng đoạn văn, trang văn bản."
+  ],
+  "edited": true,
+  "exercise": false,
+  "figures": 2,
+  "sha256": "df0de308b309110bcd2ab0bfef350bc335b6fbd6aabd2034029272299fce8c32"
+ },
+ {
+  "grade": 6,
+  "ppct": 29,
+  "file": "KHBD_Tin_học\\Lớp_6\\Tuần_30\\KHBD_Tin_hoc_Lớp_6_Tiet29_Bai_12_Trinh_bay_thong_tin_o_dang_bang_Tiet_1.docx",
+  "knowledge": [
+   "Ưu điểm của trình bày thông tin ở dạng bảng: cô đọng; dễ tìm kiếm, so sánh, tổng hợp; thường dùng ghi dữ liệu thống kê, điều tra, khảo sát.",
+   "Cấu trúc bảng: hàng, cột, ô; hàng tiêu đề.",
+   "Cách tạo bảng bằng Insert → Table, kéo chuột chọn số cột, số hàng (tối đa 10 cột, 8 hàng); bảng lớn hơn dùng Insert → Table → Insert Table, nhập Number of columns, Number of rows.",
+   "Cách nhập dữ liệu vào ô (văn bản, hình ảnh), di chuyển con trỏ bằng phím mũi tên hoặc chuột, căn lề dữ liệu trong ô như căn lề văn bản."
+  ],
+  "edited": true,
+  "exercise": false,
+  "figures": 6,
+  "sha256": "2ff21145e9c204eb40717baf39364fb11afa5e02d6272da9cbd158f48b48e346"
+ },
+ {
+  "grade": 6,
+  "ppct": 30,
+  "file": "KHBD_Tin_học\\Lớp_6\\Tuần_30\\KHBD_Tin_hoc_Lớp_6_Tiet30_Bai_12_Trinh_bay_thong_tin_o_dang_bang_Tiet_2.docx",
+  "knowledge": [
+   "Nhóm thẻ Table Tools, thẻ Layout và các nhóm lệnh chỉnh sửa bảng: Delete (xoá bảng, hàng, cột), Rows & Columns (chèn hàng, cột), Merge (gộp, tách ô, tách bảng), Cell Size (kích thước ô), Alignment (căn lề, hướng chữ trong ô).",
+   "Cách gộp ô bằng Merge Cells; thay đổi độ rộng cột, độ cao hàng bằng kéo thả đường biên khi con trỏ thành mũi tên hai chiều.",
+   "Quy trình tạo bảng danh sách thành viên lớp: xác định số cột, hàng → tạo bảng → gộp ô → nhập ảnh, họ tên, ngày sinh → chèn thêm hàng, cột khi cần.",
+   "Cách chèn cột (Insert Left, Insert Right) và chèn hàng (Insert Above, Insert Below) để bổ sung số liệu vào bảng đã có."
+  ],
+  "edited": true,
+  "exercise": false,
+  "figures": 6,
+  "sha256": "a5d7544d8f7e78b51be22282dc64313fbe5847e67f2b524d8421d3f12576557d"
+ },
+ {
+  "grade": 6,
+  "ppct": 31,
+  "file": "KHBD_Tin_học\\Lớp_6\\Tuần_32\\KHBD_Tin_hoc_Lớp_6_Tiet31_Bai_13_Thuc_hanh_Tim_kiem_va_thay_the.docx",
+  "knowledge": [
+   "Nhu cầu và tác dụng của công cụ Tìm kiếm và Thay thế: tìm, thay từ hoặc cụm từ nhanh, chính xác, không bỏ sót, nhất là với văn bản dài.",
+   "Công cụ tìm kiếm: Home → nhóm Editing → Find, gõ từ cần tìm vào ngăn Navigation rồi nhấn Enter; các kết quả được đánh dấu và liệt kê để chuyển đến từng vị trí.",
+   "Công cụ thay thế: Editing → Replace, hộp thoại Find and Replace với ô Find what, Replace with; nút Replace (thay lần lượt từng chỗ) và Replace All (thay tất cả).",
+   "Cách lưu tệp sau khi sửa với tên mới (kemsuachua-xoai.docx) để giữ nguyên bản gốc (kemsuachua-duahau.docx)."
+  ],
+  "edited": true,
+  "exercise": false,
+  "figures": 3,
+  "sha256": "441db929718399cddc3adf8a85eb4883e7983da57ffff90969f971aa82e5b6e6"
+ },
+ {
+  "grade": 6,
+  "ppct": 32,
+  "file": "KHBD_Tin_học\\Lớp_6\\Tuần_32\\KHBD_Tin_hoc_Lớp_6_Tiet32_Bai_14_Thuc_hanh_tong_hop.docx",
+  "knowledge": [
+   "Cách tập hợp nội dung nhiều tệp vào một tệp Soluuniem.docx: Insert → nhóm Text → Object → Text from File...",
+   "Cách tạo trang bìa: Insert → nhóm Pages → Cover Page → chọn một mẫu → sửa nội dung và thay hình trang bìa.",
+   "Cách bổ sung, hoàn thiện nội dung theo sơ đồ tư duy Bài 10, phối hợp các kĩ năng: định dạng chữ, căn lề đoạn, hướng trang, lề trang, chèn ảnh, chèn bảng, tìm kiếm và thay thế.",
+   "Cách xem lại, chia sẻ, góp ý để hoàn thiện sản phẩm chung của lớp."
+  ],
+  "edited": true,
+  "exercise": false,
+  "figures": 3,
+  "sha256": "722c51ca45832ae7534da18a05fd8e2a6cb0de3a9f3444c94889ee13ffa4a9c2"
+ },
+ {
+  "grade": 6,
+  "ppct": 33,
+  "file": "KHBD_Tin_học\\Lớp_6\\Tuần_34\\KHBD_Tin_hoc_Lớp_6_Tiet33_On_tap_Danh_gia_dinh_ky_4.docx",
+  "knowledge": [
+   "Bảng trong phần mềm soạn thảo: ưu điểm; tạo bảng (Insert → Table, Insert Table); chỉnh sửa bảng ở thẻ Layout (Delete, Rows & Columns, Merge, Cell Size, Alignment).",
+   "Công cụ Tìm kiếm (Find) và Thay thế (Replace, Replace All) trong nhóm Editing của thẻ Home.",
+   "Quy trình tổng hợp sản phẩm: ghép tệp bằng Text from File, tạo trang bìa bằng Cover Page, phối hợp định dạng văn bản để hoàn thiện sản phẩm.",
+   "Dạng câu hỏi trắc nghiệm và bài thực hành trên máy của Đánh giá định kỳ 4."
+  ],
+  "edited": true,
+  "exercise": false,
+  "figures": 0,
+  "sha256": "5c41f3fafc08a43e64c5068d50029405da1213728b4a155c9b9131e318347d5a"
+ },
+ {
+  "grade": 6,
+  "ppct": 34,
+  "file": "KHBD_Tin_học\\Lớp_6\\Tuần_34\\KHBD_Tin_hoc_Lớp_6_Tiet34_anh_gia_inh_ky_4.docx",
+  "knowledge": [
+   "Cấu trúc bảng, công cụ tìm kiếm và thay thế, quy trình tổng hợp các tệp thành một văn bản."
+  ],
+  "edited": true,
+  "exercise": false,
+  "figures": 2,
+  "sha256": "9b11ccf8394aa8692315d8b8d84574eb603bfaf398f20894319a1783a9c5ded6"
+ },
+ {
+  "grade": 6,
+  "ppct": 35,
+  "file": "KHBD_Tin_học\\Lớp_6\\Tuần_35\\KHBD_Tin_hoc_Lớp_6_Tiet35_Tong_ket_nam_hoc.docx",
+  "knowledge": [
+   "Các sản phẩm Tin học lớp 6, tiêu chí tự đánh giá kết quả cả năm và định hướng học tập lớp 7."
+  ],
+  "edited": true,
+  "exercise": false,
+  "figures": 2,
+  "sha256": "113dfdd0804d0791e04d29164c63aa6e4dca14930ffdf7e57da8a4cd0a084829"
+ },
+ {
+  "grade": 7,
+  "ppct": 0,
+  "file": "KHBD_Tin_học\\Lớp_7\\Tuần_01\\KHBD_Tin_hoc_Lớp_7_Tiet00_Dinh_huong_mon_hoc.docx",
+  "knowledge": [
+   "Cấu trúc chương trình môn Tin học năm học 2026 – 2027, các chủ đề trọng tâm và 4 mốc đánh giá định kỳ.",
+   "Nội quy phòng thực hành Tin học, quy tắc an toàn điện và bảo quản thiết bị số tại trường UNIGO."
+  ],
+  "edited": false,
+  "exercise": false,
+  "figures": 2,
+  "sha256": "3505ba9c0d2f2983d8c3f586c77f015d4b817bcfa40997d1dfb0bc8e00744391"
+ },
+ {
+  "grade": 7,
+  "ppct": 1,
+  "file": "KHBD_Tin_học\\Lớp_7\\Tuần_02\\KHBD_Tin_hoc_Lớp_7_Tiet01_Bai_1_Thiet_bi_vao_-_ra_Tiet_1.docx",
+  "knowledge": [
+   "Quá trình trao đổi dữ liệu giữa máy tính và môi trường bên ngoài.",
+   "Thiết bị vào, thiết bị ra và dấu hiệu phân loại theo chiều truyền dữ liệu."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 2,
+  "sha256": "efe13b02f1ac869ada6d1020070f510ed7055fbc001c8fa19fe6db3a0525644d"
+ },
+ {
+  "grade": 7,
+  "ppct": 2,
+  "file": "KHBD_Tin_học\\Lớp_7\\Tuần_02\\KHBD_Tin_hoc_Lớp_7_Tiet02_Bai_1_Thiet_bi_vao_-_ra_Tiet_2.docx",
+  "knowledge": [
+   "Các cổng kết nối và nguyên tắc kết nối thiết bị ngoại vi với máy tính.",
+   "Sự đa dạng của thiết bị số trong đời sống."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 2,
+  "sha256": "bcee7eef4c6d21d4fc63ecc5771821809078435fcd1e958e9b3395e9635f79fc"
+ },
+ {
+  "grade": 7,
+  "ppct": 3,
+  "file": "KHBD_Tin_học\\Lớp_7\\Tuần_04\\KHBD_Tin_hoc_Lớp_7_Tiet03_Bai_2_Phan_mem_may_tinh_Tiet_1.docx",
+  "knowledge": [
+   "Vai trò của hệ điều hành trong quản lí phần cứng và cung cấp môi trường chạy phần mềm ứng dụng."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 2,
+  "sha256": "9c66a30e30fbbd8c7b28b7bb82fdae846d1fa89fe04b47afa8a86e9d1f3b0186"
+ },
+ {
+  "grade": 7,
+  "ppct": 4,
+  "file": "KHBD_Tin_học\\Lớp_7\\Tuần_04\\KHBD_Tin_hoc_Lớp_7_Tiet04_Bai_2_Phan_mem_may_tinh_Tiet_2.docx",
+  "knowledge": [
+   "Các nhóm phần mềm ứng dụng phổ biến.",
+   "Phần mở rộng của tệp và phần mềm thích hợp để mở từng loại tệp."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 2,
+  "sha256": "42f2d43ea0d496e596a6e7da104d7bc7eb5dc91659bb41d282190a99af5d1f7d"
+ },
+ {
+  "grade": 7,
+  "ppct": 5,
+  "file": "KHBD_Tin_học\\Lớp_7\\Tuần_06\\KHBD_Tin_hoc_Lớp_7_Tiet05_Bai_3_Quan_ly_du_lieu_trong_may_tinh_Tiet_1.docx",
+  "knowledge": [
+   "Nguyên tắc tổ chức lưu trữ dữ liệu trên máy tính.",
+   "Thuộc tính của tệp và thông tin dung lượng ổ đĩa."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 2,
+  "sha256": "648ad8366239d8bbe9a7a41c4a4aea00df73aa3f851cb6acf3b6dce332fccd29"
+ },
+ {
+  "grade": 7,
+  "ppct": 6,
+  "file": "KHBD_Tin_học\\Lớp_7\\Tuần_06\\KHBD_Tin_hoc_Lớp_7_Tiet06_Bai_3_Quan_ly_du_lieu_trong_may_tinh_Tiet_2.docx",
+  "knowledge": [
+   "Các thao tác nén và giải nén tệp, thư mục.",
+   "Vai trò của bản sao lưu trong phòng tránh mất dữ liệu."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 2,
+  "sha256": "f4ab413d84e35d3ef3a7508828cce8eb44e29900c3607863e3d1619b9d43bbf8"
+ },
+ {
+  "grade": 7,
+  "ppct": 7,
+  "file": "KHBD_Tin_học\\Lớp_7\\Tuần_08\\KHBD_Tin_hoc_Lớp_7_Tiet07_Bai_4_Mang_xa_hoi_va_mot_so_kenh_trao_oi_thong_tin_tren_Internet_Tiet_1.docx",
+  "knowledge": [
+   "Chức năng cơ bản của mạng xã hội.",
+   "Các kênh trao đổi thông tin phổ biến trên Internet."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 2,
+  "sha256": "a47f5fd86716f95119c7712751841a9c436a09cf2c76e28a547b6e7a8154d1c6"
+ },
+ {
+  "grade": 7,
+  "ppct": 8,
+  "file": "KHBD_Tin_học\\Lớp_7\\Tuần_08\\KHBD_Tin_hoc_Lớp_7_Tiet08_Bai_4_Mang_xa_hoi_va_mot_so_kenh_trao_oi_thong_tin_tren_Internet_Tiet_2.docx",
+  "knowledge": [
+   "Lợi ích và rủi ro khi tham gia mạng xã hội.",
+   "Nguyên tắc sử dụng mạng xã hội có trách nhiệm."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 2,
+  "sha256": "9111fae03d4131d9f5c84e0e093a70542e7dde7e995f5942da5a74e399ff9f28"
+ },
+ {
+  "grade": 7,
+  "ppct": 9,
+  "file": "KHBD_Tin_học\\Lớp_7\\Tuần_10\\KHBD_Tin_hoc_Lớp_7_Tiet09_On_tap_anh_gia_inh_ky_1.docx",
+  "knowledge": [
+   "Các kiến thức trọng tâm về thiết bị vào-ra, hệ điều hành, phần mềm ứng dụng, quản lý dữ liệu và mạng xã hội."
+  ],
+  "edited": true,
+  "exercise": false,
+  "figures": 2,
+  "sha256": "bda3f33dbaceef5eb8cb998c7f8f7f588ee6326a78747ab869b9ba293699f192"
+ },
+ {
+  "grade": 7,
+  "ppct": 10,
+  "file": "KHBD_Tin_học\\Lớp_7\\Tuần_10\\KHBD_Tin_hoc_Lớp_7_Tiet10_anh_gia_inh_ky_1.docx",
+  "knowledge": [
+   "Thiết bị vào – ra, hệ điều hành, phần mềm ứng dụng, cách quản lí dữ liệu và kênh trao đổi thông tin trên mạng."
+  ],
+  "edited": true,
+  "exercise": false,
+  "figures": 2,
+  "sha256": "a671fb63607fb8fa2c0b07dc74dd3bd0d849fabbd108fb7e702cfe462f1f22a5"
+ },
+ {
+  "grade": 7,
+  "ppct": 11,
+  "file": "KHBD_Tin_học\\Lớp_7\\Tuần_12\\KHBD_Tin_hoc_Lớp_7_Tiet11_Bai_5_Ung_xu_tren_mang_Tiet_1.docx",
+  "knowledge": [
+   "Quy tắc ứng xử có văn hoá trong môi trường mạng.",
+   "Biện pháp phòng tránh hành vi vi phạm đạo đức và pháp luật khi giao tiếp trên mạng."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 2,
+  "sha256": "e1c3c44e049de7c66cfc8b5e9c6b711b027da471dec96c565766e026d1583a44"
+ },
+ {
+  "grade": 7,
+  "ppct": 12,
+  "file": "KHBD_Tin_học\\Lớp_7\\Tuần_12\\KHBD_Tin_hoc_Lớp_7_Tiet12_Bai_5_Ung_xu_tren_mang_Tiet_2.docx",
+  "knowledge": [
+   "Các tình huống giao tiếp trên mạng và hậu quả của bắt nạt trực tuyến.",
+   "Biện pháp tự bảo vệ và kênh hỗ trợ khi bị bắt nạt trực tuyến."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 2,
+  "sha256": "dac2b5b37fe37cc570ed7b2ccacc2bc0f31777b8c73b71b4b4bd1261bf43a248"
+ },
+ {
+  "grade": 7,
+  "ppct": 13,
+  "file": "KHBD_Tin_học\\Lớp_7\\Tuần_14\\KHBD_Tin_hoc_Lớp_7_Tiet13_Bai_6_Lam_quen_voi_phan_mem_bang_tinh_Tiet_1.docx",
+  "knowledge": [
+   "Giao diện phần mềm bảng tính Excel.",
+   "Hàng, cột, địa chỉ ô, vùng dữ liệu và thanh công thức."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 2,
+  "sha256": "92fe6c4df9ff68a7557df968e418e83106dc8744bbd14589e96de730effc7679"
+ },
+ {
+  "grade": 7,
+  "ppct": 14,
+  "file": "KHBD_Tin_học\\Lớp_7\\Tuần_14\\KHBD_Tin_hoc_Lớp_7_Tiet14_Bai_6_Lam_quen_voi_phan_mem_bang_tinh_Tiet_2.docx",
+  "knowledge": [
+   "Các kiểu dữ liệu trong ô tính gồm số, văn bản và ngày tháng.",
+   "Cách định dạng hiển thị dữ liệu và lưu bảng tính."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 2,
+  "sha256": "3e83861afb99b9748ee4eda89770c95e822c5439ca07594baca936a3eeb10686"
+ },
+ {
+  "grade": 7,
+  "ppct": 15,
+  "file": "KHBD_Tin_học\\Lớp_7\\Tuần_16\\KHBD_Tin_hoc_Lớp_7_Tiet15_Bai_7_Tinh_toan_tu_ong_tren_bang_tinh_Tiet_1.docx",
+  "knowledge": [
+   "Nguyên tắc tính toán tự động trong bảng tính.",
+   "Cú pháp công thức số học và vai trò của dấu bằng ở đầu công thức."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 2,
+  "sha256": "db5d5ea71af6aea0496c8df00d6b06a602f540465d62c05b10a94d98de379d8f"
+ },
+ {
+  "grade": 7,
+  "ppct": 16,
+  "file": "KHBD_Tin_học\\Lớp_7\\Tuần_16\\KHBD_Tin_hoc_Lớp_7_Tiet16_Bai_7_Tinh_toan_tu_ong_tren_bang_tinh_Tiet_2.docx",
+  "knowledge": [
+   "Địa chỉ ô và các phép toán cộng, trừ, nhân, chia trong công thức.",
+   "Quy tắc thay đổi địa chỉ tương đối khi sao chép công thức."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 2,
+  "sha256": "554b735f1a02bc09d12adc71ab89528e49a58b8e591f53b92f82829af3df3cda"
+ },
+ {
+  "grade": 7,
+  "ppct": 17,
+  "file": "KHBD_Tin_học\\Lớp_7\\Tuần_18\\KHBD_Tin_hoc_Lớp_7_Tiet17_Bai_8_Cong_cu_ho_tro_tinh_toan_Tiet_1.docx",
+  "knowledge": [
+   "Các hàm SUM, AVERAGE, MAX và MIN trong bảng tính.",
+   "Cú pháp của hàm và phạm vi ô tham chiếu."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 2,
+  "sha256": "3c4654516dad6971892a42254b3febdcc12077f06920229009b51110a3eeffa5"
+ },
+ {
+  "grade": 7,
+  "ppct": 18,
+  "file": "KHBD_Tin_học\\Lớp_7\\Tuần_18\\KHBD_Tin_hoc_Lớp_7_Tiet18_On_tap_anh_gia_inh_ky_2.docx",
+  "knowledge": [
+   "Các kiến thức trọng tâm về văn hóa ứng xử trên mạng, cấu trúc bảng tính Excel và cách sử dụng công thức, hàm cơ bản."
+  ],
+  "edited": true,
+  "exercise": false,
+  "figures": 2,
+  "sha256": "2051216c4caabb425abd929ab7ac1055be74a44bf25e38e8bcb6b7b960fc4818"
+ },
+ {
+  "grade": 7,
+  "ppct": 19,
+  "file": "KHBD_Tin_học\\Lớp_7\\Tuần_20\\KHBD_Tin_hoc_Lớp_7_Tiet19_anh_gia_inh_ky_2.docx",
+  "knowledge": [
+   "Hệ thống kiến thức trọng tâm của Bài 1. Thiết bị vào – ra.",
+   "Hệ thống kiến thức trọng tâm của Bài 2. Phần mềm máy tính.",
+   "Hệ thống kiến thức trọng tâm của Bài 3. Quản lí dữ liệu trong máy tính.",
+   "Hệ thống kiến thức trọng tâm của Bài 4. Mạng xã hội và một số kênh trao đổi thông tin trên Internet.",
+   "Hệ thống kiến thức trọng tâm của Bài 5. Ứng xử trên mạng.",
+   "Hệ thống kiến thức trọng tâm của Bài 6. Làm quen với phần mềm bảng tính.",
+   "Hệ thống kiến thức trọng tâm của Bài 7. Tính toán tự động trên bảng tính.",
+   "Hệ thống kiến thức trọng tâm của Bài 8. Công cụ hỗ trợ tính toán (Tiết 1)."
+  ],
+  "edited": false,
+  "exercise": false,
+  "figures": 2,
+  "sha256": "0b7ac6a96b56315d08662ec5747e7613ea164317c1c0ecf5476a1bd1df8f24e3"
+ },
+ {
+  "grade": 7,
+  "ppct": 20,
+  "file": "KHBD_Tin_học\\Lớp_7\\Tuần_20\\KHBD_Tin_hoc_Lớp_7_Tiet20_Bai_8_Cong_cu_ho_tro_tinh_toan_Tiet_2.docx",
+  "knowledge": [
+   "Công dụng của các hàm SUM, AVERAGE, MAX và MIN trong thống kê điểm hoặc chi tiêu gia đình."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 2,
+  "sha256": "82b2a23a0906c10b31b36493d79bd8e396d3db9e74b4d3ab2fc36e8381264632"
+ },
+ {
+  "grade": 7,
+  "ppct": 21,
+  "file": "KHBD_Tin_học\\Lớp_7\\Tuần_22\\KHBD_Tin_hoc_Lớp_7_Tiet21_Bai_9_Trinh_bay_bang_tinh_Tiet_1.docx",
+  "knowledge": [
+   "Cửa sổ Format Cells (Home → nhóm Number) và các tham số định dạng dữ liệu số: số chữ số thập phân, dấu phân cách hàng nghìn, hàng triệu.",
+   "Kiểu định dạng phần trăm (Percentage) cho dữ liệu là tỉ lệ giữa hai giá trị.",
+   "Kiểu hiển thị ngày tháng của Việt Nam (d/m/yyyy) và phép cộng, trừ với dữ liệu ngày tháng.",
+   "Các lệnh chèn, xoá, ẩn, hiện hàng và cột (Insert, Delete, Hide, Unhide).",
+   "Lệnh gộp ô Merge & Center, địa chỉ của ô sau khi gộp và nguy cơ mất dữ liệu khi gộp.",
+   "Sự khác nhau giữa giá trị lưu trong ô và cách hiển thị giá trị đó."
+  ],
+  "edited": false,
+  "exercise": false,
+  "figures": 8,
+  "sha256": "eba6616f1442f0b55064a2d14195f25824e715846ca72677d8eab7b673a8afef"
+ },
+ {
+  "grade": 7,
+  "ppct": 22,
+  "file": "KHBD_Tin_học\\Lớp_7\\Tuần_22\\KHBD_Tin_hoc_Lớp_7_Tiet22_Bai_9_Trinh_bay_bang_tinh_Tiet_2.docx",
+  "knowledge": [
+   "Tính chất của các hàm SUM, AVERAGE, COUNT, MIN, MAX: chỉ tính trên các ô chứa dữ liệu số, bỏ qua ô chứa văn bản và ô trống.",
+   "Ý nghĩa của tính chất trên với bảng theo dõi tiến độ có các ô “Không”, “Đang làm”, “???”.",
+   "Quy trình hoàn thiện trang tính dự án: tạo trang tính mới, sao chép dữ liệu giữa các trang tính, chèn cột, lập công thức Chi phí = Đơn giá × Tổng số cây, định dạng và lưu.",
+   "Cách sao chép công thức từ trang tính này sang trang tính khác."
+  ],
+  "edited": true,
+  "exercise": false,
+  "figures": 2,
+  "sha256": "eccf0cfc7522989aa21c9be4eb4990cb3e207397c9e72a891326b2d2aee64908"
+ },
+ {
+  "grade": 7,
+  "ppct": 23,
+  "file": "KHBD_Tin_học\\Lớp_7\\Tuần_24\\KHBD_Tin_hoc_Lớp_7_Tiet23_Bai_10_Hoan_thien_bang_tinh_Tiet_1.docx",
+  "knowledge": [
+   "Các thao tác với trang tính: tạo mới, xoá, chèn, đổi tên, thay đổi thứ tự và sao chép trang tính (lệnh Move or Copy, tuỳ chọn Create a copy).",
+   "Đường lưới trên màn hình và lí do bảng in ra không có đường kẻ.",
+   "Cách kẻ đường viền ô và khung bao vùng dữ liệu bằng trang Border của cửa sổ Format Cells (Style, Color, Presets None – Outline – Inside).",
+   "Các bước in dữ liệu bảng tính bằng lệnh File/Print và các thông số in: số bản, máy in, vùng in, số trang, hướng giấy, khổ giấy."
+  ],
+  "edited": true,
+  "exercise": false,
+  "figures": 5,
+  "sha256": "986a22c6e7031d229a1b6be16a27c3899cccf576a3424dccd80490557e56830b"
+ },
+ {
+  "grade": 7,
+  "ppct": 24,
+  "file": "KHBD_Tin_học\\Lớp_7\\Tuần_24\\KHBD_Tin_hoc_Lớp_7_Tiet24_Bai_10_Hoan_thien_bang_tinh_Tiet_2.docx",
+  "knowledge": [
+   "Quy trình hoàn thiện trang tính dự án Trường học xanh: tạo trang tính 6. Hoàn thiện, sao chép dữ liệu từ trang tính 5. Tổng kết, sửa tiêu đề.",
+   "Cách định dạng cột Trung bình (2 chữ số thập phân) và cột Chi phí (0 chữ số thập phân, phân tách hàng nghìn, hàng triệu).",
+   "Cách gộp ô theo nhóm loại cây, căn giữa theo cả chiều dọc và chiều ngang, tô màu nền theo nhóm.",
+   "Cách kẻ đường viền, khung cho vùng A3:N25 và in bảng dữ liệu rút gọn bằng cách ẩn các cột lớp."
+  ],
+  "edited": true,
+  "exercise": false,
+  "figures": 1,
+  "sha256": "ab0bada4e6696effbbd815f1d12c478b29fcefaebca70ab934bf4c8e41a1c859"
+ },
+ {
+  "grade": 7,
+  "ppct": 25,
+  "file": "KHBD_Tin_học\\Lớp_7\\Tuần_26\\KHBD_Tin_hoc_Lớp_7_Tiet25_Bai_11_Tao_bai_trinh_chieu_Tiet_1.docx",
+  "knowledge": [
+   "Hai chức năng cơ bản của phần mềm trình chiếu: tạo bài trình chiếu (lưu thành tệp, gồm các trang chiếu đánh số) và trình chiếu lên màn hình, máy chiếu.",
+   "Hiệu ứng động, hiệu ứng chuyển trang và các lĩnh vực thường dùng bài trình chiếu.",
+   "Trang tiêu đề (Title Slide), trang nội dung với tiêu đề trang (Title and Content) và mẫu bố trí nội dung trang chiếu (layout).",
+   "Cấu trúc phân cấp (danh sách kí hiệu đầu dòng nhiều cấp) và tác dụng làm bố cục mạch lạc, dễ hiểu."
+  ],
+  "edited": false,
+  "exercise": false,
+  "figures": 2,
+  "sha256": "016ac27c210a350070963e634025b4562dba71d254313651fae0d7ca1d53d1c5"
+ },
+ {
+  "grade": 7,
+  "ppct": 26,
+  "file": "KHBD_Tin_học\\Lớp_7\\Tuần_26\\KHBD_Tin_hoc_Lớp_7_Tiet26_Bai_11_Tao_bai_trinh_chieu_Tiet_2.docx",
+  "knowledge": [
+   "Các bước tạo bài trình chiếu trong PowerPoint: nhập tiêu đề, phụ đề ở trang tiêu đề; New Slide, Layout Title and Content, nhập tiêu đề trang và nội dung.",
+   "Lệnh Increase List Level (phím Tab) và Decrease List Level (Shift + Tab) để tăng, giảm bậc phân cấp; sự thay đổi lề và cỡ chữ khi đổi bậc.",
+   "Hộp thoại Bullets and Numbering: đổi kí hiệu đầu dòng (Bulleted), đánh số thứ tự (Numbered), đổi màu kí hiệu (Color).",
+   "Cách lưu bài trình chiếu với tên Truonghocxanh.pptx."
+  ],
+  "edited": true,
+  "exercise": false,
+  "figures": 5,
+  "sha256": "67f0ac2d09fcf3ebdf3a4783527678166b206933406659e8b3295babdcabcd11"
+ },
+ {
+  "grade": 7,
+  "ppct": 27,
+  "file": "KHBD_Tin_học\\Lớp_7\\Tuần_28\\KHBD_Tin_hoc_Lớp_7_Tiet27_On_tap_Danh_gia_dinh_ky_3.docx",
+  "knowledge": [
+   "Bài 9: định dạng dữ liệu số (số chữ số thập phân, phân cách hàng nghìn, phần trăm, ngày tháng kiểu Việt Nam); chèn, xoá, ẩn, hiện hàng, cột; gộp ô; tính chất bỏ qua ô văn bản, ô trống của các hàm SUM, AVERAGE, COUNT, MAX, MIN.",
+   "Bài 10: thao tác với trang tính; kẻ đường viền, khung; các bước và thông số in bảng tính.",
+   "Bài 11: chức năng cơ bản của phần mềm trình chiếu; trang tiêu đề, tiêu đề trang, mẫu bố trí; tạo cấu trúc phân cấp bằng Tab, Shift + Tab.",
+   "Dạng câu hỏi trắc nghiệm và bài thực hành trên máy của Đánh giá định kỳ 3."
+  ],
+  "edited": false,
+  "exercise": false,
+  "figures": 0,
+  "sha256": "013f72627d5171a9cea2a3b2fda853d5d61614fc2b9e392b4373186889d8073b"
+ },
+ {
+  "grade": 7,
+  "ppct": 28,
+  "file": "KHBD_Tin_học\\Lớp_7\\Tuần_28\\KHBD_Tin_hoc_Lớp_7_Tiet28_anh_gia_inh_ky_3.docx",
+  "knowledge": [
+   "Các bước hoàn thiện bảng tính và cấu trúc phân cấp của bài trình chiếu."
+  ],
+  "edited": true,
+  "exercise": false,
+  "figures": 2,
+  "sha256": "accaabd42908ca29ccf5808f79ed8cbc90d480e5f1ffba9526d2c9d56f216fdb"
+ },
+ {
+  "grade": 7,
+  "ppct": 29,
+  "file": "KHBD_Tin_học\\Lớp_7\\Tuần_30\\KHBD_Tin_hoc_Lớp_7_Tiet29_Bai_12_Dinh_dang_doi_tuong_tren_trang_chieu_Tiet_1.docx",
+  "knowledge": [
+   "Công cụ định dạng văn bản trên thẻ Home của phần mềm trình chiếu (phông, cỡ, kiểu, màu chữ; căn lề, giãn dòng), tương tự phần mềm soạn thảo.",
+   "Những lưu ý khi định dạng văn bản trên trang chiếu: phông dễ đọc, cỡ chữ tiêu đề 40–50 và nội dung từ 18 trở lên, màu chữ tương phản nền, khoảng 5–7 dòng mỗi trang, mỗi trang một ý chính.",
+   "Các bước sao chép dữ liệu từ tệp văn bản Truonghocxanh.docx sang tệp trình chiếu bằng Copy (Ctrl + C) và Paste (Ctrl + V).",
+   "Cách biên tập nội dung sau khi sao chép: chọn lọc từ ngữ, tách ý thành các dòng có kí hiệu đầu dòng, làm nổi bật ý chính."
+  ],
+  "edited": true,
+  "exercise": false,
+  "figures": 5,
+  "sha256": "b7b03fd3d64ad10e8ee4f6dd3b59400b114fcacfb1eb2a1ea9d012f85af376cf"
+ },
+ {
+  "grade": 7,
+  "ppct": 30,
+  "file": "KHBD_Tin_học\\Lớp_7\\Tuần_30\\KHBD_Tin_hoc_Lớp_7_Tiet30_Bai_12_Dinh_dang_doi_tuong_tren_trang_chieu_Tiet_2.docx",
+  "knowledge": [
+   "Vai trò của hình ảnh minh hoạ và hai căn cứ chọn ảnh: phù hợp với nội dung, có tính thẩm mĩ; kích thước, vị trí ảnh hợp lí.",
+   "Mẫu định dạng (theme) trong nhóm Themes của thẻ Design; nút More của Themes và Variants; áp dụng cho trang được chọn hoặc cả bài.",
+   "Cách chèn hình ảnh bằng Insert/Pictures hoặc Copy – Paste; lưu ý chọn lọc ảnh và bản quyền hình ảnh.",
+   "Cách định dạng hình ảnh: thay đổi lớp (Send Backward, Bring Forward), vị trí, kích thước giữ tỉ lệ, đường viền (Picture Border)."
+  ],
+  "edited": true,
+  "exercise": false,
+  "figures": 4,
+  "sha256": "fa7c6d1952dfb9456b8a1c7e43e52377195f68f2641dca9284e39b58b96a7d47"
+ },
+ {
+  "grade": 7,
+  "ppct": 31,
+  "file": "KHBD_Tin_học\\Lớp_7\\Tuần_32\\KHBD_Tin_hoc_Lớp_7_Tiet31_Bai_13_Thuc_hanh_tong_hop_Hoan_thien_bai_trinh_chieu.docx",
+  "knowledge": [
+   "Khái niệm hiệu ứng động: cách thức và thời điểm xuất hiện của trang chiếu và các đối tượng trên trang khi trình chiếu.",
+   "Hai loại hiệu ứng động: hiệu ứng cho đối tượng (thẻ Animations) và hiệu ứng chuyển trang chiếu (thẻ Transitions).",
+   "Các tuỳ chọn của hiệu ứng: Effect Options, Start (On Click, With Previous, After Previous), Duration, Delay, Reorder Animation, Preview; Sound, Apply To All.",
+   "Nguyên tắc dùng hiệu ứng hợp lí và các việc cần làm để hoàn thiện bài trình chiếu (rà soát bố cục, sắp xếp đối tượng, lưu tệp)."
+  ],
+  "edited": false,
+  "exercise": false,
+  "figures": 2,
+  "sha256": "fe9c668720be08dcbc1c60f6b4895d5e69b7209d1ef464fe6b52de5005fd770b"
+ },
+ {
+  "grade": 7,
+  "ppct": 32,
+  "file": "KHBD_Tin_học\\Lớp_7\\Tuần_32\\KHBD_Tin_hoc_Lớp_7_Tiet32_Bai_14_Thuat_toan_tim_kiem_tuan_tu.docx",
+  "knowledge": [
+   "Bài toán tìm kiếm: đầu vào (danh sách, giá trị cần tìm), đầu ra (vị trí hoặc thông tin của phần tử tìm được, hoặc thông báo không tìm thấy).",
+   "Thuật toán tìm kiếm tuần tự: xét lần lượt từ đầu đến cuối danh sách, chừng nào chưa tìm thấy và chưa hết danh sách thì còn tìm tiếp (cấu trúc lặp).",
+   "Hai điều kiện dừng vòng lặp: phần tử đang xét bằng giá trị cần tìm; đã hết danh sách.",
+   "Cách biểu diễn thuật toán bằng sơ đồ khối (Hình 14.1) và bằng ngôn ngữ tự nhiên (5 bước); mô phỏng bằng bảng các lần lặp."
+  ],
+  "edited": true,
+  "exercise": false,
+  "figures": 4,
+  "sha256": "04053888c59d1884a32553e2dbc4070bb3db8001318331bad714435947b29035"
+ },
+ {
+  "grade": 7,
+  "ppct": 33,
+  "file": "KHBD_Tin_học\\Lớp_7\\Tuần_34\\KHBD_Tin_hoc_Lớp_7_Tiet33_On_tap_Danh_gia_dinh_ky_4.docx",
+  "knowledge": [
+   "Bài 12: sao chép dữ liệu từ tệp văn bản sang trang chiếu; lưu ý định dạng văn bản (phông, cỡ, màu, số dòng); mẫu định dạng; chèn và định dạng hình ảnh (đổi lớp, kích thước, viền); bản quyền hình ảnh.",
+   "Bài 13: hiệu ứng cho đối tượng (Animations), hiệu ứng chuyển trang (Transitions), các tuỳ chọn Start, Duration, Apply To All; nguyên tắc dùng hiệu ứng hợp lí.",
+   "Bài 14: bài toán tìm kiếm, thuật toán tìm kiếm tuần tự, hai điều kiện dừng, sơ đồ khối và mô phỏng bằng bảng các lần lặp.",
+   "Dạng câu hỏi trắc nghiệm, bài mô phỏng thuật toán trên giấy và bài thực hành trình chiếu của Đánh giá định kỳ 4."
+  ],
+  "edited": false,
+  "exercise": false,
+  "figures": 0,
+  "sha256": "960e103b04c8779b647289f3cb446a3307ced8093f15284a01259bcfb5b49a62"
+ },
+ {
+  "grade": 7,
+  "ppct": 34,
+  "file": "KHBD_Tin_học\\Lớp_7\\Tuần_34\\KHBD_Tin_hoc_Lớp_7_Tiet34_anh_gia_inh_ky_4.docx",
+  "knowledge": [
+   "Công cụ định dạng trang chiếu, hiệu ứng động và nguyên tắc của thuật toán tìm kiếm tuần tự."
+  ],
+  "edited": true,
+  "exercise": false,
+  "figures": 2,
+  "sha256": "1abb20c1a9f5e6ecb5d2de0031d1233ef474454d5415c5af2b2191df5797fbb1"
+ },
+ {
+  "grade": 7,
+  "ppct": 35,
+  "file": "KHBD_Tin_học\\Lớp_7\\Tuần_35\\KHBD_Tin_hoc_Lớp_7_Tiet35_Tong_ket_nam_hoc.docx",
+  "knowledge": [
+   "Các sản phẩm Tin học lớp 7, tiêu chí tự đánh giá kết quả học tập và định hướng chương trình lớp 8."
+  ],
+  "edited": true,
+  "exercise": false,
+  "figures": 2,
+  "sha256": "139bfd3d5c5ea0f0fbedb9bd4767e3c47c3bc91f799fade53f76dee5f022aebd"
+ },
+ {
+  "grade": 8,
+  "ppct": 0,
+  "file": "KHBD_Tin_học\\Lớp_8\\Tuần_01\\KHBD_Tin_hoc_Lớp_8_Tiet00_Dinh_huong_mon_hoc.docx",
+  "knowledge": [
+   "Cấu trúc chương trình môn Tin học năm học 2026 – 2027, các chủ đề trọng tâm và 4 mốc đánh giá định kỳ.",
+   "Nội quy phòng thực hành Tin học, quy tắc an toàn điện và bảo quản thiết bị số tại trường UNIGO."
+  ],
+  "edited": false,
+  "exercise": false,
+  "figures": 2,
+  "sha256": "4d4618d149a95c7e6da1f2a7216550a902ebf590c61950a142ef68133c98e2a9"
+ },
+ {
+  "grade": 8,
+  "ppct": 1,
+  "file": "KHBD_Tin_học\\Lớp_8\\Tuần_02\\KHBD_Tin_hoc_Lớp_8_Tiet01_Bai_1_Luoc_su_cong_cu_tinh_toan_Tiet_1.docx",
+  "knowledge": [
+   "Các mốc phát triển của công cụ tính toán từ bàn tính, Pascaline, ý tưởng máy tính của Babbage đến máy tính điện tử và đóng góp của từng mốc."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 2,
+  "sha256": "1200794c7afbe06196b74178900b842374cc511225a6bcd5ad9d554e677c6bba"
+ },
+ {
+  "grade": 8,
+  "ppct": 2,
+  "file": "KHBD_Tin_học\\Lớp_8\\Tuần_02\\KHBD_Tin_hoc_Lớp_8_Tiet02_Bai_1_Luoc_su_cong_cu_tinh_toan_Tiet_2.docx",
+  "knowledge": [
+   "Đặc điểm công nghệ của năm thế hệ máy tính điện tử, vai trò của AI trong định hướng phát triển thế hệ thứ năm và tác động của máy tính tới đời sống. Điện toán đám mây và trí tuệ nhân tạo là hai khái niệm khác nhau."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 2,
+  "sha256": "1bd4fd056efb2603eb269e711b4edde922e7e31777ed1712690fc45a08126f66"
+ },
+ {
+  "grade": 8,
+  "ppct": 3,
+  "file": "KHBD_Tin_học\\Lớp_8\\Tuần_04\\KHBD_Tin_hoc_Lớp_8_Tiet03_Bai_2_Thong_tin_trong_moi_truong_so_Tiet_1.docx",
+  "knowledge": [
+   "Đặc điểm của thông tin số về dạng biểu diễn, khả năng lưu trữ, sao chép và lan truyền; mối quan hệ giữa độ tin cậy, nguồn và mục đích sử dụng."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 2,
+  "sha256": "b5ef56a32f8d545009138c043a498b0bb541e1ddd3cb37318e1335de17054991"
+ },
+ {
+  "grade": 8,
+  "ppct": 4,
+  "file": "KHBD_Tin_học\\Lớp_8\\Tuần_04\\KHBD_Tin_hoc_Lớp_8_Tiet04_Bai_2_Thong_tin_trong_moi_truong_so_Tiet_2.docx",
+  "knowledge": [
+   "Các căn cứ đánh giá độ tin cậy của thông tin số gồm nguồn cung cấp, khả năng kiểm chứng và dấu hiệu sai lệch (SGK tr. 12–13)."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 1,
+  "sha256": "90c4bed3eace1eecf6298b32f5795158bae7f7ba98b64b80d12a2ac6cd2d412f"
+ },
+ {
+  "grade": 8,
+  "ppct": 5,
+  "file": "KHBD_Tin_học\\Lớp_8\\Tuần_06\\KHBD_Tin_hoc_Lớp_8_Tiet05_Bai_3_Thuc_hanh_khai_thac_thong_tin_so_Tiet_1.docx",
+  "knowledge": [
+   "Từ khoá tìm kiếm, tiêu chí chọn nguồn và cách ghi dữ liệu cho bài trình chiếu về năng lượng tái tạo (SGK tr. 14–15)."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 1,
+  "sha256": "88beec64817a81afd00096d83893170ee4a9762b2a76ba11f1d7d513d14b2266"
+ },
+ {
+  "grade": 8,
+  "ppct": 6,
+  "file": "KHBD_Tin_học\\Lớp_8\\Tuần_06\\KHBD_Tin_hoc_Lớp_8_Tiet06_Bai_3_Thuc_hanh_khai_thac_thong_tin_so_Tiet_2.docx",
+  "knowledge": [
+   "Quy trình xử lí, biên tập và chia sẻ thông tin số trong bài trình chiếu; vai trò của dàn ý, hình minh hoạ và thông tin nguồn (SGK tr. 16–17)."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 1,
+  "sha256": "f9eb032b2666ab64013c8cf61da7b7243ba325d1d9dc64ecc0a7438cecdafa65"
+ },
+ {
+  "grade": 8,
+  "ppct": 7,
+  "file": "KHBD_Tin_học\\Lớp_8\\Tuần_08\\KHBD_Tin_hoc_Lớp_8_Tiet07_Bai_4_ao_uc_va_van_hoa_trong_su_dung_cong_nghe_so.docx",
+  "knowledge": [
+   "Các biểu hiện vi phạm đạo đức, pháp luật và văn hoá khi dùng công nghệ số; nguyên tắc tôn trọng bản quyền và quyền riêng tư (SGK tr. 18–20)."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 1,
+  "sha256": "ea4e6b8c6f4385836887008d8ee222ed06f044bd76204b989b3f19eaed093270"
+ },
+ {
+  "grade": 8,
+  "ppct": 8,
+  "file": "KHBD_Tin_học\\Lớp_8\\Tuần_08\\KHBD_Tin_hoc_Lớp_8_Tiet08_Bai_5_Su_dung_bang_tinh_giai_quyet_bai_toan_thuc_te_Tiet_1.docx",
+  "knowledge": [
+   "Mô hình doanh thu trong bảng tính, công thức nhân và quy tắc thay đổi địa chỉ tương đối khi sao chép công thức (SGK tr. 21–23)."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 1,
+  "sha256": "c3280f7022932e4996d9956f6564d59ffd376a2a8e8c9d4c3fad61d297d5ae5a"
+ },
+ {
+  "grade": 8,
+  "ppct": 9,
+  "file": "KHBD_Tin_học\\Lớp_8\\Tuần_10\\KHBD_Tin_hoc_Lớp_8_Tiet09_On_tap_anh_gia_inh_ky_1.docx",
+  "knowledge": [
+   "Các kiến thức trọng tâm về lịch sử máy tính, khai thác thông tin số, đạo đức số và ứng dụng bảng tính giải quyết bài toán."
+  ],
+  "edited": true,
+  "exercise": false,
+  "figures": 2,
+  "sha256": "a023e837a6bd525a65364e33d830b518c86785c7fb3a55d4b6d71dfb4e9315cf"
+ },
+ {
+  "grade": 8,
+  "ppct": 10,
+  "file": "KHBD_Tin_học\\Lớp_8\\Tuần_10\\KHBD_Tin_hoc_Lớp_8_Tiet10_anh_gia_inh_ky_1.docx",
+  "knowledge": [
+   "Lược sử máy tính, đặc điểm thông tin số, đạo đức số và ứng dụng công thức bảng tính trong bài toán thực tế."
+  ],
+  "edited": true,
+  "exercise": false,
+  "figures": 2,
+  "sha256": "f3847a188561102a303c16cfbcc4680d05cf7814a176f728a7976724418045e5"
+ },
+ {
+  "grade": 8,
+  "ppct": 11,
+  "file": "KHBD_Tin_học\\Lớp_8\\Tuần_14\\KHBD_Tin_hoc_Lớp_8_Tiet11_Bai_5_Su_dung_bang_tinh_giai_quyet_bai_toan_thuc_te_Tiet_2.docx",
+  "knowledge": [
+   "Địa chỉ tương đối, địa chỉ tuyệt đối và ý nghĩa của dấu $ trong công thức doanh thu, chi phí; cách chuyển dữ liệu bảng từ văn bản hoặc trang chiếu vào bảng tính."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 1,
+  "sha256": "aa12858a7453134fe1fc99e43c6628e404912b94416e21efd1d7f7ad5dd1f7d4"
+ },
+ {
+  "grade": 8,
+  "ppct": 12,
+  "file": "KHBD_Tin_học\\Lớp_8\\Tuần_14\\KHBD_Tin_hoc_Lớp_8_Tiet12_Bai_6_Sap_xep_va_loc_du_lieu_Tiet_1.docx",
+  "knowledge": [
+   "Tiêu chí sắp xếp dữ liệu, thứ tự tăng hoặc giảm và thứ tự ưu tiên giữa các mức sắp xếp."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 1,
+  "sha256": "d660d5c00a193999b5eaef52af0921cf2740641474f4c488aeb59d41ec1b0b9f"
+ },
+ {
+  "grade": 8,
+  "ppct": 13,
+  "file": "KHBD_Tin_học\\Lớp_8\\Tuần_14\\KHBD_Tin_hoc_Lớp_8_Tiet13_Bai_6_Sap_xep_va_loc_du_lieu_Tiet_2.docx",
+  "knowledge": [
+   "Điều kiện lọc dữ liệu, kết quả lọc theo một hoặc nhiều tiêu chí và cách hiển thị lại toàn bộ bản ghi."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 1,
+  "sha256": "b6155a617713e78585ea2ee589080085f449c4f2ea49ced46f820cf91bc51f84"
+ },
+ {
+  "grade": 8,
+  "ppct": 14,
+  "file": "KHBD_Tin_học\\Lớp_8\\Tuần_16\\KHBD_Tin_hoc_Lớp_8_Tiet14_Bai_7_Trinh_bay_du_lieu_bang_bieu_o_Tiet_1.docx",
+  "knowledge": [
+   "Đặc điểm và công dụng của biểu đồ cột, biểu đồ đường và biểu đồ hình quạt tròn trong so sánh, theo dõi xu hướng và thể hiện cơ cấu."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 1,
+  "sha256": "3199794e737a29a2c40d99664f1dd2e7cc3ae62313bbdac3d5ca5a6b2c4a2914"
+ },
+ {
+  "grade": 8,
+  "ppct": 15,
+  "file": "KHBD_Tin_học\\Lớp_8\\Tuần_16\\KHBD_Tin_hoc_Lớp_8_Tiet15_Bai_7_Trinh_bay_du_lieu_bang_bieu_o_Tiet_2.docx",
+  "knowledge": [
+   "Vùng dữ liệu nguồn, tiêu đề, nhãn và chú giải của biểu đồ; mối liên hệ giữa số liệu trên biểu đồ và bảng nguồn."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 1,
+  "sha256": "8ad45630b48425d5a02e76dcd426673dc956ed7649c6824bf7ce7e46db8ddb10"
+ },
+ {
+  "grade": 8,
+  "ppct": 16,
+  "file": "KHBD_Tin_học\\Lớp_8\\Tuần_16\\KHBD_Tin_hoc_Lớp_8_Tiet16_Bai_8a_Lam_viec_voi_danh_sach_dang_liet_ke_va_hinh_anh_trong_van_ban_Tiet_1.docx",
+  "knowledge": [
+   "Danh sách dấu đầu dòng, danh sách đánh số và quan hệ giữa mục chính với mục con qua các cấp thụt lề."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 1,
+  "sha256": "2b89a74237ee135c30879571a53a606f92b56a5ee982b26930bd4ed5d7c0acb0"
+ },
+ {
+  "grade": 8,
+  "ppct": 17,
+  "file": "KHBD_Tin_học\\Lớp_8\\Tuần_18\\KHBD_Tin_hoc_Lớp_8_Tiet17_Bai_8a_Lam_viec_voi_danh_sach_dang_liet_ke_va_hinh_anh_trong_van_ban_Tiet_2.docx",
+  "knowledge": [
+   "Các thuộc tính của hình ảnh trong văn bản gồm kích thước, vùng cắt, độ sáng, đường viền và kiểu bố trí với văn bản; công dụng của hình khối."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 1,
+  "sha256": "040eb5c632a50d532dddcae1cd2646d9feec9e1b090d12c2cf68deb7ec998783"
+ },
+ {
+  "grade": 8,
+  "ppct": 18,
+  "file": "KHBD_Tin_học\\Lớp_8\\Tuần_18\\KHBD_Tin_hoc_Lớp_8_Tiet18_On_tap_anh_gia_inh_ky_2.docx",
+  "knowledge": [
+   "Các kiến thức trọng tâm về sắp xếp lọc dữ liệu, biểu đồ thống kê, định dạng danh sách và xử lý hình ảnh văn bản."
+  ],
+  "edited": true,
+  "exercise": false,
+  "figures": 2,
+  "sha256": "234fa56702cd6429d67e87f65bb7900993eaf212dc7df04f924e6d35799b0f0f"
+ },
+ {
+  "grade": 8,
+  "ppct": 19,
+  "file": "KHBD_Tin_học\\Lớp_8\\Tuần_20\\KHBD_Tin_hoc_Lớp_8_Tiet19_anh_gia_inh_ky_2.docx",
+  "knowledge": [
+   "Hệ thống kiến thức trọng tâm của Bài 1. Lược sử công cụ tính toán.",
+   "Hệ thống kiến thức trọng tâm của Bài 2. Thông tin trong môi trường số.",
+   "Hệ thống kiến thức trọng tâm của Bài 3. Thực hành khai thác thông tin số.",
+   "Hệ thống kiến thức trọng tâm của Bài 4. Đạo đức và văn hóa trong sử dụng công nghệ kĩ thuật số.",
+   "Hệ thống kiến thức trọng tâm của Bài 5. Sử dụng bảng tính giải quyết bài toán thực tế.",
+   "Hệ thống kiến thức trọng tâm của Bài 6. Sắp xếp và lọc dữ liệu.",
+   "Hệ thống kiến thức trọng tâm của Bài 7. Trình bày dữ liệu bằng biểu đồ.",
+   "Hệ thống kiến thức trọng tâm của Bài 8a. Làm việc với danh sách dạng liệt kê và hình ảnh trong văn bản."
+  ],
+  "edited": false,
+  "exercise": false,
+  "figures": 2,
+  "sha256": "b205e928f853d7fa29410f84fe3beb49b6146d3f2b26b90dc16960b71643fbc5"
+ },
+ {
+  "grade": 8,
+  "ppct": 20,
+  "file": "KHBD_Tin_học\\Lớp_8\\Tuần_20\\KHBD_Tin_hoc_Lớp_8_Tiet20_Bai_9a_Tao_au_trang_chan_trang_cho_van_ban_Tiet_1.docx",
+  "knowledge": [
+   "Header và Footer là vùng riêng ở lề trên và lề dưới, thường chứa thông tin ngắn gọn và tự động xuất hiện trên các trang; số trang được đánh tự động và có thể đặt ở đầu hoặc chân trang, trái/giữa/phải."
+  ],
+  "edited": true,
+  "exercise": true,
+  "figures": 1,
+  "sha256": "35ae3c274c43204c9dea65f7c92741a20471fe8799c53c12b6f50fa4781c6b5c"
+ },
+ {
+  "grade": 8,
+  "ppct": 21,
+  "file": "KHBD_Tin_học\\Lớp_8\\Tuần_22\\KHBD_Tin_hoc_Lớp_8_Tiet21_Bai_9a_Tao_dau_trang_chan_trang_cho_van_ban_Tiet_2.docx",
+  "knowledge": [
+   "Nhóm lệnh Header & Footer trên dải lệnh Insert gồm ba lệnh Header, Footer, Page Number (Hình 9a.6).",
+   "Cách đánh số trang ở giữa phía dưới trang (Page Number → Bottom of Page → Plain Number 2) và cách đặt lại số trang sang bên trái chân trang.",
+   "Mẫu đầu trang, chân trang Blank, ô [Type here] và định dạng chữ trong vùng đầu trang, chân trang (căn phải, in nghiêng, đổi màu).",
+   "Lệnh Close Header and Footer để trở về vùng nội dung chính của văn bản.",
+   "Hình đồ hoạ (đường thẳng) trong đầu trang, chân trang làm tài liệu dự án gọn, đẹp (Hình 9a.7)."
+  ],
+  "edited": false,
+  "exercise": false,
+  "figures": 3,
+  "sha256": "a38de197ddf44cdb72f6b7d538495217e975326411bdc00d0ef8994516251191"
+ },
+ {
+  "grade": 8,
+  "ppct": 22,
+  "file": "KHBD_Tin_học\\Lớp_8\\Tuần_22\\KHBD_Tin_hoc_Lớp_8_Tiet22_Bai_10a_Dinh_dang_nang_cao_cho_trang_chieu_Tiet_1.docx",
+  "knowledge": [
+   "Đặc điểm của văn bản trên trang chiếu: ngắn gọn, chỉ nêu ý chính, không cần câu đầy đủ thành phần.",
+   "Cảm giác do màu sắc mang lại: màu nóng (đỏ, da cam, vàng), màu lạnh (xanh, tím), màu trung tính (trắng, đen, be).",
+   "Gam màu chủ đạo phù hợp với chủ đề: lễ hội, giải trí – màu nóng; giáo dục, học tập – màu trung tính; nghệ thuật, tri ân – màu lạnh.",
+   "Nguyên tắc phối màu: kết hợp màu cùng nhóm, không dùng quá nhiều màu trên một trang, màu chữ tương phản cao với màu nền.",
+   "Số trang, đầu trang, chân trang của bài trình chiếu và những thông tin thường đặt ở đó."
+  ],
+  "edited": false,
+  "exercise": false,
+  "figures": 1,
+  "sha256": "56f2f29d9d1241e013af460104e83a39ae8974c5cf81ef05dad42c4880130f4e"
+ },
+ {
+  "grade": 8,
+  "ppct": 23,
+  "file": "KHBD_Tin_học\\Lớp_8\\Tuần_24\\KHBD_Tin_hoc_Lớp_8_Tiet23_Bai_10a_Dinh_dang_nang_cao_cho_trang_chieu_Tiet_2.docx",
+  "knowledge": [
+   "Mẫu bố cục Title Slide cho trang tiêu đề và Title and Content cho các trang nội dung.",
+   "Cách định dạng thống nhất cho bài trình chiếu bốn trang: phông Arial, cỡ 60 – 54 – 32, màu chữ, căn lề, danh sách dấu đầu dòng.",
+   "Lệnh Header & Footer hoặc Slide Number trong nhóm Text của dải lệnh Insert (Hình 10a.4).",
+   "Các tuỳ chọn của cửa sổ Header and Footer: Date and time (Update automatically/Fixed), Slide number, Footer, Don't show on title slide, Apply và Apply to All.",
+   "Đầu trang chỉ thêm được ở chế độ Notes and Handouts khi in tài liệu phát cho người nghe."
+  ],
+  "edited": true,
+  "exercise": false,
+  "figures": 4,
+  "sha256": "06892965ef45253c142d9afb136498398c564f8125dd9b1678e245804ad148c1"
+ },
+ {
+  "grade": 8,
+  "ppct": 24,
+  "file": "KHBD_Tin_học\\Lớp_8\\Tuần_24\\KHBD_Tin_hoc_Lớp_8_Tiet24_Bai_11a_Su_dung_ban_mau_cho_bai_trinh_chieu_Tiet_1.docx",
+  "knowledge": [
+   "Mẫu định dạng (Theme): tập hợp màu sắc, phông chữ, hiệu ứng hình ảnh được xác định trước.",
+   "Bản mẫu (Template): bản thiết kế một hoặc một nhóm trang chiếu, lưu dưới dạng tệp .potx, gồm bố cục, màu sắc, phông chữ, hiệu ứng, kiểu nền và cả nội dung gợi ý.",
+   "Bản mẫu theo mục đích, chủ đề cụ thể (ví dụ bản mẫu chủ đề du lịch – Hình 11a.2); khả năng chỉnh sửa, chia sẻ, tái sử dụng bản mẫu.",
+   "Cách chọn bản mẫu có sẵn: File → New → nhóm gợi ý Education → Lab Safety (Hình 11a.3).",
+   "Cấu trúc nội dung gợi ý của bản mẫu An toàn phòng thực hành (Hình 11a.4)."
+  ],
+  "edited": false,
+  "exercise": false,
+  "figures": 4,
+  "sha256": "446b8a78a35c32a0e27310936d6fbb8e6c3c36e1a03abb96fcf7c3971384890a"
+ },
+ {
+  "grade": 8,
+  "ppct": 25,
+  "file": "KHBD_Tin_học\\Lớp_8\\Tuần_26\\KHBD_Tin_hoc_Lớp_8_Tiet25_Bai_11a_Su_dung_ban_mau_cho_bai_trinh_chieu_Tiet_2.docx",
+  "knowledge": [
+   "Cách chỉnh sửa bản mẫu cho phù hợp nội dung: đổi phông chữ, cỡ chữ, màu nền, thêm hoặc bớt trang chiếu (Hình 11a.5).",
+   "Đường dẫn (liên kết) từ một hình ảnh trên trang chiếu đến tệp video: Insert → Links → Link → cửa sổ Insert Hyperlink (Hình 11a.6).",
+   "Liên kết chỉ lưu đường dẫn đến tệp; tệp video phải đi kèm bài trình chiếu khi chép sang máy khác.",
+   "Cách lưu bài trình chiếu (.pptx) và lưu thành bản mẫu riêng (.potx) để tái sử dụng, chia sẻ."
+  ],
+  "edited": true,
+  "exercise": false,
+  "figures": 2,
+  "sha256": "bc3417db7d5d60841a20cabaa13a6986ee9ff00a924abaea6ba9876698975914"
+ },
+ {
+  "grade": 8,
+  "ppct": 26,
+  "file": "KHBD_Tin_học\\Lớp_8\\Tuần_26\\KHBD_Tin_hoc_Lớp_8_Tiet26_Bai_12_Tu_thuat_toan_den_chuong_trinh_Tiet_1.docx",
+  "knowledge": [
+   "Kịch bản nhân vật di chuyển theo đường đi là tam giác đều: lặp 3 lần hai hành động di chuyển 60 bước và quay trái 120 độ.",
+   "Góc quay của nhân vật ở mỗi đỉnh tam giác đều (120 độ) và mối liên hệ với góc trong 60 độ.",
+   "Thuật toán dùng cấu trúc tuần tự và cấu trúc lặp, mô tả bằng sơ đồ khối (Hình 12.3a).",
+   "Sự tương ứng giữa từng bước trong sơ đồ khối và từng lệnh Scratch (Hình 12.3b).",
+   "Chương trình là dãy các lệnh điều khiển máy tính thực hiện một thuật toán."
+  ],
+  "edited": false,
+  "exercise": false,
+  "figures": 3,
+  "sha256": "e56f4c14e176eb222db1fdba4fa8ec7fff5c060ebeb0b796e18f61bb77f707f4"
+ },
+ {
+  "grade": 8,
+  "ppct": 27,
+  "file": "KHBD_Tin_học\\Lớp_8\\Tuần_28\\KHBD_Tin_hoc_Lớp_8_Tiet27_On_tap_Danh_gia_dinh_ky_3.docx",
+  "knowledge": [
+   "Đầu trang, chân trang, số trang trong văn bản: vị trí, tác dụng, nhóm lệnh Insert → Header & Footer (Bài 9a).",
+   "Văn bản và màu sắc trên trang chiếu; số trang, chân trang trên trang chiếu qua cửa sổ Header and Footer (Bài 10a).",
+   "Bản mẫu và mẫu định dạng; chỉnh sửa bản mẫu; đường dẫn đến video, tài liệu khác; tệp .potx (Bài 11a).",
+   "Thuật toán điều khiển nhân vật đi theo tam giác đều, sơ đồ khối và chương trình Scratch tương ứng (Bài 12, tiết 1)."
+  ],
+  "edited": false,
+  "exercise": false,
+  "figures": 0,
+  "sha256": "1c8fc6053e424cb4e543640179ea10423d7ecc430bb59bc17e2463d425c1e276"
+ },
+ {
+  "grade": 8,
+  "ppct": 28,
+  "file": "KHBD_Tin_học\\Lớp_8\\Tuần_28\\KHBD_Tin_hoc_Lớp_8_Tiet28_anh_gia_inh_ky_3.docx",
+  "knowledge": [
+   "Các thành phần của bài trình chiếu dùng bản mẫu và các kí hiệu mô tả thuật toán bằng sơ đồ khối."
+  ],
+  "edited": true,
+  "exercise": false,
+  "figures": 2,
+  "sha256": "58cd4195fef958911cefcfa457551843fbbd97296a05fab782a4183dc0ee1a67"
+ },
+ {
+  "grade": 8,
+  "ppct": 29,
+  "file": "KHBD_Tin_học\\Lớp_8\\Tuần_30\\KHBD_Tin_hoc_Lớp_8_Tiet29_Bai_12_Tu_thuat_toan_den_chuong_trinh_Tiet_2.docx",
+  "knowledge": [
+   "Nhóm lệnh Bút vẽ trong Scratch: xoá tất cả, đặt bút, chọn bút màu, nhấc bút.",
+   "Lệnh đợi 1 giây trong nhóm Điều khiển và vị trí của nó trong vòng lặp.",
+   "Chương trình vẽ hình tam giác đều (Hình 12.4) và tệp VeHinh.sb3.",
+   "Sơ đồ khối của thuật toán điều khiển nhân vật đi theo hình vuông.",
+   "Cấu trúc lặp có điều kiện trong kịch bản xe ô tô dừng khi cách hòn đá nhỏ hơn 120 bước (Hình 12.5, 12.6)."
+  ],
+  "edited": false,
+  "exercise": false,
+  "figures": 3,
+  "sha256": "61c6315d979dc88928c9c36ed9438de1be4e17cd970aafce1c2a9af0c2015264"
+ },
+ {
+  "grade": 8,
+  "ppct": 30,
+  "file": "KHBD_Tin_học\\Lớp_8\\Tuần_30\\KHBD_Tin_hoc_Lớp_8_Tiet30_Bai_13_Bieu_dien_du_lieu_Tiet_1.docx",
+  "knowledge": [
+   "Kiểu dữ liệu: tập hợp các giá trị và các phép toán trên những giá trị đó.",
+   "Ba kiểu dữ liệu phổ biến trong Scratch: kiểu số (số nguyên, số thập phân), kiểu xâu kí tự, kiểu lôgic (true, false) – Bảng 13.1.",
+   "Phép toán trên kiểu số: cộng, trừ, nhân, chia, chia lấy dư, làm tròn số.",
+   "Phép toán trên xâu kí tự: kết hợp (join) nối các xâu thành xâu mới.",
+   "Phép so sánh (=, <, >) và phép toán lôgic và, hoặc, không phải cho kết quả kiểu lôgic – Bảng 13.2."
+  ],
+  "edited": false,
+  "exercise": false,
+  "figures": 5,
+  "sha256": "15d4c2aa304fba92cf7f2c40b0462fee362f73e9756c538214cd79035249036a"
+ },
+ {
+  "grade": 8,
+  "ppct": 31,
+  "file": "KHBD_Tin_học\\Lớp_8\\Tuần_32\\KHBD_Tin_hoc_Lớp_8_Tiet31_Bai_13_Bieu_dien_du_lieu_Tiet_2.docx",
+  "knowledge": [
+   "Biến: dùng để lưu trữ giá trị có thể thay đổi khi thực hiện chương trình, nhận biết qua tên và thuộc một kiểu dữ liệu.",
+   "Hằng: giá trị không đổi trong quá trình thực hiện chương trình (hằng số, hằng xâu kí tự, hằng lôgic).",
+   "Biểu thức: kết hợp của biến, hằng, dấu ngoặc, phép toán và hàm, trả lại giá trị thuộc một kiểu dữ liệu.",
+   "Chương trình DuongDi.sb3 điều khiển nhân vật đi theo đa giác đều có số cạnh n nhập từ bàn phím, dùng biến n, số bước, góc quay và biểu thức 900/n, 360/n (Hình 13.4)."
+  ],
+  "edited": false,
+  "exercise": false,
+  "figures": 2,
+  "sha256": "958b7d78b1af09b1839fce497c29a112c2b22d6b5810c4b9525fc04a40d09bde"
+ },
+ {
+  "grade": 8,
+  "ppct": 32,
+  "file": "KHBD_Tin_học\\Lớp_8\\Tuần_32\\KHBD_Tin_hoc_Lớp_8_Tiet32_Bai_16_Tin_hoc_voi_nghe_nghiep.docx",
+  "knowledge": [
+   "Bốn cách tin học làm tăng hiệu quả công việc: tăng tốc độ xử lí; liên lạc, trao đổi thông tin dễ dàng; hỗ trợ làm việc nhóm, mở rộng phạm vi làm việc; nâng cao tay nghề, bổ sung kiến thức.",
+   "Ví dụ ứng dụng tin học trong các nghề bác sĩ, nhà báo, quản lí du lịch, nhân viên văn phòng, kiến trúc sư, kĩ sư nông nghiệp (Hình 16.1).",
+   "Nghề thuộc lĩnh vực tin học (phát triển phần mềm, lập trình ứng dụng điện thoại, quản trị mạng, thiết kế website) và nghề liên quan đến ứng dụng tin học (bán hàng online, streamer, vlogger).",
+   "Bình đẳng giới trong sử dụng máy tính và ứng dụng tin học; Ngày Quốc tế trẻ em gái với công nghệ thông tin, chiến dịch DigiGirlZ, nhà lập trình Ada Lovelace."
+  ],
+  "edited": false,
+  "exercise": false,
+  "figures": 3,
+  "sha256": "c8e5f321a70fc94c838f50fce202d7e4de668d39944e2afb5f253e74315551a0"
+ },
+ {
+  "grade": 8,
+  "ppct": 33,
+  "file": "KHBD_Tin_học\\Lớp_8\\Tuần_34\\KHBD_Tin_hoc_Lớp_8_Tiet33_On_tap_Danh_gia_dinh_ky_4.docx",
+  "knowledge": [
+   "Thuật toán, sơ đồ khối và chương trình Scratch; nhóm lệnh Bút vẽ; cấu trúc lặp có điều kiện (Bài 12).",
+   "Kiểu dữ liệu số, xâu kí tự, lôgic và các phép toán; hằng, biến, biểu thức; chương trình dùng biến nhập từ bàn phím (Bài 13).",
+   "Ứng dụng tin học làm tăng hiệu quả công việc; nghề thuộc lĩnh vực tin học và liên quan; bình đẳng giới trong tin học (Bài 16)."
+  ],
+  "edited": false,
+  "exercise": false,
+  "figures": 0,
+  "sha256": "bee17cd1eb1cab6eef4f99dbcf0267daee30408a8fabfa26c24e7f4d55d6a310"
+ },
+ {
+  "grade": 8,
+  "ppct": 34,
+  "file": "KHBD_Tin_học\\Lớp_8\\Tuần_34\\KHBD_Tin_hoc_Lớp_8_Tiet34_anh_gia_inh_ky_4.docx",
+  "knowledge": [
+   "Thuật toán và chương trình Scratch, kiểu dữ liệu, biến, hằng, biểu thức và ứng dụng tin học trong nghề nghiệp."
+  ],
+  "edited": true,
+  "exercise": false,
+  "figures": 2,
+  "sha256": "91d7a416df29450060fe6b72cabeabe1850f1b998159820ef5ec9942137cce1a"
+ },
+ {
+  "grade": 8,
+  "ppct": 35,
+  "file": "KHBD_Tin_học\\Lớp_8\\Tuần_35\\KHBD_Tin_hoc_Lớp_8_Tiet35_Tong_ket_nam_hoc.docx",
+  "knowledge": [
+   "Các dự án Tin học lớp 8, tiêu chí tự đánh giá sản phẩm và định hướng học tập lớp 9."
+  ],
+  "edited": true,
+  "exercise": false,
+  "figures": 2,
+  "sha256": "6de2b71ecdc51e0a915b62eed2d99e203f738ae5fa3989be9f1faeba634acaaa"
+ }
+]

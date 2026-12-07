@@ -1,0 +1,24 @@
+[
+  {
+    "output": "KHBD_Tin_học\\Lớp_6\\Tuần_06\\KHBD_Tin_hoc_Lớp_6_Tiet05_Bai_3_Thong_tin_trong_may_tinh_Tiet_1.docx",
+    "spec": "scripts\\khbd\\specs\\lop6\\L6_B03_T1.json",
+    "sha256": "0b448df756e5d271cc74eaa385ab5f4362c3c31fa954fc425c8381b53fadd794",
+    "activities": 4,
+    "minutes": 45,
+    "figures": 1,
+    "reflection_lines": 3,
+    "check_khbd": "Lỗi duy nhất: bảng chữ ký phải không viền",
+    "visual": "Chưa render PDF: Word COM 80070005"
+  },
+  {
+    "output": "KHBD_Tin_học\\Lớp_6\\Tuần_06\\KHBD_Tin_hoc_Lớp_6_Tiet06_Bai_3_Thong_tin_trong_may_tinh_Tiet_2.docx",
+    "spec": "scripts\\khbd\\specs\\lop6\\L6_B03_T2.json",
+    "sha256": "edca4db91004107cda886fecad0f74d9c795660707825f17b204ad85273bec17",
+    "activities": 4,
+    "minutes": 45,
+    "figures": 2,
+    "reflection_lines": 3,
+    "check_khbd": "Lỗi duy nhất: bảng chữ ký phải không viền",
+    "visual": "Chưa render PDF: Word COM 80070005"
+  }
+]

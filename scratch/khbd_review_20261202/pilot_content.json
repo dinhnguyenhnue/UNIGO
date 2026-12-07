@@ -1,0 +1,138 @@
+[
+  {
+    "pages": "13–15",
+    "knowledge": [
+      "Hai kí hiệu 0 và 1 trong biểu diễn thông tin. Bit là đơn vị nhỏ nhất trong lưu trữ thông tin.",
+      "Quy tắc mã hoá các số từ 0 đến 7 bằng ba lần chia đôi và quy ước biểu diễn ảnh đen trắng theo từng hàng."
+    ],
+    "nl": [
+      "Tạo và chỉnh sửa hình đen trắng bằng các ô trên trang tính.",
+      "Dùng ba lần chia đôi để mã hoá một số và kiểm tra bằng cách giải mã ngược."
+    ],
+    "nls": "Tạo một biểu tượng 4 × 4 trên trang tính, chỉ cho bạn cách đổi màu một ô và mô tả bit thay đổi tương ứng.",
+    "common": [
+      "Tự ghi ba lần chọn nửa khoảng trước khi so đáp án.",
+      "Thống nhất quy ước màu và chiều đọc trước khi trao đổi bản mã.",
+      "Phát hiện hàng bị đọc ngược bằng cách dựng lại hình từ dãy bit."
+    ],
+    "qualities": [
+      "Ghi đúng dãy bit đã gửi và đánh dấu ô sửa sau khi đối chiếu.",
+      "Kiểm tra đủ bốn hàng trước khi giao bản mã cho bạn."
+    ],
+    "materials": "SGK Tin học 6, tr. 13–15. Phiếu tám số từ 0 đến 7, lưới ô vuông và trang tính trống.",
+    "acts": [
+      [
+        "Giải thích vì sao cần thống nhất nghĩa của hai tín hiệu.",
+        "Hai bạn truyền câu trả lời chỉ bằng hai mặt của một thẻ, liên hệ tình huống SGK tr. 13.",
+        "Quy ước hai mặt thẻ và một câu trả lời giải mã được.",
+        "GV hỏi: Nếu chỉ được giơ một trong hai mặt thẻ, em báo cho bạn biết cửa đang mở hay đóng bằng cách nào?",
+        "Mỗi cặp tự gán một mặt cho mỗi trạng thái, thử gửi và nhận hai lượt.",
+        "Một cặp trình diễn. GV hỏi điều gì xảy ra nếu người nhận hiểu ngược hai mặt.",
+        "Đổi quy ước rồi thử lại. GV dẫn vào cách máy tính dùng hai kí hiệu.",
+        "Ví dụ: mặt 0 là đóng, mặt 1 là mở. Cùng thẻ 1 có thể bị hiểu sai nếu hai bạn chưa thống nhất.",
+        "HS giải thích được vai trò của quy ước bằng chính lượt truyền tin."
+      ],
+      [
+        "Mã hoá số bằng ba bit và đọc được một hàng điểm ảnh.",
+        "Chia đôi dãy 0–7 (SGK tr. 13). Đối chiếu hình chữ A và các ví dụ chữ viết, âm thanh ở tr. 14.",
+        "Đường đi đến số 5, bản giải mã 011 và dãy bit của hàng đầu chữ A.",
+        "GV viết các số 0–7 theo thứ tự. Quy ước nửa trái ghi 0, nửa phải ghi 1. Hỏi: Đường đến số 5 gồm những lần chọn nào?",
+        "HS khoanh 4–7, rồi 4–5, rồi 5. Đổi vai để tìm số ứng với 011. Quan sát hình chữ A, đọc hàng đầu từ trái sang phải, ô tô là 1.",
+        "Một nhóm giải thích từng bit của 101. Nhóm khác đối chiếu hàng đầu với Hình 1.4 và cho biết vì sao dãy biểu diễn một hàng có tám bit.",
+        "GV đối chiếu cách biểu diễn chữ, hình và âm thanh ở tr. 14. HS nêu điểm chung và giải thích một bit biểu diễn được bao nhiêu trạng thái.",
+        "5 → 101. Ngược lại, 011 dẫn tới 0–3, rồi 2–3, cuối cùng là 3. Hàng đầu hình A là 00011000.|Chốt kiến thức: Một bit nhận giá trị 0 hoặc 1. Theo quy tắc mã hoá thích hợp, dãy bit có thể biểu diễn số, văn bản, hình ảnh và âm thanh.",
+        "Đạt khi HS giải thích được cả chiều mã hoá và giải mã, chỉ đúng hai ô tô trên hàng đầu."
+      ],
+      [
+        "Tạo và kiểm tra một biểu tượng số đơn giản.",
+        "Thực hành trên trang tính theo nguyên tắc điểm ảnh của SGK tr. 14–15.",
+        "Trang tính 4 × 4 và bốn hàng bit đủ để bạn dựng lại hình.",
+        "GV giao mẫu chữ T gồm hàng đầu tô kín và ba hàng dưới chỉ tô ô thứ hai. Quy ước đọc từ trên xuống, trái sang phải.",
+        "Mức cơ bản: HS tô ô trên trang tính rồi ghi từng hàng bit. Mức nâng cao: đổi màu đúng một ô và dự đoán vị trí bit thay đổi.",
+        "Các cặp đổi riêng bản mã, dựng lại hình rồi mở hai trang tính để so sánh. Bạn nhận chỉ ra hàng đầu tiên có sai khác nếu có.",
+        "GV yêu cầu một HS chỉ trên máy cách chỉnh một điểm ảnh. Cặp có sai khác tự sửa mã hoặc hình và nêu nguyên nhân.",
+        "Mẫu chữ T: 1111 / 0100 / 0100 / 0100. Nếu tô thêm ô cuối hàng 4 thì hàng 4 thành 0101. Mỗi ô đổi màu làm thay đổi đúng một bit trong mô hình này.",
+        "Đối chiếu 16 ô với 16 bit và quan sát một thao tác chỉnh màu trên máy."
+      ],
+      [
+        "Vận dụng quy ước mã để truyền hình do học sinh tự thiết kế.",
+        "Thiết kế một kí hiệu riêng và kiểm tra khả năng tái tạo, vận dụng SGK tr. 14–15.",
+        "Một bản mã kèm hướng dẫn đọc và hình do bạn giải mã.",
+        "GV giao nhiệm vụ tạo một kí hiệu 4 × 4 dùng cho hộp đồ dùng của nhóm.",
+        "HS tự vẽ trên trang tính, ghi mã rồi gửi cho bạn kèm quy ước. Bạn nhận không nhìn hình gốc.",
+        "Hai bạn đối chiếu bản dựng và bản gốc. Nếu hai hình khác nhau, xác định khác ở hàng, cột nào.",
+        "GV chọn một cặp giải thích vì sao phải gửi cả chiều đọc và độ dài hàng.",
+        "Ví dụ dấu cộng: 0100 / 1110 / 0100 / 0000. Chấp nhận mọi thiết kế có bản dựng khớp hình gốc.",
+        "Kiểm tra ba điểm: đủ 16 bit, quy ước rõ, hình dựng lại khớp từng ô."
+      ]
+    ]
+  },
+  {
+    "pages": "15–16",
+    "knowledge": [
+      "Mối quan hệ giữa bit, byte, KB, MB, GB và TB theo bảng đơn vị trong SGK.",
+      "Dung lượng của tệp, dung lượng còn trống của thiết bị và cách ước lượng số tệp có thể lưu."
+    ],
+    "nl": [
+      "Tìm tệp theo tên trong trình quản lí tệp và đọc dung lượng đi cùng đúng tên tệp.",
+      "Quy dung lượng về cùng đơn vị, dùng phép chia để ước lượng số tệp nguyên có thể lưu."
+    ],
+    "nls": "Xác định tên tệp cần tìm, tìm trong thư mục học tập, đối chiếu tên kết quả và ghi dung lượng cùng đơn vị.",
+    "common": [
+      "Tự chọn phép nhân hoặc chia khi đổi đơn vị và kiểm tra chiều đổi.",
+      "Trao đổi vai người tìm tệp và người kiểm tra để xác nhận đúng tên, đúng số đo.",
+      "Giải thích cách xử lí phần dư khi ước lượng số ảnh lưu trên thẻ."
+    ],
+    "qualities": [
+      "Ghi đúng số đo hiện trên máy, kể cả khi khác với hình trong sách.",
+      "Kiểm tra đơn vị của cả hai số trước khi kết luận thiết bị đủ chỗ."
+    ],
+    "materials": "SGK Tin học 6, tr. 15–16. Phiếu đổi đơn vị; thư mục học tập có hai tệp ảnh do GV chuẩn bị, đặt tên IMG_0013.jpg và IMG_0024.jpg.",
+    "acts": [
+      [
+        "Phân biệt dung lượng còn trống và tổng dung lượng.",
+        "Đọc hai số trên ổ C trong Hình 1.7, SGK tr. 16.",
+        "Hai số đo có đơn vị và lời giải thích số cần dùng khi lưu thêm tệp.",
+        "GV chiếu Hình 1.7 và hỏi: Nếu muốn chép thêm ảnh, em cần nhìn số nào của ổ C?",
+        "HS đọc dòng mô tả ổ C, ghi hai số kèm đơn vị và khoanh phần còn trống.",
+        "Hai HS nêu cách đọc. Cả lớp dự đoán có thể chép tệp 60 GB vào ổ C hay không.",
+        "GV yêu cầu giải thích bằng một bất đẳng thức và giữ lại dự đoán để kiểm tra cuối tiết.",
+        "Ổ C có tổng dung lượng 99,9 GB, còn trống 55,0 GB. Tệp 60 GB lớn hơn phần còn trống.",
+        "HS chỉ đúng số cần dùng và giải thích được vì sao 99,9 GB chưa đủ để kết luận."
+      ],
+      [
+        "Đổi đơn vị lưu trữ và đọc kích thước đúng tệp sau khi tìm kiếm.",
+        "Dùng bảng đơn vị ở SGK tr. 15, khai thác Hình 1.7–1.8 ở tr. 16 rồi thực hành trên máy.",
+        "Bảng đổi đơn vị và hai dòng kết quả tìm kiếm gồm tên tệp, kích thước, đơn vị.",
+        "GV yêu cầu đổi 2 byte ra bit, 2 MB ra KB. Sau đó giao nhiệm vụ tìm IMG_0013.jpg và IMG_0024.jpg trong thư mục học tập.",
+        "HS tra bảng. Trên máy, mở đúng thư mục, nhập lần lượt từng tên vào ô tìm kiếm, đối chiếu tên và đọc cột kích thước hoặc mục thuộc tính.",
+        "Các cặp đổi vai, kiểm tra kết quả trên máy rồi so với Hình 1.8. Nếu số đo khác, ghi riêng số trong sách và số trên máy.",
+        "GV hỏi vì sao phải ghi cả đơn vị. HS nêu quy tắc đổi giữa hai đơn vị liền nhau và phân biệt phép tính theo bảng với ước lượng gần đúng.",
+        "2 byte = 16 bit. Theo bảng, 2 MB = 2 048 KB. Hình 1.8: IMG_0013.jpg là 372 KB, IMG_0024.jpg là 512 KB.|Chốt kiến thức: 1 byte = 8 bit. Theo bảng SGK, từ KB đến TB, mỗi đơn vị bằng 1 024 đơn vị liền nhỏ hơn (1 KB = 1 024 byte). Khi ước lượng nhanh có thể dùng hệ số gần đúng 1 000.",
+        "Kiểm tra thao tác tìm theo tên, kết quả đi cùng đúng tệp và đơn vị. Chấp nhận kích thước thực tế của tệp mẫu trên máy."
+      ],
+      [
+        "Chọn đúng chiều đổi và so sánh hai dung lượng khác đơn vị.",
+        "Áp dụng bảng SGK tr. 15 và số đo tệp ảnh tr. 16 vào ba câu hỏi.",
+        "Phiếu tính ghi phép đổi, kết quả và lời giải thích.",
+        "GV giao ba câu: 3 KB bằng bao nhiêu byte? 2 048 MB bằng bao nhiêu GB? Hai ảnh trong Hình 1.8 có vừa phần trống 1 MB không?",
+        "Mức cơ bản: HS hoàn thành hai phép đổi với bảng đơn vị. Mức nâng cao: tính thêm phần còn trống sau khi lưu hai ảnh.",
+        "Một cặp trình bày phép nhân, một cặp trình bày phép chia. Cả lớp kiểm tra kết luận bằng cách đưa về cùng đơn vị.",
+        "GV đối chiếu từng kết quả, yêu cầu HS giải thích lỗi nếu lấy 372 + 512 so trực tiếp với 1.",
+        "3 KB = 3 072 byte. 2 048 MB = 2 GB. Hai ảnh chiếm 884 KB, nhỏ hơn 1 024 KB nên lưu vừa và còn 140 KB theo số đo đã cho.",
+        "Đạt khi đúng cả hai chiều đổi và nêu được căn cứ cho kết luận lưu vừa."
+      ],
+      [
+        "Ước lượng số tệp nguyên có thể lưu và giải thích giả thiết.",
+        "Vận dụng tình huống lưu trữ ở SGK tr. 16 với thẻ trống 16 GB, mỗi ảnh 12 MB.",
+        "Lời giải có phép đổi, số ảnh nguyên và giả thiết về dung lượng sử dụng.",
+        "GV hỏi: Một thẻ còn trống 16 GB chứa được bao nhiêu ảnh 12 MB theo bảng quy đổi đã học?",
+        "HS tự tính, sau đó thử nhân ngược số ảnh dự kiến và số lớn hơn một ảnh để kiểm tra giới hạn.",
+        "Hai HS trình bày. Bạn nghe chỉ ra vì sao làm tròn lên sẽ làm vượt dung lượng trống.",
+        "GV chốt giả thiết các ảnh cùng kích thước và bỏ qua dung lượng quản lí tệp. Liên hệ trường hợp ảnh chụp thực tế có kích thước khác nhau.",
+        "16 × 1 024 = 16 384 MB. 1 365 ảnh chiếm 16 380 MB, còn 4 MB. 1 366 ảnh cần 16 392 MB nên vượt giới hạn.",
+        "Kiểm tra đúng đơn vị, chọn được 1 365 ảnh và giải thích phần dư chưa đủ cho một ảnh."
+      ]
+    ]
+  }
+]
