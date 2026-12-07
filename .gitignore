@@ -28,3 +28,6 @@ Phân phối chương trình/Robotics/*.pdf
 
 # Delegation logs from scripts/delegate.ps1
 .agents/runs/
+
+# Kho git tam (bare repo) trong scratch, khong day len GitHub
+scratch/*.git/
