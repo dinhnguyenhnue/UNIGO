@@ -1931,12 +1931,12 @@ function gFight(s){
       if(h.inv>0||h.down>0||ph!=="fight")return;
       if(h.st==="guard"){d=Math.ceil(d*.25);h.vx=kb*.4;txt(h.x,h.y-140,"ĐỠ!","#93c5fd",20,.5);sfx(500,.05,"triangle")}
       else{setH("hit",.35);h.vx=kb;h.vy=-160;sfx(90,.12)}
-      h.hp=Math.max(0,h.hp-d);h.fl=.12;shake(6);burst(h.x,h.y-95,"#f87171",8,260);
+      h.hp=Math.max(0,h.hp-d);h.fl=.12;h.inv=.7;shake(6);burst(h.x,h.y-95,"#f87171",8,260);
       if(h.hp<=0){h.st="ko";h.down=1.6;txt(h.x,h.y-195,"Ối!","#fca5a5",24)}
     }
     function upH(dt){
       h.t+=dt;h.cmb-=dt;h.dcd-=dt;h.inv-=dt;h.fl-=dt;lowT-=dt;
-      if(h.st==="ko"&&ph==="fight"){h.vx*=Math.pow(.02,dt);h.down-=dt;if(h.down<=0){h.hp=45;h.st="idle";txt(h.x,h.y-195,"Đứng dậy nào!",F.aura,22);h.inv=1}}
+      if(h.st==="ko"&&ph==="fight"){h.vx*=Math.pow(.02,dt);h.down-=dt;if(h.down<=0){h.hp=60;h.st="idle";txt(h.x,h.y-195,"Đứng dậy nào!",F.aura,22);h.inv=1}}
       const air=h.y<GY-1,st=h.st,t=h.t;
       if(["idle","walk","guard","jump"].includes(st)){
         if(ph==="fight"){const mv=(keys.has("KeyD")?1:0)-(keys.has("KeyA")?1:0);
@@ -1970,13 +1970,13 @@ function gFight(s){
         if(ph!=="fight"){b.st="idle";b.vx=0}
         else if(b.cd<=0&&h.down<=0){const r=Math.random();
           if(dist<170)bSet("punch",.75);else if(r<.55)bSet("laser",1.05);else{bSet("slam",1.1);b.vy=-720;b.vx=Math.max(-520,Math.min(520,dx*1.1))}
-          b.cd=(rage?.85:1.35)+Math.random()*.8}
+          b.cd=(rage?1.25:1.8)+Math.random()*.9}
         else if(dist>220){b.st="walk";b.vx=b.f*(rage?150:110)}else{b.st="idle";b.vx=0}
       }
-      if(b.st==="punch"){b.vx=t>.38&&t<.5?b.f*300:0;if(!b.hit&&t>.42){b.hit=1;if(Math.abs(h.x-(b.x+b.f*100))<85&&h.y>GY-150)hurtH(rage?11:8,b.f*380)}if(t>=b.dur)bSet("idle")}
+      if(b.st==="punch"){b.vx=t>.38&&t<.5?b.f*300:0;if(!b.hit&&t>.42){b.hit=1;if(Math.abs(h.x-(b.x+b.f*100))<85&&h.y>GY-150)hurtH(rage?7:5,b.f*380)}if(t>=b.dur)bSet("idle")}
       if(b.st==="laser"){b.vx=0;if(!b.hit&&t>.55){b.hit=1;const x0=b.x+b.f*80,y0=b.y-150,ty=h.y-80,tt=Math.max(.25,Math.abs(h.x-x0)/600);
-        proj.push({k:"laser",x:x0,y:y0,vx:b.f*600,vy:Math.max(-200,Math.min(260,(ty-y0)/tt)),d:rage?12:9,o:2,a:0});sfx(880,.12,"sawtooth",.03)}if(t>=b.dur)bSet("idle")}
-      if(b.st==="slam"){if(b.y>=GY&&t>.2&&!b.hit){b.hit=1;b.vx=0;shake(12);ring(b.x,GY-6,"#ef4444",200);sfx(60,.3,"sawtooth",.06);if(h.y>GY-40&&Math.abs(h.x-b.x)<200)hurtH(rage?14:11,Math.sign(dx||1)*420)}if(b.hit)b.vx=0;if(t>=b.dur)bSet("idle")}
+        proj.push({k:"laser",x:x0,y:y0,vx:b.f*600,vy:Math.max(-200,Math.min(260,(ty-y0)/tt)),d:rage?8:6,o:2,a:0});sfx(880,.12,"sawtooth",.03)}if(t>=b.dur)bSet("idle")}
+      if(b.st==="slam"){if(b.y>=GY&&t>.2&&!b.hit){b.hit=1;b.vx=0;shake(12);ring(b.x,GY-6,"#ef4444",200);sfx(60,.3,"sawtooth",.06);if(h.y>GY-40&&Math.abs(h.x-b.x)<200)hurtH(rage?9:7,Math.sign(dx||1)*420)}if(b.hit)b.vx=0;if(t>=b.dur)bSet("idle")}
       if(b.st==="hurt"&&t>=b.dur)bSet("idle");
       b.vy+=2200*dt;b.y+=b.vy*dt;if(b.y>=GY){b.y=GY;b.vy=0}
       if(!["slam","walk","punch"].includes(b.st))b.vx*=Math.pow(.002,dt);
