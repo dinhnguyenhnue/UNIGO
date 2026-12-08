@@ -1,0 +1,47 @@
+# Bàn giao — UNIGO: KHBD, slide, website ôn tập Tin học
+
+> Sổ chung giữa Claude, Antigravity, Codex. Đọc hết trước khi làm. Theo skill `ban-giao`. Quy tắc gốc của repo: `D:\UNIGO\.agents\AGENTS.md` (sổ này không chép lại).
+
+## Trạng thái hiện tại
+- Cập nhật: 2026-12-08 20:25 bởi Claude (tổng hợp từ git log và các phiên Claude/Codex 01–08/12).
+- Mục tiêu: KHBD + slide Tin học cho trường TH&THCS UNIGO; website ôn tập HK1 cho học sinh lớp 3–8.
+- Đã xong — KHBD: KHBD Tin học v2 đủ 9 khối (Tiền tiểu học, lớp 1–8) gộp vào `main` ngày 05/12 (commit `34b1e5c1`), kèm specs/QA KHBD, 6 skill tạo KHBD/Slide; Slides HK2 lớp 3–8: 75 bộ (commit `7f3587e0`).
+- Đã xong — Website ôn tập: `Website_on_tap/GK1/on-tap-tin-hoc-hk1.html` có màn đăng nhập, ôn giữa kì và cuối kì riêng, menu chính 4 mục (Phiêu lưu qua màn, Thi thử cuối kì, Tự luận, Ôn câu hay sai), trò chơi Kéo bò (thòng lọng), Câu cá, Leo núi, Ghép cột, Thủ thành chống virus; tối đa 10 câu/lượt; câu có hình lớp 4–8; phương án nhiễu viết lại. Commit mới nhất `283b494d` (07/12). Bản trực tuyến: https://dinhnguyenhnue.github.io/OntapTinhoc_GK1/on-tap-tin-hoc-hk1.html
+- Đang dở (chưa commit, 08/12): trò thứ 9 "🥊 Đại chiến robot" trong `on-tap-tin-hoc-hk1.html` (hàm `gFight`, `fHero`, `fBoss`, `FIGHTERS`): canvas, WASD + JKLUIO, 3 nhân vật, robot 20 chấm máu; câu hỏi ở mốc 1/2 máu và 1 chấm, đòn quyết định làm lại câu sai, sai >30% sau làm lại thì K.O. Kèm sửa lỗi nuốt chữ trong `qDlg` (phím a–d, 1–4 bị chặn khi gõ ô nhập). Đã chơi thử đường thắng và K.O, audit 100/100.
+- Đang chạy nền: không có. Đang chặn bởi: không có.
+
+## Việc tiếp theo
+- [ ] Chờ người dùng chơi thử "Đại chiến robot" rồi commit/push.
+- [ ] `Website_on_tap/tests/verify-review-games.cjs` hỏng từ trước (tìm nút "Câu cá" ở menu chính đã bị bỏ) — cần cập nhật bộ kiểm thử.
+- [ ] Phần mã cũ "Ôn theo trạm" trong trang GK1 còn để nguyên (đã ẩn khỏi menu) — chỉ xoá khi người dùng đồng ý.
+
+## Quy ước và quyết định của người dùng
+- Ở `D:\UNIGO` chỉ làm khi được bảo; không tự soát xét, không tự sửa.
+- Khi thử website: chặn mọi `fetch` tới Google Sheets (trang ghi điểm thật của học sinh).
+- Giao việc cho agent khác qua `scripts\delegate.ps1` (xem `D:\UNIGO\CLAUDE.md`), không gọi `codex`/`agy` trực tiếp.
+- Đẩy lên `main` của repo UNIGO → workflow tự đồng bộ thư mục GK1 sang repo GitHub Pages `dinhnguyenhnue/OntapTinhoc_GK1` (commit `bba4ca8e`). Không sửa thẳng repo Pages.
+- Lớp 4C1 có thêm học sinh Khuất Tuệ Giang (đã thêm).
+
+## Cạm bẫy đã gặp
+- Đáp án đúng từng bị lộ vì luôn dài nhất → đã viết lại phương án nhiễu; khi thêm câu mới giữ độ dài các phương án tương đương.
+- Giải thích đáp án từng lệch mục kiến thức (47 câu) → đối chiếu với `Website_on_tap\doi_chieu_sgk.md` trước khi sửa câu.
+- Học sinh đang mở trang cần tải lại mới thấy bản mới.
+
+## Tệp, công cụ, lệnh chính
+- `D:\UNIGO\.agents\AGENTS.md` — quy tắc chung mọi agent; `.agents\skills` — skill KHBD/Slide.
+- `D:\UNIGO\KHBD_Tin_học\Lớp_*` — KHBD theo khối.
+- `D:\UNIGO\Website_on_tap\GK1\` — trang ôn tập; `TOM_TAT_CAP_NHAT_TRO_CHOI_ON_TAP_CK1.md` — tóm tắt cập nhật trò chơi; `tests\` — kiểm thử.
+- `D:\UNIGO\scripts\delegate.ps1` — giao việc cho Codex/Antigravity.
+
+## Lời nhắn cho agent sau
+- Đừng chạy kiểm tra giao diện mà để trang gửi điểm lên Google Sheets.
+- Trước khi push, chạy bộ kiểm thử trong `Website_on_tap\tests` và mở thử trang bằng trình duyệt.
+
+## Nhật ký
+- [2026-12-08] [Claude] Thêm trò Đại chiến robot + sửa nuốt chữ ô nhập; chưa commit.
+- [2026-12-08 20:25] [Claude] Lập sổ này từ git log + phiên cũ.
+- [2026-12-07 00:01] [Claude] Sửa chấm câu có mũi tên, gắn đúng bài câu thực hành lớp 4, 7 → push `283b494d`.
+- [2026-12-07 22:31] [Claude] Hoạt cảnh thòng lọng Kéo bò, gọn menu chính → `65a58bcc`, audit 100/100.
+- [2026-12-05] [Claude/Codex] Sửa giải thích lệch 47 câu; gộp nhánh `feature/khbd-v2` (KHBD v2 9 khối, Slides HK2).
+- [2026-12-04] [Codex] Hoàn thiện ôn tập cuối kì, thêm Kéo bò/Câu cá theo câu hỏi, workflow đồng bộ Pages → `7ed93065`.
+- [2026-12-02] [Claude] Trang chủ thành màn đăng nhập, đối chiếu câu hỏi với SGK, Slides HK2 lớp 3–8.
