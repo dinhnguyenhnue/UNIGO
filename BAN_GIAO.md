@@ -7,11 +7,11 @@
 - Mục tiêu: KHBD + slide Tin học cho trường TH&THCS UNIGO; website ôn tập HK1 cho học sinh lớp 3–8.
 - Đã xong — KHBD: KHBD Tin học v2 đủ 9 khối (Tiền tiểu học, lớp 1–8) gộp vào `main` ngày 05/12 (commit `34b1e5c1`), kèm specs/QA KHBD, 6 skill tạo KHBD/Slide; Slides HK2 lớp 3–8: 75 bộ (commit `7f3587e0`).
 - Đã xong — Website ôn tập: `Website_on_tap/GK1/on-tap-tin-hoc-hk1.html` có màn đăng nhập, ôn giữa kì và cuối kì riêng, menu chính 4 mục (Phiêu lưu qua màn, Thi thử cuối kì, Tự luận, Ôn câu hay sai), trò chơi Kéo bò (thòng lọng), Câu cá, Leo núi, Ghép cột, Thủ thành chống virus; tối đa 10 câu/lượt; câu có hình lớp 4–8; phương án nhiễu viết lại. Commit mới nhất `283b494d` (07/12). Bản trực tuyến: https://dinhnguyenhnue.github.io/OntapTinhoc_GK1/on-tap-tin-hoc-hk1.html
-- Đang dở (chưa commit, 08/12): trò thứ 9 "🥊 Đại chiến robot" trong `on-tap-tin-hoc-hk1.html` (hàm `gFight`, `fHero`, `fBoss`, `FIGHTERS`): canvas, WASD + JKLUIO, 3 nhân vật, robot 20 chấm máu; câu hỏi ở mốc 1/2 máu và 1 chấm, đòn quyết định làm lại câu sai, sai >30% sau làm lại thì K.O. Kèm sửa lỗi nuốt chữ trong `qDlg` (phím a–d, 1–4 bị chặn khi gõ ô nhập). Đã chơi thử đường thắng và K.O, audit 100/100.
+- Đã đẩy `2b2f92f3` (08/12): trò "🥊 Đại chiến robot" trong `on-tap-tin-hoc-hk1.html` (hàm `gFight`, `fHero`, `fBoss`, `FIGHTERS`): canvas, WASD + JKLUIO, 3 nhân vật, robot 20 chấm máu; câu hỏi ở mốc 1/2 máu và 1 chấm, đòn quyết định làm lại câu sai, sai >30% sau làm lại thì K.O. Kèm sửa lỗi nuốt chữ trong `qDlg` (phím a–d, 1–4 bị chặn khi gõ ô nhập). Đã chơi thử đường thắng và K.O, audit 100/100.
 - Đang chạy nền: không có. Đang chặn bởi: không có.
 
 ## Việc tiếp theo
-- [ ] Chờ người dùng chơi thử "Đại chiến robot" rồi commit/push.
+- [ ] Bỏ trò Ghép cột (`gMatch`), Đại chiến robot thay vào vị trí số 5 trong `GT` (mặc định Màn 6) — chưa commit.
 - [ ] `Website_on_tap/tests/verify-review-games.cjs` hỏng từ trước (tìm nút "Câu cá" ở menu chính đã bị bỏ) — cần cập nhật bộ kiểm thử.
 - [ ] Phần mã cũ "Ôn theo trạm" trong trang GK1 còn để nguyên (đã ẩn khỏi menu) — chỉ xoá khi người dùng đồng ý.
 
