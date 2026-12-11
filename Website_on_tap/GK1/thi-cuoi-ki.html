@@ -72,6 +72,12 @@ body.small .q{font-size:1.12rem}
 body.small .opt{padding:13px 14px}
 body.small .opt input{width:20px;height:20px}
 .gv{margin-top:18px;padding-top:14px;border-top:1px dashed #cbd5e1}
+.gv-h{font-size:1.1rem;margin:0 0 10px}
+.adm-grades{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin:10px 0}
+.adm-g{display:flex;gap:8px;align-items:center;padding:10px 12px;border:1px solid var(--line);border-radius:10px;cursor:pointer}
+.adm-g.on{border-color:var(--ok);background:#f0fdf4}
+.adm-g small{display:block;color:var(--muted)}
+.adm-g input{width:18px;height:18px;accent-color:var(--ok)}
 </style>
 </head>
 <body>
@@ -96,6 +102,22 @@ body.small .opt input{width:20px;height:20px}
     <div id="login-err" class="err hidden"></div>
     <button id="btn-start" class="btn big">Bắt đầu làm bài</button>
     <div id="gv-box" class="gv hidden">
+      <h2 class="gv-h">Bảng điều khiển giáo viên</h2>
+      <div id="adm-login" class="row" style="justify-content:flex-start;margin-top:0">
+        <input id="adm-pass" type="password" placeholder="Mật khẩu giáo viên" autocomplete="current-password" style="flex:1;min-width:180px">
+        <button id="btn-adm-login" class="btn">Đăng nhập</button>
+      </div>
+      <div id="adm-panel" class="hidden">
+        <p class="note">Tick các khối được làm bài ngay bây giờ rồi bấm <b>Lưu</b>. Khối không tick sẽ bị khóa: học sinh không nhận được đề, không nộp được bài.</p>
+        <div id="adm-grades" class="adm-grades"></div>
+        <div class="row" style="justify-content:flex-start">
+          <button id="btn-adm-save" class="btn">Lưu trạng thái mở/khóa</button>
+          <button id="btn-adm-closeall" class="btn ghost">Khóa tất cả</button>
+          <button id="btn-adm-refresh" class="btn ghost">Làm mới</button>
+        </div>
+      </div>
+      <p id="adm-msg" class="note" role="status"></p>
+      <details style="margin-top:14px"><summary class="note">Cài đặt địa chỉ Apps Script</summary>
       <label for="inp-endpoint">Địa chỉ Apps Script (giáo viên)</label>
       <input id="inp-endpoint" type="url" placeholder="https://script.google.com/macros/s/.../exec">
       <div class="row" style="justify-content:flex-start">
@@ -103,6 +125,7 @@ body.small .opt input{width:20px;height:20px}
         <button id="btn-test-ep" class="btn ghost">Kiểm tra kết nối</button>
       </div>
       <p id="ep-msg" class="note"></p>
+      </details>
     </div>
   </div>
 </section>
@@ -195,7 +218,7 @@ async function start() {
   loginErr("");
   const btn = $("#btn-start"); btn.disabled = true; btn.textContent = "Đang kiểm tra…";
   try {
-    const r = await fetch(endpoint() + "?action=check&cls=" + encodeURIComponent(cls) + "&name=" + encodeURIComponent(name)).then(r => r.json());
+    const r = await fetch(endpoint() + "?action=check&grade=" + encodeURIComponent(grade) + "&cls=" + encodeURIComponent(cls) + "&name=" + encodeURIComponent(name)).then(r => r.json());
     if (!r.open) throw new Error("Thầy cô chưa mở bài kiểm tra.");
     if (r.submitted) throw new Error("Em đã nộp bài lúc " + r.time + ". Nếu cần làm lại, báo thầy cô.");
     // Đề chỉ lấy về khi thầy cô đã mở bài thi; giữ trong máy để mất mạng giữa giờ vẫn làm tiếp được
@@ -365,11 +388,57 @@ if (new URLSearchParams(location.search).has("gv")) {
     $("#ep-msg").textContent = "Đang kiểm tra…";
     try {
       const r = await fetch($("#inp-endpoint").value.trim()).then(r => r.json());
-      $("#ep-msg").textContent = `Kết nối được. Nộp bài: ${r.open ? "đang mở" : "đang khóa"}. Có đáp án khối: ${(r.grades || []).join(", ")}.`;
+      $("#ep-msg").textContent = `Kết nối được. Khối đang mở: ${(r.openGrades || []).join(", ") || "không có"}. Có đề khối: ${(r.grades || []).join(", ")}.`;
     } catch (e) { $("#ep-msg").textContent = "Không kết nối được: " + e.message; }
   };
+  // Mật khẩu chỉ giữ trong tab này; Apps Script kiểm tra mật khẩu, trang không biết mật khẩu đúng.
+  const PASS_KEY = "UNIGO_THI_CK1_GV";
+  const adm = async body => {
+    const r = await fetch(endpoint(), { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" },
+      body: JSON.stringify({ ...body, pass: sessionStorage.getItem(PASS_KEY) || "" }) }).then(r => r.json());
+    if (!r.ok) throw new Error(r.error || "Lỗi không rõ");
+    return r;
+  };
+  const showAdm = r => {
+    $("#adm-login").classList.add("hidden"); $("#adm-panel").classList.remove("hidden");
+    $("#adm-grades").innerHTML = r.grades.map(g => {
+      const on = r.openGrades.includes(g), n = (r.submitted || {})[g] || 0;
+      return `<label class="adm-g${on ? " on" : ""}"><input type="checkbox" value="${g}" ${on ? "checked" : ""}>` +
+        `<span><b>Khối ${g}</b><small>${on ? "Đang mở" : "Đang khóa"} · ${n} bài đã nộp</small></span></label>`;
+    }).join("");
+    $("#adm-grades").onchange = e => e.target.closest(".adm-g").classList.toggle("on", e.target.checked);
+    $("#adm-msg").textContent = "Khối đang mở: " + (r.openGrades.join(", ") || "không có") + " · cập nhật lúc " + new Date().toLocaleTimeString("vi-VN");
+  };
+  const run = async (body, busy) => {
+    $("#adm-msg").textContent = busy;
+    try { showAdm(await adm(body)); }
+    catch (e) { $("#adm-msg").textContent = e instanceof TypeError ? "Không kết nối được Apps Script." : e.message; return false; }
+    return true;
+  };
+  $("#btn-adm-login").onclick = async () => {
+    sessionStorage.setItem(PASS_KEY, $("#adm-pass").value);
+    if (!(await run({ admin: "status" }, "Đang đăng nhập…"))) sessionStorage.removeItem(PASS_KEY);
+  };
+  $("#adm-pass").onkeydown = e => { if (e.key === "Enter") $("#btn-adm-login").click(); };
+  $("#btn-adm-save").onclick = () => run({ admin: "setOpen", grades: [...document.querySelectorAll("#adm-grades input:checked")].map(i => i.value) }, "Đang lưu…");
+  $("#btn-adm-closeall").onclick = () => run({ admin: "setOpen", grades: [] }, "Đang khóa tất cả…");
+  $("#btn-adm-refresh").onclick = () => run({ admin: "status" }, "Đang tải…");
+  if (sessionStorage.getItem(PASS_KEY)) run({ admin: "status" }, "Đang tải…");
 }
 fillGrades();
+// Đi từ trang ôn tập sang: trang ôn tập để {khoi, lop, ten} trong sessionStorage → điền sẵn
+(() => {
+  let p = {};
+  try { p = JSON.parse(sessionStorage.getItem("UNIGO_THI_CK1_PREFILL") || "{}"); sessionStorage.removeItem("UNIGO_THI_CK1_PREFILL"); } catch (e) {}
+  const k = p.khoi, c = p.lop, t = String(p.ten || "").trim();
+  if (!k || !D.exams[k]) return;
+  $("#sel-grade").value = k; fillClasses();
+  if (c && (D.gradeClasses[k] || []).includes(c)) { $("#sel-class").value = c; fillNames(); }
+  if (!t) return;
+  const opt = [...$("#sel-name").options].find(o => o.value.normalize("NFC") === t.normalize("NFC"));
+  if (opt) $("#sel-name").value = opt.value; else { $("#sel-name").value = OTHER; $("#inp-name").value = t; }
+  toggleOther();
+})();
 </script>
 </body>
 </html>

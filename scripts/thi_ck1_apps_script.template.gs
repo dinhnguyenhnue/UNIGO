@@ -14,7 +14,8 @@
  * Sửa mã về sau: Triển khai → Quản lý bản triển khai → ✏️ → Phiên bản mới (giữ nguyên URL).
  *
  * Sau khi cài, bài thi ĐANG KHÓA: học sinh chưa xem được đề. Đến giờ thi, trong Sheet chọn
- * menu "Thi CK1" → "Mở bài thi"; thi xong chọn "Khóa bài thi".
+ * menu "Thi CK1" → "Mở bài thi tất cả các khối", hoặc mở/khóa TỪNG KHỐI trên web ở trang
+ * thi-cuoi-ki.html?gv=1 (cần đặt mật khẩu: menu "Thi CK1" → "Đặt mật khẩu giáo viên").
  * Menu "Thi CK1" còn có: gộp bài cả lớp thành 1 file Docs.
  * Cho một em thi lại: xóa dòng của em đó trong trang "Bai_lam".
  */
@@ -34,8 +35,10 @@ function onOpen() {
   SpreadsheetApp.getUi().createMenu("Thi CK1")
     .addItem("Gộp bài cả lớp thành 1 file Docs", "gopBaiTheoLop")
     .addSeparator()
-    .addItem("Mở bài thi (học sinh vào làm được)", "moNopBai")
-    .addItem("Khóa bài thi", "khoaNopBai")
+    .addItem("Mở bài thi tất cả các khối", "moNopBai")
+    .addItem("Khóa bài thi tất cả các khối", "khoaNopBai")
+    .addSeparator()
+    .addItem("Đặt mật khẩu giáo viên (mở/khóa từng khối trên web)", "datMatKhauGV")
     .addToUi();
 }
 
@@ -45,12 +48,56 @@ function caiDat() {
   // Đưa luôn file Sheet điểm vào thư mục thi để mọi thứ nằm một chỗ
   try { DriveApp.getFileById(SpreadsheetApp.getActiveSpreadsheet().getId()).moveTo(root); } catch (e) {}
   CLASSES.forEach(getClassFolder_); // tạo sẵn thư mục từng lớp; lớp khác tự tạo khi có bài nộp
-  PropertiesService.getScriptProperties().setProperty("MO_NOP", "0");
+  setOpenGrades_([]);
   Logger.log("Xong. Thư mục: " + getRootFolder_().getUrl());
 }
-function moNopBai() { PropertiesService.getScriptProperties().setProperty("MO_NOP", "1"); toast_("Đã mở bài thi"); }
-function khoaNopBai() { PropertiesService.getScriptProperties().setProperty("MO_NOP", "0"); toast_("Đã khóa bài thi"); }
-function moNop_() { return PropertiesService.getScriptProperties().getProperty("MO_NOP") === "1"; }
+function moNopBai() { setOpenGrades_(Object.keys(ANSWER_KEYS)); toast_("Đã mở bài thi tất cả các khối"); }
+function khoaNopBai() { setOpenGrades_([]); toast_("Đã khóa bài thi tất cả các khối"); }
+
+/** Danh sách khối đang mở bài thi, ví dụ ["6","7"]. */
+function openGrades_() {
+  var v = PropertiesService.getScriptProperties().getProperty("MO_KHOI");
+  try { return v ? JSON.parse(v) : []; } catch (e) { return []; }
+}
+function setOpenGrades_(list) {
+  var ok = list.map(String).filter(function (g) { return ANSWER_KEYS[g]; });
+  PropertiesService.getScriptProperties().setProperty("MO_KHOI", JSON.stringify(ok));
+  return ok;
+}
+function moNop_(grade) { return openGrades_().indexOf(String(grade)) >= 0; }
+
+/** Menu: đặt mật khẩu dùng ở bảng giáo viên của trang thi (thi-cuoi-ki.html?gv=1). Chỉ lưu bản băm. */
+function datMatKhauGV() {
+  var ui = SpreadsheetApp.getUi();
+  var res = ui.prompt("Mật khẩu giáo viên", "Nhập mật khẩu mới (ít nhất 6 kí tự) để mở/khóa bài thi trên web:", ui.ButtonSet.OK_CANCEL);
+  if (res.getSelectedButton() !== ui.Button.OK) return;
+  var pw = res.getResponseText().trim();
+  if (pw.length < 6) { ui.alert("Mật khẩu cần ít nhất 6 kí tự."); return; }
+  PropertiesService.getScriptProperties().setProperty("MAT_KHAU_GV", hash_(pw));
+  ui.alert("Đã đặt mật khẩu. Mở trang thi kèm ?gv=1 để mở/khóa từng khối.");
+}
+function hash_(s) {
+  return Utilities.computeDigest(Utilities.DigestAlgorithm.SHA_256, "unigo-thi-ck1|" + s, Utilities.Charset.UTF_8)
+    .map(function (b) { return ((b + 256) % 256).toString(16).padStart(2, "0"); }).join("");
+}
+
+/** Lệnh của bảng giáo viên. Sai mật khẩu quá 8 lần trong 15 phút thì tạm chặn. */
+function adminAction_(d) {
+  var cache = CacheService.getScriptCache();
+  var fails = Number(cache.get("SAI_MK") || 0);
+  if (fails >= 8) return { ok: false, error: "Nhập sai mật khẩu nhiều lần. Thử lại sau 15 phút." };
+  var saved = PropertiesService.getScriptProperties().getProperty("MAT_KHAU_GV");
+  if (!saved) return { ok: false, error: "Chưa đặt mật khẩu: trong Sheet chọn Thi CK1 → Đặt mật khẩu giáo viên." };
+  if (hash_(String(d.pass || "")) !== saved) {
+    cache.put("SAI_MK", String(fails + 1), 900);
+    return { ok: false, error: "Sai mật khẩu giáo viên." };
+  }
+  if (d.admin === "setOpen") setOpenGrades_(d.grades || []);
+  var sh = getSheet_(), n = Math.max(0, sh.getLastRow() - 1);
+  var counts = {};
+  if (n) sh.getRange(2, 3, n, 1).getValues().forEach(function (r) { counts[r[0]] = (counts[r[0]] || 0) + 1; });
+  return { ok: true, openGrades: openGrades_(), grades: Object.keys(ANSWER_KEYS), submitted: counts };
+}
 function toast_(m) { try { SpreadsheetApp.getActive().toast(m); } catch (e) {} }
 
 function json_(o) {
@@ -99,21 +146,22 @@ function findRow_(sh, cls, name) {
   return null;
 }
 
-/** GET ?action=check&cls=6A1&name=... → em này đã nộp chưa, có đang mở không.
+/** GET ?action=check&grade=6&cls=6A1&name=... → em này đã nộp chưa, khối có đang mở không.
  *  GET ?action=exam&grade=6 → đề khối 6 (chỉ khi đang mở bài thi). */
 function doGet(e) {
   var p = (e && e.parameter) || {};
   if (p.action === "exam") {
-    if (!moNop_()) return json_({ ok: false, error: "Thầy cô chưa mở bài kiểm tra." });
+    if (!moNop_(p.grade)) return json_({ ok: false, error: "Thầy cô chưa mở bài kiểm tra khối " + p.grade + "." });
     var ex = EXAMS[String(p.grade)];
     return json_(ex ? { ok: true, exam: ex } : { ok: false, error: "Không có đề khối " + p.grade });
   }
   if (p.action === "check") {
     var found = findRow_(getSheet_(), p.cls, p.name);
-    return json_({ ok: true, open: moNop_(), submitted: !!found,
+    return json_({ ok: true, open: moNop_(p.grade), submitted: !!found,
       time: found ? Utilities.formatDate(new Date(found.time), "Asia/Ho_Chi_Minh", "HH:mm dd/MM/yyyy") : "" });
   }
-  return json_({ ok: true, open: moNop_(), grades: Object.keys(ANSWER_KEYS) });
+  var og = openGrades_();
+  return json_({ ok: true, open: og.length > 0, openGrades: og, grades: Object.keys(ANSWER_KEYS) });
 }
 
 function doPost(e) {
@@ -121,10 +169,11 @@ function doPost(e) {
   lock.waitLock(30000);
   try {
     var d = JSON.parse(e.postData.contents);
+    if (d.admin) return json_(adminAction_(d));
     var grade = String(d.grade), key = ANSWER_KEYS[grade];
     if (!key) return json_({ ok: false, error: "Không có đề khối " + grade });
     if (!d.cls || !d.name) return json_({ ok: false, error: "Thiếu lớp hoặc họ tên" });
-    if (!moNop_()) return json_({ ok: false, error: "Bài thi đã khóa, không nhận bài nữa. Em báo thầy cô." });
+    if (!moNop_(grade)) return json_({ ok: false, error: "Bài thi đã khóa, không nhận bài nữa. Em báo thầy cô." });
     var sh = getSheet_();
     var found = findRow_(sh, d.cls, d.name);
     if (found) return json_({ ok: false, duplicate: true, error: "Em đã nộp bài rồi. Nếu cần làm lại, báo giáo viên." });

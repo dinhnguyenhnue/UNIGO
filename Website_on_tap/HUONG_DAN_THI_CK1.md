@@ -37,8 +37,15 @@ Có đề khối 1–8 (lớp 1–2: 14 câu trắc nghiệm, 0,5 điểm/câu; 
 
 ## Ngày thi
 
-- Sau khi cài, bài thi đang **khóa**: học sinh mở trang cũng chưa thấy đề, vì đề nằm trong Apps Script chứ không nằm trên web.
-- Đến giờ thi: trong Sheet chọn **Thi CK1 → Mở bài thi**. Thi xong chọn **Khóa bài thi**.
+**Mở/khóa từng khối ngay trên web (khuyên dùng):**
+1. Một lần: trong Sheet chọn **Thi CK1 → Đặt mật khẩu giáo viên** (ít nhất 6 kí tự). Apps Script chỉ lưu bản băm của mật khẩu, trang web không chứa mật khẩu. Nhập sai 8 lần trong 15 phút thì bảng tạm khóa.
+2. Mở https://dinhnguyenhnue.github.io/OntapTinhoc_GK1/thi-cuoi-ki.html?gv=1 → nhập mật khẩu → **Đăng nhập**.
+3. Tick khối đến giờ thi → **Lưu trạng thái mở/khóa**. Thi xong bỏ tick → Lưu (hoặc **Khóa tất cả**). Bảng hiện số bài đã nộp của từng khối.
+
+Khi một khối đang mở, trang ôn tập (`on-tap-tin-hoc-hk1.html`) hiện thêm nút xanh **📝 Bài kiểm tra cuối kì** cho học sinh khối đó. Bấm vào thì sang trang thi, khối, lớp, tên được điền sẵn. Khối đang khóa không thấy nút này và không nhận được đề.
+
+Cách khác: trong Sheet chọn **Thi CK1 → Mở/Khóa bài thi tất cả các khối**.
+
 - Mỗi em chỉ nộp được một lần. Cho một em thi lại: xóa dòng của em đó trong `Bai_lam` (và file Docs nếu muốn).
 - Mất mạng lúc nộp: bài vẫn giữ trên máy, học sinh bấm **Thử nộp lại**. Nếu vẫn lỗi thì bấm **Tải bài về máy** để lưu ra tệp .txt.
 - Cột "Số lần rời trang" đếm số lần học sinh chuyển tab hoặc thu nhỏ cửa sổ.

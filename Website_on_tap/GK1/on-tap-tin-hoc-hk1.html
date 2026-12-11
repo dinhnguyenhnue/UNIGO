@@ -121,6 +121,7 @@ body{background:radial-gradient(900px 420px at 90% -8%,var(--g1),transparent 62%
 .adv-qc .fb .btn:not(.sec){position:sticky;bottom:8px;z-index:3;box-shadow:0 8px 18px rgba(15,23,42,.28)}
 .adv-pin{font-size:1.4rem}.adv-pin svg{width:72%;height:72%}
 .adv-win{justify-items:center;text-align:center}.adv-big{animation:pop .5s}.adv-big svg{width:132px;height:110px;display:block;filter:drop-shadow(0 0 12px #FBBF24)}
+.exam-mode{border-color:#16a34a!important;background:rgba(22,163,74,.16)!important}
 /* Phiêu lưu qua màn: các trò chơi khác */
 .gm-q{display:grid;gap:12px;margin-top:8px}.gm-q h2:focus{outline:none}
 .gm-practice-form{display:grid;gap:10px;margin-top:12px}.gm-practice-input{min-height:48px}.gm-practice-form textarea.gm-practice-input{min-height:76px}.gm-sheet{border-collapse:collapse;width:100%;max-width:360px;background:var(--sf);font-family:'JetBrains Mono',monospace}.gm-sheet th,.gm-sheet td{border:1px solid var(--bd);padding:8px 10px;text-align:left}.gm-sheet th{background:var(--sb);color:var(--tx)}.gm-practice-error{color:var(--er);margin:0}
@@ -326,6 +327,32 @@ function recordAndSyncAttempt(activityTitle,okCount,totalCount,xpEarned,startedA
     }catch(e){}
   }
   return rec;
+}
+
+// ===== Nút "Bài kiểm tra cuối kì" (trang thi-cuoi-ki.html) — chỉ hiện khi giáo viên đã mở bài thi cho khối này =====
+const THI_ENDPOINT="https://script.google.com/macros/s/AKfycbwApi8VQyVtH6Jg6slSJrnwDA7K6DYygaY1KGrFka74PT8bbpmIlEr1pO3COHan-O_sJQ/exec";
+let thiStatus=null,thiStatusAt=0;
+function getThiStatus(){
+  if(thiStatus&&Date.now()-thiStatusAt<30000)return thiStatus;
+  thiStatusAt=Date.now();
+  thiStatus=fetch(THI_ENDPOINT).then(r=>r.json()).catch(()=>({openGrades:[]}));
+  return thiStatus;
+}
+function addExamButton(box){
+  const grade=lop;
+  getThiStatus().then(st=>{
+    if(!box.isConnected||grade!==lop||!(st.openGrades||[]).includes(String(grade)))return;
+    const b=el("button","mode exam-mode");b.type="button";
+    b.append(el("span","ic","📝"),el("b",null,"Bài kiểm tra cuối kì"),el("span","mu","Thầy cô đã mở bài thi – làm bài chính thức"));
+    b.querySelector(".ic").setAttribute("aria-hidden","true");
+    b.onclick=()=>{
+      if(!ensureStudentIdentity())return;
+      // Truyền khối/lớp/tên qua sessionStorage (không đưa tên học sinh lên đường dẫn)
+      try{sessionStorage.setItem("UNIGO_THI_CK1_PREFILL",JSON.stringify({khoi:String(lop),lop:curClass,ten:curStudent}))}catch(e){}
+      location.href="thi-cuoi-ki.html";
+    };
+    box.prepend(b);
+  });
 }
 
 function clearIdentityError(){
@@ -560,6 +587,7 @@ function home(keep){
     });
     const hb=el("button","btn sec sm hist-btn","📊 Xem kết quả của em");hb.type="button";hb.onclick=historyPage;
     c3.append(g,hb);
+    addExamButton(g);
   }
   if(idLocked){
     const hi=el("div","row review-identity");
