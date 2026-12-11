@@ -1,0 +1,56 @@
+# Thi cuối kì 1 Tin học trên web — hướng dẫn cho giáo viên
+
+Trang thi: `GK1/thi-cuoi-ki.html`. Sau khi đẩy lên `main`, trang có ở
+https://dinhnguyenhnue.github.io/OntapTinhoc_GK1/thi-cuoi-ki.html
+
+Có đề khối 1–8 (lớp 1–2: 14 câu trắc nghiệm, 0,5 điểm/câu; lớp 3–8: 28 câu, 0,25 điểm/câu; mọi khối 3 câu tự luận). Học sinh chọn khối, lớp, tên rồi làm bài trong 35 phút (lớp 1–5) hoặc 45 phút (lớp 6–8); khối 1–3 hiển thị chữ to hơn. Bấm nộp (hoặc hết giờ) thì bài được gửi về Google Drive của thầy:
+
+- Google Sheet, trang `Bai_lam`: mỗi em một dòng (điểm trắc nghiệm, số câu đúng, bài tự luận, số lần rời trang, link file bài làm). Thầy gõ điểm tự luận vào cột G, cột H tự cộng tổng.
+- Trên Drive mọi thứ nằm trong một thư mục, mỗi lớp một thư mục con:
+  ```
+  Thi CK1 Tin học 2026-2027/
+  ├─ Thi CK1 Tin học 2026-2027 (file Sheet điểm, tự chuyển vào đây khi chạy caiDat)
+  ├─ Lớp 6A1/   6A1 - Nguyễn Văn A - Bài thi CK1 Tin học 6, …, TỔNG HỢP bài thi CK1 - Lớp 6A1
+  ├─ Lớp 7A1/
+  └─ Lớp 8A1/
+  ```
+- Google Docs: mỗi em một file trong thư mục lớp của em, gồm bảng đáp án đã chọn (✓/✗), bài tự luận nguyên văn, hướng dẫn chấm và chỗ ghi điểm.
+- Menu **Thi CK1 → Gộp bài cả lớp thành 1 file Docs**: tạo file "TỔNG HỢP bài thi CK1 - Lớp …", mỗi em một trang, để in.
+
+## Bản đang chạy (đã cài 11/12/2026, tài khoản dinhnguyenhnue)
+
+- Sheet: https://docs.google.com/spreadsheets/d/12zhthgWo-2aTF7XyisCaKVv2Gwrkslv_nNLa4Z9rsTY/edit
+- Thư mục Drive: https://drive.google.com/drive/folders/1sWaX0BD-kyfQhr6f2iXR1tSCocF6Un0B
+- Apps Script: dự án "Thi CK1 Tin học - lưu bài làm" (mở từ Sheet: Tiện ích → Apps Script)
+- URL nộp bài (đã gắn vào `DEFAULT_ENDPOINT` trong trang thi): https://script.google.com/macros/s/AKfycbwApi8VQyVtH6Jg6slSJrnwDA7K6DYygaY1KGrFka74PT8bbpmIlEr1pO3COHan-O_sJQ/exec
+- Bài nộp thử (xóa trước ngày thi): 3 dòng "Học Sinh Thử…" trong `Bai_lam`, các file Docs cùng tên và file "TỔNG HỢP…" trong `Lớp 6A1`, `Lớp 1A1`.
+
+## Cài đặt một lần (khi cần cài lại từ đầu)
+
+1. Tạo một Google Sheet mới, đặt tên ví dụ "Thi CK1 Tin học 2026-2027".
+2. Trong Sheet: **Tiện ích mở rộng → Apps Script**. Xóa mã có sẵn, dán toàn bộ nội dung tệp `Website_on_tap/Google_Apps_Script_Thi_CK1.gs`, bấm Lưu.
+3. Chọn hàm `caiDat` → **Chạy** → cấp quyền cho Sheets, Docs và Drive.
+4. **Triển khai → Tùy chọn triển khai mới → Ứng dụng web**. Thực thi với tư cách: *Tôi*; Người có quyền truy cập: *Bất kỳ ai*. Sao chép URL kết thúc bằng `/exec`.
+5. Đưa URL đó vào trang thi theo một trong hai cách:
+   - Dán vào hằng `DEFAULT_ENDPOINT` trong `GK1/thi-cuoi-ki.html` rồi đẩy lên web. Cách này dùng được cho mọi máy.
+   - Hoặc mở `thi-cuoi-ki.html?gv=1` trên từng máy, dán vào ô "Địa chỉ Apps Script", bấm **Lưu trên máy này** rồi **Kiểm tra kết nối**.
+
+## Ngày thi
+
+- Sau khi cài, bài thi đang **khóa**: học sinh mở trang cũng chưa thấy đề, vì đề nằm trong Apps Script chứ không nằm trên web.
+- Đến giờ thi: trong Sheet chọn **Thi CK1 → Mở bài thi**. Thi xong chọn **Khóa bài thi**.
+- Mỗi em chỉ nộp được một lần. Cho một em thi lại: xóa dòng của em đó trong `Bai_lam` (và file Docs nếu muốn).
+- Mất mạng lúc nộp: bài vẫn giữ trên máy, học sinh bấm **Thử nộp lại**. Nếu vẫn lỗi thì bấm **Tải bài về máy** để lưu ra tệp .txt.
+- Cột "Số lần rời trang" đếm số lần học sinh chuyển tab hoặc thu nhỏ cửa sổ.
+
+## Sửa đề, thêm khối
+
+Đề và đáp án lấy từ các tệp Word trong `Kiemtra_danhgia/Cuoi_ki_1_Tin_hoc/` (đề và đáp án lớp 6–8). Sau khi sửa tệp Word, hoặc khi có đề lớp 9 (đặt đúng tên `..._Lop_9.docx`), chạy:
+
+```powershell
+python scripts/build_thi_ck1_web.py
+```
+
+Lệnh này dựng lại `GK1/thi-ck1-data.js` (danh sách lớp và hình trong đề, nhúng sẵn để luôn hiện) và tệp `Google_Apps_Script_Thi_CK1.gs`. Dán lại tệp `.gs` vào Apps Script, rồi vào **Triển khai → Quản lý bản triển khai → ✏️ → Phiên bản: Phiên bản mới → Triển khai** (URL giữ nguyên). Khối 9 tự hiện ra khi có đề và có lớp 9 trong danh sách học sinh của trang ôn tập (`GRADE_CLASSES` trong `on-tap-tin-hoc-hk1.html`).
+
+> Không đặt tệp `.gs` vào thư mục `GK1`: thư mục này được đồng bộ công khai lên GitHub Pages, mà tệp `.gs` chứa đáp án.

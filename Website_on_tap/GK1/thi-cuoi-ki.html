@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kiểm tra cuối kì 1 – Tin học | UNIGO</title>
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--ink:#0f172a;--muted:#64748b;--line:#e2e8f0;--pri:#1d4ed8;--pri-soft:#eff4ff;--ok:#15803d;--warn:#b45309;--bad:#b91c1c;--r:14px}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;font-size:16px}
+button,input,select,textarea{font:inherit;color:inherit}
+.wrap{max-width:860px;margin:0 auto;padding:20px 16px 120px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+h1{font-size:1.45rem;margin:0 0 4px}
+.sub{color:var(--muted);margin:0 0 18px}
+label{display:block;font-weight:600;margin:14px 0 6px;font-size:.95rem}
+select,input[type=text],input[type=url]{width:100%;padding:11px 12px;border:1px solid #cbd5e1;border-radius:10px;background:#fff}
+select:focus,input:focus,textarea:focus{outline:2px solid #93c5fd;border-color:var(--pri)}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:10px;padding:11px 18px;font-weight:600;cursor:pointer;background:var(--pri);color:#fff}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.btn.ghost{background:#fff;color:var(--ink);border:1px solid #cbd5e1}
+.btn.big{width:100%;justify-content:center;padding:14px;margin-top:20px;font-size:1.05rem}
+.note{font-size:.9rem;color:var(--muted)}
+.err{color:var(--bad);font-weight:600;margin-top:12px}
+.rules{margin:18px 0 0;padding:14px 16px;background:var(--pri-soft);border-radius:10px;font-size:.93rem}
+.rules li{margin:3px 0}
+/* thanh trên khi làm bài */
+.bar{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:860px;margin:0 auto;padding:10px 16px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.who{font-weight:600;flex:1;min-width:180px}
+.who small{display:block;color:var(--muted);font-weight:500}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;font-size:1.15rem;padding:6px 12px;border-radius:8px;background:var(--pri-soft);color:var(--pri)}
+.timer.low{background:#fef2f2;color:var(--bad)}
+.prog{font-size:.9rem;color:var(--muted)}
+.nav{max-width:860px;margin:0 auto;padding:0 16px 10px;display:flex;flex-wrap:wrap;gap:5px}
+.nav a{width:32px;height:30px;display:grid;place-items:center;border:1px solid #cbd5e1;border-radius:7px;font-size:.8rem;text-decoration:none;color:var(--ink);background:#fff}
+.nav a.done{background:var(--pri);border-color:var(--pri);color:#fff}
+@media (max-width:640px){
+  .nav{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin}
+  .nav a{flex:0 0 auto}
+  .bar .in{gap:8px}
+  .q{scroll-margin-top:150px}
+}
+.sec{font-weight:700;margin:26px 0 10px;font-size:1.05rem}
+.q{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px;margin:12px 0;scroll-margin-top:120px}
+.q .qt{margin:0 0 12px;white-space:pre-line}
+.q .qt b{color:var(--pri)}
+.opt{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1px solid var(--line);border-radius:10px;margin:7px 0;cursor:pointer}
+.opt:hover{border-color:#93c5fd}
+.opt input{margin-top:4px;accent-color:var(--pri)}
+.opt.sel{border-color:var(--pri);background:var(--pri-soft)}
+.opt .k{font-weight:700;min-width:18px}
+figure{margin:12px 0;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:12px;text-align:center}
+figure img{max-width:100%;height:auto;border-radius:8px;cursor:zoom-in}
+figcaption{font-size:.9rem;color:var(--muted);margin-top:6px;font-style:italic}
+textarea{width:100%;min-height:170px;padding:12px;border:1px solid #cbd5e1;border-radius:10px;resize:vertical;line-height:1.5}
+.cnt{font-size:.8rem;color:var(--muted);text-align:right}
+.foot{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);z-index:5}
+.foot .in{max-width:860px;margin:0 auto;padding:10px 16px;display:flex;gap:12px;align-items:center;justify-content:space-between}
+.saved{font-size:.85rem;color:var(--muted)}
+dialog{border:0;border-radius:var(--r);padding:24px;max-width:440px;width:calc(100% - 32px)}
+dialog::backdrop{background:rgba(15,23,42,.5)}
+dialog h2{margin:0 0 8px;font-size:1.2rem}
+.row{display:flex;gap:10px;justify-content:flex-end;margin-top:18px;flex-wrap:wrap}
+.zoom{position:fixed;inset:0;background:rgba(15,23,42,.88);display:none;place-items:center;z-index:20;cursor:zoom-out;padding:16px}
+.zoom img{max-width:100%;max-height:100%;border-radius:8px;background:#fff}
+.result{text-align:center}
+.result .big{font-size:2.6rem;font-weight:800;color:var(--pri);margin:8px 0}
+.hidden{display:none!important}
+/* Khối 1–3: chữ to hơn cho dễ đọc */
+body.small .q{font-size:1.12rem}
+body.small .opt{padding:13px 14px}
+body.small .opt input{width:20px;height:20px}
+.gv{margin-top:18px;padding-top:14px;border-top:1px dashed #cbd5e1}
+</style>
+</head>
+<body>
+
+<!-- 1. Màn đăng nhập -->
+<section id="v-login" class="wrap">
+  <div class="card">
+    <h1>Kiểm tra cuối kì 1 – Tin học</h1>
+    <p class="sub">Trường Tiểu học &amp; THCS UNIGO · Năm học 2026 – 2027</p>
+    <label for="sel-grade">Khối</label>
+    <select id="sel-grade"></select>
+    <label for="sel-class">Lớp</label>
+    <select id="sel-class"></select>
+    <label for="sel-name">Họ và tên</label>
+    <select id="sel-name"></select>
+    <input id="inp-name" type="text" class="hidden" placeholder="Gõ đầy đủ họ và tên, có dấu" style="margin-top:8px" autocomplete="off">
+    <ul class="rules">
+      <li>Bài gồm phần trắc nghiệm và phần tự luận, làm trong <b id="r-min">45</b> phút. Hết giờ bài tự nộp.</li>
+      <li>Bài làm được lưu tự động trên máy, lỡ tải lại trang vẫn còn.</li>
+      <li>Mỗi em chỉ nộp <b>một lần</b>. Không chuyển sang tab hoặc cửa sổ khác: máy ghi lại số lần rời trang.</li>
+    </ul>
+    <div id="login-err" class="err hidden"></div>
+    <button id="btn-start" class="btn big">Bắt đầu làm bài</button>
+    <div id="gv-box" class="gv hidden">
+      <label for="inp-endpoint">Địa chỉ Apps Script (giáo viên)</label>
+      <input id="inp-endpoint" type="url" placeholder="https://script.google.com/macros/s/.../exec">
+      <div class="row" style="justify-content:flex-start">
+        <button id="btn-save-ep" class="btn ghost">Lưu trên máy này</button>
+        <button id="btn-test-ep" class="btn ghost">Kiểm tra kết nối</button>
+      </div>
+      <p id="ep-msg" class="note"></p>
+    </div>
+  </div>
+</section>
+
+<!-- 2. Làm bài -->
+<section id="v-exam" class="hidden">
+  <div class="bar">
+    <div class="in">
+      <div class="who"><span id="b-name"></span><small id="b-class"></small></div>
+      <span class="prog" id="b-prog"></span>
+      <span class="timer" id="b-timer">45:00</span>
+    </div>
+    <nav class="nav" id="b-nav" aria-label="Chuyển nhanh tới câu"></nav>
+  </div>
+  <div class="wrap" id="paper"></div>
+  <div class="foot"><div class="in">
+    <span class="saved" id="saved">Đã lưu trên máy</span>
+    <button class="btn" id="btn-submit">Nộp bài</button>
+  </div></div>
+</section>
+
+<!-- 3. Kết quả -->
+<section id="v-done" class="wrap hidden">
+  <div class="card result">
+    <h1>Em đã nộp bài</h1>
+    <p class="sub" id="d-who"></p>
+    <div id="d-score"></div>
+    <p class="note">Phần tự luận thầy cô sẽ chấm sau.</p>
+  </div>
+</section>
+
+<dialog id="dlg">
+  <h2 id="dlg-t"></h2>
+  <div id="dlg-b"></div>
+  <div class="row" id="dlg-r"></div>
+</dialog>
+<div class="zoom" id="zoom"><img alt=""></div>
+
+<script src="thi-ck1-data.js"></script>
+<script>
+"use strict";
+// Dán URL /exec của Apps Script vào đây để mọi máy dùng chung (hoặc lưu từng máy qua ?gv=1).
+const DEFAULT_ENDPOINT = "https://script.google.com/macros/s/AKfycbwApi8VQyVtH6Jg6slSJrnwDA7K6DYygaY1KGrFka74PT8bbpmIlEr1pO3COHan-O_sJQ/exec";
+const EP_KEY = "UNIGO_THI_CK1_ENDPOINT";
+const D = window.THI_CK1;
+const $ = s => document.querySelector(s);
+const OTHER = "__khac__";
+let S = null;          // trạng thái bài làm
+let exam = null, tick = null, submitting = false;
+
+const endpoint = () => (localStorage.getItem(EP_KEY) || DEFAULT_ENDPOINT).trim();
+const draftKey = (cls, name) => "UNIGO_THI_CK1_" + cls + "_" + name.trim().toLowerCase();
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+/* ---------- Đăng nhập ---------- */
+function fillGrades() {
+  const g = $("#sel-grade");
+  g.innerHTML = Object.keys(D.gradeClasses).map(k => {
+    const ok = D.exams[k] && D.gradeClasses[k].length;
+    return `<option value="${k}" ${ok ? "" : "disabled"}>Khối ${k}${ok ? "" : " (chưa có đề)"}</option>`;
+  }).join("");
+  const first = Object.keys(D.exams).find(k => D.gradeClasses[k].length);
+  if (first) g.value = first;
+  fillClasses();
+}
+function fillClasses() {
+  const k = $("#sel-grade").value;
+  $("#sel-class").innerHTML = (D.gradeClasses[k] || []).map(c => `<option>${c}</option>`).join("");
+  $("#r-min").textContent = (D.exams[k] || {}).minutes || 45;
+  fillNames();
+}
+function fillNames() {
+  const names = (D.rosters[$("#sel-class").value] || []).slice().sort((a, b) => a.split(" ").pop().localeCompare(b.split(" ").pop(), "vi"));
+  $("#sel-name").innerHTML = `<option value="">— Chọn tên em —</option>` +
+    names.map(n => `<option>${esc(n)}</option>`).join("") + `<option value="${OTHER}">Tên em không có trong danh sách…</option>`;
+  toggleOther();
+}
+function toggleOther() { $("#inp-name").classList.toggle("hidden", $("#sel-name").value !== OTHER); }
+function chosenName() {
+  const v = $("#sel-name").value;
+  return (v === OTHER ? $("#inp-name").value : v).normalize("NFC").trim().replace(/\s+/g, " ");
+}
+function loginErr(m) { const e = $("#login-err"); e.textContent = m; e.classList.toggle("hidden", !m); }
+
+async function start() {
+  const grade = $("#sel-grade").value, cls = $("#sel-class").value, name = chosenName();
+  if (!D.exams[grade]) return loginErr("Khối này chưa có đề.");
+  if (!name || name.split(" ").length < 2) return loginErr("Em chọn tên trong danh sách hoặc gõ đầy đủ họ và tên.");
+  if (!endpoint()) return loginErr("Máy này chưa được cài địa chỉ nộp bài. Em báo thầy cô nhé.");
+  loginErr("");
+  const btn = $("#btn-start"); btn.disabled = true; btn.textContent = "Đang kiểm tra…";
+  try {
+    const r = await fetch(endpoint() + "?action=check&cls=" + encodeURIComponent(cls) + "&name=" + encodeURIComponent(name)).then(r => r.json());
+    if (!r.open) throw new Error("Thầy cô chưa mở bài kiểm tra.");
+    if (r.submitted) throw new Error("Em đã nộp bài lúc " + r.time + ". Nếu cần làm lại, báo thầy cô.");
+    // Đề chỉ lấy về khi thầy cô đã mở bài thi; giữ trong máy để mất mạng giữa giờ vẫn làm tiếp được
+    const ex = await fetch(endpoint() + "?action=exam&grade=" + encodeURIComponent(grade)).then(r => r.json());
+    if (!ex.ok) throw new Error(ex.error);
+    exam = ex.exam;
+  } catch (e) {
+    btn.disabled = false; btn.textContent = "Bắt đầu làm bài";
+    return loginErr(e instanceof TypeError ? "Không kết nối được máy chủ nộp bài. Kiểm tra mạng rồi thử lại." : e.message);
+  }
+  const saved = JSON.parse(localStorage.getItem(draftKey(cls, name)) || "null");
+  S = saved && saved.grade === grade ? saved : {
+    grade, cls, name, startedAt: Date.now(), leaves: 0,
+    answers: Array(exam.items.filter(i => i.type === "mc").length).fill(""),
+    essays: Array(exam.essays.length).fill("")
+  };
+  renderExam(); save();
+  $("#v-login").classList.add("hidden"); $("#v-exam").classList.remove("hidden");
+  window.scrollTo(0, 0);
+  tick = setInterval(updateTimer, 1000); updateTimer();
+}
+
+/* ---------- Đề ---------- */
+const figHtml = f => `<figure><img src="${esc((D.images || {})[f.src] || f.src)}" alt="${esc(f.caption)}" loading="lazy"><figcaption>${esc(f.caption)}</figcaption></figure>`;
+function renderExam() {
+  document.body.classList.toggle("small", Number(S.grade) <= 3);
+  $("#b-name").textContent = S.name;
+  $("#b-class").textContent = "Lớp " + S.cls + " · " + exam.title;
+  let h = `<div class="sec">${esc(exam.tnHeading || "PHẦN I. TRẮC NGHIỆM")}</div>`;
+  let mi = 0;
+  for (const it of exam.items) {
+    if (it.type === "fig") {
+      h += figHtml(it);
+      continue;
+    }
+    const idx = mi++;
+    h += `<div class="q" id="q${idx + 1}"><p class="qt"><b>Câu ${it.n}.</b> ${esc(it.q)}</p>` +
+      it.opts.map((o, j) => {
+        const k = "ABCD"[j], sel = S.answers[idx] === k;
+        return `<label class="opt${sel ? " sel" : ""}"><input type="radio" name="m${idx}" value="${k}" ${sel ? "checked" : ""} data-i="${idx}"><span class="k">${k}.</span><span>${esc(o)}</span></label>`;
+      }).join("") + `</div>`;
+  }
+  h += `<div class="sec">${esc(exam.tlHeading || "PHẦN II. TỰ LUẬN")}</div>`;
+  exam.essays.forEach((e, i) => {
+    h += (e.figs || []).map(figHtml).join("") + `<div class="q" id="t${i + 1}"><p class="qt"><b>Câu ${e.n} (${String(e.points).replace(".", ",")} điểm).</b> ${esc(e.q)}</p>` +
+      `<textarea data-e="${i}" placeholder="Em viết câu trả lời vào đây…" spellcheck="false">${esc(S.essays[i])}</textarea><div class="cnt" id="c${i}"></div></div>`;
+  });
+  $("#paper").innerHTML = h;
+  const nav = S.answers.map((_, i) => `<a href="#q${i + 1}" id="n${i}">${i + 1}</a>`).join("") +
+    exam.essays.map((_, i) => `<a href="#t${i + 1}" id="nt${i}" style="width:auto;padding:0 8px">TL${i + 1}</a>`).join("");
+  $("#b-nav").innerHTML = nav;
+  exam.essays.forEach((_, i) => countWords(i));
+  updateProg();
+}
+function countWords(i) {
+  const n = (S.essays[i].trim().match(/\S+/g) || []).length;
+  $("#c" + i).textContent = n + " chữ";
+}
+function updateProg() {
+  const done = S.answers.filter(Boolean).length, tl = S.essays.filter(s => s.trim()).length;
+  $("#b-prog").textContent = `Trắc nghiệm ${done}/${S.answers.length} · Tự luận ${tl}/${S.essays.length}`;
+  S.answers.forEach((a, i) => $("#n" + i).classList.toggle("done", !!a));
+  S.essays.forEach((s, i) => $("#nt" + i).classList.toggle("done", !!s.trim()));
+}
+let saveT = null;
+function save() {
+  localStorage.setItem(draftKey(S.cls, S.name), JSON.stringify(S));
+  $("#saved").textContent = "Đã lưu trên máy lúc " + new Date().toLocaleTimeString("vi-VN", {hour: "2-digit", minute: "2-digit", second: "2-digit"});
+}
+function remaining() { return exam.minutes * 60 - Math.floor((Date.now() - S.startedAt) / 1000); }
+function updateTimer() {
+  const r = Math.max(0, remaining());
+  const t = $("#b-timer");
+  t.textContent = String(Math.floor(r / 60)).padStart(2, "0") + ":" + String(r % 60).padStart(2, "0");
+  t.classList.toggle("low", r <= 300);
+  if (r <= 0) { clearInterval(tick); submit(true); }
+}
+
+/* ---------- Nộp ---------- */
+function dialog(title, body, buttons) {
+  $("#dlg-t").textContent = title; $("#dlg-b").innerHTML = body;
+  const row = $("#dlg-r"); row.innerHTML = "";
+  buttons.forEach(([txt, cls, fn]) => {
+    const b = document.createElement("button"); b.className = "btn " + (cls || ""); b.textContent = txt;
+    b.onclick = () => { if (fn() !== false) $("#dlg").close(); }; row.appendChild(b);
+  });
+  if (!$("#dlg").open) $("#dlg").showModal();
+}
+function askSubmit() {
+  const miss = S.answers.map((a, i) => a ? 0 : i + 1).filter(Boolean);
+  const emptyTl = S.essays.map((s, i) => s.trim() ? 0 : i + 1).filter(Boolean);
+  let b = "<p>Nộp rồi thì không sửa được nữa.</p>";
+  if (miss.length) b += `<p class="err">Còn ${miss.length} câu trắc nghiệm chưa chọn: ${miss.join(", ")}.</p>`;
+  if (emptyTl.length) b += `<p class="err">Còn câu tự luận bỏ trống: ${emptyTl.map(n => "TL" + n).join(", ")}.</p>`;
+  dialog("Em chắc chắn nộp bài?", b, [["Làm tiếp", "ghost", () => {}], ["Nộp bài", "", () => { submit(false); }]]);
+}
+async function submit(auto) {
+  if (submitting) return;
+  submitting = true; clearInterval(tick);
+  const btn = $("#btn-submit"); btn.disabled = true; btn.textContent = "Đang nộp…";
+  S.submittedAt = Date.now(); save();
+  dialog(auto ? "Hết giờ – đang nộp bài" : "Đang nộp bài…", "<p>Em chờ một chút, đừng đóng trang.</p>", []);
+  const payload = { grade: S.grade, cls: S.cls, name: S.name, answers: S.answers, essays: S.essays,
+    leaves: S.leaves, timeSpent: Math.round((S.submittedAt - S.startedAt) / 1000) };
+  try {
+    // text/plain để trình duyệt không gửi yêu cầu OPTIONS (Apps Script không trả lời OPTIONS)
+    const r = await fetch(endpoint(), { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(payload) }).then(r => r.json());
+    if (!r.ok && !r.duplicate) throw new Error(r.error || "Lỗi không rõ");
+    $("#dlg").close();
+    localStorage.removeItem(draftKey(S.cls, S.name));
+    localStorage.setItem("UNIGO_THI_CK1_DA_NOP_" + S.cls + "_" + S.name, JSON.stringify(payload));
+    $("#v-exam").classList.add("hidden"); $("#v-done").classList.remove("hidden");
+    $("#d-who").textContent = S.name + " · Lớp " + S.cls;
+    $("#d-score").innerHTML = r.duplicate
+      ? `<p class="err">${esc(r.error)}</p>`
+      : `<p>Trắc nghiệm đúng</p><div class="big">${r.correct}/${r.total}</div><p>Điểm trắc nghiệm: <b>${String(r.mcScore).replace(".", ",")}</b></p>`;
+    window.scrollTo(0, 0);
+  } catch (e) {
+    submitting = false; btn.disabled = false; btn.textContent = "Nộp lại";
+    dialog("Chưa nộp được", `<p>${esc(e instanceof TypeError ? "Mất kết nối tới máy chủ nộp bài" : e.message)}.</p><p>Bài làm vẫn được giữ trên máy. Em bấm <b>Thử nộp lại</b>; nếu vẫn lỗi, báo thầy cô và bấm <b>Tải bài về máy</b>.</p>`,
+      [["Tải bài về máy", "ghost", () => { download(payload); return false; }], ["Thử nộp lại", "", () => { setTimeout(() => submit(false)); }]]);
+  }
+}
+function download(p) {
+  const txt = `BÀI LÀM CK1 TIN HỌC ${p.grade}\nHọ tên: ${p.name}\nLớp: ${p.cls}\n\nTRẮC NGHIỆM\n` +
+    p.answers.map((a, i) => `Câu ${i + 1}: ${a || "-"}`).join("\n") + "\n\nTỰ LUẬN\n" +
+    p.essays.map((e, i) => `Câu ${i + 1}:\n${e}`).join("\n\n") + "\n\n" + JSON.stringify(p);
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([txt], { type: "text/plain;charset=utf-8" }));
+  a.download = `${p.cls}_${p.name.replace(/\s+/g, "_")}_CK1.txt`; a.click();
+}
+
+/* ---------- Sự kiện ---------- */
+$("#sel-grade").onchange = fillClasses;
+$("#sel-class").onchange = fillNames;
+$("#sel-name").onchange = toggleOther;
+$("#btn-start").onclick = start;
+$("#btn-submit").onclick = askSubmit;
+$("#paper").addEventListener("change", e => {
+  const i = e.target.dataset.i; if (i === undefined) return;
+  S.answers[i] = e.target.value; save(); updateProg();
+  e.target.closest(".q").querySelectorAll(".opt").forEach(l => l.classList.toggle("sel", l.contains(e.target)));
+});
+$("#paper").addEventListener("input", e => {
+  const i = e.target.dataset.e; if (i === undefined) return;
+  S.essays[i] = e.target.value; countWords(i); updateProg();
+  clearTimeout(saveT); saveT = setTimeout(save, 600);
+});
+$("#paper").addEventListener("click", e => {
+  if (e.target.tagName !== "IMG") return;
+  const z = $("#zoom"); z.querySelector("img").src = e.target.src; z.style.display = "grid";
+});
+$("#zoom").onclick = () => { $("#zoom").style.display = "none"; };
+document.addEventListener("visibilitychange", () => {
+  if (document.hidden && S && !submitting && !$("#v-exam").classList.contains("hidden")) { S.leaves++; save(); }
+});
+window.addEventListener("beforeunload", e => {
+  if (S && !submitting && !$("#v-exam").classList.contains("hidden")) { e.preventDefault(); e.returnValue = ""; }
+});
+
+/* ---------- Giáo viên: ?gv=1 ---------- */
+if (new URLSearchParams(location.search).has("gv")) {
+  $("#gv-box").classList.remove("hidden");
+  $("#inp-endpoint").value = endpoint();
+  $("#btn-save-ep").onclick = () => { localStorage.setItem(EP_KEY, $("#inp-endpoint").value.trim()); $("#ep-msg").textContent = "Đã lưu trên máy này."; };
+  $("#btn-test-ep").onclick = async () => {
+    $("#ep-msg").textContent = "Đang kiểm tra…";
+    try {
+      const r = await fetch($("#inp-endpoint").value.trim()).then(r => r.json());
+      $("#ep-msg").textContent = `Kết nối được. Nộp bài: ${r.open ? "đang mở" : "đang khóa"}. Có đáp án khối: ${(r.grades || []).join(", ")}.`;
+    } catch (e) { $("#ep-msg").textContent = "Không kết nối được: " + e.message; }
+  };
+}
+fillGrades();
+</script>
+</body>
+</html>
