@@ -53,7 +53,7 @@ jobs:
           mkdir -p "$RUNNER_TEMP/gk1-public"
           # Chỉ xuất các file web chạy trên GitHub Pages. Khi thêm tài nguyên mới,
           # thêm tên file vào đây để phát hành cùng HTML.
-          cp "$source_dir"/{index.html,on-tap-tin-hoc-hk1.html,adventure-games.css,matching-game.css} \
+          cp "$source_dir"/{index.html,on-tap-tin-hoc-hk1.html,adventure-games.css,matching-game.css,thi-cuoi-ki.html,thi-ck1-data.js} \
             "$RUNNER_TEMP/gk1-public/"
 
       - name: Update deployment repository
@@ -79,7 +79,7 @@ jobs:
           source_sha=$(git rev-parse --short HEAD)
           git clone --depth 1 --branch main git@github.com:dinhnguyenhnue/OntapTinhoc_GK1.git "$target"
           cp "$RUNNER_TEMP/gk1-public/"* "$target/"
-          git -C "$target" add -- index.html on-tap-tin-hoc-hk1.html adventure-games.css matching-game.css
+          git -C "$target" add -- index.html on-tap-tin-hoc-hk1.html adventure-games.css matching-game.css thi-cuoi-ki.html thi-ck1-data.js
           if git -C "$target" diff --cached --quiet; then
             echo "Kho triển khai đã có đầy đủ nội dung từ UNIGO@$source_sha."
             exit 0
