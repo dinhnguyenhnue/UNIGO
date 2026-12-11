@@ -23,7 +23,8 @@ Có đề khối 1–8 (lớp 1–2: 14 câu trắc nghiệm, 0,5 điểm/câu; 
 - Thư mục Drive: https://drive.google.com/drive/folders/1sWaX0BD-kyfQhr6f2iXR1tSCocF6Un0B
 - Apps Script: dự án "Thi CK1 Tin học - lưu bài làm" (mở từ Sheet: Tiện ích → Apps Script)
 - URL nộp bài (đã gắn vào `DEFAULT_ENDPOINT` trong trang thi): https://script.google.com/macros/s/AKfycbwApi8VQyVtH6Jg6slSJrnwDA7K6DYygaY1KGrFka74PT8bbpmIlEr1pO3COHan-O_sJQ/exec
-- Bài nộp thử (xóa trước ngày thi): 3 dòng "Học Sinh Thử…" trong `Bai_lam`, các file Docs cùng tên và file "TỔNG HỢP…" trong `Lớp 6A1`, `Lớp 1A1`.
+- Bài nộp thử (xóa trước ngày thi): 4 dòng "Học Sinh Thử…" trong `Bai_lam` (6A1 ×2, 1A1, 8A1), các file Docs cùng tên và file "TỔNG HỢP…" trong `Lớp 6A1`, `Lớp 1A1`, `Lớp 8A1`.
+- Mật khẩu giáo viên hiện là mật khẩu thử do Claude đặt — đổi qua **Thi CK1 → Đặt mật khẩu giáo viên**.
 
 ## Cài đặt một lần (khi cần cài lại từ đầu)
 
