@@ -2,6 +2,11 @@
 
 > Sổ chung giữa Claude, Antigravity, Codex. Đọc hết trước khi làm. Theo skill `ban-giao`. Quy tắc gốc của repo: `D:\UNIGO\.agents\AGENTS.md` (sổ này không chép lại).
 
+## Liên kết
+- id: viec/unigo
+- dùng: file/D:\UNIGO\.agents\AGENTS.md, file/D:\UNIGO\.agents\skills
+- sinh ra: file/D:\UNIGO\KHBD_Tin_học, file/D:\UNIGO\Website_on_tap
+
 ## Trạng thái hiện tại
 - Cập nhật: 2026-12-08 20:25 bởi Claude (tổng hợp từ git log và các phiên Claude/Codex 01–08/12).
 - Mục tiêu: KHBD + slide Tin học cho trường TH&THCS UNIGO; website ôn tập HK1 cho học sinh lớp 3–8.
@@ -11,10 +16,11 @@
 - 2026-12-11 (Claude): Trang **thi cuối kì 1 trực tuyến** lớp 6–8 `Website_on_tap/GK1/thi-cuoi-ki.html` + Apps Script `Website_on_tap/Google_Apps_Script_Thi_CK1.gs` (lưu vào Sheet `Bai_lam` + mỗi học sinh 1 file Docs trên Drive, menu gộp bài cả lớp). Đề/đáp án sinh từ docx bằng `scripts/build_thi_ck1_web.py` (mẫu `scripts/thi_ck1_apps_script.template.gs`). Câu hỏi + đáp án chỉ nằm trong Apps Script, phát cho trang khi GV bấm "Mở bài thi". Hướng dẫn: `Website_on_tap/HUONG_DAN_THI_CK1.md`. Đã đẩy lên `main` (`ab375c8d`, `5c6ea5f2` thêm thi-cuoi-ki.html + thi-ck1-data.js vào danh sách phát hành của `publish-gk1.yml`); trực tuyến: https://dinhnguyenhnue.github.io/OntapTinhoc_GK1/thi-cuoi-ki.html (đang khóa, đã kiểm tra). Chưa có đề lớp 9 và trường chưa có lớp 9. 2026-12-11 23:20: mở rộng khối 1–8 (thời gian 35/45 phút đọc từ đề, hình tự luận lớp 1–2 gắn vào câu, chữ to khối 1–3). ĐÃ CÀI THẬT trên Drive dinhnguyenhnue: Sheet `12zhthgWo-2aTF7XyisCaKVv2Gwrkslv_nNLa4Z9rsTY`, URL /exec gắn vào `DEFAULT_ENDPOINT`; đã nộp thử lớp 6 (23/28 → 5,75), lớp 1 (14/14 → 7), chặn nộp trùng, gộp lớp 6A1, cột Tổng dùng `;` (Sheet vi_VN) — đều đạt; bài thi đang KHÓA. Còn 3 dòng + Docs "Học Sinh Thử…" cần xóa trước ngày thi. Cập nhật mã: dán `Google_Apps_Script_Thi_CK1.gs` (trình duyệt lấy từ máy chủ tạm 127.0.0.1 + `monaco.editor.getModels()[0].setValue`) rồi Phiên bản mới. Hình trong đề nhúng data URI vào `thi-ck1-data.js` (bản dùng thư mục `thi-ck1-img/` bị vỡ hình khi mở ngoài thư mục); `caiDat` chuyển file Sheet vào thư mục thi và tạo sẵn thư mục từng lớp.
 - 2026-12-11 23:45 (Claude): Mở/khóa bài thi THEO KHỐI: Apps Script (bản triển khai 4) lưu `MO_KHOI`, lệnh `{admin:"setOpen"|"status", pass}` kiểm tra mật khẩu băm `MAT_KHAU_GV` (đặt qua menu Sheet), chặn sau 8 lần sai/15 phút. Trang `thi-cuoi-ki.html?gv=1` có bảng giáo viên; trang ôn tập có nút "📝 Bài kiểm tra cuối kì" chỉ hiện khi khối đang mở (`addExamButton`, truyền khối/lớp/tên qua sessionStorage `UNIGO_THI_CK1_PREFILL`). Đã thử thật: mở khối 6 → 6A1 thấy nút, 7A1 không; đã khóa lại. Mật khẩu hiện là mật khẩu THỬ do Claude đặt — thầy cần đổi qua menu Sheet.
 - 2026-12-11 23:48 (Claude): Thử toàn bộ trên link thật GitHub Pages: bảng GV mở khối 8 → trang ôn tập 8A1 hiện nút → trang thi điền sẵn → nộp 26/28 = 6,5 → Sheet dòng 5 + Docs đúng → Khóa tất cả → nút biến mất. Đều đạt; đang khóa hết.
+- 2026-12-13 (Claude): Thêm lối vào bảng mở/khóa thi CK1: nút xanh "📝 Mở/Khóa bài thi CK1" trong Trung tâm quản trị GV của `index.html` (cả bản sao `trang_n_t_p_tin_h_c_unigo.html`), và liên kết nhỏ "Giáo viên: mở/khóa bài thi" dưới nút Bắt đầu trên `thi-cuoi-ki.html` (dẫn tới `?gv=1`, mật khẩu vẫn do Apps Script kiểm tra).
 - Đang chạy nền: không có. Đang chặn bởi: không có.
 
 ## Việc tiếp theo
-- [ ] Bỏ trò Ghép cột (`gMatch`), Đại chiến robot thay vào vị trí số 5 trong `GT` (mặc định Màn 6) — chưa commit.
+- [x] Bỏ trò Ghép cột, Đại chiến robot thay vào vị trí số 5 trong `GT` (mặc định Màn 6) → `366207cc`; giảm độ khó robot → `0b89f79c` (đã đẩy, đã chơi thử trên GitHub Pages).
 - [ ] `Website_on_tap/tests/verify-review-games.cjs` hỏng từ trước (tìm nút "Câu cá" ở menu chính đã bị bỏ) — cần cập nhật bộ kiểm thử.
 - [ ] Phần mã cũ "Ôn theo trạm" trong trang GK1 còn để nguyên (đã ẩn khỏi menu) — chỉ xoá khi người dùng đồng ý.
 

@@ -101,6 +101,7 @@ body.small .opt input{width:20px;height:20px}
     </ul>
     <div id="login-err" class="err hidden"></div>
     <button id="btn-start" class="btn big">Bắt đầu làm bài</button>
+    <p id="gv-entry" style="text-align:center;margin:14px 0 0"><a href="?gv=1" style="color:#64748b;font-size:.85rem">👨‍🏫 Giáo viên: mở/khóa bài thi</a></p>
     <div id="gv-box" class="gv hidden">
       <h2 class="gv-h">Bảng điều khiển giáo viên</h2>
       <div id="adm-login" class="row" style="justify-content:flex-start;margin-top:0">
@@ -382,6 +383,7 @@ window.addEventListener("beforeunload", e => {
 /* ---------- Giáo viên: ?gv=1 ---------- */
 if (new URLSearchParams(location.search).has("gv")) {
   $("#gv-box").classList.remove("hidden");
+  $("#gv-entry").classList.add("hidden");
   $("#inp-endpoint").value = endpoint();
   $("#btn-save-ep").onclick = () => { localStorage.setItem(EP_KEY, $("#inp-endpoint").value.trim()); $("#ep-msg").textContent = "Đã lưu trên máy này."; };
   $("#btn-test-ep").onclick = async () => {
