@@ -51,6 +51,21 @@ Cách khác: trong Sheet chọn **Thi CK1 → Mở/Khóa bài thi tất cả cá
 - Mất mạng lúc nộp: bài vẫn giữ trên máy, học sinh bấm **Thử nộp lại**. Nếu vẫn lỗi thì bấm **Tải bài về máy** để lưu ra tệp .txt.
 - Cột "Số lần rời trang" đếm số lần học sinh chuyển tab hoặc thu nhỏ cửa sổ.
 
+## Chấm tự luận bằng AI (Gemini)
+
+**Một lần:**
+1. Lấy khóa miễn phí ở https://aistudio.google.com/apikey → **Create API key** → sao chép.
+2. Trong Sheet (tải lại trang để hiện menu mới) chọn **Thi CK1 → Đặt khóa Gemini API** → bấm **Cho phép** khi Google hỏi quyền → dán khóa → OK.
+
+**Sau mỗi đợt thi:** chọn **Thi CK1 → Chấm tự luận bằng AI (các bài chưa chấm)**.
+- AI chấm theo hướng dẫn chấm trong file đáp án, từng câu, bội số 0,25 điểm, không trừ lỗi chính tả.
+- Kết quả ghi vào **cột Q "Điểm TL (AI đề xuất)"** và **cột R "Nhận xét AI"** (điểm từng câu + nhận xét).
+- Đây chỉ là điểm ĐỀ XUẤT. Thầy cô xem lại, rồi nhập điểm chính thức vào **cột G** (cột Tổng điểm tự cộng).
+- Mỗi lần chạy tối đa khoảng 4,5 phút. Còn bài chưa chấm thì chạy lại lệnh, AI chỉ chấm bài có cột Q trống.
+- Bài lỗi (mạng, hết hạn mức miễn phí) ghi "Lỗi AI: …" ở cột R; chạy lại là thử lại.
+- Chỉ gửi nội dung bài làm, không gửi họ tên học sinh. Khóa miễn phí: Google có thể dùng dữ liệu để cải thiện mô hình.
+- Đổi mô hình: Apps Script → Cài đặt dự án → Thuộc tính tập lệnh → `GEMINI_MODEL` (mặc định `gemini-flash-latest`).
+
 ## Sửa đề, thêm khối
 
 Đề và đáp án lấy từ các tệp Word trong `Kiemtra_danhgia/Cuoi_ki_1_Tin_hoc/` (đề và đáp án lớp 6–8). Sau khi sửa tệp Word, hoặc khi có đề lớp 9 (đặt đúng tên `..._Lop_9.docx`), chạy:
