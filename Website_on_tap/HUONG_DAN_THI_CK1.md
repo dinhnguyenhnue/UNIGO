@@ -50,6 +50,12 @@ Cách khác: trong Sheet chọn **Thi CK1 → Mở/Khóa bài thi tất cả cá
 - Mỗi em chỉ nộp được một lần. Cho một em thi lại: xóa dòng của em đó trong `Bai_lam` (và file Docs nếu muốn).
 - Mất mạng lúc nộp: bài vẫn giữ trên máy, học sinh bấm **Thử nộp lại**. Nếu vẫn lỗi thì bấm **Tải bài về máy** để lưu ra tệp .txt.
 - Cột "Số lần rời trang" đếm số lần học sinh chuyển tab hoặc thu nhỏ cửa sổ.
+- **Khung trả lời tự luận:** mỗi câu có dòng "✍️ Cách trả lời" và ô riêng cho từng ý.
+  - Câu nối (lớp 1 câu 1, lớp 6 câu 1) và câu sắp xếp (lớp 1 câu 2) có ô chọn sẵn.
+  - Câu điều khiển Robot (lớp 1 câu 3) có nút bấm lệnh.
+  - Trang tự ghép các ô thành bài viết dạng "Nhãn: câu trả lời" để lưu vào Sheet, file Docs và cho AI chấm.
+  - Muốn sửa khung thì sửa `scripts/thi_ck1_ui.py`, chạy lại lệnh dựng đề (mục "Sửa đề, thêm khối").
+- **Nộp xong:** học sinh thấy điểm trắc nghiệm, nút **🔍 Xem lại bài trắc nghiệm** (đánh dấu câu đúng/sai em đã chọn, lọc "Chỉ xem câu sai") và nút **← Về trang ôn tập**. Trang không hiện đáp án đúng, vì lớp khác cùng khối có thể chưa thi; thầy cô chữa sau khi cả khối thi xong.
 
 ## Chấm tự luận bằng AI (Gemini)
 

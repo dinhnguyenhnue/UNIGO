@@ -16,6 +16,8 @@ from pathlib import Path
 import docx
 from docx.table import Table
 from docx.text.paragraph import Paragraph
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from thi_ck1_ui import UI
 
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "Kiemtra_danhgia" / "Cuoi_ki_1_Tin_hoc"
@@ -167,6 +169,9 @@ def main():
         meta, items, essays = parse_de(g)
         n_mc = sum(1 for i in items if i["type"] == "mc")
         key, rub = parse_dap_an(g, n_mc, len(essays))
+        for e in essays:  # khung trả lời (ô chọn, ô từng ý) — xem scripts/thi_ck1_ui.py
+            ui = UI.get(str(g), {}).get(e["n"])
+            if ui: e["ui"] = ui
         exams[str(g)] = {**meta, "items": items, "essays": essays}
         keys[str(g)] = key
         rubrics[str(g)] = [{"n": e["n"], "points": e["points"], "q": e["q"], "rubric": r} for e, r in zip(essays, rub)]

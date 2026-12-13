@@ -200,7 +200,9 @@ function doPost(e) {
     sh.appendRow(row);
     var r = sh.getLastRow();
     setTotalFormula_(sh, r);
-    return json_({ ok: true, mcScore: mcScore, correct: correct, total: key.length });
+    // marks: câu nào đúng/sai để học sinh xem lại; không gửi đáp án đúng (lớp khác cùng khối có thể chưa thi)
+    var marks = key.split("").map(function (k, i) { return answers[i] === k; });
+    return json_({ ok: true, mcScore: mcScore, correct: correct, total: key.length, marks: marks });
   } catch (err) {
     return json_({ ok: false, error: String(err) });
   } finally {

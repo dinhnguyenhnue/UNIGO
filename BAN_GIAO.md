@@ -24,6 +24,13 @@
 - 2026-12-13 (Claude): Gemini chấm tự luận trong Sheet: menu "Chấm tự luận bằng AI" (`chamTuLuanAI`) + "Đặt khóa Gemini API" (`datKhoaGemini`, thuộc tính `GEMINI_KEY`); ghi cột Q (điểm đề xuất), R (nhận xét); GV duyệt rồi nhập cột G. Đã lưu mã lên Apps Script (chưa cần triển khai lại web app). Thử giả lập 12/12 + 23/23 đạt. CHỜ thầy dán khóa API → rồi chấm thử bài 8A1 (dòng 2) và so với cách thầy chấm.
 - 2026-12-13 22:53 (Claude): Thầy đã dán khóa. Chấm thật bài 8A1 3 lần đều 2/3 (câu 1: 1; câu 2: 0,5; câu 3: 0,5), nhận xét bám hướng dẫn chấm. Lần đầu mất 145 giây vì `gemini-flash-latest` trả 503 (quá tải) và mã chờ 15–30 giây mỗi lần thử → sửa `geminiJson_`: 503/429 thì đổi ngay sang `gemini-flash-lite-latest`, rồi `gemini-2.5-flash`, chỉ chờ 2 giây; có `console.log` mã HTTP và thời gian. Bình thường ~20 giây/bài, mỗi lần chạy ~12–13 bài. Giả lập 14/14 + 23/23. Đã lưu lên Apps Script. Thầy đã tự đổi mật khẩu GV (thấy `datMatKhauGV` 22:44).
 - 2026-12-13 23:00 (Claude): Theo yêu cầu thầy, đã dọn bài thi thử: xóa dòng 8A1 trong `Bai_lam` (Sheet giờ chỉ còn tiêu đề) và chuyển 6 file Docs vào thùng rác Drive (8A1 ×2, 6A1 ×2, 1A1, "TỔNG HỢP bài thi CK1 - Lớp 6A1"). Thư mục lớp rỗng giữ nguyên.
+- 2026-12-13 23:20 (Claude): Trang thi theo góp ý thầy.
+  - Tự luận có khung trả lời: hướng dẫn "Cách trả lời", ô chọn cho câu nối, sắp xếp, phân nhóm, nút lệnh cho câu Robot lớp 1, ô riêng từng ý.
+  - Khung đặt ở `scripts/thi_ck1_ui.py`, đi kèm đề trong `.gs`, không lộ ra `thi-ck1-data.js`.
+  - Trang ghép các ô thành chữ "Nhãn: trả lời", nên Sheet, Docs và AI chấm không đổi. Bài nháp cũ đã gõ tự do thì giữ ô tự do.
+  - Nộp xong có nút Xem lại bài trắc nghiệm (đúng/sai, không lộ đáp án; doPost trả `marks`) và Về trang ôn tập.
+  - Đã dán `.gs` và triển khai web app **phiên bản 5** (URL giữ nguyên), kiểm tra `?action=exam&grade=1` có `ui`.
+  - Thử giả lập: 25/25 + 14/14; bản xem trước dựng đủ 8 khối, thao tác chọn, nút lệnh, lưu nháp, nộp, xem lại đều đúng.
 - Đang chạy nền: không có. Đang chặn bởi: không có.
 
 ## Việc tiếp theo
