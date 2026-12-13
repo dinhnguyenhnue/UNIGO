@@ -17,6 +17,7 @@
 - 2026-12-11 23:45 (Claude): Mở/khóa bài thi THEO KHỐI: Apps Script (bản triển khai 4) lưu `MO_KHOI`, lệnh `{admin:"setOpen"|"status", pass}` kiểm tra mật khẩu băm `MAT_KHAU_GV` (đặt qua menu Sheet), chặn sau 8 lần sai/15 phút. Trang `thi-cuoi-ki.html?gv=1` có bảng giáo viên; trang ôn tập có nút "📝 Bài kiểm tra cuối kì" chỉ hiện khi khối đang mở (`addExamButton`, truyền khối/lớp/tên qua sessionStorage `UNIGO_THI_CK1_PREFILL`). Đã thử thật: mở khối 6 → 6A1 thấy nút, 7A1 không; đã khóa lại. Mật khẩu hiện là mật khẩu THỬ do Claude đặt — thầy cần đổi qua menu Sheet.
 - 2026-12-11 23:48 (Claude): Thử toàn bộ trên link thật GitHub Pages: bảng GV mở khối 8 → trang ôn tập 8A1 hiện nút → trang thi điền sẵn → nộp 26/28 = 6,5 → Sheet dòng 5 + Docs đúng → Khóa tất cả → nút biến mất. Đều đạt; đang khóa hết.
 - 2026-12-13 (Claude): Thêm lối vào bảng mở/khóa thi CK1: nút xanh "📝 Mở/Khóa bài thi CK1" trong Trung tâm quản trị GV của `index.html` (cả bản sao `trang_n_t_p_tin_h_c_unigo.html`), và liên kết nhỏ "Giáo viên: mở/khóa bài thi" dưới nút Bắt đầu trên `thi-cuoi-ki.html` (dẫn tới `?gv=1`, mật khẩu vẫn do Apps Script kiểm tra).
+- 2026-12-13 (Claude): Bỏ bước chọn lớp/tên lặp lại: khi vào `thi-cuoi-ki.html` từ trang ôn tập (sessionStorage `UNIGO_THI_CK1_PREFILL`), ba ô Khối/Lớp/Tên ẩn đi, chỉ còn dòng "Em là … · Lớp …" + "Không phải em?". Vào thẳng trang thi thì vẫn chọn đủ như cũ. Chuỗi trang chủ → ôn tập → thi giờ chỉ chọn một lần ở trang chủ.
 - Đang chạy nền: không có. Đang chặn bởi: không có.
 
 ## Việc tiếp theo
