@@ -550,6 +550,8 @@ function topBar(left,homeLabel="Trang chủ UNIGO"){
 
 function home(keep){
   stopQuizTimer();
+  // Chỉ chọn lớp và họ tên ở trang chủ (index.html): chưa có học sinh thì quay về đó, không hiện khung chọn thứ hai
+  if(!idLocked){location.replace("index.html?"+(lop?"grade="+lop+"&":"")+"period=CK1");return}
   const w=el("div","wrap stage home");
   const brand=el("div","brand"),bt=el("div");
   bt.append(el("h1",null,"Ôn tập Tin học cuối học kì 1"));
