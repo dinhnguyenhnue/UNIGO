@@ -20,6 +20,7 @@
 - 2026-12-13 (Claude): Bỏ bước chọn lớp/tên lặp lại: khi vào `thi-cuoi-ki.html` từ trang ôn tập (sessionStorage `UNIGO_THI_CK1_PREFILL`), ba ô Khối/Lớp/Tên ẩn đi, chỉ còn dòng "Em là … · Lớp …" + "Không phải em?". Vào thẳng trang thi thì vẫn chọn đủ như cũ. Chuỗi trang chủ → ôn tập → thi giờ chỉ chọn một lần ở trang chủ.
 - 2026-12-13 (Claude): Theo yêu cầu thầy: CHỈ chọn lớp/tên ở trang chủ (`index.html`). `on-tap-tin-hoc-hk1.html` khi chưa nhận học sinh từ trang chủ (mở thẳng, tab mới, bấm "Đổi học sinh") thì `location.replace("index.html?grade=…&period=CK1")` ở đầu `home()`; khung `buildIdentityBar` không còn hiện (mã vẫn để nguyên).
 - 2026-12-13 (Claude): `thi-cuoi-ki.html?gv=1` ẩn toàn bộ phần học sinh (khối `#stu`: chọn tên, nội quy, nút Bắt đầu), chỉ còn bảng điều khiển GV + liên kết "← Xem trang làm bài của học sinh".
+- 2026-12-13 16:24 (Claude): Thử lại trên link thật: GV mở khối 8 → trang chủ chọn 8A1 + "Học Sinh Thử Lớp Tám" → ôn tập (không hỏi lại) → nút 📝 → trang thi chỉ "Em là …" → nộp 25/28 = 6,25 → Sheet `Bai_lam` dòng 2 + Docs đúng (✗ câu 5, 10, 20) → Khóa tất cả, nút biến mất. Còn 1 bài nộp thử 8A1 cần xóa trước ngày thi.
 - Đang chạy nền: không có. Đang chặn bởi: không có.
 
 ## Việc tiếp theo
