@@ -75,6 +75,7 @@ body.small .q{font-size:1.12rem}
 body.small .opt{padding:13px 14px}
 body.small .opt input{width:20px;height:20px}
 .gv{margin-top:18px;padding-top:14px;border-top:1px dashed #cbd5e1}
+#stu.hidden+.gv{margin-top:8px;padding-top:0;border-top:0}
 .gv-h{font-size:1.1rem;margin:0 0 10px}
 .adm-grades{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin:10px 0}
 .adm-g{display:flex;gap:8px;align-items:center;padding:10px 12px;border:1px solid var(--line);border-radius:10px;cursor:pointer}
@@ -90,6 +91,7 @@ body.small .opt input{width:20px;height:20px}
   <div class="card">
     <h1>Kiểm tra cuối kì 1 – Tin học</h1>
     <p class="sub">Trường Tiểu học &amp; THCS UNIGO · Năm học 2026 – 2027</p>
+    <div id="stu">
     <div id="who" class="me hidden"><div><span class="me-l">Em là</span> <b id="who-name"></b> <span id="who-cls"></span></div><button type="button" id="btn-not-me" class="link">Không phải em?</button></div>
     <div id="pick">
     <label for="sel-grade">Khối</label>
@@ -108,8 +110,10 @@ body.small .opt input{width:20px;height:20px}
     <div id="login-err" class="err hidden"></div>
     <button id="btn-start" class="btn big">Bắt đầu làm bài</button>
     <p id="gv-entry" style="text-align:center;margin:14px 0 0"><a href="?gv=1" style="color:#64748b;font-size:.85rem">👨‍🏫 Giáo viên: mở/khóa bài thi</a></p>
+    </div>
     <div id="gv-box" class="gv hidden">
       <h2 class="gv-h">Bảng điều khiển giáo viên</h2>
+      <p style="margin:0 0 10px"><a href="thi-cuoi-ki.html" style="color:#64748b;font-size:.85rem">← Xem trang làm bài của học sinh</a></p>
       <div id="adm-login" class="row" style="justify-content:flex-start;margin-top:0">
         <input id="adm-pass" type="password" placeholder="Mật khẩu giáo viên" autocomplete="current-password" style="flex:1;min-width:180px">
         <button id="btn-adm-login" class="btn">Đăng nhập</button>
@@ -389,7 +393,7 @@ window.addEventListener("beforeunload", e => {
 /* ---------- Giáo viên: ?gv=1 ---------- */
 if (new URLSearchParams(location.search).has("gv")) {
   $("#gv-box").classList.remove("hidden");
-  $("#gv-entry").classList.add("hidden");
+  $("#stu").classList.add("hidden"); // chế độ giáo viên: ẩn phần chọn tên/làm bài của học sinh
   $("#inp-endpoint").value = endpoint();
   $("#btn-save-ep").onclick = () => { localStorage.setItem(EP_KEY, $("#inp-endpoint").value.trim()); $("#ep-msg").textContent = "Đã lưu trên máy này."; };
   $("#btn-test-ep").onclick = async () => {
@@ -436,6 +440,7 @@ if (new URLSearchParams(location.search).has("gv")) {
 fillGrades();
 // Đi từ trang ôn tập sang: trang ôn tập để {khoi, lop, ten} trong sessionStorage → điền sẵn
 (() => {
+  if (new URLSearchParams(location.search).has("gv")) return;
   let p = {};
   try { p = JSON.parse(sessionStorage.getItem("UNIGO_THI_CK1_PREFILL") || "{}"); sessionStorage.removeItem("UNIGO_THI_CK1_PREFILL"); } catch (e) {}
   const k = p.khoi, c = p.lop, t = String(p.ten || "").trim();

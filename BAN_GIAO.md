@@ -19,6 +19,7 @@
 - 2026-12-13 (Claude): Thêm lối vào bảng mở/khóa thi CK1: nút xanh "📝 Mở/Khóa bài thi CK1" trong Trung tâm quản trị GV của `index.html` (cả bản sao `trang_n_t_p_tin_h_c_unigo.html`), và liên kết nhỏ "Giáo viên: mở/khóa bài thi" dưới nút Bắt đầu trên `thi-cuoi-ki.html` (dẫn tới `?gv=1`, mật khẩu vẫn do Apps Script kiểm tra).
 - 2026-12-13 (Claude): Bỏ bước chọn lớp/tên lặp lại: khi vào `thi-cuoi-ki.html` từ trang ôn tập (sessionStorage `UNIGO_THI_CK1_PREFILL`), ba ô Khối/Lớp/Tên ẩn đi, chỉ còn dòng "Em là … · Lớp …" + "Không phải em?". Vào thẳng trang thi thì vẫn chọn đủ như cũ. Chuỗi trang chủ → ôn tập → thi giờ chỉ chọn một lần ở trang chủ.
 - 2026-12-13 (Claude): Theo yêu cầu thầy: CHỈ chọn lớp/tên ở trang chủ (`index.html`). `on-tap-tin-hoc-hk1.html` khi chưa nhận học sinh từ trang chủ (mở thẳng, tab mới, bấm "Đổi học sinh") thì `location.replace("index.html?grade=…&period=CK1")` ở đầu `home()`; khung `buildIdentityBar` không còn hiện (mã vẫn để nguyên).
+- 2026-12-13 (Claude): `thi-cuoi-ki.html?gv=1` ẩn toàn bộ phần học sinh (khối `#stu`: chọn tên, nội quy, nút Bắt đầu), chỉ còn bảng điều khiển GV + liên kết "← Xem trang làm bài của học sinh".
 - Đang chạy nền: không có. Đang chặn bởi: không có.
 
 ## Việc tiếp theo
