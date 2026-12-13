@@ -37,6 +37,11 @@
   - hiện lại hình bảng tính trên câu 2 lớp 7 và lớp 8 (`"fig": True` trong `thi_ck1_ui.py`).
   - Làm thử 3 khối trên máy giả lập với đề thật: mọi ô điền được, chữ ghép đúng từng ý. Không thử trên link thật vì phải mở khối 6–8 bằng mật khẩu GV.
   - Triển khai web app **phiên bản 6**. Giả lập 25/25 + 14/14.
+- 2026-12-13 23:55 (Claude): Thầy tải 2 thư mục lên Drive: `De_kiem_tra_Cuoi_ki_1` (id 1EvySy2zjGbr18L18h-7jhdClQygDKnTM) và `Dap_an_De_kiem_tra_Cuoi_ki_1` (id 1XN1wZE0-q6CbQ_7Yp1_DmvMxvv7YGtjm).
+  - Đọc 16 file bằng Google Docs read_doc, so chữ với .docx trên máy (bỏ qua khoảng trắng): giống hệt cả 16 file.
+  - Đề web 8 khối: mọi câu hỏi và phương án có trong đề Word, số câu khớp (TN 14/28, TL 3).
+  - Máy chủ đang mở khối 1, 6, 7, 8: nội dung trả về khớp bản dựng (so mã băm).
+  - Script so sánh: scratchpad `cmp_drive.py`.
 - Đang chạy nền: không có. Đang chặn bởi: không có.
 
 ## Việc tiếp theo
