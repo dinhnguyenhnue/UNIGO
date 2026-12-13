@@ -420,11 +420,15 @@ function geminiJson_(prompt, key) {
         properties: { n: { type: "INTEGER" }, diem: { type: "NUMBER" }, nhan_xet: { type: "STRING" } } } } } }
     }
   };
-  for (var attempt = 0; attempt < 3; attempt++) {
-    var resp = UrlFetchApp.fetch(url, { method: "post", contentType: "application/json", muteHttpExceptions: true,
+  // Mô hình quá tải (503) hoặc hết lượt (429) thì đổi ngay sang mô hình dự phòng, chỉ chờ 2 giây
+  var models = [model, "gemini-flash-lite-latest", "gemini-2.5-flash"].filter(function (m, i, a) { return a.indexOf(m) === i; });
+  for (var attempt = 0; attempt < 6; attempt++) {
+    var m = models[attempt % models.length], t0 = Date.now();
+    var resp = UrlFetchApp.fetch(url.replace(model + ":", m + ":"), { method: "post", contentType: "application/json", muteHttpExceptions: true,
       headers: { "x-goog-api-key": key }, payload: JSON.stringify(body) });
     var code = resp.getResponseCode(), txt = resp.getContentText();
-    if (code === 429 || code >= 500) { Utilities.sleep(15000 * (attempt + 1)); continue; } // quá hạn mức/miễn phí: chờ rồi thử lại
+    console.log("Gemini " + m + " lần " + (attempt + 1) + ": HTTP " + code + " sau " + (Date.now() - t0) + " ms" + (code === 200 ? "" : " – " + txt.slice(0, 300)));
+    if (code === 429 || code >= 500 || (code === 404 && m !== model)) { Utilities.sleep(2000); continue; }
     if (code !== 200) {
       var msg = txt; try { msg = JSON.parse(txt).error.message; } catch (e) {}
       return { error: "HTTP " + code + ": " + String(msg).slice(0, 200) };

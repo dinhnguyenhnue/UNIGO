@@ -22,6 +22,7 @@
 - 2026-12-13 (Claude): `thi-cuoi-ki.html?gv=1` ẩn toàn bộ phần học sinh (khối `#stu`: chọn tên, nội quy, nút Bắt đầu), chỉ còn bảng điều khiển GV + liên kết "← Xem trang làm bài của học sinh".
 - 2026-12-13 16:24 (Claude): Thử lại trên link thật: GV mở khối 8 → trang chủ chọn 8A1 + "Học Sinh Thử Lớp Tám" → ôn tập (không hỏi lại) → nút 📝 → trang thi chỉ "Em là …" → nộp 25/28 = 6,25 → Sheet `Bai_lam` dòng 2 + Docs đúng (✗ câu 5, 10, 20) → Khóa tất cả, nút biến mất. Còn 1 bài nộp thử 8A1 cần xóa trước ngày thi.
 - 2026-12-13 (Claude): Gemini chấm tự luận trong Sheet: menu "Chấm tự luận bằng AI" (`chamTuLuanAI`) + "Đặt khóa Gemini API" (`datKhoaGemini`, thuộc tính `GEMINI_KEY`); ghi cột Q (điểm đề xuất), R (nhận xét); GV duyệt rồi nhập cột G. Đã lưu mã lên Apps Script (chưa cần triển khai lại web app). Thử giả lập 12/12 + 23/23 đạt. CHỜ thầy dán khóa API → rồi chấm thử bài 8A1 (dòng 2) và so với cách thầy chấm.
+- 2026-12-13 22:53 (Claude): Thầy đã dán khóa. Chấm thật bài 8A1 3 lần đều 2/3 (câu 1: 1; câu 2: 0,5; câu 3: 0,5), nhận xét bám hướng dẫn chấm. Lần đầu mất 145 giây vì `gemini-flash-latest` trả 503 (quá tải) và mã chờ 15–30 giây mỗi lần thử → sửa `geminiJson_`: 503/429 thì đổi ngay sang `gemini-flash-lite-latest`, rồi `gemini-2.5-flash`, chỉ chờ 2 giây; có `console.log` mã HTTP và thời gian. Bình thường ~20 giây/bài, mỗi lần chạy ~12–13 bài. Giả lập 14/14 + 23/23. Đã lưu lên Apps Script. Thầy đã tự đổi mật khẩu GV (thấy `datMatKhauGV` 22:44).
 - Đang chạy nền: không có. Đang chặn bởi: không có.
 
 ## Việc tiếp theo
