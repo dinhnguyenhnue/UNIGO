@@ -42,6 +42,10 @@
   - Đề web 8 khối: mọi câu hỏi và phương án có trong đề Word, số câu khớp (TN 14/28, TL 3).
   - Máy chủ đang mở khối 1, 6, 7, 8: nội dung trả về khớp bản dựng (so mã băm).
   - Script so sánh: scratchpad `cmp_drive.py`.
+- 2026-12-13 23:58 (Claude): Thầy mở khối 6, 7, 8. Thử thật trên Pages từ trang chủ, mỗi khối một học sinh thử ("Học Sinh Thử Lớp Sáu/Bảy/Tám", lớp 6A1/7A1/8A1), cố ý sai câu 5 và 20.
+  - Cả 3 khối nộp được 26/28 = 6,5; phần xem lại báo sai đúng câu 5, 20.
+  - Sheet dòng 2–4 nhận đủ chữ tự luận theo từng ô.
+  - BÀI THỬ CHƯA XÓA, chờ thầy quyết.
 - Đang chạy nền: không có. Đang chặn bởi: không có.
 
 ## Việc tiếp theo
