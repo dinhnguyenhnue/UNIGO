@@ -31,7 +31,7 @@
   - Nộp xong có nút Xem lại bài trắc nghiệm (đúng/sai, không lộ đáp án; doPost trả `marks`) và Về trang ôn tập.
   - Đã dán `.gs` và triển khai web app **phiên bản 5** (URL giữ nguyên), kiểm tra `?action=exam&grade=1` có `ui`.
   - Thử giả lập: 25/25 + 14/14; bản xem trước dựng đủ 8 khối, thao tác chọn, nút lệnh, lưu nháp, nộp, xem lại đều đúng.
-- 2026-12-13 23:25 (Claude): Thử thật lớp 1 trên Pages (trang chủ → ôn tập → thi → nộp 12/14 → xem lại câu 3, 7 sai → về ôn tập): đạt. Sheet và Docs nhận đúng chữ ghép từ khung. Đã xóa bài thử (dòng Sheet + Docs vào thùng rác). Còn dòng "Nguyễn Đỗ Minh Khang" 1A1 23:07 (14/14, 2,1 phút, tự luận trống) — chưa rõ là bài thật hay thầy thử, đã báo thầy.
+- 2026-12-13 23:25 (Claude): Thử thật lớp 1 trên Pages (trang chủ → ôn tập → thi → nộp 12/14 → xem lại câu 3, 7 sai → về ôn tập): đạt. Sheet và Docs nhận đúng chữ ghép từ khung. Đã xóa bài thử (dòng Sheet + Docs vào thùng rác). Còn dòng "Nguyễn Đỗ Minh Khang" 1A1 23:07 (14/14, 2,1 phút, tự luận trống) — chưa rõ là bài thật hay thầy thử, đã báo thầy. → Thầy bảo xóa: đã xóa dòng và chuyển Docs vào thùng rác; `Bai_lam` chỉ còn tiêu đề.
 - Đang chạy nền: không có. Đang chặn bởi: không có.
 
 ## Việc tiếp theo
