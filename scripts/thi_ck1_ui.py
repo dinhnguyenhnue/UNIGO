@@ -6,6 +6,7 @@ Kiểu ô:
   {"t": "select", "label": ..., "opts": [...]}       chọn 1 trong danh sách (nối, sắp xếp, phân nhóm)
   {"t": "text", "label": ..., "rows": 1|2|3...}       ô gõ chữ (rows 1 = một dòng)
   {"t": "seq", "label": ..., "cmds": [...]}           bấm nút để thêm lệnh theo thứ tự
+"fig": True → hiện lại hình đầu tiên của phần trắc nghiệm (vd bảng tính) ngay trên câu tự luận.
 Đặt trong đề (Apps Script), không nằm trong thi-ck1-data.js công khai.
 """
 
@@ -74,27 +75,31 @@ UI = {
             "fields": [S(k, NHOM_MANG) for k in ["Máy tính học sinh", "Máy in mạng", "Bộ chuyển mạch (Switch)",
                                                  "Bộ định tuyến (Router)", "Dây cáp mạng", "Trình duyệt Google Chrome"]]
                       + [T("Vai trò của nhà cung cấp dịch vụ Internet (ISP)")]},
-        2: {"hint": "Ghi phép tính đổi đơn vị và kết quả, rồi trả lời từng ý.",
-            "fields": [T("Cách tính tổng dung lượng (MB)", 3), T("USB có lưu hết không, vì sao"),
+        2: {"hint": "Ghi cả phép tính và kết quả (ví dụ: 100 × 3 = 300 MB), rồi trả lời từng ý.",
+            "fields": [T("Đổi tệp văn bản 4096 KB ra MB", 1), T("Dung lượng 100 bức ảnh (MB)", 1),
+                       T("Tổng dung lượng các tư liệu (MB)", 1), T("USB có lưu hết không, vì sao"),
                        T("Vật mang tin là", 1), T("Dữ liệu là", 1)]},
         3: {"hint": "Trả lời từng ý a, b vào đúng ô.",
             "fields": [T("a) Tìm cụm từ chính xác và lưu địa chỉ trang web", 3), T("b) Điền To, Subject, nội dung và đính kèm tệp", 3)]},
     },
     "7": {
-        1: {"hint": "Ghi 4 bước theo thứ tự, mỗi bước một dòng; rồi ghi 2 thói quen.",
-            "fields": [T("4 bước xử lí cho Lan", 4), T("2 thói quen phòng tránh nghiện Internet")]},
-        2: {"hint": "Ý a: gõ công thức bắt đầu bằng dấu = (ví dụ =SUM(…)). Ý b: ghi con số hiện ở ô.",
+        1: {"hint": "Ghi 4 bước Lan cần làm theo đúng thứ tự, rồi ghi 2 thói quen.",
+            "fields": [T(f"Bước {i}", 1) for i in range(1, 5)]
+                      + [T("Thói quen 1 phòng tránh nghiện Internet", 1), T("Thói quen 2 phòng tránh nghiện Internet", 1)]},
+        2: {"fig": True, "hint": "Nhìn bảng tính ở trên. Ý a: gõ công thức bắt đầu bằng dấu = (ví dụ =SUM(…)). Ý b: ghi con số hiện ở ô.",
             "fields": [T("a) Công thức ô B7", 1), T("a) Công thức ô C7", 1), T("a) Công thức ô D7", 1),
                        T("b) Giá trị ô D4", 1), T("b) Giá trị ô B7", 1), T("b) Giá trị ô C7", 1), T("b) Giá trị ô D7", 1)]},
         3: {"hint": "Trả lời từng ý vào đúng ô; công thức bắt đầu bằng dấu =.",
-            "fields": [T("a) Vì sao dùng địa chỉ ô thay vì gõ =20+25"), T("a) Giá trị mới ở D5, B7, D7", 1),
+            "fields": [T("a) Vì sao dùng địa chỉ ô thay vì gõ =20+25"),
+                       T("a) Giá trị mới ở ô D5", 1), T("a) Giá trị mới ở ô B7", 1), T("a) Giá trị mới ở ô D7", 1),
                        T("b) Công thức tính trung bình", 1), T("b) Kết quả", 1)]},
     },
     "8": {
         1: {"hint": "Phân tích theo các tiêu chí độ tin cậy, rồi viết một trích dẫn mẫu.",
             "fields": [T("Vì sao nên chọn Nguồn A", 3), T("Cách ghi trích dẫn đúng chuẩn")]},
-        2: {"hint": "Ý a: ghi giá trị từng ô và công thức ô D6. Ý b: ghi các bước, mỗi bước một dòng.",
-            "fields": [T("a) Giá trị D3, D4, D5", 1), T("a) Công thức và giá trị ô D6", 1),
+        2: {"fig": True, "hint": "Nhìn bảng tính ở trên. Ý a: ghi giá trị từng ô và công thức ô D6. Ý b: ghi các bước, mỗi bước một dòng.",
+            "fields": [T("a) Giá trị ô D3", 1), T("a) Giá trị ô D4", 1), T("a) Giá trị ô D5", 1),
+                       T("a) Công thức ô D6", 1), T("a) Giá trị ô D6", 1),
                        T("a) Tổng tiền trích Quỹ", 1), T("b) Các bước sắp xếp giảm dần", 3)]},
         3: {"hint": "Trả lời từng ý vào đúng ô.",
             "fields": [T("a) Công thức sinh ra ở ô F4", 1), T("a) Kết quả sai lệch ra sao"),

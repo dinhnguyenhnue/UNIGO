@@ -172,6 +172,8 @@ def main():
         for e in essays:  # khung trả lời (ô chọn, ô từng ý) — xem scripts/thi_ck1_ui.py
             ui = UI.get(str(g), {}).get(e["n"])
             if ui: e["ui"] = ui
+            if ui and ui.get("fig") and not e.get("figs"):  # hiện lại hình bảng tính ở phần trắc nghiệm
+                e["figs"] = [f for f in items if f["type"] == "fig"][:1]
         exams[str(g)] = {**meta, "items": items, "essays": essays}
         keys[str(g)] = key
         rubrics[str(g)] = [{"n": e["n"], "points": e["points"], "q": e["q"], "rubric": r} for e, r in zip(essays, rub)]

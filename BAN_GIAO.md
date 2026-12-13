@@ -32,6 +32,11 @@
   - Đã dán `.gs` và triển khai web app **phiên bản 5** (URL giữ nguyên), kiểm tra `?action=exam&grade=1` có `ui`.
   - Thử giả lập: 25/25 + 14/14; bản xem trước dựng đủ 8 khối, thao tác chọn, nút lệnh, lưu nháp, nộp, xem lại đều đúng.
 - 2026-12-13 23:25 (Claude): Thử thật lớp 1 trên Pages (trang chủ → ôn tập → thi → nộp 12/14 → xem lại câu 3, 7 sai → về ôn tập): đạt. Sheet và Docs nhận đúng chữ ghép từ khung. Đã xóa bài thử (dòng Sheet + Docs vào thùng rác). Còn dòng "Nguyễn Đỗ Minh Khang" 1A1 23:07 (14/14, 2,1 phút, tự luận trống) — chưa rõ là bài thật hay thầy thử, đã báo thầy. → Thầy bảo xóa: đã xóa dòng và chuyển Docs vào thùng rác; `Bai_lam` chỉ còn tiêu đề.
+- 2026-12-13 23:36 (Claude): Đối chiếu khung tự luận khối 6–8 với đề Word và hướng dẫn chấm. Sửa:
+  - tách ô theo từng ý chấm điểm: lớp 6 câu 2 (đổi KB, ảnh, tổng); lớp 7 câu 1 (Bước 1–4, 2 thói quen), câu 3 (D5, B7, D7); lớp 8 câu 2 (D3, D4, D5, công thức/giá trị D6);
+  - hiện lại hình bảng tính trên câu 2 lớp 7 và lớp 8 (`"fig": True` trong `thi_ck1_ui.py`).
+  - Làm thử 3 khối trên máy giả lập với đề thật: mọi ô điền được, chữ ghép đúng từng ý. Không thử trên link thật vì phải mở khối 6–8 bằng mật khẩu GV.
+  - Triển khai web app **phiên bản 6**. Giả lập 25/25 + 14/14.
 - Đang chạy nền: không có. Đang chặn bởi: không có.
 
 ## Việc tiếp theo
