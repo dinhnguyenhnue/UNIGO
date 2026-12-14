@@ -112,3 +112,6 @@
   - Thêm `xem-diem.html` vào allowlist `publish-gk1.yml`.
   - test_gs 40/40, test_ai 28/28, giả lập trên trình duyệt đạt. Triển khai web app **phiên bản 7**.
   - Chưa khối nào được công bố.
+- 2026-12-14 (Claude): Dòng 17 (3A1) có Q=0,5 nhưng R trống (có lẽ ô R bị xóa tay); script cũ bỏ qua vì Q có số.
+  - Sửa: chamTuLuanAI chấm lại khi thiếu Q hoặc R (hoặc R bắt đầu "Lỗi AI").
+  - test_ai 30/30. Đã lưu vào Apps Script.

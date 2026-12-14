@@ -413,7 +413,8 @@ function chamTuLuanAI() {
   var t0 = Date.now(), done = 0, fail = 0, left = 0;
   for (var i = 0; i < data.length; i++) {
     var row = data[i];
-    if (!row[3] || String(row[AI_COL - 1]) !== "") continue; // không có tên hoặc đã chấm
+    // Bỏ qua dòng không có tên hoặc đã chấm đủ (có cả điểm Q lẫn nhận xét R); thiếu một trong hai thì chấm lại
+    if (!row[3] || (String(row[AI_COL - 1]) !== "" && String(row[AI_COL]) !== "" && String(row[AI_COL]).indexOf("Lỗi AI") !== 0)) continue;
     if (Date.now() - t0 > AI_START_MS) { left++; continue; }
     var res;
     try { res = chamMotBai_(String(row[2]), row.slice(12, 16), key, t0 + AI_STOP_MS); }
