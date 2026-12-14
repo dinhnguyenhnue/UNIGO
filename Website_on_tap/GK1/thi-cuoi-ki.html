@@ -203,7 +203,7 @@ body.small .opt input{width:20px;height:20px}
 </dialog>
 <div class="zoom" id="zoom"><img alt=""></div>
 
-<script src="thi-ck1-data.js"></script>
+<script src="thi-ck1-data.js?v=20261214"></script>
 <script>
 "use strict";
 // Dán URL /exec của Apps Script vào đây để mọi máy dùng chung (hoặc lưu từng máy qua ?gv=1).
@@ -529,8 +529,13 @@ fillGrades();
 // Đi từ trang ôn tập sang: trang ôn tập để {khoi, lop, ten} trong sessionStorage → điền sẵn
 (() => {
   if (new URLSearchParams(location.search).has("gv")) return;
+  // Giữ lại (không xóa) để tải lại trang vẫn nhận ra em; không có thì lấy tên đã chọn ở trang chủ/ôn tập trong tab này
   let p = {};
-  try { p = JSON.parse(sessionStorage.getItem("UNIGO_THI_CK1_PREFILL") || "{}"); sessionStorage.removeItem("UNIGO_THI_CK1_PREFILL"); } catch (e) {}
+  try {
+    p = JSON.parse(sessionStorage.getItem("UNIGO_THI_CK1_PREFILL") || "null");
+    if (!p) { const s = JSON.parse(sessionStorage.getItem("UNIGO_CK1_STUDENT_V1") || "{}"); p = { khoi: String(s.grade || ""), lop: s.className, ten: s.name }; }
+  } catch (e) {}
+  p = p || {};
   const k = p.khoi, c = p.lop, t = String(p.ten || "").trim();
   if (!k || !D.exams[k]) return;
   $("#sel-grade").value = k; fillClasses();
@@ -545,7 +550,10 @@ fillGrades();
   $("#who-cls").textContent = "· Lớp " + $("#sel-class").value;
   $("#who").classList.remove("hidden");
   $("#pick").classList.add("hidden");
-  $("#btn-not-me").onclick = () => { $("#who").classList.add("hidden"); $("#pick").classList.remove("hidden"); };
+  $("#btn-not-me").onclick = () => {
+    try { sessionStorage.removeItem("UNIGO_THI_CK1_PREFILL"); } catch (e) {}
+    $("#who").classList.add("hidden"); $("#pick").classList.remove("hidden");
+  };
 })();
 </script>
 </body>
