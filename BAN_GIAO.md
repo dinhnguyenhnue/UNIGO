@@ -87,3 +87,11 @@
   - Sửa `thi-cuoi-ki.html`: giữ lại tên khi tải lại; nếu không có thì lấy tên đã chọn ở trang chủ trong cùng tab (`UNIGO_CK1_STUDENT_V1`); "Không phải em?" mới xóa.
   - Thêm `?v=20261214` cho thi-ck1-data.js (tránh trình duyệt dùng bản cũ).
   - Thử trên máy và trên trang thật: hiện "Em là …". Commit 880f426b.
+- 2026-12-14 (Claude): Thầy chấm AI bị "Vượt quá thời gian thực thi tối đa", nhiều dòng chưa có điểm.
+  - Nguyên nhân: hạn 270 s chỉ kiểm tra trước mỗi bài; một bài gọi Gemini chậm hoặc phải thử lại thì vượt 6 phút.
+  - Sửa template:
+    - không nhận bài mới sau 200 s;
+    - geminiJson_ nhận deadline (270 s), hết giờ thì bỏ qua bài mà không ghi lỗi;
+    - còn bài thì tự hẹn chạy lại sau 1 phút (ScriptApp trigger, cần quyền mới, thầy bấm Cho phép lần đầu); chỉ hẹn khi lượt này chấm được ≥1 bài.
+  - Prompt thêm luật chấm theo ý / ví dụ khác đúng SGK KNTT vẫn cho điểm / ý thừa không trừ.
+  - test_ai 23/23, test_gs 25/25. Đã dán và lưu vào Apps Script (menu dùng HEAD, không cần triển khai bản mới).
