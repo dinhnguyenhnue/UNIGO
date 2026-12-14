@@ -83,3 +83,7 @@
 - [2026-12-05] [Claude/Codex] Sửa giải thích lệch 47 câu; gộp nhánh `feature/khbd-v2` (KHBD v2 9 khối, Slides HK2).
 - [2026-12-04] [Codex] Hoàn thiện ôn tập cuối kì, thêm Kéo bò/Câu cá theo câu hỏi, workflow đồng bộ Pages → `7ed93065`.
 - [2026-12-02] [Claude] Trang chủ thành màn đăng nhập, đối chiếu câu hỏi với SGK, Slides HK2 lớp 3–8.
+- 2026-12-14 (Claude): Thầy báo trang thi bắt chọn lại khối/lớp/tên. Nguyên nhân: tên đi từ trang ôn tập sang chỉ dùng được 1 lần (đọc xong xóa), tải lại trang hoặc vào thẳng là mất.
+  - Sửa `thi-cuoi-ki.html`: giữ lại tên khi tải lại; nếu không có thì lấy tên đã chọn ở trang chủ trong cùng tab (`UNIGO_CK1_STUDENT_V1`); "Không phải em?" mới xóa.
+  - Thêm `?v=20261214` cho thi-ck1-data.js (tránh trình duyệt dùng bản cũ).
+  - Thử trên máy và trên trang thật: hiện "Em là …". Commit 880f426b.
