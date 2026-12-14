@@ -204,6 +204,7 @@ function onOpen() {
     .addItem("Đặt mật khẩu giáo viên (mở/khóa từng khối trên web)", "datMatKhauGV")
     .addSeparator()
     .addItem("Chấm tự luận bằng AI (các bài chưa chấm)", "chamTuLuanAI")
+    .addItem("Chép điểm AI sang cột G để tính Tổng điểm (dòng G còn trống)", "chepDiemAISangG")
     .addItem("Đặt khóa Gemini API (để AI chấm tự luận)", "datKhoaGemini")
     .addToUi();
 }
@@ -551,6 +552,27 @@ function chamTuLuanAI() {
   alertOrLog_("AI đã chấm " + done + " bài." + (fail ? " Lỗi " + fail + " bài (xem cột R; chạy lại để thử lại)." : "") +
     (left ? " Còn " + left + " bài chưa chấm: " + (auto ? "máy sẽ TỰ chấm tiếp sau 1 phút, thầy cô không cần làm gì." : "chạy lại lệnh này để chấm tiếp.") : "") +
     "\nĐây là điểm ĐỀ XUẤT ở cột Q. Thầy cô xem lại rồi nhập điểm vào cột G.");
+}
+
+/** Chép điểm AI (cột Q) sang cột G ở dòng G còn trống, để cột H "Tổng điểm" tự cộng.
+ *  Không ghi đè điểm thầy cô đã nhập ở cột G. */
+function chepDiemAISangG() {
+  var sh = getSheet_(), last = sh.getLastRow();
+  if (last < 2) { alertOrLog_("Chưa có bài nộp."); return; }
+  var n = last - 1, rows = sh.getRange(2, 1, n, AI_COL).getValues(), forms = sh.getRange(2, 8, n, 1).getFormulas();
+  var copied = 0, waiting = 0;
+  for (var i = 0; i < n; i++) {
+    var r = rows[i];
+    if (!r[3] || String(r[6]) !== "") continue; // không có tên, hoặc thầy cô đã nhập điểm TL
+    var q = r[AI_COL - 1];
+    if (q === "" || isNaN(Number(q))) { waiting++; continue; }
+    sh.getRange(i + 2, 7).setValue(Number(q));
+    if (!forms[i][0]) setTotalFormula_(sh, i + 2);
+    copied++;
+  }
+  alertOrLog_("Đã chép điểm AI sang cột G cho " + copied + " bài; cột H \"Tổng điểm\" đã tự cộng." +
+    (waiting ? "\n" + waiting + " bài chưa có điểm AI (cột Q trống): chấm AI xong rồi chạy lại lệnh này." : "") +
+    "\nBài nào thầy cô muốn sửa điểm thì sửa thẳng ở cột G, Tổng điểm tự cập nhật.");
 }
 
 function alertOrLog_(m) { try { SpreadsheetApp.getUi().alert(m); } catch (e) { Logger.log(m); } }

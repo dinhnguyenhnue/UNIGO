@@ -68,6 +68,7 @@ Cách khác: trong Sheet chọn **Thi CK1 → Mở/Khóa bài thi tất cả cá
 - Chấm theo ý: ý đúng diễn đạt khác, hoặc ví dụ khác đúng kiến thức SGK Kết nối tri thức, vẫn được điểm; ý thừa không trừ; ý sai kiến thức không cho điểm. AI không đọc SGK, nó dựa vào hướng dẫn chấm và hiểu biết chung. Muốn chặt hơn thì ghi rõ trong file đáp án (ví dụ "chấp nhận: …", "không chấp nhận: …"), rồi dựng lại.
 - Kết quả ghi vào **cột Q "Điểm TL (AI đề xuất)"** và **cột R "Nhận xét AI"** (điểm từng câu + nhận xét).
 - Đây chỉ là điểm ĐỀ XUẤT. Thầy cô xem lại, rồi nhập điểm chính thức vào **cột G** (cột Tổng điểm tự cộng).
+- Nhanh hơn: **Thi CK1 → Chép điểm AI sang cột G để tính Tổng điểm**. Lệnh này chỉ điền dòng G còn trống, không ghi đè điểm đã sửa. Sau đó sửa thẳng ở cột G bài nào cần, **cột H "Tổng điểm"** (thang 10) tự cập nhật. Cột H là cột dùng để công bố điểm.
 - Google cắt mỗi lần chạy ở 6 phút. Script không nhận bài mới sau 200 giây, không gọi Gemini lại sau 270 giây, nên mỗi lần dừng an toàn. Còn bài thì script **tự chấm tiếp sau 1 phút**, lặp đến hết (lần đầu Google hỏi thêm quyền "chạy khi bạn vắng mặt": bấm Cho phép). Có thể đóng Sheet trong lúc chờ. AI chỉ chấm bài có cột Q trống.
 - Khi mô hình chính quá tải (lỗi 503) hoặc hết lượt miễn phí (429), script tự đổi sang `gemini-flash-lite-latest`, rồi `gemini-2.5-flash`. Muốn xem script đã gọi mô hình nào: Apps Script → Thực thi.
 - Bài lỗi (mạng, hết hạn mức miễn phí) ghi "Lỗi AI: …" ở cột R; chạy lại là thử lại.

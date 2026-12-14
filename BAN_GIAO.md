@@ -95,3 +95,8 @@
     - còn bài thì tự hẹn chạy lại sau 1 phút (ScriptApp trigger, cần quyền mới, thầy bấm Cho phép lần đầu); chỉ hẹn khi lượt này chấm được ≥1 bài.
   - Prompt thêm luật chấm theo ý / ví dụ khác đúng SGK KNTT vẫn cho điểm / ý thừa không trừ.
   - test_ai 23/23, test_gs 25/25. Đã dán và lưu vào Apps Script (menu dùng HEAD, không cần triển khai bản mới).
+- 2026-12-14 (Claude): Thầy cần cột tổng điểm để sau này làm trang công bố điểm.
+  - Cột H "Tổng điểm" = E + G (đã có sẵn, chỉ hiện khi G có số).
+  - Thêm menu "Chép điểm AI sang cột G…" (`chepDiemAISangG`): điền G = Q ở dòng G trống, không ghi đè, đặt lại công thức H nếu thiếu.
+  - test_ai 28/28, test_gs 25/25. Đã lưu vào Apps Script.
+  - Việc sau: trang công bố điểm (đọc cột H).
