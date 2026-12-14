@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xem điểm kiểm tra cuối kì 1 – Tin học | UNIGO</title>
+<style>
+:root{--bg:#f4f6fb;--card:#fff;--ink:#0f172a;--muted:#64748b;--line:#e2e8f0;--pri:#1d4ed8;--pri-soft:#eff4ff;--ok:#15803d;--bad:#b91c1c;--r:14px}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;font-size:16px}
+button,input,select{font:inherit;color:inherit}
+.wrap{max-width:640px;margin:0 auto;padding:20px 16px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px}
+h1{font-size:1.4rem;margin:0 0 4px}
+.sub{color:var(--muted);margin:0 0 14px}
+label{display:block;font-weight:600;margin:14px 0 6px;font-size:.95rem}
+select,input[type=text]{width:100%;padding:11px 12px;border:1px solid #cbd5e1;border-radius:10px;background:#fff}
+select:focus,input:focus{outline:2px solid #93c5fd;border-color:var(--pri)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:10px;padding:12px 18px;font-weight:600;cursor:pointer;background:var(--pri);color:#fff;text-decoration:none}
+.btn:disabled{opacity:.55;cursor:wait}
+.btn.ghost{background:#fff;color:var(--ink);border:1px solid #cbd5e1}
+.btn.big{width:100%;margin-top:20px;font-size:1.05rem}
+.err{color:var(--bad);font-weight:600;margin-top:12px}
+.note{font-size:.9rem;color:var(--muted)}
+.me{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:12px 14px;border:1px solid #bfdbfe;background:#eff6ff;border-radius:10px;font-size:1.05rem}
+.me-l{color:var(--muted)}
+.link{background:none;border:0;padding:6px 0;color:#2563eb;text-decoration:underline;cursor:pointer;font-size:.9rem}
+.hidden{display:none!important}
+.total{text-align:center;padding:10px 0 4px}
+.total .n{font-size:3.2rem;font-weight:800;color:var(--pri);line-height:1.1;font-variant-numeric:tabular-nums}
+.total .n small{font-size:1.3rem;color:var(--muted);font-weight:600}
+.parts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}
+.part{border:1px solid var(--line);border-radius:10px;padding:12px;text-align:center}
+.part b{display:block;font-size:1.4rem;font-variant-numeric:tabular-nums}
+.part span{font-size:.88rem;color:var(--muted)}
+h2{font-size:1.05rem;margin:20px 0 8px}
+.grid{display:flex;flex-wrap:wrap;gap:6px}
+.grid span{width:38px;height:34px;display:grid;place-items:center;border-radius:8px;font-size:.85rem;font-weight:600;font-variant-numeric:tabular-nums}
+.grid .y{background:#f0fdf4;color:var(--ok);border:1px solid #86efac}
+.grid .x{background:#fef2f2;color:var(--bad);border:1px solid #fca5a5}
+.cmt{white-space:pre-line;background:#fffbeb;border:1px solid #fde68a;border-radius:10px;padding:12px 14px;font-size:.95rem;color:#713f12}
+.pending{background:#fffbeb;border:1px solid #fde68a;border-radius:10px;padding:12px 14px;margin-top:12px}
+.acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="card">
+    <h1>Xem điểm kiểm tra cuối kì 1 – Tin học</h1>
+    <p class="sub">Trường Tiểu học &amp; THCS UNIGO · Năm học 2026 – 2027</p>
+
+    <section id="v-pick">
+      <div id="who" class="me hidden"><div><span class="me-l">Em là</span> <b id="who-name"></b> <span id="who-cls"></span></div><button type="button" id="btn-not-me" class="link">Không phải em?</button></div>
+      <div id="pick">
+        <label for="sel-grade">Khối</label><select id="sel-grade"></select>
+        <label for="sel-class">Lớp</label><select id="sel-class"></select>
+        <label for="sel-name">Họ và tên</label><select id="sel-name"></select>
+        <input id="inp-name" type="text" class="hidden" placeholder="Gõ đầy đủ họ và tên, có dấu" style="margin-top:8px" autocomplete="off">
+      </div>
+      <p id="pub" class="note" style="margin:14px 0 0"></p>
+      <div id="err" class="err hidden" role="alert"></div>
+      <button id="btn-view" class="btn big" type="button">Xem điểm</button>
+    </section>
+
+    <section id="v-score" class="hidden" aria-live="polite">
+      <p id="s-who" style="margin:0;font-weight:600"></p>
+      <p id="s-time" class="note" style="margin:0"></p>
+      <div id="s-total" class="total"></div>
+      <div id="s-pending" class="pending hidden">Thầy cô đang chấm phần tự luận. Em xem lại sau nhé.</div>
+      <div class="parts">
+        <div class="part"><b id="s-mc"></b><span>Trắc nghiệm · <span id="s-correct"></span> câu đúng</span></div>
+        <div class="part"><b id="s-tl"></b><span>Tự luận</span></div>
+      </div>
+      <div id="s-cmt-box" class="hidden"><h2>Nhận xét phần tự luận</h2><div id="s-cmt" class="cmt"></div></div>
+      <h2>Phần trắc nghiệm</h2>
+      <p class="note" style="margin:0 0 8px">Xanh: câu em làm đúng · Đỏ: câu em làm sai hoặc bỏ trống</p>
+      <div id="s-grid" class="grid"></div>
+      <div class="acts">
+        <a id="btn-back" class="btn" href="on-tap-tin-hoc-hk1.html?period=CK1">← Về trang ôn tập</a>
+        <button id="btn-other" class="btn ghost" type="button">Đổi học sinh</button>
+      </div>
+    </section>
+  </div>
+</main>
+
+<script src="thi-ck1-data.js?v=20261214"></script>
+<script>
+"use strict";
+const DEFAULT_ENDPOINT = "https://script.google.com/macros/s/AKfycbwApi8VQyVtH6Jg6slSJrnwDA7K6DYygaY1KGrFka74PT8bbpmIlEr1pO3COHan-O_sJQ/exec";
+const endpoint = () => (localStorage.getItem("UNIGO_THI_CK1_ENDPOINT") || DEFAULT_ENDPOINT).trim();
+const D = window.THI_CK1, $ = s => document.querySelector(s), OTHER = "__khac__";
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const vn = x => x === null || x === undefined ? "–" : String(Math.round(x * 100) / 100).replace(".", ",");
+let published = null;
+
+function fillGrades() {
+  const ks = Object.keys(D.exams).filter(k => (D.gradeClasses[k] || []).length);
+  $("#sel-grade").innerHTML = ks.map(k => `<option value="${k}">Khối ${k}</option>`).join("");
+  fillClasses();
+}
+function fillClasses() {
+  $("#sel-class").innerHTML = (D.gradeClasses[$("#sel-grade").value] || []).map(c => `<option>${c}</option>`).join("");
+  fillNames();
+}
+function fillNames() {
+  const names = (D.rosters[$("#sel-class").value] || []).slice().sort((a, b) => a.split(" ").pop().localeCompare(b.split(" ").pop(), "vi"));
+  $("#sel-name").innerHTML = `<option value="">— Chọn tên em —</option>` + names.map(n => `<option>${esc(n)}</option>`).join("") +
+    `<option value="${OTHER}">Tên em không có trong danh sách…</option>`;
+  toggleOther();
+}
+function toggleOther() { $("#inp-name").classList.toggle("hidden", $("#sel-name").value !== OTHER); }
+const chosenName = () => ($("#sel-name").value === OTHER ? $("#inp-name").value : $("#sel-name").value).normalize("NFC").trim().replace(/\s+/g, " ");
+function err(m) { $("#err").textContent = m || ""; $("#err").classList.toggle("hidden", !m); }
+function showPub() {
+  if (!published) return;
+  $("#pub").textContent = published.length ? "Đã công bố điểm: khối " + published.join(", ") + "." : "Thầy cô chưa công bố điểm khối nào.";
+}
+
+$("#sel-grade").onchange = () => { fillClasses(); err(""); };
+$("#sel-class").onchange = () => { fillNames(); err(""); };
+$("#sel-name").onchange = () => { toggleOther(); err(""); };
+
+async function view() {
+  const grade = $("#sel-grade").value, cls = $("#sel-class").value, name = chosenName();
+  if (!name) return err("Em chọn họ và tên trước nhé.");
+  if (published && !published.includes(grade)) return err("Thầy cô chưa công bố điểm khối " + grade + ".");
+  err(""); const b = $("#btn-view"); b.disabled = true; b.textContent = "Đang tải điểm…";
+  try {
+    const u = endpoint() + "?action=score&grade=" + encodeURIComponent(grade) + "&cls=" + encodeURIComponent(cls) + "&name=" + encodeURIComponent(name);
+    const r = await fetch(u).then(x => x.json());
+    if (!r.ok) return err(r.error || "Không tải được điểm.");
+    render(r);
+  } catch (e) { err("Không kết nối được máy chủ. Em thử lại sau ít phút."); }
+  finally { b.disabled = false; b.textContent = "Xem điểm"; }
+}
+function render(r) {
+  $("#s-who").textContent = r.name + " · Lớp " + r.cls;
+  $("#s-time").textContent = "Nộp bài lúc " + r.time;
+  $("#s-total").innerHTML = r.pending ? `<div class="n">?<small>/10</small></div>` : `<div class="n">${vn(r.total)}<small>/10</small></div>`;
+  $("#s-pending").classList.toggle("hidden", !r.pending);
+  $("#s-mc").textContent = vn(r.mc); $("#s-correct").textContent = r.correct;
+  $("#s-tl").textContent = r.pending ? "Đang chấm" : vn(r.tl);
+  $("#s-cmt").textContent = r.comment || "";
+  $("#s-cmt-box").classList.toggle("hidden", !r.comment);
+  $("#s-grid").innerHTML = (r.marks || []).map((m, i) => `<span class="${m ? "y" : "x"}" title="Câu ${i + 1}: ${m ? "đúng" : "sai"}">${i + 1}</span>`).join("");
+  $("#btn-back").href = "on-tap-tin-hoc-hk1.html?period=CK1&lop=" + encodeURIComponent(r.grade);
+  $("#v-pick").classList.add("hidden"); $("#v-score").classList.remove("hidden");
+  window.scrollTo(0, 0);
+}
+$("#btn-view").onclick = view;
+$("#btn-other").onclick = () => {
+  try { sessionStorage.removeItem("UNIGO_THI_CK1_PREFILL"); } catch (e) {}
+  $("#who").classList.add("hidden"); $("#pick").classList.remove("hidden");
+  $("#v-score").classList.add("hidden"); $("#v-pick").classList.remove("hidden");
+};
+$("#btn-not-me").onclick = $("#btn-other").onclick;
+
+fillGrades();
+// Tên đã chọn ở trang chủ/ôn tập (cùng tab) → điền sẵn, không bắt chọn lại
+(() => {
+  let p = null;
+  try {
+    p = JSON.parse(sessionStorage.getItem("UNIGO_THI_CK1_PREFILL") || "null");
+    if (!p) { const s = JSON.parse(sessionStorage.getItem("UNIGO_CK1_STUDENT_V1") || "null"); if (s) p = { khoi: String(s.grade || ""), lop: s.className, ten: s.name }; }
+  } catch (e) {}
+  const q = new URLSearchParams(location.search).get("lop");
+  const k = (p && p.khoi) || q;
+  if (!k || !D.exams[k]) return;
+  $("#sel-grade").value = k; fillClasses();
+  if (!p || !p.lop || !(D.gradeClasses[k] || []).includes(p.lop)) return;
+  $("#sel-class").value = p.lop; fillNames();
+  const t = String(p.ten || "").trim(); if (!t) return;
+  const opt = [...$("#sel-name").options].find(o => o.value.normalize("NFC") === t.normalize("NFC"));
+  if (opt) $("#sel-name").value = opt.value; else { $("#sel-name").value = OTHER; $("#inp-name").value = t; }
+  toggleOther();
+  $("#who-name").textContent = t; $("#who-cls").textContent = "· Lớp " + p.lop;
+  $("#who").classList.remove("hidden"); $("#pick").classList.add("hidden");
+})();
+fetch(endpoint()).then(r => r.json()).then(st => { published = st.publishedGrades || []; showPub(); }).catch(() => {});
+</script>
+</body>
+</html>

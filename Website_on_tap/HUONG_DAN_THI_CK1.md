@@ -75,6 +75,19 @@ Cách khác: trong Sheet chọn **Thi CK1 → Mở/Khóa bài thi tất cả cá
 - Chỉ gửi nội dung bài làm, không gửi họ tên học sinh. Khóa miễn phí: Google có thể dùng dữ liệu để cải thiện mô hình.
 - Đổi mô hình: Apps Script → Cài đặt dự án → Thuộc tính tập lệnh → `GEMINI_MODEL` (mặc định `gemini-flash-latest`).
 
+## Công bố điểm cho học sinh
+
+1. Chấm xong: **Thi CK1 → Chép điểm AI sang cột G…**, sửa cột G bài nào cần. Cột H "Tổng điểm" là điểm học sinh sẽ thấy.
+2. Mở `thi-cuoi-ki.html?gv=1` → đăng nhập → mục **Công bố điểm**: mỗi khối ghi "có tổng điểm x/y bài". Tick khối → **Lưu công bố điểm**.
+3. Học sinh: trang ôn tập hiện nút **📊 Xem điểm bài kiểm tra**, hoặc mở thẳng `xem-diem.html`. Học sinh chọn lớp và tên để xem:
+   - tổng điểm, điểm trắc nghiệm, điểm tự luận;
+   - câu trắc nghiệm đúng/sai (không hiện đáp án đúng);
+   - nhận xét AI, chỉ khi điểm cột G vẫn bằng điểm AI ở cột Q.
+4. Bài chưa có tổng điểm thì trang báo "đang chấm phần tự luận".
+5. Bỏ tick là thôi công bố.
+
+Lưu ý: trang xem điểm không có mật khẩu học sinh. Ai biết tên và lớp của một em đều xem được điểm em đó, giống bảng điểm dán ở lớp.
+
 ## Sửa đề, thêm khối
 
 Đề và đáp án lấy từ các tệp Word trong `Kiemtra_danhgia/Cuoi_ki_1_Tin_hoc/` (đề và đáp án lớp 6–8). Sau khi sửa tệp Word, hoặc khi có đề lớp 9 (đặt đúng tên `..._Lop_9.docx`), chạy:

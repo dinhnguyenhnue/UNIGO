@@ -146,6 +146,12 @@ body.small .opt input{width:20px;height:20px}
           <button id="btn-adm-closeall" class="btn ghost">Khóa tất cả</button>
           <button id="btn-adm-refresh" class="btn ghost">Làm mới</button>
         </div>
+        <h3 class="gv-h" style="margin-top:22px">Công bố điểm</h3>
+        <p class="note">Tick khối cho học sinh xem điểm (trang <a href="xem-diem.html" target="_blank" rel="noopener">xem-diem.html</a>, nút "Xem điểm" trên trang ôn tập) rồi bấm <b>Lưu</b>. Điểm lấy ở cột H "Tổng điểm" trong Sheet: nhớ chép điểm AI sang cột G hoặc nhập điểm tự luận trước.</p>
+        <div id="adm-pub" class="adm-grades"></div>
+        <div class="row" style="justify-content:flex-start">
+          <button id="btn-adm-pub" class="btn">Lưu công bố điểm</button>
+        </div>
       </div>
       <p id="adm-msg" class="note" role="status"></p>
       <details style="margin-top:14px"><summary class="note">Cài đặt địa chỉ Apps Script</summary>
@@ -507,6 +513,13 @@ if (new URLSearchParams(location.search).has("gv")) {
         `<span><b>Khối ${g}</b><small>${on ? "Đang mở" : "Đang khóa"} · ${n} bài đã nộp</small></span></label>`;
     }).join("");
     $("#adm-grades").onchange = e => e.target.closest(".adm-g").classList.toggle("on", e.target.checked);
+    const pub = r.publishedGrades || [];
+    $("#adm-pub").innerHTML = r.grades.map(g => {
+      const on = pub.includes(g), n = (r.submitted || {})[g] || 0, c = (r.graded || {})[g] || 0;
+      return `<label class="adm-g${on ? " on" : ""}"><input type="checkbox" value="${g}" ${on ? "checked" : ""}>` +
+        `<span><b>Khối ${g}</b><small>${on ? "Đã công bố" : "Chưa công bố"} · có tổng điểm ${c}/${n} bài</small></span></label>`;
+    }).join("");
+    $("#adm-pub").onchange = e => e.target.closest(".adm-g").classList.toggle("on", e.target.checked);
     $("#adm-msg").textContent = "Khối đang mở: " + (r.openGrades.join(", ") || "không có") + " · cập nhật lúc " + new Date().toLocaleTimeString("vi-VN");
   };
   const run = async (body, busy) => {
@@ -521,7 +534,8 @@ if (new URLSearchParams(location.search).has("gv")) {
   };
   $("#adm-pass").onkeydown = e => { if (e.key === "Enter") $("#btn-adm-login").click(); };
   $("#btn-adm-save").onclick = () => run({ admin: "setOpen", grades: [...document.querySelectorAll("#adm-grades input:checked")].map(i => i.value) }, "Đang lưu…");
-  $("#btn-adm-closeall").onclick = () => run({ admin: "setOpen", grades: [] }, "Đang khóa tất cả…");
+  $("#btn-adm-pub").onclick = () => run({ admin: "setPublish", grades: [...document.querySelectorAll("#adm-pub input:checked")].map(i => i.value) }, "Đang lưu công bố điểm…");
+  $("#btn-adm-closeall").onclick =() => run({ admin: "setOpen", grades: [] }, "Đang khóa tất cả…");
   $("#btn-adm-refresh").onclick = () => run({ admin: "status" }, "Đang tải…");
   if (sessionStorage.getItem(PASS_KEY)) run({ admin: "status" }, "Đang tải…");
 }

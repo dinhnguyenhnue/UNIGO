@@ -100,3 +100,15 @@
   - Thêm menu "Chép điểm AI sang cột G…" (`chepDiemAISangG`): điền G = Q ở dòng G trống, không ghi đè, đặt lại công thức H nếu thiếu.
   - test_ai 28/28, test_gs 25/25. Đã lưu vào Apps Script.
   - Việc sau: trang công bố điểm (đọc cột H).
+- 2026-12-14 (Claude): Trang công bố điểm.
+  - Máy chủ:
+    - `CONG_BO_DIEM` + admin `setPublish`;
+    - `doGet ?action=score&grade&cls&name` trả tổng (H; H trống mà G có số thì E+G), TN, TL, đúng/sai từng câu (không đáp án), nhận xét AI chỉ khi G = Q;
+    - status trả `publishedGrades`, admin trả `graded` theo khối.
+  - Web:
+    - `GK1/xem-diem.html` mới (điền sẵn tên như trang thi);
+    - nút "📊 Xem điểm bài kiểm tra" trên trang ôn tập khi khối đã công bố;
+    - mục "Công bố điểm" trong bảng giáo viên.
+  - Thêm `xem-diem.html` vào allowlist `publish-gk1.yml`.
+  - test_gs 40/40, test_ai 28/28, giả lập trên trình duyệt đạt. Triển khai web app **phiên bản 7**.
+  - Chưa khối nào được công bố.

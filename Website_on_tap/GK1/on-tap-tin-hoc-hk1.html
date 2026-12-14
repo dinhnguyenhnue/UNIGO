@@ -341,7 +341,18 @@ function getThiStatus(){
 function addExamButton(box){
   const grade=lop;
   getThiStatus().then(st=>{
-    if(!box.isConnected||grade!==lop||!(st.openGrades||[]).includes(String(grade)))return;
+    if(!box.isConnected||grade!==lop)return;
+    if((st.publishedGrades||[]).includes(String(grade))){
+      const s=el("button","mode exam-mode");s.type="button";
+      s.append(el("span","ic","📊"),el("b",null,"Xem điểm bài kiểm tra"),el("span","mu","Thầy cô đã công bố điểm cuối kì"));
+      s.querySelector(".ic").setAttribute("aria-hidden","true");
+      s.onclick=()=>{
+        try{sessionStorage.setItem("UNIGO_THI_CK1_PREFILL",JSON.stringify({khoi:String(lop),lop:curClass,ten:curStudent}))}catch(e){}
+        location.href="xem-diem.html?lop="+lop;
+      };
+      box.prepend(s);
+    }
+    if(!(st.openGrades||[]).includes(String(grade)))return;
     const b=el("button","mode exam-mode");b.type="button";
     b.append(el("span","ic","📝"),el("b",null,"Bài kiểm tra cuối kì"),el("span","mu","Thầy cô đã mở bài thi – làm bài chính thức"));
     b.querySelector(".ic").setAttribute("aria-hidden","true");

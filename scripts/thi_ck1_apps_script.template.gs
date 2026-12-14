@@ -72,6 +72,38 @@ function setOpenGrades_(list) {
 }
 function moNop_(grade) { return openGrades_().indexOf(String(grade)) >= 0; }
 
+/** Danh sách khối đã công bố điểm (học sinh xem được điểm trên trang xem-diem.html). */
+function publishedGrades_() {
+  var v = PropertiesService.getScriptProperties().getProperty("CONG_BO_DIEM");
+  try { return v ? JSON.parse(v) : []; } catch (e) { return []; }
+}
+function setPublishedGrades_(list) {
+  var ok = list.map(String).filter(function (g) { return ANSWER_KEYS[g]; });
+  PropertiesService.getScriptProperties().setProperty("CONG_BO_DIEM", JSON.stringify(ok));
+  return ok;
+}
+
+/** Điểm của một em, chỉ khi khối đã công bố. Tổng lấy ở cột H (TN + TL giáo viên chốt ở cột G).
+ *  Nhận xét AI (cột R) chỉ kèm theo khi điểm TL ở G vẫn đúng bằng điểm AI ở Q. Không gửi đáp án đúng. */
+function scoreFor_(grade, cls, name) {
+  grade = String(grade || "");
+  if (publishedGrades_().indexOf(grade) < 0) return { ok: false, error: "Thầy cô chưa công bố điểm khối " + grade + "." };
+  var sh = getSheet_(), found = findRow_(sh, cls, name);
+  if (!found) return { ok: false, notFound: true, error: "Không thấy bài của em trong lớp " + cls + ". Em kiểm tra lại họ tên, hoặc báo thầy cô." };
+  var r = sh.getRange(found.row, 1, 1, AI_COL + 1).getValues()[0];
+  if (String(r[2]) !== grade) return { ok: false, notFound: true, error: "Không thấy bài của em ở khối " + grade + "." };
+  var num = function (v) { return v === "" || v === null || isNaN(Number(v)) ? null : Number(v); };
+  var tl = num(r[6]), total = num(r[7]);
+  if (total === null && tl !== null) total = Math.round((Number(r[4]) + tl) * 100) / 100;
+  var key = ANSWER_KEYS[grade] || "", picks = {};
+  String(r[11] || "").split(" ").forEach(function (t) { var m = /^(\d+)(.*)$/.exec(t); if (m) picks[m[1]] = m[2]; });
+  var marks = key.split("").map(function (k, i) { return picks[String(i + 1)] === k; });
+  var aiSame = tl !== null && num(r[AI_COL - 1]) === tl;
+  return { ok: true, name: r[3], cls: r[1], grade: grade, mc: num(r[4]), correct: String(r[5]), tl: tl, total: total,
+    pending: total === null, comment: aiSame ? String(r[AI_COL] || "") : "", marks: marks,
+    time: Utilities.formatDate(new Date(r[0]), "Asia/Ho_Chi_Minh", "HH:mm dd/MM/yyyy") };
+}
+
 /** Menu: đặt mật khẩu dùng ở bảng giáo viên của trang thi (thi-cuoi-ki.html?gv=1). Chỉ lưu bản băm. */
 function datMatKhauGV() {
   var ui = SpreadsheetApp.getUi();
@@ -99,10 +131,15 @@ function adminAction_(d) {
     return { ok: false, error: "Sai mật khẩu giáo viên." };
   }
   if (d.admin === "setOpen") setOpenGrades_(d.grades || []);
+  if (d.admin === "setPublish") setPublishedGrades_(d.grades || []);
   var sh = getSheet_(), n = Math.max(0, sh.getLastRow() - 1);
-  var counts = {};
-  if (n) sh.getRange(2, 3, n, 1).getValues().forEach(function (r) { counts[r[0]] = (counts[r[0]] || 0) + 1; });
-  return { ok: true, openGrades: openGrades_(), grades: Object.keys(ANSWER_KEYS), submitted: counts };
+  var counts = {}, graded = {};
+  if (n) sh.getRange(2, 3, n, 6).getValues().forEach(function (r) {
+    counts[r[0]] = (counts[r[0]] || 0) + 1;
+    if (String(r[5]) !== "") graded[r[0]] = (graded[r[0]] || 0) + 1; // cột H có tổng điểm
+  });
+  return { ok: true, openGrades: openGrades_(), publishedGrades: publishedGrades_(), grades: Object.keys(ANSWER_KEYS),
+    submitted: counts, graded: graded };
 }
 function toast_(m) { try { SpreadsheetApp.getActive().toast(m); } catch (e) {} }
 
@@ -166,8 +203,9 @@ function doGet(e) {
     return json_({ ok: true, open: moNop_(p.grade), submitted: !!found,
       time: found ? Utilities.formatDate(new Date(found.time), "Asia/Ho_Chi_Minh", "HH:mm dd/MM/yyyy") : "" });
   }
+  if (p.action === "score") return json_(scoreFor_(p.grade, p.cls, p.name));
   var og = openGrades_();
-  return json_({ ok: true, open: og.length > 0, openGrades: og, grades: Object.keys(ANSWER_KEYS) });
+  return json_({ ok: true, open: og.length > 0, openGrades: og, publishedGrades: publishedGrades_(), grades: Object.keys(ANSWER_KEYS) });
 }
 
 function doPost(e) {
