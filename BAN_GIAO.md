@@ -115,3 +115,7 @@
 - 2026-12-14 (Claude): Dòng 17 (3A1) có Q=0,5 nhưng R trống (có lẽ ô R bị xóa tay); script cũ bỏ qua vì Q có số.
   - Sửa: chamTuLuanAI chấm lại khi thiếu Q hoặc R (hoặc R bắt đầu "Lỗi AI").
   - test_ai 30/30. Đã lưu vào Apps Script.
+- 2026-12-15 (Claude): Định dạng file Docs nộp cấp trên.
+  - Template: tên trường "TRƯỜNG TH VÀ THCS UNIGO"; tiêu đề khối 1–5 "BÀI KIỂM TRA CUỐI KÌ 1", khối 6–8 giữ "ĐỊNH KÌ LẦN 2"; phông Times New Roman (fontAll_).
+  - Menu mới "Cập nhật file Docs bài làm…" (capNhatFileBaiLam): sửa file đã nộp, điền điểm TL (G) và tổng (H) vào bảng đầu bài; 240 s thì tự hẹn chạy tiếp.
+  - test_gs đạt. Mã ĐÃ LƯU vào Apps Script (menu dùng được), nhưng web app CHƯA triển khai bản 8: bị chặn chờ thầy đồng ý. Bài nộp mới vẫn theo định dạng cũ cho tới khi triển khai.

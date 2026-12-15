@@ -197,6 +197,7 @@ var HEADERS = ["Thời gian nộp", "Lớp", "Khối", "Họ và tên", "Điểm
 function onOpen() {
   SpreadsheetApp.getUi().createMenu("Thi CK1")
     .addItem("Gộp bài cả lớp thành 1 file Docs", "gopBaiTheoLop")
+    .addItem("Cập nhật file Docs bài làm (tiêu đề, phông chữ, điểm tự luận và tổng)", "capNhatFileBaiLam")
     .addSeparator()
     .addItem("Mở bài thi tất cả các khối", "moNopBai")
     .addItem("Khóa bài thi tất cả các khối", "khoaNopBai")
@@ -426,6 +427,7 @@ function makeStudentDoc_(d, grade, key, rub, correct, mcScore, minutes) {
   var body = doc.getBody();
   body.setMarginTop(40).setMarginBottom(40).setMarginLeft(50).setMarginRight(50);
   writeStudentBody_(body, d, grade, key, rub, correct, mcScore, minutes);
+  fontAll_(body);
   doc.saveAndClose();
   var file = DriveApp.getFileById(doc.getId());
   file.moveTo(getClassFolder_(d.cls));
@@ -434,8 +436,8 @@ function makeStudentDoc_(d, grade, key, rub, correct, mcScore, minutes) {
 
 function writeStudentBody_(body, d, grade, key, rub, correct, mcScore, minutes) {
   var tz = "Asia/Ho_Chi_Minh";
-  body.appendParagraph("TRƯỜNG TIỂU HỌC & THCS UNIGO").setAlignment(DocumentApp.HorizontalAlignment.CENTER).setBold(true);
-  body.appendParagraph("BÀI KIỂM TRA ĐỊNH KÌ LẦN 2 – MÔN TIN HỌC " + grade)
+  body.appendParagraph(SCHOOL_TITLE).setAlignment(DocumentApp.HorizontalAlignment.CENTER).setBold(true);
+  body.appendParagraph(examTitle_(grade))
     .setHeading(DocumentApp.ParagraphHeading.HEADING1).setAlignment(DocumentApp.HorizontalAlignment.CENTER);
   var info = body.appendTable([
     ["Họ và tên", d.name, "Lớp", d.cls],
@@ -483,6 +485,67 @@ function writeStudentBody_(body, d, grade, key, rub, correct, mcScore, minutes) 
     para_(body, "Hướng dẫn chấm: " + r.rubric, { size: 9, color: "#64748b" });
     para_(body, "Điểm câu " + r.n + ": ......... / " + vn_(r.points) + "     Nhận xét: .................................................", {});
   });
+}
+
+/* Định dạng nộp cấp trên: tên trường "TH và THCS", phông Times New Roman;
+   tiểu học (khối 1–5) ghi "Cuối kì 1", THCS giữ "Định kì lần 2". */
+var SCHOOL_TITLE = "TRƯỜNG TH VÀ THCS UNIGO";
+var DOC_FONT = "Times New Roman";
+function examTitle_(grade) {
+  return (Number(grade) <= 5 ? "BÀI KIỂM TRA CUỐI KÌ 1" : "BÀI KIỂM TRA ĐỊNH KÌ LẦN 2") + " – MÔN TIN HỌC " + grade;
+}
+function fontAll_(body) {
+  for (var i = 0; i < body.getNumChildren(); i++) {
+    var el = body.getChild(i);
+    if (el.editAsText) el.editAsText().setFontFamily(DOC_FONT);
+  }
+}
+
+/** Menu: cập nhật các file Docs đã nộp theo định dạng mới (tên trường, tiêu đề, phông chữ)
+ *  và điền "Điểm tự luận" (cột G), "Tổng điểm" (cột H) vào bảng đầu bài. Chạy lại bao nhiêu lần cũng được.
+ *  Hết ~4,5 phút thì dừng, tự chạy tiếp sau 1 phút. */
+function capNhatFileBaiLam() {
+  try {
+    ScriptApp.getProjectTriggers().forEach(function (t) {
+      if (t.getHandlerFunction() === "capNhatFileBaiLam") ScriptApp.deleteTrigger(t);
+    });
+  } catch (e) {}
+  var props = PropertiesService.getScriptProperties();
+  var sh = getSheet_(), last = sh.getLastRow();
+  if (last < 2) { alertOrLog_("Chưa có bài nộp."); return; }
+  var rows = sh.getRange(2, 1, last - 1, 9).getValues();
+  var start = Number(props.getProperty("CAP_NHAT_DOC_TU") || 0), t0 = Date.now(), done = 0, fail = 0;
+  for (var i = start; i < rows.length; i++) {
+    if (Date.now() - t0 > 240000) {
+      props.setProperty("CAP_NHAT_DOC_TU", String(i));
+      var auto = false;
+      try { ScriptApp.newTrigger("capNhatFileBaiLam").timeBased().after(60000).create(); auto = true; } catch (e) {}
+      alertOrLog_("Đã cập nhật " + done + " file. Còn " + (rows.length - i) + " file: " +
+        (auto ? "máy sẽ TỰ chạy tiếp sau 1 phút." : "chạy lại lệnh này để làm tiếp."));
+      return;
+    }
+    var r = rows[i], m = /[-\w]{25,}/.exec(String(r[8] || ""));
+    if (!r[3] || !m) continue;
+    try { capNhatMotFile_(m[0], String(r[2]), r[6], r[7]); done++; }
+    catch (e) { fail++; console.log("Dòng " + (i + 2) + ": " + e); }
+  }
+  props.deleteProperty("CAP_NHAT_DOC_TU");
+  alertOrLog_("Đã cập nhật " + done + " file bài làm." + (fail ? " Không mở được " + fail + " file (xem Apps Script → Thực thi)." : ""));
+}
+function capNhatMotFile_(id, grade, tl, total) {
+  var doc = DocumentApp.openById(id), body = doc.getBody();
+  body.replaceText("TRƯỜNG TIỂU HỌC .{1,3} THCS UNIGO", SCHOOL_TITLE); // bản cũ: "TRƯỜNG TIỂU HỌC & THCS UNIGO"
+  body.replaceText("BÀI KIỂM TRA ĐỊNH KÌ LẦN 2 – MÔN TIN HỌC " + grade, examTitle_(grade));
+  var tables = body.getTables();
+  if (tables.length) {
+    var info = tables[0];
+    if (info.getNumRows() >= 4 && info.getCell(3, 0).getText() === "Điểm tự luận") {
+      if (String(tl) !== "") info.getCell(3, 1).setText(vn_(tl));
+      if (String(total) !== "") info.getCell(3, 3).setText(vn_(total));
+    }
+  }
+  fontAll_(body);
+  doc.saveAndClose();
 }
 
 /** Thêm đoạn với định dạng đặt rõ (đoạn mới của Docs thừa hưởng định dạng đoạn trước). */
