@@ -119,3 +119,12 @@
   - Template: tên trường "TRƯỜNG TH VÀ THCS UNIGO"; tiêu đề khối 1–5 "BÀI KIỂM TRA CUỐI KÌ 1", khối 6–8 giữ "ĐỊNH KÌ LẦN 2"; phông Times New Roman (fontAll_).
   - Menu mới "Cập nhật file Docs bài làm…" (capNhatFileBaiLam): sửa file đã nộp, điền điểm TL (G) và tổng (H) vào bảng đầu bài; 240 s thì tự hẹn chạy tiếp.
   - test_gs đạt. Mã ĐÃ LƯU vào Apps Script (menu dùng được), nhưng web app CHƯA triển khai bản 8: bị chặn chờ thầy đồng ý. Bài nộp mới vẫn theo định dạng cũ cho tới khi triển khai.
+- 2026-12-17 (Claude): Thầy yêu cầu chấm tự luận khuyến khích, để HS đạt ít nhất 5 điểm.
+  - Prompt: cho điểm ý đúng một phần, phân vân chọn mức cao; chỉ cho 0 khi trống, gõ linh tinh, sai hoàn toàn.
+  - khuyenKhich_:
+    - +0,5 khi mọi câu có ý đúng (THUONG_DU_CAU);
+    - có ≥1 ý đúng mà TN+TL < 5 thì nâng TL tới 5, tối đa 3 (DIEM_SAN);
+    - ghi chú vào R.
+  - Menu "Chấm lại tất cả bằng AI" (chamLaiTatCa): xóa Q, R ở dòng G trống rồi chấm lại.
+  - test_ai 41/41. Đã lưu vào Apps Script; không cần triển khai web app.
+  - Ước tính trên 32 bài: đạt ≥ 5 từ 23 lên 28. Còn 4 em dưới 5: 3 em bỏ trống tự luận, 1 em không có ý đúng.

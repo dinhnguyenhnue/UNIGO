@@ -66,6 +66,13 @@ Cách khác: trong Sheet chọn **Thi CK1 → Mở/Khóa bài thi tất cả cá
 **Sau mỗi đợt thi:** chọn **Thi CK1 → Chấm tự luận bằng AI (các bài chưa chấm)**.
 - AI chấm theo hướng dẫn chấm trong file đáp án, từng câu, bội số 0,25 điểm, không trừ lỗi chính tả.
 - Chấm theo ý: ý đúng diễn đạt khác, hoặc ví dụ khác đúng kiến thức SGK Kết nối tri thức, vẫn được điểm; ý thừa không trừ; ý sai kiến thức không cho điểm. AI không đọc SGK, nó dựa vào hướng dẫn chấm và hiểu biết chung. Muốn chặt hơn thì ghi rõ trong file đáp án (ví dụ "chấp nhận: …", "không chấp nhận: …"), rồi dựng lại.
+- **Chấm khuyến khích:**
+  - AI cho điểm cả ý đúng một phần; phân vân giữa hai mức thì chọn mức cao.
+  - Cả 3 câu đều có ý đúng: cộng thêm **0,5** (thuộc tính `THUONG_DU_CAU`).
+  - Em có ít nhất một ý đúng mà tổng chưa tới **5**: nâng điểm tự luận cho đủ 5, nhưng không quá 3 điểm tự luận (thuộc tính `DIEM_SAN`; đặt 0 để tắt).
+  - Bài bỏ trống hoặc không có ý đúng nào thì không nâng.
+  - Các khoản cộng ghi rõ cuối cột R.
+  - Đổi cách chấm xong thì dùng **Thi CK1 → Chấm lại tất cả bằng AI**: chấm lại mọi bài chưa có điểm ở cột G.
 - Kết quả ghi vào **cột Q "Điểm TL (AI đề xuất)"** và **cột R "Nhận xét AI"** (điểm từng câu + nhận xét).
 - Đây chỉ là điểm ĐỀ XUẤT. Thầy cô xem lại, rồi nhập điểm chính thức vào **cột G** (cột Tổng điểm tự cộng).
 - Nhanh hơn: **Thi CK1 → Chép điểm AI sang cột G để tính Tổng điểm**. Lệnh này chỉ điền dòng G còn trống, không ghi đè điểm đã sửa. Sau đó sửa thẳng ở cột G bài nào cần, **cột H "Tổng điểm"** (thang 10) tự cập nhật. Cột H là cột dùng để công bố điểm.
