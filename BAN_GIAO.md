@@ -133,3 +133,4 @@
   - chấm AI: không nhận bài mới sau 120 s, không gọi Gemini sau 150 s; LockService chặn hai lượt chạy song song; đầu lượt hẹn sẵn lượt dự phòng sau 7 phút; Gemini bận thì thử lại tối đa 4 lượt (AI_LUOT_KHONG_TIEN_TRIEN);
   - bỏ mô hình gemini-2.5-flash khỏi danh sách dự phòng.
   - test_ai cập nhật theo luật mới: 42/42; test_gs 44/44.
+- 2026-12-18 (Claude): Thầy bảo 2 bài lớp 1A1 là bài thử: đã xóa 2 dòng khỏi Sheet (còn 78 bài). Hai file Docs của 2 bài này chưa xóa.
