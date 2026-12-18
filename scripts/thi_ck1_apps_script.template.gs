@@ -14,10 +14,10 @@
  * Sửa mã về sau: Triển khai → Quản lý bản triển khai → ✏️ → Phiên bản mới (giữ nguyên URL).
  *
  * Sau khi cài, bài thi ĐANG KHÓA: học sinh chưa xem được đề. Đến giờ thi, trong Sheet chọn
- * menu "Thi CK1" → "Mở bài thi tất cả các khối", hoặc mở/khóa TỪNG KHỐI trên web ở trang
- * thi-cuoi-ki.html?gv=1 (cần đặt mật khẩu: menu "Thi CK1" → "Đặt mật khẩu giáo viên").
+ * menu "Thi CK1" → "Lệnh ít dùng" → "Mở bài thi tất cả các khối", hoặc mở/khóa TỪNG KHỐI trên web ở trang
+ * thi-cuoi-ki.html?gv=1 (cần đặt mật khẩu: menu "Thi CK1" → "Lệnh ít dùng" → "Đặt mật khẩu giáo viên").
  * Menu "Thi CK1" còn có: gộp bài cả lớp thành 1 file Docs; Gemini chấm tự luận (cần khóa API miễn phí
- * ở aistudio.google.com → menu "Đặt khóa Gemini API"). AI chỉ ĐỀ XUẤT điểm ở cột Q, nhận xét ở cột R;
+ * ở aistudio.google.com → menu "Lệnh ít dùng" → "Đặt khóa Gemini API"). AI chỉ ĐỀ XUẤT điểm ở cột Q, nhận xét ở cột R;
  * giáo viên xem lại rồi mới nhập điểm vào cột G "Điểm tự luận (GV nhập)".
  * Cho một em thi lại: xóa dòng của em đó trong trang "Bai_lam".
  */
@@ -34,19 +34,22 @@ var HEADERS = ["Thời gian nộp", "Lớp", "Khối", "Họ và tên", "Điểm
   "Bài làm trắc nghiệm", "Tự luận câu 1", "Tự luận câu 2", "Tự luận câu 3", "Tự luận câu 4"];
 
 function onOpen() {
-  SpreadsheetApp.getUi().createMenu("Thi CK1")
+  var ui = SpreadsheetApp.getUi();
+  ui.createMenu("Thi CK1")
+    .addItem("Chấm tự luận bằng AI (bài chưa chấm, máy tự chấm tiếp đến hết)", "chamTuLuanAI")
+    .addItem("Dừng chấm AI tự động", "dungChamTuDong")
+    .addItem("Chép điểm AI sang cột G để tính Tổng điểm (chỉ dòng G còn trống)", "chepDiemAISangG")
+    .addSeparator()
     .addItem("Gộp bài cả lớp thành 1 file Docs", "gopBaiTheoLop")
     .addItem("Cập nhật file Docs bài làm (tiêu đề, phông chữ, điểm tự luận và tổng)", "capNhatFileBaiLam")
     .addSeparator()
-    .addItem("Mở bài thi tất cả các khối", "moNopBai")
-    .addItem("Khóa bài thi tất cả các khối", "khoaNopBai")
-    .addSeparator()
-    .addItem("Đặt mật khẩu giáo viên (mở/khóa từng khối trên web)", "datMatKhauGV")
-    .addSeparator()
-    .addItem("Chấm tự luận bằng AI (các bài chưa chấm)", "chamTuLuanAI")
-    .addItem("Chấm lại tất cả bằng AI (bài chưa chốt điểm cột G)", "chamLaiTatCa")
-    .addItem("Chép điểm AI sang cột G để tính Tổng điểm (dòng G còn trống)", "chepDiemAISangG")
-    .addItem("Đặt khóa Gemini API (để AI chấm tự luận)", "datKhoaGemini")
+    .addSubMenu(ui.createMenu("Lệnh ít dùng (cẩn thận khi bấm)")
+      .addItem("Xóa điểm AI rồi chấm lại tất cả theo cách chấm mới (giữ bài đã có điểm cột G)", "chamLaiTatCa")
+      .addSeparator()
+      .addItem("Mở bài thi tất cả các khối", "moNopBai")
+      .addItem("Khóa bài thi tất cả các khối", "khoaNopBai")
+      .addItem("Đặt mật khẩu giáo viên (mở/khóa từng khối trên web)", "datMatKhauGV")
+      .addItem("Đặt khóa Gemini API (để AI chấm tự luận)", "datKhoaGemini"))
     .addToUi();
 }
 
@@ -127,7 +130,7 @@ function adminAction_(d) {
   var fails = Number(cache.get("SAI_MK") || 0);
   if (fails >= 8) return { ok: false, error: "Nhập sai mật khẩu nhiều lần. Thử lại sau 15 phút." };
   var saved = PropertiesService.getScriptProperties().getProperty("MAT_KHAU_GV");
-  if (!saved) return { ok: false, error: "Chưa đặt mật khẩu: trong Sheet chọn Thi CK1 → Đặt mật khẩu giáo viên." };
+  if (!saved) return { ok: false, error: "Chưa đặt mật khẩu: trong Sheet chọn Thi CK1 → Lệnh ít dùng → Đặt mật khẩu giáo viên." };
   if (hash_(String(d.pass || "")) !== saved) {
     cache.put("SAI_MK", String(fails + 1), 900);
     return { ok: false, error: "Sai mật khẩu giáo viên." };
@@ -449,12 +452,13 @@ function datKhoaGemini() {
   ui.alert("Đã lưu khóa. Chọn Thi CK1 → Chấm tự luận bằng AI để chấm.");
 }
 
-// Google dừng mỗi lượt chạy ở 6 phút. Không bắt đầu bài mới sau 200 s, không gọi Gemini lại sau 270 s
-// (mỗi lần gọi có thể mất tới ~60 s); còn bài thì tự hẹn lượt sau 1 phút.
-var AI_START_MS = 200000, AI_STOP_MS = 270000;
+// Google dừng mỗi lượt chạy ở 6 phút, mà một lần gọi Gemini có lúc mất tới 3 phút.
+// Vì vậy: không bắt đầu bài mới sau 120 s, không gọi Gemini lại sau 150 s.
+// Đầu mỗi lượt hẹn sẵn một lượt dự phòng sau 7 phút: lượt này có bị Google cắt giữa chừng thì máy vẫn tự chấm tiếp.
+var AI_START_MS = 120000, AI_STOP_MS = 150000, AI_DU_PHONG_MS = 420000, AI_MAX_LUOT_KHONG_TIEN_TRIEN = 4;
 
-function henChamTiep_() {
-  try { ScriptApp.newTrigger("chamTuLuanAI").timeBased().after(60000).create(); return true; } catch (e) { return false; }
+function henChamTiep_(ms) {
+  try { ScriptApp.newTrigger("chamTuLuanAI").timeBased().after(ms || 60000).create(); return true; } catch (e) { return false; }
 }
 function xoaHenChamTiep_() {
   try {
@@ -464,15 +468,35 @@ function xoaHenChamTiep_() {
   } catch (e) {}
 }
 
-/** Chấm các dòng chưa có điểm AI (cột Q trống). Dừng trước giới hạn 6 phút; còn bài thì tự chấm tiếp sau 1 phút. */
-function chamTuLuanAI() {
+/** Menu: dừng việc tự chấm tiếp (xóa lịch hẹn). Điểm đã chấm giữ nguyên. */
+function dungChamTuDong() {
   xoaHenChamTiep_();
-  var key = PropertiesService.getScriptProperties().getProperty("GEMINI_KEY");
-  if (!key) { alertOrLog_("Chưa có khóa Gemini: chọn Thi CK1 → Đặt khóa Gemini API."); return; }
+  PropertiesService.getScriptProperties().deleteProperty("AI_LUOT_KHONG_TIEN_TRIEN");
+  alertOrLog_("Đã dừng chấm AI tự động. Điểm đã chấm vẫn giữ nguyên; muốn chấm tiếp thì chọn lại lệnh Chấm tự luận bằng AI.");
+}
+
+/** Chấm các dòng chưa có điểm AI (cột Q trống). Mỗi lượt dưới 6 phút; còn bài thì máy tự chấm tiếp đến hết. */
+function chamTuLuanAI(e) {
+  var lock = LockService.getScriptLock();
+  if (!lock.tryLock(1000)) { if (!(e && e.triggerUid)) alertOrLog_("Đang có một lượt chấm AI khác chạy. Thầy cô đợi vài phút rồi xem cột Q nhé."); return; }
+  var msg;
+  try { msg = chamTuLuanAI_(e); } finally { lock.releaseLock(); }
+  if (msg) alertOrLog_(msg); // báo sau khi đã nhả khóa, để lượt hẹn sau không bị chặn khi hộp thoại còn mở
+}
+function chamTuLuanAI_(e) {
+  xoaHenChamTiep_();
+  var props = PropertiesService.getScriptProperties();
+  var key = props.getProperty("GEMINI_KEY");
+  if (!key) return "Chưa có khóa Gemini: chọn Thi CK1 → Lệnh ít dùng → Đặt khóa Gemini API.";
   var sh = getSheet_();
   sh.getRange(1, AI_COL, 1, 2).setValues([AI_HEADERS]).setFontWeight("bold").setBackground("#7c3aed").setFontColor("#ffffff");
   var last = sh.getLastRow();
-  if (last < 2) { alertOrLog_("Chưa có bài nộp."); return; }
+  if (last < 2) return "Chưa có bài nộp.";
+  // Đếm số lượt tự chạy liền nhau chưa chấm thêm được bài nào; chạy từ menu thì đếm lại từ 0
+  var kotien = (e && e.triggerUid) ? Number(props.getProperty("AI_LUOT_KHONG_TIEN_TRIEN") || 0) : 0;
+  props.setProperty("AI_LUOT_KHONG_TIEN_TRIEN", String(kotien + 1));
+  // Hẹn sẵn lượt dự phòng sau 7 phút: lượt này có bị Google cắt ở 6 phút thì máy vẫn tự chấm tiếp
+  if (kotien < AI_MAX_LUOT_KHONG_TIEN_TRIEN) henChamTiep_(AI_DU_PHONG_MS);
   var data = sh.getRange(2, 1, last - 1, AI_COL + 1).getValues();
   var t0 = Date.now(), done = 0, fail = 0, left = 0;
   for (var i = 0; i < data.length; i++) {
@@ -486,14 +510,17 @@ function chamTuLuanAI() {
     if (res.timeout) { left++; continue; } // hết giờ lượt này: để nguyên, lượt sau chấm
     if (res.error) { sh.getRange(i + 2, AI_COL + 1).setValue("Lỗi AI: " + res.error); fail++; continue; }
     sh.getRange(i + 2, AI_COL, 1, 2).setValues([[res.total, res.comment]]);
-    done++;
+    done++; props.setProperty("AI_LUOT_KHONG_TIEN_TRIEN", "0");
     toast_("AI đã chấm " + done + " bài…");
   }
-  // Chỉ tự hẹn khi lượt này có tiến triển, tránh lặp mãi lúc Gemini hỏng
-  var auto = left && done && henChamTiep_();
-  alertOrLog_("AI đã chấm " + done + " bài." + (fail ? " Lỗi " + fail + " bài (xem cột R; chạy lại để thử lại)." : "") +
-    (left ? " Còn " + left + " bài chưa chấm: " + (auto ? "máy sẽ TỰ chấm tiếp sau 1 phút, thầy cô không cần làm gì." : "chạy lại lệnh này để chấm tiếp.") : "") +
-    "\nĐây là điểm ĐỀ XUẤT ở cột Q. Thầy cô xem lại rồi nhập điểm vào cột G.");
+  // Còn bài: lượt này chấm thêm được thì hẹn lượt sau 1 phút; chưa chấm thêm được (Gemini bận) thì thử lại sau 7 phút, tối đa vài lần
+  xoaHenChamTiep_();
+  var con = left + fail, auto = false;
+  if (con) auto = done ? henChamTiep_(60000) : (kotien + 1 < AI_MAX_LUOT_KHONG_TIEN_TRIEN && henChamTiep_(AI_DU_PHONG_MS));
+  else props.deleteProperty("AI_LUOT_KHONG_TIEN_TRIEN");
+  return "AI đã chấm " + done + " bài." + (fail ? " Lỗi " + fail + " bài (xem cột R)." : "") +
+    (con ? " Còn " + con + " bài chưa xong: " + (auto ? (done ? "máy sẽ TỰ chấm tiếp sau 1 phút" : "Gemini đang bận, máy sẽ tự thử lại sau 7 phút") + ", thầy cô không cần làm gì." : "máy đã thử mấy lượt chưa được, thầy cô chạy lại lệnh Chấm tự luận bằng AI sau ít phút.") : "") +
+    "\nĐây là điểm ĐỀ XUẤT ở cột Q. Thầy cô xem lại rồi mới nhập điểm vào cột G.";
 }
 
 /** Chép điểm AI (cột Q) sang cột G ở dòng G còn trống, để cột H "Tổng điểm" tự cộng.
@@ -519,11 +546,11 @@ function chepDiemAISangG() {
 
 function alertOrLog_(m) { try { SpreadsheetApp.getUi().alert(m); } catch (e) { Logger.log(m); } }
 
-/** Menu: xóa điểm AI (cột Q, R) ở các dòng thầy cô CHƯA chốt điểm cột G, rồi chấm lại theo cách chấm hiện tại. */
+/** Menu: xóa điểm AI (cột Q, R) ở các dòng thầy cô CHƯA chốt điểm cột G, rồi chấm lại theo cách chấm mới (có điểm khuyến khích). */
 function chamLaiTatCa() {
   try {
     var ui = SpreadsheetApp.getUi();
-    if (ui.alert("Chấm lại tất cả", "Xóa điểm và nhận xét AI (cột Q, R) của các bài CHƯA có điểm ở cột G rồi chấm lại?\n" +
+    if (ui.alert("Xóa điểm AI và chấm lại", "Xóa điểm và nhận xét AI (cột Q, R) của các bài CHƯA có điểm ở cột G rồi chấm lại theo cách chấm mới (có điểm khuyến khích)?\n" +
       "Bài thầy cô đã nhập điểm cột G được giữ nguyên.", ui.ButtonSet.YES_NO) !== ui.Button.YES) return;
   } catch (e) {} // chạy không có giao diện (thử nghiệm): làm luôn
   var sh = getSheet_(), last = sh.getLastRow();
@@ -618,7 +645,7 @@ function geminiJson_(prompt, key, deadline) {
     }
   };
   // Mô hình quá tải (503) hoặc hết lượt (429) thì đổi ngay sang mô hình dự phòng, chỉ chờ 2 giây
-  var models = [model, "gemini-flash-lite-latest", "gemini-2.5-flash"].filter(function (m, i, a) { return a.indexOf(m) === i; });
+  var models = [model, "gemini-flash-lite-latest"].filter(function (m, i, a) { return a.indexOf(m) === i; });
   for (var attempt = 0; attempt < 6; attempt++) {
     if (deadline && Date.now() > deadline) return { timeout: true, error: "Hết giờ lượt chạy" };
     var m = models[attempt % models.length], t0 = Date.now();

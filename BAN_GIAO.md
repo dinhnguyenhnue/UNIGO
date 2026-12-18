@@ -128,3 +128,8 @@
   - Menu "Chấm lại tất cả bằng AI" (chamLaiTatCa): xóa Q, R ở dòng G trống rồi chấm lại.
   - test_ai 41/41. Đã lưu vào Apps Script; không cần triển khai web app.
   - Ước tính trên 32 bài: đạt ≥ 5 từ 23 lên 28. Còn 4 em dưới 5: 3 em bỏ trống tự luận, 1 em không có ý đúng.
+- 2026-12-18 (Claude): Thầy đã tự sửa mã trong Apps Script ở phiên khác. Đã chép ngược về template (bản dựng khớp 100% với Apps Script):
+  - menu gọn: lệnh hay dùng ở trên, "Lệnh ít dùng (cẩn thận khi bấm)" là menu con; thêm "Dừng chấm AI tự động" (dungChamTuDong);
+  - chấm AI: không nhận bài mới sau 120 s, không gọi Gemini sau 150 s; LockService chặn hai lượt chạy song song; đầu lượt hẹn sẵn lượt dự phòng sau 7 phút; Gemini bận thì thử lại tối đa 4 lượt (AI_LUOT_KHONG_TIEN_TRIEN);
+  - bỏ mô hình gemini-2.5-flash khỏi danh sách dự phòng.
+  - test_ai cập nhật theo luật mới: 42/42; test_gs 44/44.
